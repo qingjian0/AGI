@@ -1,0 +1,1148 @@
+# 课程索引
+
+课页保留历史说法。材料编号见 manifest.json，编号匹配只用于定位。
+
+
+## 1–50
+
+- [0001](lessons/0001.md) 原标题待恢复
+- [0002](lessons/0002.md) 原标题待恢复
+- [0003](lessons/0003.md) 原标题待恢复
+- [0004](lessons/0004.md) 原标题待恢复
+- [0005](lessons/0005.md) 原标题待恢复
+- [0006](lessons/0006.md) 原标题待恢复
+- [0007](lessons/0007.md) 原标题待恢复
+- [0008](lessons/0008.md) 原标题待恢复
+- [0009](lessons/0009.md) 原标题待恢复
+- [0010](lessons/0010.md) 原标题待恢复
+- [0011](lessons/0011.md) 原标题待恢复
+- [0012](lessons/0012.md) 原标题待恢复
+- [0013](lessons/0013.md) 原标题待恢复
+- [0014](lessons/0014.md) 原标题待恢复
+- [0015](lessons/0015.md) 原标题待恢复
+- [0016](lessons/0016.md) 原标题待恢复
+- [0017](lessons/0017.md) 原标题待恢复
+- [0018](lessons/0018.md) 原标题待恢复
+- [0019](lessons/0019.md) 原标题待恢复
+- [0020](lessons/0020.md) 原标题待恢复
+- [0021](lessons/0021.md) 原标题待恢复
+- [0022](lessons/0022.md) 原标题待恢复
+- [0023](lessons/0023.md) 原标题待恢复
+- [0024](lessons/0024.md) 原标题待恢复
+- [0025](lessons/0025.md) 原标题待恢复
+- [0026](lessons/0026.md) 原标题待恢复
+- [0027](lessons/0027.md) 原标题待恢复
+- [0028](lessons/0028.md) 原标题待恢复
+- [0029](lessons/0029.md) 原标题待恢复
+- [0030](lessons/0030.md) 原标题待恢复
+- [0031](lessons/0031.md) 原标题待恢复
+- [0032](lessons/0032.md) 原标题待恢复
+- [0033](lessons/0033.md) 原标题待恢复
+- [0034](lessons/0034.md) 原标题待恢复
+- [0035](lessons/0035.md) 原标题待恢复
+- [0036](lessons/0036.md) 原标题待恢复
+- [0037](lessons/0037.md) 原标题待恢复
+- [0038](lessons/0038.md) 原标题待恢复
+- [0039](lessons/0039.md) 原标题待恢复
+- [0040](lessons/0040.md) 原标题待恢复
+- [0041](lessons/0041.md) 原标题待恢复
+- [0042](lessons/0042.md) 原标题待恢复
+- [0043](lessons/0043.md) 原标题待恢复
+- [0044](lessons/0044.md) 原标题待恢复
+- [0045](lessons/0045.md) 原标题待恢复
+- [0046](lessons/0046.md) 原标题待恢复
+- [0047](lessons/0047.md) 原标题待恢复
+- [0048](lessons/0048.md) 原标题待恢复
+- [0049](lessons/0049.md) 原标题待恢复
+- [0050](lessons/0050.md) 原标题待恢复
+
+## 51–100
+
+- [0051](lessons/0051.md) 原标题待恢复
+- [0052](lessons/0052.md) 原标题待恢复
+- [0053](lessons/0053.md) 原标题待恢复
+- [0054](lessons/0054.md) 原标题待恢复
+- [0055](lessons/0055.md) 原标题待恢复
+- [0056](lessons/0056.md) 原标题待恢复
+- [0057](lessons/0057.md) 原标题待恢复
+- [0058](lessons/0058.md) 原标题待恢复
+- [0059](lessons/0059.md) 原标题待恢复
+- [0060](lessons/0060.md) 原标题待恢复
+- [0061](lessons/0061.md) 原标题待恢复
+- [0062](lessons/0062.md) 原标题待恢复
+- [0063](lessons/0063.md) 原标题待恢复
+- [0064](lessons/0064.md) 原标题待恢复
+- [0065](lessons/0065.md) 原标题待恢复
+- [0066](lessons/0066.md) 原标题待恢复
+- [0067](lessons/0067.md) 原标题待恢复
+- [0068](lessons/0068.md) 原标题待恢复
+- [0069](lessons/0069.md) 原标题待恢复
+- [0070](lessons/0070.md) 原标题待恢复
+- [0071](lessons/0071.md) 原标题待恢复
+- [0072](lessons/0072.md) 原标题待恢复
+- [0073](lessons/0073.md) 原标题待恢复
+- [0074](lessons/0074.md) 原标题待恢复
+- [0075](lessons/0075.md) 原标题待恢复
+- [0076](lessons/0076.md) 原标题待恢复
+- [0077](lessons/0077.md) 原标题待恢复
+- [0078](lessons/0078.md) 原标题待恢复
+- [0079](lessons/0079.md) 原标题待恢复
+- [0080](lessons/0080.md) NC-V2统一模型训练
+- [0081](lessons/0081.md) 原标题待恢复
+- [0082](lessons/0082.md) 多步推理
+- [0083](lessons/0083.md) 推理纠错
+- [0084](lessons/0084.md) 原标题待恢复
+- [0085](lessons/0085.md) 原标题待恢复
+- [0086](lessons/0086.md) 原标题待恢复
+- [0087](lessons/0087.md) 原标题待恢复
+- [0088](lessons/0088.md) 原标题待恢复
+- [0089](lessons/0089.md) 原标题待恢复
+- [0090](lessons/0090.md) 原标题待恢复
+- [0091](lessons/0091.md) 原标题待恢复
+- [0092](lessons/0092.md) 原标题待恢复
+- [0093](lessons/0093.md) 原标题待恢复
+- [0094](lessons/0094.md) 原标题待恢复
+- [0095](lessons/0095.md) 原标题待恢复
+- [0096](lessons/0096.md) 原标题待恢复
+- [0097](lessons/0097.md) 原标题待恢复
+- [0098](lessons/0098.md) 原标题待恢复
+- [0099](lessons/0099.md) 原标题待恢复
+- [0100](lessons/0100.md) 科学审查
+
+## 101–150
+
+- [0101](lessons/0101.md) 原标题待恢复
+- [0102](lessons/0102.md) 原标题待恢复
+- [0103](lessons/0103.md) 原标题待恢复
+- [0104](lessons/0104.md) 原标题待恢复
+- [0105](lessons/0105.md) 原标题待恢复
+- [0106](lessons/0106.md) 原标题待恢复
+- [0107](lessons/0107.md) 原标题待恢复
+- [0108](lessons/0108.md) 原标题待恢复
+- [0109](lessons/0109.md) 原标题待恢复
+- [0110](lessons/0110.md) 原标题待恢复
+- [0111](lessons/0111.md) 原标题待恢复
+- [0112](lessons/0112.md) 原标题待恢复
+- [0113](lessons/0113.md) 原标题待恢复
+- [0114](lessons/0114.md) 原标题待恢复
+- [0115](lessons/0115.md) 原标题待恢复
+- [0116](lessons/0116.md) 原标题待恢复
+- [0117](lessons/0117.md) 原标题待恢复
+- [0118](lessons/0118.md) 原标题待恢复
+- [0119](lessons/0119.md) 原标题待恢复
+- [0120](lessons/0120.md) 原标题待恢复
+- [0121](lessons/0121.md) 原标题待恢复
+- [0122](lessons/0122.md) 真值表程序重构
+- [0123](lessons/0123.md) 原标题待恢复
+- [0124](lessons/0124.md) 原标题待恢复
+- [0125](lessons/0125.md) 原标题待恢复
+- [0126](lessons/0126.md) 原标题待恢复
+- [0127](lessons/0127.md) 原标题待恢复
+- [0128](lessons/0128.md) 原标题待恢复
+- [0129](lessons/0129.md) 原标题待恢复
+- [0130](lessons/0130.md) 原标题待恢复
+- [0131](lessons/0131.md) 原标题待恢复
+- [0132](lessons/0132.md) 错误优先回放
+- [0133](lessons/0133.md) 原标题待恢复
+- [0134](lessons/0134.md) 原标题待恢复
+- [0135](lessons/0135.md) 原标题待恢复
+- [0136](lessons/0136.md) 原标题待恢复
+- [0137](lessons/0137.md) 原标题待恢复
+- [0138](lessons/0138.md) 原标题待恢复
+- [0139](lessons/0139.md) 原标题待恢复
+- [0140](lessons/0140.md) 原标题待恢复
+- [0141](lessons/0141.md) 原标题待恢复
+- [0142](lessons/0142.md) 原标题待恢复
+- [0143](lessons/0143.md) 停止策略
+- [0144](lessons/0144.md) 停止策略复核
+- [0145](lessons/0145.md) 风险停止
+- [0146](lessons/0146.md) 原标题待恢复
+- [0147](lessons/0147.md) 原标题待恢复
+- [0148](lessons/0148.md) 原标题待恢复
+- [0149](lessons/0149.md) 原标题待恢复
+- [0150](lessons/0150.md) 原标题待恢复
+
+## 151–200
+
+- [0151](lessons/0151.md) 原标题待恢复
+- [0152](lessons/0152.md) 原标题待恢复
+- [0153](lessons/0153.md) 原标题待恢复
+- [0154](lessons/0154.md) 原标题待恢复
+- [0155](lessons/0155.md) 原标题待恢复
+- [0156](lessons/0156.md) 目标寻址与逻辑输出
+- [0157](lessons/0157.md) 原标题待恢复
+- [0158](lessons/0158.md) 原标题待恢复
+- [0159](lessons/0159.md) 原标题待恢复
+- [0160](lessons/0160.md) 原标题待恢复
+- [0161](lessons/0161.md) 原标题待恢复
+- [0162](lessons/0162.md) 原标题待恢复
+- [0163](lessons/0163.md) 原标题待恢复
+- [0164](lessons/0164.md) 原标题待恢复
+- [0165](lessons/0165.md) 原标题待恢复
+- [0166](lessons/0166.md) 原标题待恢复
+- [0167](lessons/0167.md) 原标题待恢复
+- [0168](lessons/0168.md) 原标题待恢复
+- [0169](lessons/0169.md) 原标题待恢复
+- [0170](lessons/0170.md) 原标题待恢复
+- [0171](lessons/0171.md) 原标题待恢复
+- [0172](lessons/0172.md) 原标题待恢复
+- [0173](lessons/0173.md) 原标题待恢复
+- [0174](lessons/0174.md) 原标题待恢复
+- [0175](lessons/0175.md) 原标题待恢复
+- [0176](lessons/0176.md) 原标题待恢复
+- [0177](lessons/0177.md) 原标题待恢复
+- [0178](lessons/0178.md) 原标题待恢复
+- [0179](lessons/0179.md) 原标题待恢复
+- [0180](lessons/0180.md) 阶段审查
+- [0181](lessons/0181.md) 原标题待恢复
+- [0182](lessons/0182.md) 原标题待恢复
+- [0183](lessons/0183.md) 原标题待恢复
+- [0184](lessons/0184.md) 原标题待恢复
+- [0185](lessons/0185.md) 原标题待恢复
+- [0186](lessons/0186.md) 原标题待恢复
+- [0187](lessons/0187.md) 独立复查
+- [0188](lessons/0188.md) 原标题待恢复
+- [0189](lessons/0189.md) 原标题待恢复
+- [0190](lessons/0190.md) 原标题待恢复
+- [0191](lessons/0191.md) 结构操作发现
+- [0192](lessons/0192.md) 原标题待恢复
+- [0193](lessons/0193.md) 原标题待恢复
+- [0194](lessons/0194.md) 原标题待恢复
+- [0195](lessons/0195.md) 原标题待恢复
+- [0196](lessons/0196.md) 迁移风险
+- [0197](lessons/0197.md) 原标题待恢复
+- [0198](lessons/0198.md) 局部反例
+- [0199](lessons/0199.md) 对比学习表示
+- [0200](lessons/0200.md) 阶段审查与统一状态
+
+## 201–250
+
+- [0201](lessons/0201.md) 原标题待恢复
+- [0202](lessons/0202.md) 原标题待恢复
+- [0203](lessons/0203.md) 原标题待恢复
+- [0204](lessons/0204.md) 原标题待恢复
+- [0205](lessons/0205.md) 原标题待恢复
+- [0206](lessons/0206.md) 原标题待恢复
+- [0207](lessons/0207.md) 原标题待恢复
+- [0208](lessons/0208.md) 原标题待恢复
+- [0209](lessons/0209.md) 原标题待恢复
+- [0210](lessons/0210.md) 原标题待恢复
+- [0211](lessons/0211.md) 原标题待恢复
+- [0212](lessons/0212.md) 原标题待恢复
+- [0213](lessons/0213.md) 原标题待恢复
+- [0214](lessons/0214.md) 原标题待恢复
+- [0215](lessons/0215.md) 原标题待恢复
+- [0216](lessons/0216.md) 原标题待恢复
+- [0217](lessons/0217.md) 原标题待恢复
+- [0218](lessons/0218.md) 原标题待恢复
+- [0219](lessons/0219.md) 原标题待恢复
+- [0220](lessons/0220.md) 原标题待恢复
+- [0221](lessons/0221.md) 原标题待恢复
+- [0222](lessons/0222.md) 原标题待恢复
+- [0223](lessons/0223.md) 原标题待恢复
+- [0224](lessons/0224.md) 原标题待恢复
+- [0225](lessons/0225.md) 原标题待恢复
+- [0226](lessons/0226.md) 原标题待恢复
+- [0227](lessons/0227.md) 原标题待恢复
+- [0228](lessons/0228.md) 原标题待恢复
+- [0229](lessons/0229.md) 原标题待恢复
+- [0230](lessons/0230.md) 原标题待恢复
+- [0231](lessons/0231.md) 原标题待恢复
+- [0232](lessons/0232.md) 原标题待恢复
+- [0233](lessons/0233.md) 原标题待恢复
+- [0234](lessons/0234.md) 原标题待恢复
+- [0235](lessons/0235.md) 原标题待恢复
+- [0236](lessons/0236.md) 原标题待恢复
+- [0237](lessons/0237.md) 原标题待恢复
+- [0238](lessons/0238.md) 原标题待恢复
+- [0239](lessons/0239.md) 原标题待恢复
+- [0240](lessons/0240.md) 原标题待恢复
+- [0241](lessons/0241.md) 原标题待恢复
+- [0242](lessons/0242.md) 原标题待恢复
+- [0243](lessons/0243.md) 原标题待恢复
+- [0244](lessons/0244.md) 原标题待恢复
+- [0245](lessons/0245.md) 原标题待恢复
+- [0246](lessons/0246.md) 原标题待恢复
+- [0247](lessons/0247.md) 原标题待恢复
+- [0248](lessons/0248.md) 原标题待恢复
+- [0249](lessons/0249.md) 原标题待恢复
+- [0250](lessons/0250.md) 原标题待恢复
+
+## 251–300
+
+- [0251](lessons/0251.md) 原标题待恢复
+- [0252](lessons/0252.md) 原标题待恢复
+- [0253](lessons/0253.md) 原标题待恢复
+- [0254](lessons/0254.md) 原标题待恢复
+- [0255](lessons/0255.md) 原标题待恢复
+- [0256](lessons/0256.md) 原标题待恢复
+- [0257](lessons/0257.md) 原标题待恢复
+- [0258](lessons/0258.md) 原标题待恢复
+- [0259](lessons/0259.md) 原标题待恢复
+- [0260](lessons/0260.md) 原标题待恢复
+- [0261](lessons/0261.md) 原标题待恢复
+- [0262](lessons/0262.md) 原标题待恢复
+- [0263](lessons/0263.md) 原标题待恢复
+- [0264](lessons/0264.md) 原标题待恢复
+- [0265](lessons/0265.md) 原标题待恢复
+- [0266](lessons/0266.md) 原标题待恢复
+- [0267](lessons/0267.md) 原标题待恢复
+- [0268](lessons/0268.md) 原标题待恢复
+- [0269](lessons/0269.md) 原标题待恢复
+- [0270](lessons/0270.md) 原标题待恢复
+- [0271](lessons/0271.md) 原标题待恢复
+- [0272](lessons/0272.md) 原标题待恢复
+- [0273](lessons/0273.md) 原标题待恢复
+- [0274](lessons/0274.md) 原标题待恢复
+- [0275](lessons/0275.md) 原标题待恢复
+- [0276](lessons/0276.md) 原标题待恢复
+- [0277](lessons/0277.md) 原标题待恢复
+- [0278](lessons/0278.md) 原标题待恢复
+- [0279](lessons/0279.md) 原标题待恢复
+- [0280](lessons/0280.md) 原标题待恢复
+- [0281](lessons/0281.md) 原标题待恢复
+- [0282](lessons/0282.md) 原标题待恢复
+- [0283](lessons/0283.md) 原标题待恢复
+- [0284](lessons/0284.md) 原标题待恢复
+- [0285](lessons/0285.md) 原标题待恢复
+- [0286](lessons/0286.md) 原标题待恢复
+- [0287](lessons/0287.md) 原标题待恢复
+- [0288](lessons/0288.md) 原标题待恢复
+- [0289](lessons/0289.md) 原标题待恢复
+- [0290](lessons/0290.md) 原标题待恢复
+- [0291](lessons/0291.md) 原标题待恢复
+- [0292](lessons/0292.md) 原标题待恢复
+- [0293](lessons/0293.md) 原标题待恢复
+- [0294](lessons/0294.md) 原标题待恢复
+- [0295](lessons/0295.md) 原标题待恢复
+- [0296](lessons/0296.md) 原标题待恢复
+- [0297](lessons/0297.md) 原标题待恢复
+- [0298](lessons/0298.md) 原标题待恢复
+- [0299](lessons/0299.md) 原标题待恢复
+- [0300](lessons/0300.md) 原标题待恢复
+
+## 301–350
+
+- [0301](lessons/0301.md) 原标题待恢复
+- [0302](lessons/0302.md) 原标题待恢复
+- [0303](lessons/0303.md) 原标题待恢复
+- [0304](lessons/0304.md) 原标题待恢复
+- [0305](lessons/0305.md) 原标题待恢复
+- [0306](lessons/0306.md) 原标题待恢复
+- [0307](lessons/0307.md) 原标题待恢复
+- [0308](lessons/0308.md) 原标题待恢复
+- [0309](lessons/0309.md) 原标题待恢复
+- [0310](lessons/0310.md) 原标题待恢复
+- [0311](lessons/0311.md) 原标题待恢复
+- [0312](lessons/0312.md) 原标题待恢复
+- [0313](lessons/0313.md) 原标题待恢复
+- [0314](lessons/0314.md) 原标题待恢复
+- [0315](lessons/0315.md) 原标题待恢复
+- [0316](lessons/0316.md) 原标题待恢复
+- [0317](lessons/0317.md) 原标题待恢复
+- [0318](lessons/0318.md) 原标题待恢复
+- [0319](lessons/0319.md) 原标题待恢复
+- [0320](lessons/0320.md) 原标题待恢复
+- [0321](lessons/0321.md) 原标题待恢复
+- [0322](lessons/0322.md) 原标题待恢复
+- [0323](lessons/0323.md) 原标题待恢复
+- [0324](lessons/0324.md) 原标题待恢复
+- [0325](lessons/0325.md) 原标题待恢复
+- [0326](lessons/0326.md) 原标题待恢复
+- [0327](lessons/0327.md) 原标题待恢复
+- [0328](lessons/0328.md) 原标题待恢复
+- [0329](lessons/0329.md) 原标题待恢复
+- [0330](lessons/0330.md) 原标题待恢复
+- [0331](lessons/0331.md) 原标题待恢复
+- [0332](lessons/0332.md) 原标题待恢复
+- [0333](lessons/0333.md) 原标题待恢复
+- [0334](lessons/0334.md) 原标题待恢复
+- [0335](lessons/0335.md) 原标题待恢复
+- [0336](lessons/0336.md) 原标题待恢复
+- [0337](lessons/0337.md) 原标题待恢复
+- [0338](lessons/0338.md) 原标题待恢复
+- [0339](lessons/0339.md) 原标题待恢复
+- [0340](lessons/0340.md) 原标题待恢复
+- [0341](lessons/0341.md) 原标题待恢复
+- [0342](lessons/0342.md) 原标题待恢复
+- [0343](lessons/0343.md) 原标题待恢复
+- [0344](lessons/0344.md) 原标题待恢复
+- [0345](lessons/0345.md) 原标题待恢复
+- [0346](lessons/0346.md) 原标题待恢复
+- [0347](lessons/0347.md) 原标题待恢复
+- [0348](lessons/0348.md) 原标题待恢复
+- [0349](lessons/0349.md) 原标题待恢复
+- [0350](lessons/0350.md) 原标题待恢复
+
+## 351–400
+
+- [0351](lessons/0351.md) 原标题待恢复
+- [0352](lessons/0352.md) 原标题待恢复
+- [0353](lessons/0353.md) 原标题待恢复
+- [0354](lessons/0354.md) 原标题待恢复
+- [0355](lessons/0355.md) 原标题待恢复
+- [0356](lessons/0356.md) 原标题待恢复
+- [0357](lessons/0357.md) 原标题待恢复
+- [0358](lessons/0358.md) 原标题待恢复
+- [0359](lessons/0359.md) 原标题待恢复
+- [0360](lessons/0360.md) 原标题待恢复
+- [0361](lessons/0361.md) 高阶代数规律
+- [0362](lessons/0362.md) 高阶代数规律
+- [0363](lessons/0363.md) 高阶代数规律
+- [0364](lessons/0364.md) 高阶代数规律
+- [0365](lessons/0365.md) 高阶代数规律
+- [0366](lessons/0366.md) 高阶代数规律
+- [0367](lessons/0367.md) 高阶代数规律
+- [0368](lessons/0368.md) 高阶代数规律
+- [0369](lessons/0369.md) 高阶代数规律
+- [0370](lessons/0370.md) 高阶代数规律
+- [0371](lessons/0371.md) 高阶代数规律
+- [0372](lessons/0372.md) 高阶代数规律
+- [0373](lessons/0373.md) 高阶代数规律
+- [0374](lessons/0374.md) 高阶代数规律
+- [0375](lessons/0375.md) 高阶代数规律
+- [0376](lessons/0376.md) 高阶代数规律
+- [0377](lessons/0377.md) 高阶代数规律
+- [0378](lessons/0378.md) 高阶代数规律
+- [0379](lessons/0379.md) 高阶代数规律
+- [0380](lessons/0380.md) 高阶代数规律
+- [0381](lessons/0381.md) 高阶代数规律
+- [0382](lessons/0382.md) 高阶代数规律
+- [0383](lessons/0383.md) 高阶代数规律
+- [0384](lessons/0384.md) 高阶代数规律
+- [0385](lessons/0385.md) 高阶代数规律
+- [0386](lessons/0386.md) 高阶代数规律
+- [0387](lessons/0387.md) 高阶代数规律
+- [0388](lessons/0388.md) 高阶代数规律
+- [0389](lessons/0389.md) 高阶代数规律
+- [0390](lessons/0390.md) 高阶代数规律
+- [0391](lessons/0391.md) 未知布尔函数
+- [0392](lessons/0392.md) 未知布尔函数
+- [0393](lessons/0393.md) 未知布尔函数
+- [0394](lessons/0394.md) 未知布尔函数
+- [0395](lessons/0395.md) 未知布尔函数
+- [0396](lessons/0396.md) 未知布尔函数
+- [0397](lessons/0397.md) 未知布尔函数
+- [0398](lessons/0398.md) 未知布尔函数
+- [0399](lessons/0399.md) 未知布尔函数
+- [0400](lessons/0400.md) 未知布尔函数
+
+## 401–450
+
+- [0401](lessons/0401.md) 未知布尔函数
+- [0402](lessons/0402.md) 未知布尔函数
+- [0403](lessons/0403.md) 未知布尔函数
+- [0404](lessons/0404.md) 未知布尔函数
+- [0405](lessons/0405.md) 未知布尔函数
+- [0406](lessons/0406.md) 未知布尔函数
+- [0407](lessons/0407.md) 未知布尔函数
+- [0408](lessons/0408.md) 未知布尔函数
+- [0409](lessons/0409.md) 未知布尔函数
+- [0410](lessons/0410.md) 未知布尔函数
+- [0411](lessons/0411.md) 未知布尔函数
+- [0412](lessons/0412.md) 未知布尔函数
+- [0413](lessons/0413.md) 未知布尔函数
+- [0414](lessons/0414.md) 未知布尔函数
+- [0415](lessons/0415.md) 未知布尔函数
+- [0416](lessons/0416.md) 未知布尔函数
+- [0417](lessons/0417.md) 未知布尔函数
+- [0418](lessons/0418.md) 未知布尔函数
+- [0419](lessons/0419.md) 未知布尔函数
+- [0420](lessons/0420.md) 未知布尔函数
+- [0421](lessons/0421.md) 主动学习
+- [0422](lessons/0422.md) 主动学习
+- [0423](lessons/0423.md) 主动学习
+- [0424](lessons/0424.md) 主动学习
+- [0425](lessons/0425.md) 主动学习
+- [0426](lessons/0426.md) 主动学习
+- [0427](lessons/0427.md) 主动学习
+- [0428](lessons/0428.md) 主动学习
+- [0429](lessons/0429.md) 主动学习
+- [0430](lessons/0430.md) 主动学习
+- [0431](lessons/0431.md) 主动学习
+- [0432](lessons/0432.md) 主动学习
+- [0433](lessons/0433.md) 主动学习
+- [0434](lessons/0434.md) 主动学习
+- [0435](lessons/0435.md) 主动学习
+- [0436](lessons/0436.md) 主动学习
+- [0437](lessons/0437.md) 主动学习
+- [0438](lessons/0438.md) 主动学习
+- [0439](lessons/0439.md) 主动学习
+- [0440](lessons/0440.md) 主动学习
+- [0441](lessons/0441.md) 主动学习
+- [0442](lessons/0442.md) 主动学习
+- [0443](lessons/0443.md) 主动学习
+- [0444](lessons/0444.md) 主动学习
+- [0445](lessons/0445.md) 主动学习
+- [0446](lessons/0446.md) 主动学习
+- [0447](lessons/0447.md) 主动学习
+- [0448](lessons/0448.md) 主动学习
+- [0449](lessons/0449.md) 主动学习
+- [0450](lessons/0450.md) 主动学习
+
+## 451–500
+
+- [0451](lessons/0451.md) 连续规律迁移
+- [0452](lessons/0452.md) 连续规律迁移
+- [0453](lessons/0453.md) 连续规律迁移
+- [0454](lessons/0454.md) 连续规律迁移
+- [0455](lessons/0455.md) 连续规律迁移
+- [0456](lessons/0456.md) 连续规律迁移
+- [0457](lessons/0457.md) 连续规律迁移
+- [0458](lessons/0458.md) 连续规律迁移
+- [0459](lessons/0459.md) 连续规律迁移
+- [0460](lessons/0460.md) 连续规律迁移
+- [0461](lessons/0461.md) 连续规律迁移
+- [0462](lessons/0462.md) 连续规律迁移
+- [0463](lessons/0463.md) 连续规律迁移
+- [0464](lessons/0464.md) 连续规律迁移
+- [0465](lessons/0465.md) 连续规律迁移
+- [0466](lessons/0466.md) 连续规律迁移
+- [0467](lessons/0467.md) 连续规律迁移
+- [0468](lessons/0468.md) 连续规律迁移
+- [0469](lessons/0469.md) 连续规律迁移
+- [0470](lessons/0470.md) 连续规律迁移
+- [0471](lessons/0471.md) 连续规律迁移
+- [0472](lessons/0472.md) 连续规律迁移
+- [0473](lessons/0473.md) 连续规律迁移
+- [0474](lessons/0474.md) 连续规律迁移
+- [0475](lessons/0475.md) 连续规律迁移
+- [0476](lessons/0476.md) 连续规律迁移
+- [0477](lessons/0477.md) 连续规律迁移
+- [0478](lessons/0478.md) 连续规律迁移
+- [0479](lessons/0479.md) 连续规律迁移
+- [0480](lessons/0480.md) 连续规律迁移
+- [0481](lessons/0481.md) 知识路径竞争
+- [0482](lessons/0482.md) 知识路径竞争
+- [0483](lessons/0483.md) 知识路径竞争
+- [0484](lessons/0484.md) 知识路径竞争
+- [0485](lessons/0485.md) 知识路径竞争
+- [0486](lessons/0486.md) 知识路径竞争
+- [0487](lessons/0487.md) 知识路径竞争
+- [0488](lessons/0488.md) 知识路径竞争
+- [0489](lessons/0489.md) 知识路径竞争
+- [0490](lessons/0490.md) 知识路径竞争
+- [0491](lessons/0491.md) 知识路径竞争
+- [0492](lessons/0492.md) 知识路径竞争
+- [0493](lessons/0493.md) 知识路径竞争
+- [0494](lessons/0494.md) 知识路径竞争
+- [0495](lessons/0495.md) 知识路径竞争
+- [0496](lessons/0496.md) 知识路径竞争
+- [0497](lessons/0497.md) 知识路径竞争
+- [0498](lessons/0498.md) 知识路径竞争
+- [0499](lessons/0499.md) 知识路径竞争
+- [0500](lessons/0500.md) 知识路径竞争
+
+## 501–550
+
+- [0501](lessons/0501.md) 知识路径竞争
+- [0502](lessons/0502.md) 知识路径竞争
+- [0503](lessons/0503.md) 知识路径竞争
+- [0504](lessons/0504.md) 知识路径竞争
+- [0505](lessons/0505.md) 知识路径竞争
+- [0506](lessons/0506.md) 知识路径竞争
+- [0507](lessons/0507.md) 知识路径竞争
+- [0508](lessons/0508.md) 知识路径竞争
+- [0509](lessons/0509.md) 知识路径竞争
+- [0510](lessons/0510.md) 知识路径竞争
+- [0511](lessons/0511.md) 细粒度知识选择
+- [0512](lessons/0512.md) 细粒度知识选择
+- [0513](lessons/0513.md) 细粒度知识选择
+- [0514](lessons/0514.md) 细粒度知识选择
+- [0515](lessons/0515.md) 细粒度知识选择
+- [0516](lessons/0516.md) 细粒度知识选择
+- [0517](lessons/0517.md) 细粒度知识选择
+- [0518](lessons/0518.md) 细粒度知识选择
+- [0519](lessons/0519.md) 细粒度知识选择
+- [0520](lessons/0520.md) 细粒度知识选择
+- [0521](lessons/0521.md) 细粒度知识选择
+- [0522](lessons/0522.md) 细粒度知识选择
+- [0523](lessons/0523.md) 细粒度知识选择
+- [0524](lessons/0524.md) 细粒度知识选择
+- [0525](lessons/0525.md) 细粒度知识选择
+- [0526](lessons/0526.md) 细粒度知识选择
+- [0527](lessons/0527.md) 细粒度知识选择
+- [0528](lessons/0528.md) 细粒度知识选择
+- [0529](lessons/0529.md) 细粒度知识选择
+- [0530](lessons/0530.md) 细粒度知识选择
+- [0531](lessons/0531.md) 细粒度知识选择
+- [0532](lessons/0532.md) 细粒度知识选择
+- [0533](lessons/0533.md) 细粒度知识选择
+- [0534](lessons/0534.md) 细粒度知识选择
+- [0535](lessons/0535.md) 细粒度知识选择
+- [0536](lessons/0536.md) 细粒度知识选择
+- [0537](lessons/0537.md) 细粒度知识选择
+- [0538](lessons/0538.md) 细粒度知识选择
+- [0539](lessons/0539.md) 细粒度知识选择
+- [0540](lessons/0540.md) 细粒度知识选择
+- [0541](lessons/0541.md) 动态知识先验
+- [0542](lessons/0542.md) 动态知识先验
+- [0543](lessons/0543.md) 动态知识先验
+- [0544](lessons/0544.md) 动态知识先验
+- [0545](lessons/0545.md) 动态知识先验
+- [0546](lessons/0546.md) 动态知识先验
+- [0547](lessons/0547.md) 动态知识先验
+- [0548](lessons/0548.md) 动态知识先验
+- [0549](lessons/0549.md) 动态知识先验
+- [0550](lessons/0550.md) 动态知识先验
+
+## 551–600
+
+- [0551](lessons/0551.md) 动态知识先验
+- [0552](lessons/0552.md) 动态知识先验
+- [0553](lessons/0553.md) 动态知识先验
+- [0554](lessons/0554.md) 动态知识先验
+- [0555](lessons/0555.md) 动态知识先验
+- [0556](lessons/0556.md) 动态知识先验
+- [0557](lessons/0557.md) 动态知识先验
+- [0558](lessons/0558.md) 动态知识先验
+- [0559](lessons/0559.md) 动态知识先验
+- [0560](lessons/0560.md) 动态知识先验
+- [0561](lessons/0561.md) 动态知识先验
+- [0562](lessons/0562.md) 动态知识先验
+- [0563](lessons/0563.md) 动态知识先验
+- [0564](lessons/0564.md) 动态知识先验
+- [0565](lessons/0565.md) 动态知识先验
+- [0566](lessons/0566.md) 动态知识先验
+- [0567](lessons/0567.md) 动态知识先验
+- [0568](lessons/0568.md) 动态知识先验
+- [0569](lessons/0569.md) 动态知识先验
+- [0570](lessons/0570.md) 动态知识先验
+- [0571](lessons/0571.md) 元学习控制器
+- [0572](lessons/0572.md) 元学习控制器
+- [0573](lessons/0573.md) 元学习控制器
+- [0574](lessons/0574.md) 元学习控制器
+- [0575](lessons/0575.md) 元学习控制器
+- [0576](lessons/0576.md) 元学习控制器
+- [0577](lessons/0577.md) 元学习控制器
+- [0578](lessons/0578.md) 元学习控制器
+- [0579](lessons/0579.md) 元学习控制器
+- [0580](lessons/0580.md) 元学习控制器
+- [0581](lessons/0581.md) 元学习控制器
+- [0582](lessons/0582.md) 元学习控制器
+- [0583](lessons/0583.md) 元学习控制器
+- [0584](lessons/0584.md) 元学习控制器
+- [0585](lessons/0585.md) 元学习控制器
+- [0586](lessons/0586.md) 元学习控制器
+- [0587](lessons/0587.md) 元学习控制器
+- [0588](lessons/0588.md) 元学习控制器
+- [0589](lessons/0589.md) 元学习控制器
+- [0590](lessons/0590.md) 元学习控制器
+- [0591](lessons/0591.md) 元学习控制器
+- [0592](lessons/0592.md) 元学习控制器
+- [0593](lessons/0593.md) 元学习控制器
+- [0594](lessons/0594.md) 元学习控制器
+- [0595](lessons/0595.md) 元学习控制器
+- [0596](lessons/0596.md) 元学习控制器
+- [0597](lessons/0597.md) 元学习控制器
+- [0598](lessons/0598.md) 元学习控制器
+- [0599](lessons/0599.md) 元学习控制器
+- [0600](lessons/0600.md) 元学习控制器
+
+## 601–650
+
+- [0601](lessons/0601.md) 双线性神经算子
+- [0602](lessons/0602.md) 双线性神经算子
+- [0603](lessons/0603.md) 双线性神经算子
+- [0604](lessons/0604.md) 双线性神经算子
+- [0605](lessons/0605.md) 双线性神经算子
+- [0606](lessons/0606.md) 双线性神经算子
+- [0607](lessons/0607.md) 双线性神经算子
+- [0608](lessons/0608.md) 双线性神经算子
+- [0609](lessons/0609.md) 双线性神经算子
+- [0610](lessons/0610.md) 双线性神经算子
+- [0611](lessons/0611.md) 双线性神经算子
+- [0612](lessons/0612.md) 双线性神经算子
+- [0613](lessons/0613.md) 双线性神经算子
+- [0614](lessons/0614.md) 双线性神经算子
+- [0615](lessons/0615.md) 双线性神经算子
+- [0616](lessons/0616.md) 双线性神经算子
+- [0617](lessons/0617.md) 双线性神经算子
+- [0618](lessons/0618.md) 双线性神经算子
+- [0619](lessons/0619.md) 双线性神经算子
+- [0620](lessons/0620.md) 双线性神经算子
+- [0621](lessons/0621.md) 双线性神经算子
+- [0622](lessons/0622.md) 双线性神经算子
+- [0623](lessons/0623.md) 双线性神经算子
+- [0624](lessons/0624.md) 双线性神经算子
+- [0625](lessons/0625.md) 双线性神经算子
+- [0626](lessons/0626.md) 双线性神经算子
+- [0627](lessons/0627.md) 双线性神经算子
+- [0628](lessons/0628.md) 双线性神经算子
+- [0629](lessons/0629.md) 双线性神经算子
+- [0630](lessons/0630.md) 双线性神经算子
+- [0631](lessons/0631.md) 递归多阶神经算子
+- [0632](lessons/0632.md) 递归多阶神经算子
+- [0633](lessons/0633.md) 递归多阶神经算子
+- [0634](lessons/0634.md) 递归多阶神经算子
+- [0635](lessons/0635.md) 递归多阶神经算子
+- [0636](lessons/0636.md) 递归多阶神经算子
+- [0637](lessons/0637.md) 递归多阶神经算子
+- [0638](lessons/0638.md) 递归多阶神经算子
+- [0639](lessons/0639.md) 递归多阶神经算子
+- [0640](lessons/0640.md) 递归多阶神经算子
+- [0641](lessons/0641.md) 递归多阶神经算子
+- [0642](lessons/0642.md) 递归多阶神经算子
+- [0643](lessons/0643.md) 递归多阶神经算子
+- [0644](lessons/0644.md) 递归多阶神经算子
+- [0645](lessons/0645.md) 递归多阶神经算子
+- [0646](lessons/0646.md) 递归多阶神经算子
+- [0647](lessons/0647.md) 递归多阶神经算子
+- [0648](lessons/0648.md) 递归多阶神经算子
+- [0649](lessons/0649.md) 递归多阶神经算子
+- [0650](lessons/0650.md) 递归多阶神经算子
+
+## 651–700
+
+- [0651](lessons/0651.md) 递归多阶神经算子
+- [0652](lessons/0652.md) 递归多阶神经算子
+- [0653](lessons/0653.md) 递归多阶神经算子
+- [0654](lessons/0654.md) 递归多阶神经算子
+- [0655](lessons/0655.md) 递归多阶神经算子
+- [0656](lessons/0656.md) 递归多阶神经算子
+- [0657](lessons/0657.md) 递归多阶神经算子
+- [0658](lessons/0658.md) 递归多阶神经算子
+- [0659](lessons/0659.md) 递归多阶神经算子
+- [0660](lessons/0660.md) 递归多阶神经算子
+- [0661](lessons/0661.md) 等参设计
+- [0662](lessons/0662.md) 数据隔离
+- [0663](lessons/0663.md) 随机种子
+- [0664](lessons/0664.md) 混合阶训练
+- [0665](lessons/0665.md) 混合阶外推
+- [0666](lessons/0666.md) 周期训练
+- [0667](lessons/0667.md) 周期外推
+- [0668](lessons/0668.md) 三阶训练
+- [0669](lessons/0669.md) 三阶外推
+- [0670](lessons/0670.md) 阶数正则
+- [0671](lessons/0671.md) 正则消融
+- [0672](lessons/0672.md) 失败分析
+- [0673](lessons/0673.md) 动态门控
+- [0674](lessons/0674.md) 梯度稳定
+- [0675](lessons/0675.md) 非多项式算子
+- [0676](lessons/0676.md) 周期算子
+- [0677](lessons/0677.md) 有理函数
+- [0678](lessons/0678.md) 分段函数
+- [0679](lessons/0679.md) 算子竞争
+- [0680](lessons/0680.md) 动态终止
+- [0681](lessons/0681.md) 记忆写入
+- [0682](lessons/0682.md) 记忆读取
+- [0683](lessons/0683.md) 持续学习
+- [0684](lessons/0684.md) 知识保护
+- [0685](lessons/0685.md) 任务编码
+- [0686](lessons/0686.md) 组合泛化
+- [0687](lessons/0687.md) 因果迁移
+- [0688](lessons/0688.md) 联合训练
+- [0689](lessons/0689.md) 真实语料
+- [0690](lessons/0690.md) 统一验收
+- [0691](lessons/0691.md) 历史档案审查
+- [0692](lessons/0692.md) 原创性审查
+- [0693](lessons/0693.md) 等参实验
+- [0694](lessons/0694.md) 三阶规律
+- [0695](lessons/0695.md) 周期规律
+- [0696](lessons/0696.md) 代数加周期
+- [0697](lessons/0697.md) 代数乘周期
+- [0698](lessons/0698.md) 有理函数
+- [0699](lessons/0699.md) 分布外评估
+- [0700](lessons/0700.md) 模型权重保存
+
+## 701–750
+
+- [0701](lessons/0701.md) 频率辨识
+- [0702](lessons/0702.md) 运算组合
+- [0703](lessons/0703.md) 动态门控
+- [0704](lessons/0704.md) 局部结构分解
+- [0705](lessons/0705.md) 有理算子
+- [0706](lessons/0706.md) 分段机制
+- [0707](lessons/0707.md) 隐式方程
+- [0708](lessons/0708.md) 群不变量
+- [0709](lessons/0709.md) 变量绑定
+- [0710](lessons/0710.md) 因果干预
+- [0711](lessons/0711.md) 快速记忆
+- [0712](lessons/0712.md) 误差驱动写入
+- [0713](lessons/0713.md) 持续学习
+- [0714](lessons/0714.md) 反例验证
+- [0715](lessons/0715.md) 元学习控制
+- [0716](lessons/0716.md) 动态计算预算
+- [0717](lessons/0717.md) 结构生长
+- [0718](lessons/0718.md) 真实语料
+- [0719](lessons/0719.md) 联合训练
+- [0720](lessons/0720.md) 统一验收
+- [0721](lessons/0721.md) 历史证据审查
+- [0722](lessons/0722.md) 参数公平性
+- [0723](lessons/0723.md) 计算预算
+- [0724](lessons/0724.md) 独立验证
+- [0725](lessons/0725.md) 硬选择
+- [0726](lessons/0726.md) 软融合
+- [0727](lessons/0727.md) 三阶任务
+- [0728](lessons/0728.md) 周期任务
+- [0729](lessons/0729.md) 加法混合
+- [0730](lessons/0730.md) 乘法混合
+- [0731](lessons/0731.md) 有理函数
+- [0732](lessons/0732.md) 小样本分析
+- [0733](lessons/0733.md) 大样本分析
+- [0734](lessons/0734.md) 分布外选择
+- [0735](lessons/0735.md) 失败归因
+- [0736](lessons/0736.md) 风险校准
+- [0737](lessons/0737.md) 贝叶斯模型平均
+- [0738](lessons/0738.md) 复杂度先验
+- [0739](lessons/0739.md) 任务编码
+- [0740](lessons/0740.md) 不变量提取
+- [0741](lessons/0741.md) 算子组合
+- [0742](lessons/0742.md) 局部路由
+- [0743](lessons/0743.md) 反例查询
+- [0744](lessons/0744.md) 动态记忆
+- [0745](lessons/0745.md) 持续学习
+- [0746](lessons/0746.md) 因果迁移
+- [0747](lessons/0747.md) 梯度协调
+- [0748](lessons/0748.md) 统一状态
+- [0749](lessons/0749.md) 真实语料
+- [0750](lessons/0750.md) 统一验收
+
+## 751–800
+
+- [0751](lessons/0751.md) 历史审查
+- [0752](lessons/0752.md) 任务定义
+- [0753](lessons/0753.md) 共享状态
+- [0754](lessons/0754.md) 集合不变性
+- [0755](lessons/0755.md) 通用解码
+- [0756](lessons/0756.md) 结构解码
+- [0757](lessons/0757.md) 训练预算
+- [0758](lessons/0758.md) 同分布测试
+- [0759](lessons/0759.md) 尺度外推
+- [0760](lessons/0760.md) 未知组合
+- [0761](lessons/0761.md) 少样本
+- [0762](lessons/0762.md) 中样本
+- [0763](lessons/0763.md) 多样本
+- [0764](lessons/0764.md) 参数比较
+- [0765](lessons/0765.md) 失败分析
+- [0766](lessons/0766.md) 充分统计量
+- [0767](lessons/0767.md) 在线递推
+- [0768](lessons/0768.md) 隐式求解
+- [0769](lessons/0769.md) 学习基函数
+- [0770](lessons/0770.md) 残差生成
+- [0771](lessons/0771.md) 结构选择
+- [0772](lessons/0772.md) 不确定性
+- [0773](lessons/0773.md) 主动观察
+- [0774](lessons/0774.md) 知识记忆
+- [0775](lessons/0775.md) 持续学习
+- [0776](lessons/0776.md) 因果辨识
+- [0777](lessons/0777.md) 组合泛化
+- [0778](lessons/0778.md) 基线竞争
+- [0779](lessons/0779.md) 联合训练
+- [0780](lessons/0780.md) 验收
+- [0781](lessons/0781.md) 历史证据审查
+- [0782](lessons/0782.md) 任务定义
+- [0783](lessons/0783.md) 解析基线
+- [0784](lessons/0784.md) 矩阵记忆
+- [0785](lessons/0785.md) 岭回归
+- [0786](lessons/0786.md) 可微求解
+- [0787](lessons/0787.md) 学习特征
+- [0788](lessons/0788.md) 随机初始化
+- [0789](lessons/0789.md) 训练协议
+- [0790](lessons/0790.md) 同分布测试
+- [0791](lessons/0791.md) 尺度外推
+- [0792](lessons/0792.md) 未知组合
+- [0793](lessons/0793.md) 小样本欠定
+- [0794](lessons/0794.md) 条件数
+- [0795](lessons/0795.md) 预设扩展基函数
+- [0796](lessons/0796.md) 基线公平性
+- [0797](lessons/0797.md) 误差分解
+- [0798](lessons/0798.md) 残差识别
+- [0799](lessons/0799.md) 候选算子生成
+- [0800](lessons/0800.md) 独立验证
+
+## 801–850
+
+- [0801](lessons/0801.md) 主动观测
+- [0802](lessons/0802.md) 动态容量
+- [0803](lessons/0803.md) 低秩更新
+- [0804](lessons/0804.md) 知识适用域
+- [0805](lessons/0805.md) 持续学习
+- [0806](lessons/0806.md) 遗忘控制
+- [0807](lessons/0807.md) 元学习
+- [0808](lessons/0808.md) 因果辨识
+- [0809](lessons/0809.md) 真实语料
+- [0810](lessons/0810.md) 统一验收
+- [0811](lessons/0811.md) # 第811课：候选语法
+- [0812](lessons/0812.md) # 第812课：任务定义
+- [0813](lessons/0813.md) # 第813课：随机种子
+- [0814](lessons/0814.md) # 第814课：固定基线
+- [0815](lessons/0815.md) # 第815课：稠密基线
+- [0816](lessons/0816.md) # 第816课：残差选择
+- [0817](lessons/0817.md) # 第817课：独立验证
+- [0818](lessons/0818.md) # 第818课：噪声
+- [0819](lessons/0819.md) # 第819课：外推
+- [0820](lessons/0820.md) # 第820课：样本预算
+- [0821](lessons/0821.md) # 第821课：已知任务
+- [0822](lessons/0822.md) # 第822课：复合任务
+- [0823](lessons/0823.md) # 第823课：语法外任务
+- [0824](lessons/0824.md) # 第824课：稠密失败
+- [0825](lessons/0825.md) # 第825课：验证失败
+- [0826](lessons/0826.md) # 第826课：科学审查
+- [0827](lessons/0827.md) # 第827课：正交残差
+- [0828](lessons/0828.md) # 第828课：复杂度惩罚
+- [0829](lessons/0829.md) # 第829课：频率生成
+- [0830](lessons/0830.md) # 第830课：递归语法
+- [0831](lessons/0831.md) # 第831课：因果辨识
+- [0832](lessons/0832.md) # 第832课：主动观察
+- [0833](lessons/0833.md) # 第833课：不确定性
+- [0834](lessons/0834.md) # 第834课：流式矩阵记忆
+- [0835](lessons/0835.md) # 第835课：动态容量
+- [0836](lessons/0836.md) # 第836课：持续学习
+- [0837](lessons/0837.md) # 第837课：可微生成
+- [0838](lessons/0838.md) # 第838课：统一模型
+- [0839](lessons/0839.md) # 第839课：真实语料
+- [0840](lessons/0840.md) # 第840课：验收
+- [0841](lessons/0841.md) # 第841课
+- [0842](lessons/0842.md) # 第842课
+- [0843](lessons/0843.md) # 第843课
+- [0844](lessons/0844.md) # 第844课
+- [0845](lessons/0845.md) # 第845课
+- [0846](lessons/0846.md) # 第846课
+- [0847](lessons/0847.md) # 第847课
+- [0848](lessons/0848.md) # 第848课
+- [0849](lessons/0849.md) # 第849课
+- [0850](lessons/0850.md) # 第850课
+
+## 851–900
+
+- [0851](lessons/0851.md) # 第851课
+- [0852](lessons/0852.md) # 第852课
+- [0853](lessons/0853.md) # 第853课
+- [0854](lessons/0854.md) # 第854课
+- [0855](lessons/0855.md) # 第855课
+- [0856](lessons/0856.md) # 第856课
+- [0857](lessons/0857.md) # 第857课
+- [0858](lessons/0858.md) # 第858课
+- [0859](lessons/0859.md) # 第859课
+- [0860](lessons/0860.md) # 第860课
+- [0861](lessons/0861.md) # 第861课
+- [0862](lessons/0862.md) # 第862课
+- [0863](lessons/0863.md) # 第863课
+- [0864](lessons/0864.md) # 第864课
+- [0865](lessons/0865.md) # 第865课
+- [0866](lessons/0866.md) # 第866课
+- [0867](lessons/0867.md) # 第867课
+- [0868](lessons/0868.md) # 第868课
+- [0869](lessons/0869.md) # 第869课
+- [0870](lessons/0870.md) # 第870课
+- [0871](lessons/0871.md) # 第871课
+- [0872](lessons/0872.md) # 第872课
+- [0873](lessons/0873.md) # 第873课
+- [0874](lessons/0874.md) # 第874课
+- [0875](lessons/0875.md) # 第875课
+- [0876](lessons/0876.md) # 第876课
+- [0877](lessons/0877.md) # 第877课
+- [0878](lessons/0878.md) # 第878课
+- [0879](lessons/0879.md) # 第879课
+- [0880](lessons/0880.md) # 第880课
+- [0881](lessons/0881.md) # 第881课
+- [0882](lessons/0882.md) # 第882课
+- [0883](lessons/0883.md) # 第883课
+- [0884](lessons/0884.md) # 第884课
+- [0885](lessons/0885.md) # 第885课
+- [0886](lessons/0886.md) # 第886课
+- [0887](lessons/0887.md) # 第887课
+- [0888](lessons/0888.md) # 第888课
+- [0889](lessons/0889.md) # 第889课
+- [0890](lessons/0890.md) # 第890课
+- [0891](lessons/0891.md) # 第891课
+- [0892](lessons/0892.md) # 第892课
+- [0893](lessons/0893.md) # 第893课
+- [0894](lessons/0894.md) # 第894课
+- [0895](lessons/0895.md) # 第895课
+- [0896](lessons/0896.md) # 第896课
+- [0897](lessons/0897.md) # 第897课
+- [0898](lessons/0898.md) # 第898课
+- [0899](lessons/0899.md) # 第899课
+- [0900](lessons/0900.md) # 第900课
+
+## 901–950
+
+- [0901](lessons/0901.md) # 第901课
+- [0902](lessons/0902.md) # 第902课
+- [0903](lessons/0903.md) # 第903课
+- [0904](lessons/0904.md) # 第904课
+- [0905](lessons/0905.md) # 第905课
+- [0906](lessons/0906.md) # 第906课
+- [0907](lessons/0907.md) # 第907课
+- [0908](lessons/0908.md) # 第908课
+- [0909](lessons/0909.md) # 第909课
+- [0910](lessons/0910.md) # 第910课
+- [0911](lessons/0911.md) # 第911课
+- [0912](lessons/0912.md) # 第912课
+- [0913](lessons/0913.md) # 第913课
+- [0914](lessons/0914.md) # 第914课
+- [0915](lessons/0915.md) # 第915课
+- [0916](lessons/0916.md) # 第916课
+- [0917](lessons/0917.md) # 第917课
+- [0918](lessons/0918.md) # 第918课
+- [0919](lessons/0919.md) # 第919课
+- [0920](lessons/0920.md) # 第920课
+- [0921](lessons/0921.md) # 第921课
+- [0922](lessons/0922.md) # 第922课
+- [0923](lessons/0923.md) # 第923课
+- [0924](lessons/0924.md) # 第924课
+- [0925](lessons/0925.md) # 第925课
+- [0926](lessons/0926.md) # 第926课
+- [0927](lessons/0927.md) # 第927课
+- [0928](lessons/0928.md) # 第928课
+- [0929](lessons/0929.md) # 第929课
+- [0930](lessons/0930.md) # 第930课
+- [0931](lessons/0931.md) 双谱系930课总账、档案哈希与23处冲突
+- [0932](lessons/0932.md) 知识结构从三种逻辑算子递归组合
+- [0933](lessons/0933.md) 523谓词2616候选去重与语法外边界
+- [0934](lessons/0934.md) 紧凑历史滤波等价
+- [0935](lessons/0935.md) 因子化边际计算及精度复核
+- [0936](lessons/0936.md) 八权重边际似然梯度验证
+- [0937](lessons/0937.md) 三种子300步实际训练、负迁移发现
+- [0938](lessons/0938.md) 局部与全局证据竞争
+- [0939](lessons/0939.md) 静态与动态时间尺度消融
+- [0940](lessons/0940.md) 固定高噪与学习噪声的取舍
+- [0941](lessons/0941.md) 独立查询池主动熵选择、留出隔离
+- [0942](lessons/0942.md) 旧16类非劣与双条件验收
+- [0943](lessons/0943.md) 三元奇偶和合取对照
+- [0944](lessons/0944.md) 混合条件与噪声
+- [0945](lessons/0945.md) 明确语法外多数及人工分解长程规划局限
+- [0946](lessons/0946.md) 冻结最终候选独立三种子确认与局部晋升。
+- [0947](lessons/0947.md) 双谱系946课档案复审，恢复13结果
+- [0948](lessons/0948.md) 共享连续/离散输入与情景状态
+- [0949](lessons/0949.md) 结构投影残差参数学习
+- [0950](lessons/0950.md) 等参MLP强对照
+
+## 951–1000
+
+- [0951](lessons/0951.md) 岭记忆解析梯度验证
+- [0952](lessons/0952.md) 跨域预算及随机冻结消融
+- [0953](lessons/0953.md) 稳定/外推/局部/库外迁移
+- [0954](lessons/0954.md) 保留二元签名与4元反例
+- [0955](lessons/0955.md) 共享置换结构与35组合表征
+- [0956](lessons/0956.md) 组精度约束学习
+- [0957](lessons/0957.md) 仅精度学习消融
+- [0958](lessons/0958.md) 共享变换与单域训练比较
+- [0959](lessons/0959.md) 固定奇偶强基线竞争
+- [0960](lessons/0960.md) 受控弱信号配对响应
+- [0961](lessons/0961.md) 重复观测噪声斜率估计
+- [0962](lessons/0962.md) 同标签D-opt/随机/重复机制对照
+- [0963](lessons/0963.md) 独立弱响应验收
+- [0964](lessons/0964.md) 整理联合模型负迁移与局部候选取舍。
+- [0965](lessons/0965.md) 两子代理双线历史证据复核与缺口追踪
+- [0966](lessons/0966.md) trace弱排名失败与取证反证审查
+- [0967](lessons/0967.md) boundary/identifiability与库外错误确信复核
+- [0968](lessons/0968.md) 条件门控共享支持统计
+- [0969](lessons/0969.md) 可微记忆门控梯度认证
+- [0970](lessons/0970.md) 三种子9组实际训练
+- [0971](lessons/0971.md) 全局与局部范围竞争
+- [0972](lessons/0972.md) 库外旋转/XOR新任务
+- [0973](lessons/0973.md) 同域曝光与同总预算迁移对照
+- [0974](lessons/0974.md) 冻结随机门控及支持profile微调消融
+- [0975](lessons/0975.md) 基础与网格强对照
+- [0976](lessons/0976.md) 隐门系数缩放不可辨识精确检查
+- [0977](lessons/0977.md) 共轭证据专家混合数学及独立复测
+- [0978](lessons/0978.md) 跨域负迁移反证
+- [0979](lessons/0979.md) 同池主动反例预算匹配
+- [0980](lessons/0980.md) 不等幅候选与自然池条件验证
+- [0981](lessons/0981.md) 独立校准拒绝与未知规律压力
+- [0982](lessons/0982.md) 综合验收与未晋升记录。
+- [0983](lessons/0983.md) 历史930正文、88项近轮校验、961源码和960复跑
+- [0984](lessons/0984.md) 真实源/训练/校准/新留出合同及SHA
+- [0985](lessons/0985.md) 27.5K随机原生Byte模型
+- [0986](lessons/0986.md) 因果关联状态数学和手工BPTT
+- [0987](lessons/0987.md) 加性与清空矩阵强对照
+- [0988](lessons/0988.md) 15组短程真实+合成训练
+- [0989](lessons/0989.md) 独立字节损失和输出任务失败
+- [0990](lessons/0990.md) 32gram重叠审计与屏蔽对照
+- [0991](lessons/0991.md) 等预算顺序/交替持续学习与同中点检查
+- [0992](lessons/0992.md) 关联地址的有序局部稳定重构
+- [0993](lessons/0993.md) 9组匹配400步复训反证
+- [0994](lessons/0994.md) 可学习写门与正衰减
+- [0995](lessons/0995.md) 12组1000步训练与配对
+- [0996](lessons/0996.md) 长序列、未见键和真实新文件独立复测
+- [0997](lessons/0997.md) 反事实改值、清空和置换的记忆依赖
+- [0998](lessons/0998.md) 新格式及覆盖压力、门饱和分析
+- [0999](lessons/0999.md) 实际序列相关证据与局部异常校准
+- [1000](lessons/1000.md) 汇总统一系统实证候选与所有失败、保守验收。
+
+## 1001–1050
+
+- [1001](lessons/1001.md) 复审1–1000、校验930文档及271个产物 · history_ledger_update.json,history.log
+- [1002](lessons/1002.md) 手动962–973谱系、复跑971/972、相关噪声推导 · history_ledger_update.json,manual_replay.txt
+- [1003](lessons/1003.md) 旧权重真实代码70对反事实 · bridge_preliminary.zip
+- [1004](lessons/1004.md) 最近/频率基线及同权重清零 · bridge_summary.json
+- [1005](lessons/1005.md) 二/四字节地址算子，等参数 · multilag.py
+- [1006](lessons/1006.md) FP64手工梯度及因果检查 · binding.log
+- [1007](lessons/1007.md) 真实137配对、文件级切分与采样 · binding_manifest.json,binding.py
+- [1008](lessons/1008.md) 同输入不同目标权重18组训练 · binding.log,bind_*.npz
+- [1009](lessons/1009.md) 99对独立文件真实引用测试 · binding_pairs.json,binding_summary.json
+- [1010](lessons/1010.md) 32-gram覆盖、同权重清零及短尾部消融 · binding_overlap.json,binding_ablation.json
+- [1011](lessons/1011.md) 真实BPB与合成迁移联合验收 · binding_real.json,binding_synth.npz
+- [1012](lessons/1012.md) 因果显式历史读取、梯度和前缀认证 · pointer.py,pointer_experiment/pointer.log
+- [1013](lessons/1013.md) 6组等预算训练、四字节与八事实突破 · pointer_experiment/binding_synth.npz
+- [1014](lessons/1014.md) 新字母表与格式反例 · pointer_experiment/pointer_summary.json
+- [1015](lessons/1015.md) 地址排名与读取值匹配，固定矩阵内容失效 · address_diag.json
+- [1016](lessons/1016.md) h/r输出分离、oracle仅诊断 · readout_diag.json
+- [1017](lessons/1017.md) 置信门独立校准和验证，全部未晋升 · gate_results.json,gate_manifest.json
+- [1018](lessons/1018.md) 状态容量与实际时间竞争、综合门禁 · pointer_experiment/pointer_benchmark.json,本报告
+- [1019](lessons/1019.md) 历史930正文、347文件、缺口与依赖 · history_ledger_update.json
+- [1020](lessons/1020.md) 手动974训练/权重/数据独立逐字节复跑，代理目标反例 · manual974_replay.txt
+- [1021](lessons/1021.md) 学习型门数学、参数复用 · learned.py
+- [1022](lessons/1022.md) 反事实CE和版内rank推导 · protocol.md,run.py
+- [1023](lessons/1023.md) 四种机制手工梯度与因果检查 · run.log
+- [1024](lessons/1024.md) 21源148配对、12源独立验证，标签/监督配额 · manifest.json,run.py
+- [1025](lessons/1025.md) 15组主训练、匹配随机种子与预算 · run.log,权重A
+- [1026](lessons/1026.md) 原格式与多格式训练实测竞争 · synth.json
+- [1027](lessons/1027.md) 真实93对、自然基线、32gram审计 · pair.json,overlap.json
+- [1028](lessons/1028.md) 同权重门关闭、历史清零、短尾消融 · ablation.json
+- [1029](lessons/1029.md) 训练配对与留出差、负迁移 · train_pair.json
+- [1030](lessons/1030.md) 学习门饱和、上下文自适应假设反驳 · audit_summary.json
+- [1031](lessons/1031.md) 静态2/学习全局标量6组对照梯度与训练 · scale_experiment
+- [1032](lessons/1032.md) 固定尺度函数重参数化等价、零误差 · equivalence.txt
+- [1033](lessons/1033.md) 跨版本同名对比梯度和3组新训练 · cf_experiment
+- [1034](lessons/1034.md) 文件级配对BPB置信区间与总体排名 · aggregate.json
+- [1035](lessons/1035.md) 9个新源95组独立确认 · confirm_manifest.json,confirm_results.json
+- [1036](lessons/1036.md) 多重组合OOD新字母+格式+容量失败 · confirm_results.json
+- [1037](lessons/1037.md) Adam全状态匹配预算9组续训、遗忘曲线 · continual.json,权重C
+- [1038](lessons/1038.md) 严格联合晋升自驳；当前模型真实语义未突破 · 本报告
+- [1039](lessons/1039.md) 历史930可访问正文、437产物和1–1038课依赖归档；早期缺口不虚构 · history_ledger_update.json,history.log
+- [1040](lessons/1040.md) 手动975原包独立重演，learned stop成本及OOD边界 · manual975_replay.txt
+- [1041](lessons/1041.md) 可训练因果计算状态，读值反馈与无反馈 · semantic.py
+- [1042](lessons/1042.md) 29,792存储参数四机制、梯度与前缀因果验证 · audit.log
+- [1043](lessons/1043.md) 原始语料与程序组合配对、源文件合同 · study.py,manifest.json
+- [1044](lessons/1044.md) 12组随机初始化等预算训练 · *_1039.log等,weights_A
+- [1045](lessons/1045.md) 查找配对、历史屏蔽与组合算术反证 · program.json
+- [1046](lessons/1046.md) 训练期角色读监督与部分结果监督，禁止推理泄漏 · aux_semantic.py,extend.py
+- [1047](lessons/1047.md) Adam状态恢复、12组匹配续训与梯度 · ext_*.log,audit.log
+- [1048](lessons/1048.md) 操作数读头100%但累积运算弱，代理目标反证 · ext_probes.json,inter_probes.json
+- [1049](lessons/1049.md) 低秩乘性原生交互与门控保留推导 · interaction.py,interaction_protocol.md
+- [1050](lessons/1050.md) 四臂匹配实际续训12组2400步 · inter_*.log,weights_C
+
+## 1051–1078
+
+- [1051](lessons/1051.md) 新独立加减面板，三种子配对改善及区间 · aggregate.json,inter_program.json
+- [1052](lessons/1052.md) 8事实多变量竞争、救回与损害 · aggregate.json
+- [1053](lessons/1053.md) 第一/最后操作数变化、符号翻转联合反事实 · inter_extra.json
+- [1054](lessons/1054.md) 三操作数与复合OOD失效 · inter_program.json
+- [1055](lessons/1055.md) 逐操作数寻址、读值与执行分层定位 · probe_ood.py,probe_ood.json
+- [1056](lessons/1056.md) 新真实代码49对及32gram清洁子集、统计参照/历史清零 · natural.json,natural.py
+- [1057](lessons/1057.md) 真实BPB、旧合成保留与训练预算、权重有限性审计 · inter_real.json,inter_old.json,audit.log
+- [1058](lessons/1058.md) 晋升门槛失败、真实语义未突破与下一轮实验方向 · 本报告,aggregate.json
+- [1059](lessons/1059.md) 1058课总账核查、930正文与567产物SHA；历史缺口明确 · history_ledger_update.json,history.log
+- [1060](lessons/1060.md) 手动976–979阅读与979第三批独立重演，检索负迁移反例 · manual/NC979/replay.txt
+- [1061](lessons/1061.md) 原生读值概率与可学习单纯形状态转移 · model.py
+- [1062](lessons/1062.md) 五种事件混合与普通字节输出融合；凸组合归一 · model.py,audit.log
+- [1063](lessons/1063.md) 四机制有限差分、前缀因果、等预算合同 · protocol.md,audit.log
+- [1064](lessons/1064.md) 3个冻结骨干、12组初训，保留原参数 · study2.py,12 NPZ
+- [1065](lessons/1065.md) flat与table对比，短组合运算学习实证 · results.json
+- [1066](lessons/1066.md) 无监督机制未有效学习；事件标签与代理依赖 · results.json
+- [1067](lessons/1067.md) 联合新条件失效、oracle门/读诊断 · results.json
+- [1068](lessons/1068.md) 多样语法与名称训练合同、固定 held-out · continuation_protocol.md
+- [1069](lessons/1069.md) 9组Adam状态恢复匹配续训 · continue2.py,cont_*.npz
+- [1070](lessons/1070.md) 联合新名新格式8事实的配对收益及跨种子反证 · cont_results.json,aggregate.json
+- [1071](lessons/1071.md) 嵌入随机dropout反例、真实损失与旧记忆 · cont_real.json,cont_old.json
+- [1072](lessons/1072.md) 未见三/四操作数深度及新分隔符 · cont_results.json
+- [1073](lessons/1073.md) 穷举学习加减张量，交换/结合/逆操作测试 · transition_tables.json
+- [1074](lessons/1074.md) 软概率塌缩与16档独立温度校准 · calibrate.py,calibration.json
+- [1075](lessons/1075.md) 独立最终确认三种子仍未晋升 · cal_eval.json
+- [1076](lessons/1076.md) 60个真实AST来源表达式；普通Python vs 人工规范化形式 · python_bridge.py,python_bridge.json
+- [1077](lessons/1077.md) 自然词法配对、32gram重叠与最近基线 · natural.py,natural.json
+- [1078](lessons/1078.md) 全证据验收、统计配对边界与下一轮选择 · aggregate.json,本报告
