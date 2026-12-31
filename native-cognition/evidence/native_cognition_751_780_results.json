@@ -1,0 +1,488 @@
+[
+  {
+    "seed": 0,
+    "kind": "mlp",
+    "s": 8,
+    "scale": 1,
+    "novel": false,
+    "mse": 2.9114644527435303,
+    "params": 1297
+  },
+  {
+    "seed": 0,
+    "kind": "mlp",
+    "s": 8,
+    "scale": 2,
+    "novel": false,
+    "mse": 40.572792053222656,
+    "params": 1297
+  },
+  {
+    "seed": 0,
+    "kind": "mlp",
+    "s": 8,
+    "scale": 2,
+    "novel": true,
+    "mse": 42.45505142211914,
+    "params": 1297
+  },
+  {
+    "seed": 0,
+    "kind": "mlp",
+    "s": 32,
+    "scale": 1,
+    "novel": false,
+    "mse": 2.706027030944824,
+    "params": 1297
+  },
+  {
+    "seed": 0,
+    "kind": "mlp",
+    "s": 32,
+    "scale": 2,
+    "novel": false,
+    "mse": 35.5954704284668,
+    "params": 1297
+  },
+  {
+    "seed": 0,
+    "kind": "mlp",
+    "s": 32,
+    "scale": 2,
+    "novel": true,
+    "mse": 37.70421600341797,
+    "params": 1297
+  },
+  {
+    "seed": 0,
+    "kind": "mlp",
+    "s": 128,
+    "scale": 1,
+    "novel": false,
+    "mse": 2.7826242446899414,
+    "params": 1297
+  },
+  {
+    "seed": 0,
+    "kind": "mlp",
+    "s": 128,
+    "scale": 2,
+    "novel": false,
+    "mse": 40.257652282714844,
+    "params": 1297
+  },
+  {
+    "seed": 0,
+    "kind": "mlp",
+    "s": 128,
+    "scale": 2,
+    "novel": true,
+    "mse": 43.0638542175293,
+    "params": 1297
+  },
+  {
+    "seed": 0,
+    "kind": "basis",
+    "s": 8,
+    "scale": 1,
+    "novel": false,
+    "mse": 2.204216718673706,
+    "params": 792
+  },
+  {
+    "seed": 0,
+    "kind": "basis",
+    "s": 8,
+    "scale": 2,
+    "novel": false,
+    "mse": 27.336793899536133,
+    "params": 792
+  },
+  {
+    "seed": 0,
+    "kind": "basis",
+    "s": 8,
+    "scale": 2,
+    "novel": true,
+    "mse": 32.04124450683594,
+    "params": 792
+  },
+  {
+    "seed": 0,
+    "kind": "basis",
+    "s": 32,
+    "scale": 1,
+    "novel": false,
+    "mse": 1.0720046758651733,
+    "params": 792
+  },
+  {
+    "seed": 0,
+    "kind": "basis",
+    "s": 32,
+    "scale": 2,
+    "novel": false,
+    "mse": 15.217355728149414,
+    "params": 792
+  },
+  {
+    "seed": 0,
+    "kind": "basis",
+    "s": 32,
+    "scale": 2,
+    "novel": true,
+    "mse": 18.550683975219727,
+    "params": 792
+  },
+  {
+    "seed": 0,
+    "kind": "basis",
+    "s": 128,
+    "scale": 1,
+    "novel": false,
+    "mse": 1.0765533447265625,
+    "params": 792
+  },
+  {
+    "seed": 0,
+    "kind": "basis",
+    "s": 128,
+    "scale": 2,
+    "novel": false,
+    "mse": 17.4987735748291,
+    "params": 792
+  },
+  {
+    "seed": 0,
+    "kind": "basis",
+    "s": 128,
+    "scale": 2,
+    "novel": true,
+    "mse": 20.58843421936035,
+    "params": 792
+  },
+  {
+    "seed": 1,
+    "kind": "mlp",
+    "s": 8,
+    "scale": 1,
+    "novel": false,
+    "mse": 3.041325569152832,
+    "params": 1297
+  },
+  {
+    "seed": 1,
+    "kind": "mlp",
+    "s": 8,
+    "scale": 2,
+    "novel": false,
+    "mse": 40.43137741088867,
+    "params": 1297
+  },
+  {
+    "seed": 1,
+    "kind": "mlp",
+    "s": 8,
+    "scale": 2,
+    "novel": true,
+    "mse": 42.19776153564453,
+    "params": 1297
+  },
+  {
+    "seed": 1,
+    "kind": "mlp",
+    "s": 32,
+    "scale": 1,
+    "novel": false,
+    "mse": 2.828364610671997,
+    "params": 1297
+  },
+  {
+    "seed": 1,
+    "kind": "mlp",
+    "s": 32,
+    "scale": 2,
+    "novel": false,
+    "mse": 38.435890197753906,
+    "params": 1297
+  },
+  {
+    "seed": 1,
+    "kind": "mlp",
+    "s": 32,
+    "scale": 2,
+    "novel": true,
+    "mse": 40.46584701538086,
+    "params": 1297
+  },
+  {
+    "seed": 1,
+    "kind": "mlp",
+    "s": 128,
+    "scale": 1,
+    "novel": false,
+    "mse": 3.074841260910034,
+    "params": 1297
+  },
+  {
+    "seed": 1,
+    "kind": "mlp",
+    "s": 128,
+    "scale": 2,
+    "novel": false,
+    "mse": 48.03913879394531,
+    "params": 1297
+  },
+  {
+    "seed": 1,
+    "kind": "mlp",
+    "s": 128,
+    "scale": 2,
+    "novel": true,
+    "mse": 49.92987823486328,
+    "params": 1297
+  },
+  {
+    "seed": 1,
+    "kind": "basis",
+    "s": 8,
+    "scale": 1,
+    "novel": false,
+    "mse": 2.0232582092285156,
+    "params": 792
+  },
+  {
+    "seed": 1,
+    "kind": "basis",
+    "s": 8,
+    "scale": 2,
+    "novel": false,
+    "mse": 25.879392623901367,
+    "params": 792
+  },
+  {
+    "seed": 1,
+    "kind": "basis",
+    "s": 8,
+    "scale": 2,
+    "novel": true,
+    "mse": 29.846019744873047,
+    "params": 792
+  },
+  {
+    "seed": 1,
+    "kind": "basis",
+    "s": 32,
+    "scale": 1,
+    "novel": false,
+    "mse": 1.2476277351379395,
+    "params": 792
+  },
+  {
+    "seed": 1,
+    "kind": "basis",
+    "s": 32,
+    "scale": 2,
+    "novel": false,
+    "mse": 19.748029708862305,
+    "params": 792
+  },
+  {
+    "seed": 1,
+    "kind": "basis",
+    "s": 32,
+    "scale": 2,
+    "novel": true,
+    "mse": 21.886917114257812,
+    "params": 792
+  },
+  {
+    "seed": 1,
+    "kind": "basis",
+    "s": 128,
+    "scale": 1,
+    "novel": false,
+    "mse": 1.1300965547561646,
+    "params": 792
+  },
+  {
+    "seed": 1,
+    "kind": "basis",
+    "s": 128,
+    "scale": 2,
+    "novel": false,
+    "mse": 18.705581665039062,
+    "params": 792
+  },
+  {
+    "seed": 1,
+    "kind": "basis",
+    "s": 128,
+    "scale": 2,
+    "novel": true,
+    "mse": 20.959671020507812,
+    "params": 792
+  },
+  {
+    "seed": 2,
+    "kind": "mlp",
+    "s": 8,
+    "scale": 1,
+    "novel": false,
+    "mse": 2.636730432510376,
+    "params": 1297
+  },
+  {
+    "seed": 2,
+    "kind": "mlp",
+    "s": 8,
+    "scale": 2,
+    "novel": false,
+    "mse": 32.51410675048828,
+    "params": 1297
+  },
+  {
+    "seed": 2,
+    "kind": "mlp",
+    "s": 8,
+    "scale": 2,
+    "novel": true,
+    "mse": 34.76197052001953,
+    "params": 1297
+  },
+  {
+    "seed": 2,
+    "kind": "mlp",
+    "s": 32,
+    "scale": 1,
+    "novel": false,
+    "mse": 2.8185131549835205,
+    "params": 1297
+  },
+  {
+    "seed": 2,
+    "kind": "mlp",
+    "s": 32,
+    "scale": 2,
+    "novel": false,
+    "mse": 41.09092330932617,
+    "params": 1297
+  },
+  {
+    "seed": 2,
+    "kind": "mlp",
+    "s": 32,
+    "scale": 2,
+    "novel": true,
+    "mse": 43.17252731323242,
+    "params": 1297
+  },
+  {
+    "seed": 2,
+    "kind": "mlp",
+    "s": 128,
+    "scale": 1,
+    "novel": false,
+    "mse": 2.7389981746673584,
+    "params": 1297
+  },
+  {
+    "seed": 2,
+    "kind": "mlp",
+    "s": 128,
+    "scale": 2,
+    "novel": false,
+    "mse": 35.37782287597656,
+    "params": 1297
+  },
+  {
+    "seed": 2,
+    "kind": "mlp",
+    "s": 128,
+    "scale": 2,
+    "novel": true,
+    "mse": 36.9929084777832,
+    "params": 1297
+  },
+  {
+    "seed": 2,
+    "kind": "basis",
+    "s": 8,
+    "scale": 1,
+    "novel": false,
+    "mse": 2.0594193935394287,
+    "params": 792
+  },
+  {
+    "seed": 2,
+    "kind": "basis",
+    "s": 8,
+    "scale": 2,
+    "novel": false,
+    "mse": 26.297157287597656,
+    "params": 792
+  },
+  {
+    "seed": 2,
+    "kind": "basis",
+    "s": 8,
+    "scale": 2,
+    "novel": true,
+    "mse": 29.32473373413086,
+    "params": 792
+  },
+  {
+    "seed": 2,
+    "kind": "basis",
+    "s": 32,
+    "scale": 1,
+    "novel": false,
+    "mse": 1.3274357318878174,
+    "params": 792
+  },
+  {
+    "seed": 2,
+    "kind": "basis",
+    "s": 32,
+    "scale": 2,
+    "novel": false,
+    "mse": 19.441829681396484,
+    "params": 792
+  },
+  {
+    "seed": 2,
+    "kind": "basis",
+    "s": 32,
+    "scale": 2,
+    "novel": true,
+    "mse": 21.93864631652832,
+    "params": 792
+  },
+  {
+    "seed": 2,
+    "kind": "basis",
+    "s": 128,
+    "scale": 1,
+    "novel": false,
+    "mse": 1.1434378623962402,
+    "params": 792
+  },
+  {
+    "seed": 2,
+    "kind": "basis",
+    "s": 128,
+    "scale": 2,
+    "novel": false,
+    "mse": 17.351022720336914,
+    "params": 792
+  },
+  {
+    "seed": 2,
+    "kind": "basis",
+    "s": 128,
+    "scale": 2,
+    "novel": true,
+    "mse": 19.76080322265625,
+    "params": 792
+  }
+]
