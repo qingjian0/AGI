@@ -101,3 +101,7 @@ The repository now contains:
 These components are experimental baselines, not a trained neural model and not evidence of AGI. In particular, the current world model uses manually supplied action schemas; learning environment dynamics from experience remains an open research task.
 
 The latest code-validation run for the 0.3.0 implementation passed the Python test and lint jobs. Each subsequent code or test change must be validated against its exact commit SHA.
+
+## Native Cognition · 原生认知
+
+[第1–1078课总索引](native-cognition-1078/index.md) · [回答片段与分课交付](native/README.md) · [第979课追加实验](native/study/) · [第1059–1078课联合报告](native-cognition-1078/reports/1078.md)
