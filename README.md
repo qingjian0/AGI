@@ -105,3 +105,5 @@ The latest code-validation run for the 0.3.0 implementation passed the Python te
 ## Native Cognition · 原生认知
 
 [第1–1078课总索引](native-cognition-1078/index.md) · [回答片段与分课交付](native/README.md) · [第979课追加实验](native/study/) · [第1059–1078课联合报告](native-cognition-1078/reports/1078.md)
+
+[第 122 课复跑、观测下界与跨种子检验](native-cognition/README.md) · [947–979 双线导航](native-cognition/tracks.md)

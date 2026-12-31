@@ -1,0 +1,61 @@
+{
+  "functions": 456,
+  "steps": 1600,
+  "results": [
+    {
+      "seed": 0,
+      "train": {
+        "exact": 1.0,
+        "truth_table_accuracy": 1.0
+      },
+      "heldout": {
+        "exact": 0.5434782608695652,
+        "truth_table_accuracy": 0.8532608695652174
+      }
+    },
+    {
+      "seed": 1,
+      "train": {
+        "exact": 1.0,
+        "truth_table_accuracy": 1.0
+      },
+      "heldout": {
+        "exact": 0.5,
+        "truth_table_accuracy": 0.8396739130434783
+      }
+    },
+    {
+      "seed": 2,
+      "train": {
+        "exact": 1.0,
+        "truth_table_accuracy": 1.0
+      },
+      "heldout": {
+        "exact": 0.532608695652174,
+        "truth_table_accuracy": 0.8410326086956522
+      }
+    },
+    {
+      "seed": 3,
+      "train": {
+        "exact": 1.0,
+        "truth_table_accuracy": 1.0
+      },
+      "heldout": {
+        "exact": 0.5869565217391305,
+        "truth_table_accuracy": 0.8831521739130435
+      }
+    },
+    {
+      "seed": 4,
+      "train": {
+        "exact": 1.0,
+        "truth_table_accuracy": 1.0
+      },
+      "heldout": {
+        "exact": 0.5543478260869565,
+        "truth_table_accuracy": 0.8573369565217391
+      }
+    }
+  ]
+}
