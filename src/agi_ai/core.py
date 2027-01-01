@@ -19,11 +19,11 @@ class Core(RelationState):
         self.rule = nn.Sequential(nn.Linear(16, 64), nn.GELU(), nn.Linear(64, 2))
 
     def execute_numeric(self, op, left, right, candidates, queries, observe, calibration,
-                        *, budget=4096, alpha=0.008):
+                        *, budget=4096, alpha=0.008, verification_queries=()):
         """Opt-in evidence-gated numeric execution; leaves neural state unchanged."""
         return execute_with_evidence(
             op, left, right, candidates, queries, observe, calibration,
-            budget=budget, alpha=alpha,
+            budget=budget, alpha=alpha, verification_queries=verification_queries,
         )
 
     def edge(self, state, node, kind):
