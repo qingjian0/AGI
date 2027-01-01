@@ -16,8 +16,10 @@ PYTHONPATH=src python -m pytest tests/test_e318_e.py
 
 - Ten independent seeds.
 - Train on alpha/beta only; gamma is held out by source family.
-- Separate validation episodes select each method's confidence threshold for
-  a planned 25% coverage. Thresholds are frozen before test evaluation.
+- Separate validation episodes select each method's confidence cutoff for
+  planned 25% coverage. Equal-confidence ties are broken by a stable hash of
+  the episode ID, never by the target label. The resulting cutoff and tie-key
+  boundary are frozen before test evaluation.
 - Test reports full denominator, correct/wrong/abstained decisions, realized
   coverage, and wrong-accepted rate for seen and held-out families.
 - A separate 100-stream-per-seed anchor control estimates false alarms under

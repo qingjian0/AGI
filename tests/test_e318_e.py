@@ -30,6 +30,10 @@ def test_e318_e_multiseed_holdout_threshold_and_anchor_protocol():
     for method in ("pooled_joint", "pooled_marginal", "context_joint", "context_marginal"):
         assert result["summary"]["seen_families"][method]["n"] == 2560
         assert result["summary"]["heldout_family"][method]["n"] == 2560
+        assert all(
+            abs(row["validation_coverage"][method] - 0.25) < 1e-12
+            for row in result["per_seed"]
+        )
 
     context_joint = result["summary"]["heldout_family"]["context_joint"]
     assert context_joint["coverage"] == 0.0

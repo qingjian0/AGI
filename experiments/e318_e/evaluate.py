@@ -1,6 +1,7 @@
 """Multi-seed E318-E holdout, matched-coverage, and anchor-stream study."""
 from __future__ import annotations
 
+import hashlib
 import json
 import random
 import time
@@ -70,8 +71,14 @@ def _records(episodes, seed: int, split: str):
             if target
             else tuple(not value for value in episode.correctness)
         )
-        records.append((episode.query_family, votes, target))
+        records.append((episode.query_family, votes, target, episode.episode_id))
     return records
+
+
+def _tie_key(identity: str) -> int:
+    """Stable, label-free tie breaker for equal confidence scores."""
+    digest = hashlib.blake2b(identity.encode("utf-8"), digest_size=8).digest()
+    return int.from_bytes(digest, "big")
 
 
 def _posterior_map(record, pooled, contextual):
@@ -90,25 +97,47 @@ def _confidence(probability):
     return None if probability is None else max(probability, 1.0 - probability)
 
 
-def _select_threshold(probabilities, target_coverage=TARGET_COVERAGE):
-    scores = sorted(
-        (score for score in map(_confidence, probabilities) if score is not None),
-        reverse=True,
-    )
-    if not scores:
-        return 1.0, 0.0
-    rank = max(0, min(len(scores) - 1, int(target_coverage * len(scores) + 0.999999) - 1))
-    threshold = scores[rank]
-    achieved = sum(score >= threshold for score in scores) / len(probabilities)
+def _select_threshold(records, probabilities, target_coverage=TARGET_COVERAGE):
+    ranked = [
+        (score, _tie_key(record[3]))
+        for record, probability in zip(records, probabilities, strict=True)
+        if (score := _confidence(probability)) is not None
+    ]
+    ranked.sort(key=lambda item: (-item[0], item[1]))
+    if not ranked:
+        return {"cutoff": 1.0, "tie_key_cutoff": -1}, 0.0
+
+    keep = max(1, min(len(ranked), int(target_coverage * len(ranked) + 0.999999)))
+    cutoff = ranked[keep - 1][0]
+    strictly_above = sum(score > cutoff for score, _tie_key in ranked)
+    ties_to_keep = keep - strictly_above
+    tied_keys = sorted(tie_key for score, tie_key in ranked if score == cutoff)
+    tie_key_cutoff = tied_keys[ties_to_keep - 1] if ties_to_keep else -1
+    threshold = {"cutoff": cutoff, "tie_key_cutoff": tie_key_cutoff}
+    achieved = sum(
+        _accepted(record, probability, threshold)
+        for record, probability in zip(records, probabilities, strict=True)
+    ) / len(records)
     return threshold, achieved
+
+
+def _accepted(record, probability, threshold):
+    score = _confidence(probability)
+    if score is None:
+        return False
+    if score > threshold["cutoff"]:
+        return True
+    return (
+        score == threshold["cutoff"]
+        and _tie_key(record[3]) <= threshold["tie_key_cutoff"]
+    )
 
 
 def _measure(records, probabilities, threshold):
     correct = wrong = abstain = 0
     for record, probability in zip(records, probabilities, strict=True):
         target = record[2]
-        score = _confidence(probability)
-        if probability is None or score < threshold:
+        if not _accepted(record, probability, threshold):
             abstain += 1
         elif (probability >= 0.5) == target:
             correct += 1
@@ -243,7 +272,7 @@ def run() -> dict:
         for method in METHODS:
             probabilities = [item[method] for item in validation_probabilities]
             thresholds[method], validation_coverage[method] = _select_threshold(
-                probabilities
+                validation_records, probabilities
             )
 
         seen_episodes = (
