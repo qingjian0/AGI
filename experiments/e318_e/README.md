@@ -24,6 +24,8 @@ PYTHONPATH=src python -m pytest tests/test_e318_e.py
   coverage, and wrong-accepted rate for seen and held-out families.
 - A separate 100-stream-per-seed anchor control estimates false alarms under
   the frozen 0.74 baseline and detection under the declared 0.26 shift.
+- The E317 selector and E318-D context-specific dependency guard process the
+  same three-channel observations with the same discriminating query budget.
 - Exact parity fixtures test the inability of pairwise correlations to orient
   higher-order silent inversion.
 

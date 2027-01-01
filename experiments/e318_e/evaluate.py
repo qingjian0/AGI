@@ -8,12 +8,21 @@ import time
 from itertools import product
 
 from agi_ai.evidence_calibration import EvidenceCalibration
+from agi_ai.numeric_cognition import (
+    Candidate,
+    Evidence,
+    Mapping,
+    Observation,
+    Query,
+    select_mapping,
+)
 from agi_ai.source_context import ContextCalibration
 from agi_ai.source_stability import (
     AnchorOutcome,
     DelayedAnchorDriftMonitor,
     PairwiseDependencyModel,
     ResolvedEvidenceEpisode,
+    select_mapping_with_dependency_guard,
 )
 
 CHANNELS = ("a", "b", "c")
@@ -26,6 +35,15 @@ METHODS = (
 )
 SEED_COUNT = 10
 TARGET_COVERAGE = 0.25
+_FIRST_MAPPING = Mapping(b"ab", (0, 1))
+_SECOND_MAPPING = Mapping(b"ab", (1, 0))
+_CANDIDATES = (
+    Candidate(_FIRST_MAPPING, support=1, observations=1),
+    Candidate(_SECOND_MAPPING, support=1, observations=1),
+)
+_DISCRIMINATING_QUERY = Query("+", ord("a"), ord("a"), 0)
+_FIRST_ANSWER = Observation(_DISCRIMINATING_QUERY, ord("a"), 0)
+_SECOND_ANSWER = Observation(_DISCRIMINATING_QUERY, ord("b"), 1)
 
 
 def _pattern(rng: random.Random, family: str) -> tuple[bool, bool, bool]:
@@ -175,6 +193,72 @@ def _aggregate(rows, family_key):
     return output
 
 
+def _selector_measure(records, dependency_models=None, *, guarded=False):
+    correct = wrong = abstain = 0
+    dependency_models = dependency_models or {}
+    for family, votes, target, _identity in records:
+        evidence = tuple(
+            Evidence(channel, _FIRST_ANSWER if vote else _SECOND_ANSWER)
+            for channel, vote in zip(CHANNELS, votes, strict=True)
+        )
+        if guarded:
+            model = dependency_models.get(family)
+            selected = (
+                None
+                if model is None
+                else select_mapping_with_dependency_guard(
+                    _CANDIDATES,
+                    evidence,
+                    model,
+                    dependence_threshold=0.25,
+                    min_groups=2,
+                    min_margin=1,
+                ).mapping
+            )
+        else:
+            selected = select_mapping(
+                _CANDIDATES, evidence, min_groups=2, min_margin=1
+            ).mapping
+
+        if selected is None:
+            abstain += 1
+        elif (selected == _FIRST_MAPPING) == target:
+            correct += 1
+        else:
+            wrong += 1
+
+    total = len(records)
+    accepted = correct + wrong
+    return {
+        "n": total,
+        "correct": correct,
+        "wrong": wrong,
+        "abstain": abstain,
+        "coverage": accepted / total if total else 0.0,
+        "wrong_accepted_rate": wrong / accepted if accepted else 0.0,
+    }
+
+
+def _aggregate_selectors(rows, family_key):
+    output = {}
+    for method in ("e317_supplied_groups", "e318d_context_guard", "always_abstain"):
+        selected = [row["selector_methods"][method][family_key] for row in rows]
+        n = sum(item["n"] for item in selected)
+        correct = sum(item["correct"] for item in selected)
+        wrong = sum(item["wrong"] for item in selected)
+        abstain = sum(item["abstain"] for item in selected)
+        accepted = correct + wrong
+        output[method] = {
+            "n": n,
+            "correct": correct,
+            "wrong": wrong,
+            "abstain": abstain,
+            "coverage": accepted / n if n else 0.0,
+            "wrong_accepted_rate": wrong / accepted if accepted else 0.0,
+        }
+    return output
+
+
 def _anchor_streams(seed: int, mode: str, count: int = 100):
     rng = random.Random((seed + 1) * 900_001 + (0 if mode == "stable" else 1))
     probability = 0.74 if mode == "stable" else 0.26
@@ -257,6 +341,13 @@ def run() -> dict:
             CHANNELS, tuple(item.correctness for item in training)
         )
         contextual = ContextCalibration.fit(CHANNELS, training, minimum=16)
+        dependency_models = {
+            family: PairwiseDependencyModel.fit(
+                CHANNELS,
+                tuple(item for item in training if item.query_family == family),
+            )
+            for family in ("alpha", "beta")
+        }
 
         validation_episodes = (
             _episodes(seed, "alpha", 128, "validation")
@@ -302,10 +393,41 @@ def run() -> dict:
                 thresholds[method],
             )
 
+        selector_methods = {
+            "e317_supplied_groups": {
+                "seen_families": _selector_measure(seen_records),
+                "heldout_family": _selector_measure(heldout_records),
+            },
+            "e318d_context_guard": {
+                "seen_families": _selector_measure(
+                    seen_records, dependency_models, guarded=True
+                ),
+                "heldout_family": _selector_measure(
+                    heldout_records, dependency_models, guarded=True
+                ),
+            },
+            "always_abstain": {
+                "seen_families": _selector_measure((), guarded=True),
+                "heldout_family": _selector_measure((), guarded=True),
+            },
+        }
+        for scope in ("seen_families", "heldout_family"):
+            if selector_methods["always_abstain"][scope]["n"] == 0:
+                total = len(seen_records) if scope == "seen_families" else len(heldout_records)
+                selector_methods["always_abstain"][scope] = {
+                    "n": total,
+                    "correct": 0,
+                    "wrong": 0,
+                    "abstain": total,
+                    "coverage": 0.0,
+                    "wrong_accepted_rate": 0.0,
+                }
+
         per_seed.append({
             "seed": seed,
             "thresholds_frozen_from_validation": thresholds,
             "validation_coverage": validation_coverage,
+            "selector_methods": selector_methods,
             **measured,
         })
 
@@ -332,6 +454,10 @@ def run() -> dict:
         "summary": {
             "seen_families": _aggregate(per_seed, "seen_families"),
             "heldout_family": _aggregate(per_seed, "heldout_family"),
+            "selector_comparison": {
+                "seen_families": _aggregate_selectors(per_seed, "seen_families"),
+                "heldout_family": _aggregate_selectors(per_seed, "heldout_family"),
+            },
             "anchor_streams": anchor_totals,
             "silent_inversion": _silent_inversion(),
             "runtime_seconds": time.perf_counter() - started,
