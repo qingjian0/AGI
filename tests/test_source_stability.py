@@ -83,3 +83,63 @@ def test_episode_records_versions_only_for_present_channels():
             "bad-version", ("a",), (True,), "family", True, "anchor",
             source_versions=(("b", "v1"),),
         )
+
+
+
+def test_delayed_anchor_detector_waits_for_independent_verification():
+    from agi_ai.source_stability import AnchorOutcome, DelayedAnchorDriftMonitor
+
+    monitor = DelayedAnchorDriftMonitor(0.74, sample_size=21, false_alarm_alpha=0.01)
+    for index in range(21):
+        monitor.submit(AnchorOutcome(
+            episode_id=f"anchor-{index}",
+            issued_tick=index + 1,
+            verified_tick=index + 4,
+            agreement=index < 10,
+            anchor_id="external-independent-anchor",
+            independently_grounded=True,
+        ))
+    assert monitor.pending_count == 21
+    assert monitor.advance(23) is None
+    assert monitor.verified_count == 20
+    decision = monitor.advance(24)
+    assert decision is not None
+    assert decision.agreements == 10
+    assert decision.p_value == pytest.approx(0.008803244046005167)
+    assert decision.detected
+    assert decision.tick == 24
+    assert monitor.advance(25) == decision
+
+
+def test_delayed_anchor_detector_does_not_alarm_on_ordinary_variation():
+    from agi_ai.source_stability import AnchorOutcome, DelayedAnchorDriftMonitor
+
+    monitor = DelayedAnchorDriftMonitor(0.74, sample_size=21, false_alarm_alpha=0.01)
+    for index in range(21):
+        monitor.submit(AnchorOutcome(
+            episode_id=f"stable-{index}",
+            issued_tick=index,
+            verified_tick=index,
+            agreement=index < 15,
+            anchor_id="external-independent-anchor",
+            independently_grounded=True,
+        ))
+    decision = monitor.advance(20)
+    assert decision is not None
+    assert decision.agreements == 15
+    assert not decision.detected
+
+
+def test_delayed_anchor_detector_rejects_copied_or_reused_anchor_records():
+    from agi_ai.source_stability import AnchorOutcome, DelayedAnchorDriftMonitor
+
+    with pytest.raises(ValueError, match="independently grounded"):
+        AnchorOutcome("copied", 0, 1, True, "copied-source", False)
+    monitor = DelayedAnchorDriftMonitor(0.74)
+    record = AnchorOutcome("same", 0, 1, True, "anchor", True)
+    monitor.submit(record)
+    with pytest.raises(ValueError, match="duplicate"):
+        monitor.submit(record)
+    with pytest.raises(ValueError, match="monotonic"):
+        monitor.advance(2)
+        monitor.advance(1)
