@@ -67,6 +67,13 @@ def test_e318_e_multiseed_holdout_threshold_and_anchor_protocol():
         for cell in sweep
         for mode in ("stable", "shifted")
     )
+    cells = {
+        (cell["sample_size"], cell["delay_ticks"]): cell for cell in sweep
+    }
+    assert cells[(15, 3)]["shifted"]["rate"] < 0.95
+    assert cells[(21, 3)]["shifted"]["rate"] >= 0.95
+    assert cells[(21, 3)]["stable"]["rate"] <= 0.01
+    assert cells[(31, 3)]["shifted"]["rate"] >= 0.95
     assert anchors["stable"]["rate"] <= 0.03
     assert anchors["shifted"]["rate"] >= 0.90
     assert result["summary"]["silent_inversion"]["opposite_orientation"]
