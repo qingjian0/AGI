@@ -1,0 +1,5 @@
+condition,tasks,position_accuracy,binding_accuracy
+original,2000,1.0,1.0
+rename,2000,1.0,1.0
+reorder,2000,0.406,1.0
+both,2000,0.398,1.0
