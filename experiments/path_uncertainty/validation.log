@@ -1,0 +1,32 @@
+mixed
+overwrite_global_64_0.0 {'correct': 57, 'calls': 5760, 'wrong': 14, 'abstain': 19}
+overwrite_path_64_0.0 {'correct': 42, 'calls': 5760, 'abstain': 28, 'wrong': 20}
+bayes_global_64_0.0 {'correct': 84, 'calls': 5760, 'abstain': 3, 'wrong': 3}
+bayes_path_64_0.0 {'correct': 88, 'calls': 5760, 'abstain': 1, 'wrong': 1}
+bayes_path_64_0.5 {'correct': 88, 'calls': 5760, 'abstain': 1, 'wrong': 1}
+bayes_path_64_0.8 {'correct': 88, 'calls': 5760, 'abstain': 1, 'wrong': 1}
+bayes_path_64_0.95 {'correct': 60, 'calls': 5760, 'abstain': 29, 'wrong': 1}
+late
+overwrite_global_64_0.0 {'abstain': 25, 'calls': 5760, 'correct': 40, 'wrong': 25}
+overwrite_path_64_0.0 {'abstain': 21, 'calls': 5760, 'correct': 44, 'wrong': 25}
+bayes_global_64_0.0 {'wrong': 13, 'calls': 5760, 'correct': 60, 'abstain': 17}
+bayes_path_64_0.0 {'correct': 79, 'calls': 5760, 'abstain': 7, 'wrong': 4}
+bayes_path_64_0.5 {'correct': 78, 'calls': 5760, 'abstain': 8, 'wrong': 4}
+bayes_path_64_0.8 {'correct': 76, 'calls': 5760, 'abstain': 10, 'wrong': 4}
+bayes_path_64_0.95 {'correct': 60, 'calls': 5760, 'abstain': 30}
+shared
+overwrite_global_64_0.0 {'abstain': 46, 'calls': 5760, 'correct': 19, 'wrong': 25}
+overwrite_path_64_0.0 {'abstain': 32, 'calls': 5760, 'correct': 34, 'wrong': 24}
+bayes_global_64_0.0 {'correct': 22, 'calls': 5760, 'abstain': 39, 'wrong': 29}
+bayes_path_64_0.0 {'correct': 63, 'calls': 5760, 'abstain': 24, 'wrong': 3}
+bayes_path_64_0.5 {'correct': 63, 'calls': 5760, 'abstain': 24, 'wrong': 3}
+bayes_path_64_0.8 {'correct': 62, 'calls': 5760, 'abstain': 26, 'wrong': 2}
+bayes_path_64_0.95 {'correct': 60, 'calls': 5760, 'abstain': 30}
+coupled
+overwrite_global_64_0.0 {'correct': 19, 'calls': 5760, 'abstain': 50, 'wrong': 21}
+overwrite_path_64_0.0 {'correct': 19, 'calls': 5760, 'abstain': 53, 'wrong': 18}
+bayes_global_64_0.0 {'correct': 22, 'calls': 5760, 'abstain': 44, 'wrong': 24}
+bayes_path_64_0.0 {'correct': 24, 'calls': 5760, 'abstain': 43, 'wrong': 23}
+bayes_path_64_0.5 {'correct': 24, 'calls': 5760, 'abstain': 43, 'wrong': 23}
+bayes_path_64_0.8 {'correct': 24, 'calls': 5760, 'abstain': 43, 'wrong': 23}
+bayes_path_64_0.95 {'correct': 24, 'calls': 5760, 'abstain': 43, 'wrong': 23}

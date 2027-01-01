@@ -1,0 +1,506 @@
+[
+  {
+    "seed": 13,
+    "n": 4096,
+    "regime": "local",
+    "queries": 512,
+    "results": {
+      "dense_direct": {
+        "build_seconds": 0.00016529999999193024,
+        "update_seconds": 0.0001028739999355821,
+        "query_seconds": 0.008212302999936583,
+        "total_seconds": 0.008480476999864095,
+        "estimated_retained_bytes": 32776
+      },
+      "static_rebuild": {
+        "build_seconds": 8.887699999604592e-05,
+        "update_seconds": 0.0001071110000907538,
+        "query_seconds": 0.0012369389997957114,
+        "total_seconds": 0.0014329269998825112,
+        "estimated_retained_bytes": 327760
+      },
+      "dynamic": {
+        "build_seconds": 4.229900002883369e-05,
+        "update_seconds": 0.00022220099998548903,
+        "query_seconds": 0.0024943260000327427,
+        "total_seconds": 0.0027588260000470655,
+        "estimated_retained_bytes": 310156,
+        "cache_entries": 384,
+        "invalidated": 0,
+        "fallbacks": 0
+      },
+      "capped_dynamic": {
+        "build_seconds": 0.0001406019999876662,
+        "update_seconds": 0.00019382600021344842,
+        "query_seconds": 0.0018276940000987452,
+        "total_seconds": 0.00216212200029986,
+        "estimated_retained_bytes": 310160,
+        "cache_entries": 384,
+        "invalidated": 0,
+        "fallbacks": 0
+      }
+    }
+  },
+  {
+    "seed": 13,
+    "n": 4096,
+    "regime": "churn",
+    "queries": 512,
+    "results": {
+      "dense_direct": {
+        "build_seconds": 3.224600004614331e-05,
+        "update_seconds": 7.858999993004545e-05,
+        "query_seconds": 0.010856178999858912,
+        "total_seconds": 0.0109670149998351,
+        "estimated_retained_bytes": 32776
+      },
+      "static_rebuild": {
+        "build_seconds": 3.73159999753625e-05,
+        "update_seconds": 4.568299993934488e-05,
+        "query_seconds": 0.0008084050001002652,
+        "total_seconds": 0.0008914040000149726,
+        "estimated_retained_bytes": 327760
+      },
+      "dynamic": {
+        "build_seconds": 3.0837999986488285e-05,
+        "update_seconds": 0.0026927910000154043,
+        "query_seconds": 0.1541573229999358,
+        "total_seconds": 0.15688095199993768,
+        "estimated_retained_bytes": 19602948,
+        "cache_entries": 24299,
+        "invalidated": 1873,
+        "fallbacks": 0
+      },
+      "capped_dynamic": {
+        "build_seconds": 0.01023661900001116,
+        "update_seconds": 0.00025913999996873827,
+        "query_seconds": 0.015035895000039545,
+        "total_seconds": 0.025531654000019444,
+        "estimated_retained_bytes": 33864,
+        "cache_entries": 0,
+        "invalidated": 0,
+        "fallbacks": 1
+      }
+    }
+  },
+  {
+    "seed": 13,
+    "n": 65536,
+    "regime": "local",
+    "queries": 512,
+    "results": {
+      "dense_direct": {
+        "build_seconds": 0.00014843000002429108,
+        "update_seconds": 0.0002058399999214089,
+        "query_seconds": 0.013414019999970606,
+        "total_seconds": 0.013768289999916306,
+        "estimated_retained_bytes": 524296
+      },
+      "static_rebuild": {
+        "build_seconds": 0.0004987269999787713,
+        "update_seconds": 0.0009599799998909475,
+        "query_seconds": 0.05818169800005535,
+        "total_seconds": 0.05964040499992507,
+        "estimated_retained_bytes": 5242960
+      },
+      "dynamic": {
+        "build_seconds": 0.004285193000043819,
+        "update_seconds": 0.0002284219999069137,
+        "query_seconds": 0.014740321000147105,
+        "total_seconds": 0.019253936000097838,
+        "estimated_retained_bytes": 801728,
+        "cache_entries": 384,
+        "invalidated": 0,
+        "fallbacks": 0
+      },
+      "capped_dynamic": {
+        "build_seconds": 0.00022572599999648446,
+        "update_seconds": 0.00022166500002640532,
+        "query_seconds": 0.011076019999961773,
+        "total_seconds": 0.011523410999984662,
+        "estimated_retained_bytes": 801732,
+        "cache_entries": 384,
+        "invalidated": 0,
+        "fallbacks": 0
+      }
+    }
+  },
+  {
+    "seed": 13,
+    "n": 65536,
+    "regime": "churn",
+    "queries": 512,
+    "results": {
+      "dense_direct": {
+        "build_seconds": 0.00021868299995730922,
+        "update_seconds": 0.00012735799998608854,
+        "query_seconds": 0.03644374599986122,
+        "total_seconds": 0.03678978699980462,
+        "estimated_retained_bytes": 524296
+      },
+      "static_rebuild": {
+        "build_seconds": 0.0033168429999932414,
+        "update_seconds": 0.0002919210000413841,
+        "query_seconds": 0.041231794999987414,
+        "total_seconds": 0.04484055900002204,
+        "estimated_retained_bytes": 5242960
+      },
+      "dynamic": {
+        "build_seconds": 0.00040986400000520007,
+        "update_seconds": 0.0016025799999965784,
+        "query_seconds": 0.16830445300001884,
+        "total_seconds": 0.17031689700002062,
+        "estimated_retained_bytes": 20315280,
+        "cache_entries": 24593,
+        "invalidated": 837,
+        "fallbacks": 0
+      },
+      "capped_dynamic": {
+        "build_seconds": 0.00817829499999334,
+        "update_seconds": 0.0002807239998787736,
+        "query_seconds": 0.015607001999967451,
+        "total_seconds": 0.024066020999839566,
+        "estimated_retained_bytes": 525352,
+        "cache_entries": 0,
+        "invalidated": 0,
+        "fallbacks": 1
+      }
+    }
+  },
+  {
+    "seed": 29,
+    "n": 4096,
+    "regime": "local",
+    "queries": 512,
+    "results": {
+      "dense_direct": {
+        "build_seconds": 3.26699999959601e-05,
+        "update_seconds": 0.0002909539999222943,
+        "query_seconds": 0.0161700650001535,
+        "total_seconds": 0.016493689000071754,
+        "estimated_retained_bytes": 32776
+      },
+      "static_rebuild": {
+        "build_seconds": 5.309299996270056e-05,
+        "update_seconds": 0.00030097899997372224,
+        "query_seconds": 0.0015552970000953792,
+        "total_seconds": 0.001909369000031802,
+        "estimated_retained_bytes": 327760
+      },
+      "dynamic": {
+        "build_seconds": 4.5679999971071084e-05,
+        "update_seconds": 0.00047184000010247473,
+        "query_seconds": 0.003415532000019539,
+        "total_seconds": 0.003933052000093085,
+        "estimated_retained_bytes": 310176,
+        "cache_entries": 384,
+        "invalidated": 0,
+        "fallbacks": 0
+      },
+      "capped_dynamic": {
+        "build_seconds": 0.0002361549999818635,
+        "update_seconds": 0.0004335419999961232,
+        "query_seconds": 0.003955712000163203,
+        "total_seconds": 0.00462540900014119,
+        "estimated_retained_bytes": 310180,
+        "cache_entries": 384,
+        "invalidated": 0,
+        "fallbacks": 0
+      }
+    }
+  },
+  {
+    "seed": 29,
+    "n": 4096,
+    "regime": "churn",
+    "queries": 512,
+    "results": {
+      "dense_direct": {
+        "build_seconds": 3.2020000048760267e-05,
+        "update_seconds": 0.0001181379998911325,
+        "query_seconds": 0.009567895999907705,
+        "total_seconds": 0.009718053999847598,
+        "estimated_retained_bytes": 32776
+      },
+      "static_rebuild": {
+        "build_seconds": 3.627799998184855e-05,
+        "update_seconds": 0.0001260920001300292,
+        "query_seconds": 0.0015943460000471532,
+        "total_seconds": 0.001756716000159031,
+        "estimated_retained_bytes": 327760
+      },
+      "dynamic": {
+        "build_seconds": 2.9603000029965187e-05,
+        "update_seconds": 0.0020611989998542413,
+        "query_seconds": 0.12590246900003876,
+        "total_seconds": 0.12799327099992297,
+        "estimated_retained_bytes": 19609260,
+        "cache_entries": 24311,
+        "invalidated": 1768,
+        "fallbacks": 0
+      },
+      "capped_dynamic": {
+        "build_seconds": 0.040839305000019976,
+        "update_seconds": 0.0002809660001048542,
+        "query_seconds": 0.013270371999908548,
+        "total_seconds": 0.05439064300003338,
+        "estimated_retained_bytes": 33800,
+        "cache_entries": 0,
+        "invalidated": 0,
+        "fallbacks": 1
+      }
+    }
+  },
+  {
+    "seed": 29,
+    "n": 65536,
+    "regime": "local",
+    "queries": 512,
+    "results": {
+      "dense_direct": {
+        "build_seconds": 0.0005569510000213995,
+        "update_seconds": 0.0002045429998815962,
+        "query_seconds": 0.013627224000060778,
+        "total_seconds": 0.014388717999963774,
+        "estimated_retained_bytes": 524296
+      },
+      "static_rebuild": {
+        "build_seconds": 0.0006144710000057785,
+        "update_seconds": 0.0016081240000289654,
+        "query_seconds": 0.04820788100005302,
+        "total_seconds": 0.050430476000087765,
+        "estimated_retained_bytes": 5242960
+      },
+      "dynamic": {
+        "build_seconds": 0.00026789399998961017,
+        "update_seconds": 0.0004374430000666507,
+        "query_seconds": 0.0023843629999760196,
+        "total_seconds": 0.0030897000000322805,
+        "estimated_retained_bytes": 801720,
+        "cache_entries": 384,
+        "invalidated": 0,
+        "fallbacks": 0
+      },
+      "capped_dynamic": {
+        "build_seconds": 0.00034163999998781946,
+        "update_seconds": 0.00019402800000989373,
+        "query_seconds": 0.001627989999917645,
+        "total_seconds": 0.0021636579999153582,
+        "estimated_retained_bytes": 801724,
+        "cache_entries": 384,
+        "invalidated": 0,
+        "fallbacks": 0
+      }
+    }
+  },
+  {
+    "seed": 29,
+    "n": 65536,
+    "regime": "churn",
+    "queries": 512,
+    "results": {
+      "dense_direct": {
+        "build_seconds": 0.00015856699997129908,
+        "update_seconds": 7.816199985200001e-05,
+        "query_seconds": 0.010897286000101758,
+        "total_seconds": 0.011134014999925057,
+        "estimated_retained_bytes": 524296
+      },
+      "static_rebuild": {
+        "build_seconds": 0.0002172260000179449,
+        "update_seconds": 0.00018837399989024561,
+        "query_seconds": 0.019999303000020063,
+        "total_seconds": 0.020404902999928254,
+        "estimated_retained_bytes": 5242960
+      },
+      "dynamic": {
+        "build_seconds": 0.00043924700003117323,
+        "update_seconds": 0.0013453129998879376,
+        "query_seconds": 0.12147423099992238,
+        "total_seconds": 0.1232587909998415,
+        "estimated_retained_bytes": 20314804,
+        "cache_entries": 24593,
+        "invalidated": 785,
+        "fallbacks": 0
+      },
+      "capped_dynamic": {
+        "build_seconds": 0.012480236999977024,
+        "update_seconds": 0.0003172149998817986,
+        "query_seconds": 0.016877322999846456,
+        "total_seconds": 0.029674774999705278,
+        "estimated_retained_bytes": 525288,
+        "cache_entries": 0,
+        "invalidated": 0,
+        "fallbacks": 1
+      }
+    }
+  },
+  {
+    "seed": 47,
+    "n": 4096,
+    "regime": "local",
+    "queries": 512,
+    "results": {
+      "dense_direct": {
+        "build_seconds": 4.25850000169703e-05,
+        "update_seconds": 0.0001205699998649834,
+        "query_seconds": 0.012394392000089738,
+        "total_seconds": 0.012557546999971692,
+        "estimated_retained_bytes": 32776
+      },
+      "static_rebuild": {
+        "build_seconds": 3.996300000608244e-05,
+        "update_seconds": 0.00010018800008992912,
+        "query_seconds": 0.0019223040000611036,
+        "total_seconds": 0.002062455000157115,
+        "estimated_retained_bytes": 327760
+      },
+      "dynamic": {
+        "build_seconds": 3.345499999340973e-05,
+        "update_seconds": 0.00023542200000292723,
+        "query_seconds": 0.003478967000148714,
+        "total_seconds": 0.003747844000145051,
+        "estimated_retained_bytes": 310168,
+        "cache_entries": 384,
+        "invalidated": 0,
+        "fallbacks": 0
+      },
+      "capped_dynamic": {
+        "build_seconds": 9.982000000263724e-05,
+        "update_seconds": 0.0018414950001215402,
+        "query_seconds": 0.001535021999984565,
+        "total_seconds": 0.0034763370001087424,
+        "estimated_retained_bytes": 310172,
+        "cache_entries": 384,
+        "invalidated": 0,
+        "fallbacks": 0
+      }
+    }
+  },
+  {
+    "seed": 47,
+    "n": 4096,
+    "regime": "churn",
+    "queries": 512,
+    "results": {
+      "dense_direct": {
+        "build_seconds": 3.083400002878989e-05,
+        "update_seconds": 7.832999972379184e-05,
+        "query_seconds": 0.011871000999803982,
+        "total_seconds": 0.011980164999556564,
+        "estimated_retained_bytes": 32776
+      },
+      "static_rebuild": {
+        "build_seconds": 3.686100001232262e-05,
+        "update_seconds": 5.6846999996196246e-05,
+        "query_seconds": 0.001523863999977948,
+        "total_seconds": 0.0016175719999864668,
+        "estimated_retained_bytes": 327760
+      },
+      "dynamic": {
+        "build_seconds": 3.309099997750309e-05,
+        "update_seconds": 0.002307644999916647,
+        "query_seconds": 0.14542160599989984,
+        "total_seconds": 0.147762341999794,
+        "estimated_retained_bytes": 19610284,
+        "cache_entries": 24313,
+        "invalidated": 1849,
+        "fallbacks": 0
+      },
+      "capped_dynamic": {
+        "build_seconds": 0.012667985999996745,
+        "update_seconds": 0.00029705699989790446,
+        "query_seconds": 0.02008784399998831,
+        "total_seconds": 0.03305288699988296,
+        "estimated_retained_bytes": 33736,
+        "cache_entries": 0,
+        "invalidated": 0,
+        "fallbacks": 1
+      }
+    }
+  },
+  {
+    "seed": 47,
+    "n": 65536,
+    "regime": "local",
+    "queries": 512,
+    "results": {
+      "dense_direct": {
+        "build_seconds": 0.00023129199996674288,
+        "update_seconds": 0.00024807300007978483,
+        "query_seconds": 0.01714291899992304,
+        "total_seconds": 0.017622283999969568,
+        "estimated_retained_bytes": 524296
+      },
+      "static_rebuild": {
+        "build_seconds": 0.0005680929999698492,
+        "update_seconds": 0.00030541499990022203,
+        "query_seconds": 0.027363445000105457,
+        "total_seconds": 0.02823695299997553,
+        "estimated_retained_bytes": 5242960
+      },
+      "dynamic": {
+        "build_seconds": 0.00018933000001197797,
+        "update_seconds": 0.0005748600000288207,
+        "query_seconds": 0.002715686999920308,
+        "total_seconds": 0.0034798769999611068,
+        "estimated_retained_bytes": 801600,
+        "cache_entries": 384,
+        "invalidated": 0,
+        "fallbacks": 0
+      },
+      "capped_dynamic": {
+        "build_seconds": 0.0002624440000431605,
+        "update_seconds": 0.0004261270000256445,
+        "query_seconds": 0.0023589089999518364,
+        "total_seconds": 0.0030474800000206415,
+        "estimated_retained_bytes": 801612,
+        "cache_entries": 384,
+        "invalidated": 0,
+        "fallbacks": 0
+      }
+    }
+  },
+  {
+    "seed": 47,
+    "n": 65536,
+    "regime": "churn",
+    "queries": 512,
+    "results": {
+      "dense_direct": {
+        "build_seconds": 0.00030569100005095606,
+        "update_seconds": 0.00024766599995018623,
+        "query_seconds": 0.018052712999974574,
+        "total_seconds": 0.018606069999975716,
+        "estimated_retained_bytes": 524296
+      },
+      "static_rebuild": {
+        "build_seconds": 0.0003650459999562372,
+        "update_seconds": 0.00028962499993667734,
+        "query_seconds": 0.030261729999949694,
+        "total_seconds": 0.030916400999842608,
+        "estimated_retained_bytes": 5242960
+      },
+      "dynamic": {
+        "build_seconds": 0.0003309219999891866,
+        "update_seconds": 0.0016564539998853434,
+        "query_seconds": 0.13918012799996404,
+        "total_seconds": 0.14116750399983857,
+        "estimated_retained_bytes": 20316024,
+        "cache_entries": 24595,
+        "invalidated": 768,
+        "fallbacks": 0
+      },
+      "capped_dynamic": {
+        "build_seconds": 0.009787329999994654,
+        "update_seconds": 0.00037787399986655146,
+        "query_seconds": 0.027413643999921078,
+        "total_seconds": 0.03757884799978228,
+        "estimated_retained_bytes": 525248,
+        "cache_entries": 0,
+        "invalidated": 0,
+        "fallbacks": 1
+      }
+    }
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "source_commit": "852e2a9",
+  "source_files": 141,
+  "bytes": 527970,
+  "sha256": "36e90f16f26e01fab2f180ba593773f4b54c0752666540fb579ed3721e76a0fc",
+  "rows": [
+    {
+      "input_bytes": 8192,
+      "raw_seconds": 0.0011211870000238378,
+      "indexed_seconds": 0.00033414799997899536,
+      "speedup": 3.355360499222847,
+      "pair_payload_bytes": 131056,
+      "compiled_payload_bytes": 1258,
+      "payload_ratio": 104.17806041335453,
+      "source_backing_bytes": 65536,
+      "backing_to_index_ratio": 52.095389507154216,
+      "max_logit_error": 1.1920928955078125e-07,
+      "predicted": 115,
+      "actual": 100
+    },
+    {
+      "input_bytes": 65536,
+      "raw_seconds": 0.007072492000020247,
+      "indexed_seconds": 0.0009103070000264779,
+      "speedup": 7.769348142785381,
+      "pair_payload_bytes": 1048560,
+      "compiled_payload_bytes": 1513,
+      "payload_ratio": 693.0337078651686,
+      "source_backing_bytes": 524288,
+      "backing_to_index_ratio": 346.522141440846,
+      "max_logit_error": 1.1920928955078125e-07,
+      "predicted": 32,
+      "actual": 32
+    },
+    {
+      "input_bytes": 527969,
+      "raw_seconds": 0.10029118500000322,
+      "indexed_seconds": 0.005101461999970525,
+      "speedup": 19.659302568672018,
+      "pair_payload_bytes": 8447488,
+      "compiled_payload_bytes": 1632,
+      "payload_ratio": 5176.156862745098,
+      "source_backing_bytes": 4223752,
+      "backing_to_index_ratio": 2588.0833333333335,
+      "max_logit_error": 0.0,
+      "predicted": 32,
+      "actual": 10
+    }
+  ],
+  "warning": "unfold pair view can share raw storage; payload ratio is logical pair tensor not physical peak"
+}
