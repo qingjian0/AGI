@@ -1,0 +1,1089 @@
+{
+  "checkpoint_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+  "single_initialization": true,
+  "data_seeds": [
+    201,
+    211,
+    223
+  ],
+  "parameters": 29409,
+  "actual_adam_updates": 540,
+  "manifest": {
+    "context": 128,
+    "train_modules": [
+      "collections/__init__",
+      "copy",
+      "enum",
+      "fractions",
+      "heapq",
+      "inspect",
+      "shlex"
+    ],
+    "held_modules": [
+      "dis",
+      "weakref",
+      "dataclasses"
+    ],
+    "sources": {
+      "collections/__init__": {
+        "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+        "bytes": 52378
+      },
+      "copy": {
+        "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+        "bytes": 8412
+      },
+      "enum": {
+        "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+        "bytes": 81540
+      },
+      "fractions": {
+        "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+        "bytes": 38147
+      },
+      "heapq": {
+        "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+        "bytes": 23024
+      },
+      "inspect": {
+        "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+        "bytes": 127125
+      },
+      "shlex": {
+        "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+        "bytes": 13353
+      },
+      "dis": {
+        "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+        "bytes": 30227
+      },
+      "weakref": {
+        "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+        "bytes": 21513
+      },
+      "dataclasses": {
+        "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+        "bytes": 62085
+      }
+    },
+    "train_windows": 343083,
+    "held_windows": {
+      "dis": 25129,
+      "weakref": 11881,
+      "dataclasses": 51321
+    },
+    "overlap_screen_bytes": 32,
+    "semantic_train": [
+      "isalpha",
+      "isdigit",
+      "islower",
+      "isupper",
+      "startswith",
+      "isleap"
+    ],
+    "semantic_held": [
+      "isalnum",
+      "isspace",
+      "endswith",
+      "isabs"
+    ],
+    "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+    "synthetic_tasks": [
+      "memory",
+      "correction"
+    ]
+  },
+  "torch": "2.16.0+cpu",
+  "rows": [
+    {
+      "seed": 201,
+      "mode": "correction_only",
+      "warm_held": {
+        "language": {
+          "bpb": 4.019772512395737,
+          "correct_bytes": 2585,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.7888832183769825,
+          "correct_bytes": 23,
+          "target_bytes": 64,
+          "teacher_exact": 23,
+          "n": 64,
+          "greedy_exact": 23
+        },
+        "memory": {
+          "bpb": 2.7767746106081708,
+          "correct_bytes": 18,
+          "target_bytes": 64,
+          "teacher_exact": 18,
+          "n": 64,
+          "greedy_exact": 18
+        },
+        "correction": {
+          "bpb": 2.748124708731539,
+          "correct_bytes": 19,
+          "target_bytes": 64,
+          "teacher_exact": 19,
+          "n": 64,
+          "greedy_exact": 19
+        }
+      },
+      "held": {
+        "language": {
+          "bpb": 4.033880593211315,
+          "correct_bytes": 2576,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.9493232536271339,
+          "correct_bytes": 23,
+          "target_bytes": 64,
+          "teacher_exact": 23,
+          "n": 64,
+          "greedy_exact": 23
+        },
+        "memory": {
+          "bpb": 2.72008930086644,
+          "correct_bytes": 19,
+          "target_bytes": 64,
+          "teacher_exact": 19,
+          "n": 64,
+          "greedy_exact": 19
+        },
+        "correction": {
+          "bpb": 2.6078909151312595,
+          "correct_bytes": 23,
+          "target_bytes": 64,
+          "teacher_exact": 23,
+          "n": 64,
+          "greedy_exact": 23
+        }
+      },
+      "curve": [
+        {
+          "step": 10,
+          "corr_ce": 2.093944787979126,
+          "loss": 2.093944787979126
+        },
+        {
+          "step": 20,
+          "corr_ce": 1.7821345329284668,
+          "loss": 1.7821345329284668
+        },
+        {
+          "step": 30,
+          "corr_ce": 2.102433919906616,
+          "loss": 2.102433919906616
+        },
+        {
+          "step": 40,
+          "corr_ce": 2.047011613845825,
+          "loss": 2.047011613845825
+        },
+        {
+          "step": 50,
+          "corr_ce": 2.2473959922790527,
+          "loss": 2.2473959922790527
+        },
+        {
+          "step": 60,
+          "corr_ce": 1.739586353302002,
+          "loss": 1.739586353302002
+        }
+      ],
+      "steps": 60,
+      "supervised_bytes": {
+        "language": 0,
+        "semantic": 0,
+        "memory": 0,
+        "correction": 480
+      },
+      "seconds": 0.876866227999983
+    },
+    {
+      "seed": 201,
+      "mode": "frontloaded",
+      "warm_held": {
+        "language": {
+          "bpb": 4.019772512395737,
+          "correct_bytes": 2585,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.7888832183769825,
+          "correct_bytes": 23,
+          "target_bytes": 64,
+          "teacher_exact": 23,
+          "n": 64,
+          "greedy_exact": 23
+        },
+        "memory": {
+          "bpb": 2.7767746106081708,
+          "correct_bytes": 18,
+          "target_bytes": 64,
+          "teacher_exact": 18,
+          "n": 64,
+          "greedy_exact": 18
+        },
+        "correction": {
+          "bpb": 2.748124708731539,
+          "correct_bytes": 19,
+          "target_bytes": 64,
+          "teacher_exact": 19,
+          "n": 64,
+          "greedy_exact": 19
+        }
+      },
+      "held": {
+        "language": {
+          "bpb": 3.963457137336012,
+          "correct_bytes": 2646,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 2.131088277671019,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        },
+        "memory": {
+          "bpb": 2.7039750424285476,
+          "correct_bytes": 18,
+          "target_bytes": 64,
+          "teacher_exact": 18,
+          "n": 64,
+          "greedy_exact": 18
+        },
+        "correction": {
+          "bpb": 2.629260103466265,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        }
+      },
+      "curve": [
+        {
+          "step": 10,
+          "corr_ce": 2.187695026397705,
+          "loss": 4.6880974769592285
+        },
+        {
+          "step": 20,
+          "corr_ce": 1.8638358116149902,
+          "loss": 4.3743157386779785
+        },
+        {
+          "step": 30,
+          "corr_ce": 2.0694847106933594,
+          "loss": 4.33611536026001
+        },
+        {
+          "step": 40,
+          "corr_ce": 1.9331271648406982,
+          "loss": 1.9331271648406982
+        },
+        {
+          "step": 50,
+          "corr_ce": 2.2475945949554443,
+          "loss": 2.2475945949554443
+        },
+        {
+          "step": 60,
+          "corr_ce": 1.7326757907867432,
+          "loss": 1.7326757907867432
+        }
+      ],
+      "steps": 60,
+      "supervised_bytes": {
+        "language": 15360,
+        "semantic": 120,
+        "memory": 120,
+        "correction": 480
+      },
+      "seconds": 6.001126537999994
+    },
+    {
+      "seed": 201,
+      "mode": "mixed",
+      "warm_held": {
+        "language": {
+          "bpb": 4.019772512395737,
+          "correct_bytes": 2585,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.7888832183769825,
+          "correct_bytes": 23,
+          "target_bytes": 64,
+          "teacher_exact": 23,
+          "n": 64,
+          "greedy_exact": 23
+        },
+        "memory": {
+          "bpb": 2.7767746106081708,
+          "correct_bytes": 18,
+          "target_bytes": 64,
+          "teacher_exact": 18,
+          "n": 64,
+          "greedy_exact": 18
+        },
+        "correction": {
+          "bpb": 2.748124708731539,
+          "correct_bytes": 19,
+          "target_bytes": 64,
+          "teacher_exact": 19,
+          "n": 64,
+          "greedy_exact": 19
+        }
+      },
+      "held": {
+        "language": {
+          "bpb": 3.9632504141896745,
+          "correct_bytes": 2639,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 2.159147591124588,
+          "correct_bytes": 23,
+          "target_bytes": 64,
+          "teacher_exact": 23,
+          "n": 64,
+          "greedy_exact": 23
+        },
+        "memory": {
+          "bpb": 2.6940843201774274,
+          "correct_bytes": 17,
+          "target_bytes": 64,
+          "teacher_exact": 17,
+          "n": 64,
+          "greedy_exact": 17
+        },
+        "correction": {
+          "bpb": 2.645282351185946,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        }
+      },
+      "curve": [
+        {
+          "step": 10,
+          "corr_ce": 2.1127536296844482,
+          "loss": 3.492621660232544
+        },
+        {
+          "step": 20,
+          "corr_ce": 1.8038480281829834,
+          "loss": 3.0286500453948975
+        },
+        {
+          "step": 30,
+          "corr_ce": 2.0699386596679688,
+          "loss": 3.0875661373138428
+        },
+        {
+          "step": 40,
+          "corr_ce": 2.021463632583618,
+          "loss": 3.299567461013794
+        },
+        {
+          "step": 50,
+          "corr_ce": 2.2031240463256836,
+          "loss": 3.4226112365722656
+        },
+        {
+          "step": 60,
+          "corr_ce": 1.758418083190918,
+          "loss": 2.901064395904541
+        }
+      ],
+      "steps": 60,
+      "supervised_bytes": {
+        "language": 15360,
+        "semantic": 120,
+        "memory": 120,
+        "correction": 480
+      },
+      "seconds": 6.311964624000041
+    },
+    {
+      "seed": 211,
+      "mode": "correction_only",
+      "warm_held": {
+        "language": {
+          "bpb": 3.9256804601433926,
+          "correct_bytes": 2537,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.4467552073105325,
+          "correct_bytes": 31,
+          "target_bytes": 64,
+          "teacher_exact": 31,
+          "n": 64,
+          "greedy_exact": 31
+        },
+        "memory": {
+          "bpb": 2.657627781812831,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        },
+        "correction": {
+          "bpb": 2.7532666460270354,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        }
+      },
+      "held": {
+        "language": {
+          "bpb": 3.9543891800866193,
+          "correct_bytes": 2500,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.5580759655783605,
+          "correct_bytes": 28,
+          "target_bytes": 64,
+          "teacher_exact": 28,
+          "n": 64,
+          "greedy_exact": 28
+        },
+        "memory": {
+          "bpb": 2.336904731472766,
+          "correct_bytes": 32,
+          "target_bytes": 64,
+          "teacher_exact": 32,
+          "n": 64,
+          "greedy_exact": 32
+        },
+        "correction": {
+          "bpb": 2.588501935038288,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        }
+      },
+      "curve": [
+        {
+          "step": 10,
+          "corr_ce": 1.6490156650543213,
+          "loss": 1.6490156650543213
+        },
+        {
+          "step": 20,
+          "corr_ce": 1.6863459348678589,
+          "loss": 1.6863459348678589
+        },
+        {
+          "step": 30,
+          "corr_ce": 2.069244146347046,
+          "loss": 2.069244146347046
+        },
+        {
+          "step": 40,
+          "corr_ce": 1.6222370862960815,
+          "loss": 1.6222370862960815
+        },
+        {
+          "step": 50,
+          "corr_ce": 1.600157380104065,
+          "loss": 1.600157380104065
+        },
+        {
+          "step": 60,
+          "corr_ce": 2.0974855422973633,
+          "loss": 2.0974855422973633
+        }
+      ],
+      "steps": 60,
+      "supervised_bytes": {
+        "language": 0,
+        "semantic": 0,
+        "memory": 0,
+        "correction": 480
+      },
+      "seconds": 0.7225374690000308
+    },
+    {
+      "seed": 211,
+      "mode": "frontloaded",
+      "warm_held": {
+        "language": {
+          "bpb": 3.9256804601433926,
+          "correct_bytes": 2537,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.4467552073105325,
+          "correct_bytes": 31,
+          "target_bytes": 64,
+          "teacher_exact": 31,
+          "n": 64,
+          "greedy_exact": 31
+        },
+        "memory": {
+          "bpb": 2.657627781812831,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        },
+        "correction": {
+          "bpb": 2.7532666460270354,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        }
+      },
+      "held": {
+        "language": {
+          "bpb": 3.890382052949706,
+          "correct_bytes": 2560,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.6390116890050017,
+          "correct_bytes": 28,
+          "target_bytes": 64,
+          "teacher_exact": 28,
+          "n": 64,
+          "greedy_exact": 28
+        },
+        "memory": {
+          "bpb": 2.3496008347247606,
+          "correct_bytes": 29,
+          "target_bytes": 64,
+          "teacher_exact": 29,
+          "n": 64,
+          "greedy_exact": 29
+        },
+        "correction": {
+          "bpb": 2.5737867554651643,
+          "correct_bytes": 25,
+          "target_bytes": 64,
+          "teacher_exact": 25,
+          "n": 64,
+          "greedy_exact": 25
+        }
+      },
+      "curve": [
+        {
+          "step": 10,
+          "corr_ce": 1.6203914880752563,
+          "loss": 3.946475028991699
+        },
+        {
+          "step": 20,
+          "corr_ce": 1.6520302295684814,
+          "loss": 4.214694023132324
+        },
+        {
+          "step": 30,
+          "corr_ce": 2.0580644607543945,
+          "loss": 4.171617031097412
+        },
+        {
+          "step": 40,
+          "corr_ce": 1.6842386722564697,
+          "loss": 1.6842386722564697
+        },
+        {
+          "step": 50,
+          "corr_ce": 1.6307785511016846,
+          "loss": 1.6307785511016846
+        },
+        {
+          "step": 60,
+          "corr_ce": 2.1275386810302734,
+          "loss": 2.1275386810302734
+        }
+      ],
+      "steps": 60,
+      "supervised_bytes": {
+        "language": 15360,
+        "semantic": 120,
+        "memory": 120,
+        "correction": 480
+      },
+      "seconds": 2.1993727380000223
+    },
+    {
+      "seed": 211,
+      "mode": "mixed",
+      "warm_held": {
+        "language": {
+          "bpb": 3.9256804601433926,
+          "correct_bytes": 2537,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.4467552073105325,
+          "correct_bytes": 31,
+          "target_bytes": 64,
+          "teacher_exact": 31,
+          "n": 64,
+          "greedy_exact": 31
+        },
+        "memory": {
+          "bpb": 2.657627781812831,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        },
+        "correction": {
+          "bpb": 2.7532666460270354,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        }
+      },
+      "held": {
+        "language": {
+          "bpb": 3.8855297344382627,
+          "correct_bytes": 2563,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.5889724768232132,
+          "correct_bytes": 28,
+          "target_bytes": 64,
+          "teacher_exact": 28,
+          "n": 64,
+          "greedy_exact": 28
+        },
+        "memory": {
+          "bpb": 2.366987592796387,
+          "correct_bytes": 28,
+          "target_bytes": 64,
+          "teacher_exact": 28,
+          "n": 64,
+          "greedy_exact": 28
+        },
+        "correction": {
+          "bpb": 2.598523364104064,
+          "correct_bytes": 22,
+          "target_bytes": 64,
+          "teacher_exact": 22,
+          "n": 64,
+          "greedy_exact": 22
+        }
+      },
+      "curve": [
+        {
+          "step": 10,
+          "corr_ce": 1.633681058883667,
+          "loss": 2.7643520832061768
+        },
+        {
+          "step": 20,
+          "corr_ce": 1.6498801708221436,
+          "loss": 2.761310577392578
+        },
+        {
+          "step": 30,
+          "corr_ce": 2.017536163330078,
+          "loss": 3.0372047424316406
+        },
+        {
+          "step": 40,
+          "corr_ce": 1.6130168437957764,
+          "loss": 2.8386383056640625
+        },
+        {
+          "step": 50,
+          "corr_ce": 1.605185627937317,
+          "loss": 2.50167179107666
+        },
+        {
+          "step": 60,
+          "corr_ce": 2.0925443172454834,
+          "loss": 2.972773790359497
+        }
+      ],
+      "steps": 60,
+      "supervised_bytes": {
+        "language": 15360,
+        "semantic": 120,
+        "memory": 120,
+        "correction": 480
+      },
+      "seconds": 4.421473093999964
+    },
+    {
+      "seed": 223,
+      "mode": "correction_only",
+      "warm_held": {
+        "language": {
+          "bpb": 3.9058450130887814,
+          "correct_bytes": 2714,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.6548089834173543,
+          "correct_bytes": 26,
+          "target_bytes": 64,
+          "teacher_exact": 26,
+          "n": 64,
+          "greedy_exact": 26
+        },
+        "memory": {
+          "bpb": 2.5409435725951957,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        },
+        "correction": {
+          "bpb": 2.8548829392546278,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        }
+      },
+      "held": {
+        "language": {
+          "bpb": 3.9266765836571897,
+          "correct_bytes": 2740,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.8419374584110468,
+          "correct_bytes": 26,
+          "target_bytes": 64,
+          "teacher_exact": 26,
+          "n": 64,
+          "greedy_exact": 26
+        },
+        "memory": {
+          "bpb": 2.5683097959657872,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        },
+        "correction": {
+          "bpb": 2.7482958314691475,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        }
+      },
+      "curve": [
+        {
+          "step": 10,
+          "corr_ce": 1.954511284828186,
+          "loss": 1.954511284828186
+        },
+        {
+          "step": 20,
+          "corr_ce": 1.4424822330474854,
+          "loss": 1.4424822330474854
+        },
+        {
+          "step": 30,
+          "corr_ce": 2.146092653274536,
+          "loss": 2.146092653274536
+        },
+        {
+          "step": 40,
+          "corr_ce": 1.6443809270858765,
+          "loss": 1.6443809270858765
+        },
+        {
+          "step": 50,
+          "corr_ce": 1.9788706302642822,
+          "loss": 1.9788706302642822
+        },
+        {
+          "step": 60,
+          "corr_ce": 1.5427340269088745,
+          "loss": 1.5427340269088745
+        }
+      ],
+      "steps": 60,
+      "supervised_bytes": {
+        "language": 0,
+        "semantic": 0,
+        "memory": 0,
+        "correction": 480
+      },
+      "seconds": 0.5077125969999088
+    },
+    {
+      "seed": 223,
+      "mode": "frontloaded",
+      "warm_held": {
+        "language": {
+          "bpb": 3.9058450130887814,
+          "correct_bytes": 2714,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.6548089834173543,
+          "correct_bytes": 26,
+          "target_bytes": 64,
+          "teacher_exact": 26,
+          "n": 64,
+          "greedy_exact": 26
+        },
+        "memory": {
+          "bpb": 2.5409435725951957,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        },
+        "correction": {
+          "bpb": 2.8548829392546278,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        }
+      },
+      "held": {
+        "language": {
+          "bpb": 3.8693867548976764,
+          "correct_bytes": 2713,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.9023322619492378,
+          "correct_bytes": 28,
+          "target_bytes": 64,
+          "teacher_exact": 28,
+          "n": 64,
+          "greedy_exact": 28
+        },
+        "memory": {
+          "bpb": 2.595267388557929,
+          "correct_bytes": 23,
+          "target_bytes": 64,
+          "teacher_exact": 23,
+          "n": 64,
+          "greedy_exact": 23
+        },
+        "correction": {
+          "bpb": 2.7529644725094693,
+          "correct_bytes": 23,
+          "target_bytes": 64,
+          "teacher_exact": 23,
+          "n": 64,
+          "greedy_exact": 23
+        }
+      },
+      "curve": [
+        {
+          "step": 10,
+          "corr_ce": 1.9257638454437256,
+          "loss": 4.105484962463379
+        },
+        {
+          "step": 20,
+          "corr_ce": 1.5240190029144287,
+          "loss": 3.978602409362793
+        },
+        {
+          "step": 30,
+          "corr_ce": 2.095226287841797,
+          "loss": 4.714332103729248
+        },
+        {
+          "step": 40,
+          "corr_ce": 1.5987001657485962,
+          "loss": 1.5987001657485962
+        },
+        {
+          "step": 50,
+          "corr_ce": 1.993610143661499,
+          "loss": 1.993610143661499
+        },
+        {
+          "step": 60,
+          "corr_ce": 1.5715394020080566,
+          "loss": 1.5715394020080566
+        }
+      ],
+      "steps": 60,
+      "supervised_bytes": {
+        "language": 15360,
+        "semantic": 120,
+        "memory": 120,
+        "correction": 480
+      },
+      "seconds": 1.6596351020000384
+    },
+    {
+      "seed": 223,
+      "mode": "mixed",
+      "warm_held": {
+        "language": {
+          "bpb": 3.9058450130887814,
+          "correct_bytes": 2714,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.6548089834173543,
+          "correct_bytes": 26,
+          "target_bytes": 64,
+          "teacher_exact": 26,
+          "n": 64,
+          "greedy_exact": 26
+        },
+        "memory": {
+          "bpb": 2.5409435725951957,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        },
+        "correction": {
+          "bpb": 2.8548829392546278,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        }
+      },
+      "held": {
+        "language": {
+          "bpb": 3.865565644360806,
+          "correct_bytes": 2716,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.8644415602590962,
+          "correct_bytes": 27,
+          "target_bytes": 64,
+          "teacher_exact": 27,
+          "n": 64,
+          "greedy_exact": 27
+        },
+        "memory": {
+          "bpb": 2.5230498096688256,
+          "correct_bytes": 23,
+          "target_bytes": 64,
+          "teacher_exact": 23,
+          "n": 64,
+          "greedy_exact": 23
+        },
+        "correction": {
+          "bpb": 2.6941065059393887,
+          "correct_bytes": 22,
+          "target_bytes": 64,
+          "teacher_exact": 22,
+          "n": 64,
+          "greedy_exact": 22
+        }
+      },
+      "curve": [
+        {
+          "step": 10,
+          "corr_ce": 1.955526351928711,
+          "loss": 3.104825496673584
+        },
+        {
+          "step": 20,
+          "corr_ce": 1.4687529802322388,
+          "loss": 2.643467426300049
+        },
+        {
+          "step": 30,
+          "corr_ce": 2.1312997341156006,
+          "loss": 3.301697254180908
+        },
+        {
+          "step": 40,
+          "corr_ce": 1.640661358833313,
+          "loss": 3.01582407951355
+        },
+        {
+          "step": 50,
+          "corr_ce": 1.988590955734253,
+          "loss": 3.1994693279266357
+        },
+        {
+          "step": 60,
+          "corr_ce": 1.5184787511825562,
+          "loss": 2.9558775424957275
+        }
+      ],
+      "steps": 60,
+      "supervised_bytes": {
+        "language": 15360,
+        "semantic": 120,
+        "memory": 120,
+        "correction": 480
+      },
+      "seconds": 2.6764456690000316
+    }
+  ]
+}

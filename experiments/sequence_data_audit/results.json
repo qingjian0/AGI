@@ -1,0 +1,217 @@
+{
+  "n_each_split": 2000,
+  "data_manifest": {
+    "context": 128,
+    "train_modules": [
+      "collections/__init__",
+      "copy",
+      "enum",
+      "fractions",
+      "heapq",
+      "inspect",
+      "shlex"
+    ],
+    "held_modules": [
+      "dis",
+      "weakref",
+      "dataclasses"
+    ],
+    "sources": {
+      "collections/__init__": {
+        "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+        "bytes": 52378
+      },
+      "copy": {
+        "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+        "bytes": 8412
+      },
+      "enum": {
+        "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+        "bytes": 81540
+      },
+      "fractions": {
+        "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+        "bytes": 38147
+      },
+      "heapq": {
+        "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+        "bytes": 23024
+      },
+      "inspect": {
+        "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+        "bytes": 127125
+      },
+      "shlex": {
+        "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+        "bytes": 13353
+      },
+      "dis": {
+        "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+        "bytes": 30227
+      },
+      "weakref": {
+        "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+        "bytes": 21513
+      },
+      "dataclasses": {
+        "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+        "bytes": 62085
+      }
+    },
+    "train_windows": 343083,
+    "held_windows": {
+      "dis": 25129,
+      "weakref": 11881,
+      "dataclasses": 51321
+    },
+    "overlap_screen_bytes": 32,
+    "semantic_train": [
+      "isalpha",
+      "isdigit",
+      "islower",
+      "isupper",
+      "startswith",
+      "isleap"
+    ],
+    "semantic_held": [
+      "isalnum",
+      "isspace",
+      "endswith",
+      "isabs"
+    ],
+    "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+    "synthetic_tasks": [
+      "memory",
+      "correction"
+    ]
+  },
+  "tasks": {
+    "semantic": {
+      "train_unique_prompts": 1930,
+      "held_unique_prompts": 1745,
+      "exact_prompt_overlap": 0,
+      "train_labels": {
+        "0": 1000,
+        "1": 1000
+      },
+      "held_labels": {
+        "1": 1000,
+        "0": 1000
+      },
+      "train_family_counts": {
+        "isdigit": 326,
+        "isleap": 370,
+        "isalpha": 308,
+        "startswith": 320,
+        "islower": 342,
+        "isupper": 334
+      },
+      "held_family_counts": {
+        "isalnum": 520,
+        "isspace": 524,
+        "isabs": 482,
+        "endswith": 474
+      },
+      "same_train_surface_baseline": {
+        "ridge_accuracy": 0.436,
+        "ridge_both_correct": 0.109,
+        "best_single_feature_train_accuracy": 0.6095,
+        "single_feature_held_accuracy": 0.5995,
+        "single_feature_held_both_correct": 0.199
+      },
+      "generator_specific_cue_correct": 2000,
+      "held_calibration_examples": 1556,
+      "extra_held_label_surface_diagnostic": {
+        "ridge_accuracy": 0.947,
+        "ridge_both_correct": 0.894,
+        "best_single_feature_train_accuracy": 0.6722365038560412,
+        "single_feature_held_accuracy": 0.499,
+        "single_feature_held_both_correct": 0.26
+      },
+      "held_fn_set_matches": true,
+      "train_fn_set_matches": true
+    },
+    "memory": {
+      "train_unique_prompts": 2000,
+      "held_unique_prompts": 2000,
+      "exact_prompt_overlap": 0,
+      "held_metrics": {
+        "correct_counts": {
+          "last_value": 660,
+          "last_value_changed0": 660,
+          "first_value": 654,
+          "first_value_changed0": 654,
+          "last_matching": 2000,
+          "last_matching_changed0": 2000,
+          "first_matching": 2000,
+          "first_matching_changed0": 2000,
+          "random_digit": 209,
+          "random_digit_changed0": 209
+        },
+        "revision_counts": {
+          "0": 2000
+        },
+        "examples": 2000,
+        "label_histogram": {
+          "7": 213,
+          "1": 199,
+          "3": 189,
+          "8": 190,
+          "0": 213,
+          "6": 209,
+          "9": 199,
+          "5": 197,
+          "2": 208,
+          "4": 183
+        }
+      }
+    },
+    "correction": {
+      "train_unique_prompts": 2000,
+      "held_unique_prompts": 2000,
+      "exact_prompt_overlap": 0,
+      "held_metrics": {
+        "correct_counts": {
+          "last_value": 632,
+          "last_value_changed1": 544,
+          "first_value": 425,
+          "first_value_changed1": 94,
+          "last_matching": 2000,
+          "last_matching_changed1": 981,
+          "first_matching": 1019,
+          "first_matching_changed1": 0,
+          "random_digit": 212,
+          "random_digit_changed1": 92,
+          "last_value_changed0": 88,
+          "first_value_changed0": 331,
+          "last_matching_changed0": 1019,
+          "first_matching_changed0": 1019,
+          "random_digit_changed0": 120
+        },
+        "revision_counts": {
+          "1": 981,
+          "0": 1019
+        },
+        "examples": 2000,
+        "label_histogram": {
+          "9": 212,
+          "5": 202,
+          "4": 224,
+          "2": 166,
+          "7": 203,
+          "8": 194,
+          "1": 199,
+          "6": 210,
+          "3": 182,
+          "0": 208
+        }
+      }
+    },
+    "language": {
+      "train_unique_prompts": 1983,
+      "held_unique_prompts": 1953,
+      "exact_prompt_overlap": 0,
+      "sampled_held_windows_with_shared_32gram": 0
+    }
+  }
+}

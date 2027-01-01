@@ -1,0 +1,1106 @@
+{
+  "rows": [
+    {
+      "seed": 151,
+      "mode": "gru_joint",
+      "parameters": 29376,
+      "steps": 150,
+      "supervised_bytes": {
+        "language": 153600,
+        "semantic": 1200,
+        "memory": 1200,
+        "correction": 1200
+      },
+      "train_seconds": 16.218946028999994,
+      "curve": [
+        {
+          "step": 20,
+          "losses": {
+            "language": 3.895867109298706,
+            "semantic": 1.6733570098876953,
+            "memory": 3.1320652961730957,
+            "correction": 2.957617998123169
+          }
+        },
+        {
+          "step": 40,
+          "losses": {
+            "language": 3.0383880138397217,
+            "semantic": 0.8185946345329285,
+            "memory": 2.527909994125366,
+            "correction": 2.4147191047668457
+          }
+        },
+        {
+          "step": 60,
+          "losses": {
+            "language": 2.6433286666870117,
+            "semantic": 0.7474146485328674,
+            "memory": 2.186842679977417,
+            "correction": 2.309185028076172
+          }
+        },
+        {
+          "step": 80,
+          "losses": {
+            "language": 2.641873836517334,
+            "semantic": 0.7185437679290771,
+            "memory": 2.215306282043457,
+            "correction": 2.4576425552368164
+          }
+        },
+        {
+          "step": 100,
+          "losses": {
+            "language": 2.4592580795288086,
+            "semantic": 0.7382557392120361,
+            "memory": 1.7916871309280396,
+            "correction": 2.183347702026367
+          }
+        },
+        {
+          "step": 120,
+          "losses": {
+            "language": 2.7478344440460205,
+            "semantic": 0.7132152915000916,
+            "memory": 2.0710670948028564,
+            "correction": 2.056783676147461
+          }
+        },
+        {
+          "step": 140,
+          "losses": {
+            "language": 2.418976068496704,
+            "semantic": 0.6203885674476624,
+            "memory": 1.759644865989685,
+            "correction": 2.2364425659179688
+          }
+        },
+        {
+          "step": 150,
+          "losses": {
+            "language": 2.656987190246582,
+            "semantic": 0.6745015978813171,
+            "memory": 1.9510058164596558,
+            "correction": 1.9317452907562256
+          }
+        }
+      ],
+      "held": {
+        "language": {
+          "bpb": 4.051049277281647,
+          "correct_bytes": 1254,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.3186512640842813,
+          "correct_bytes": 14,
+          "target_bytes": 32,
+          "teacher_exact": 14,
+          "n": 32,
+          "greedy_exact": 14
+        },
+        "memory": {
+          "bpb": 2.48599752340164,
+          "correct_bytes": 13,
+          "target_bytes": 32,
+          "teacher_exact": 13,
+          "n": 32,
+          "greedy_exact": 13
+        },
+        "correction": {
+          "bpb": 2.869827715666653,
+          "correct_bytes": 8,
+          "target_bytes": 32,
+          "teacher_exact": 8,
+          "n": 32,
+          "greedy_exact": 8
+        }
+      },
+      "weight_sha256": "1fd976d5f26bee115c1089096bbea5778eda90e3764c1d50b08c236b26674175"
+    },
+    {
+      "seed": 151,
+      "mode": "delta_joint",
+      "parameters": 29409,
+      "steps": 150,
+      "supervised_bytes": {
+        "language": 153600,
+        "semantic": 1200,
+        "memory": 1200,
+        "correction": 1200
+      },
+      "train_seconds": 10.891156635999948,
+      "curve": [
+        {
+          "step": 20,
+          "losses": {
+            "language": 3.870526075363159,
+            "semantic": 1.7531030178070068,
+            "memory": 3.2997279167175293,
+            "correction": 3.119102716445923
+          }
+        },
+        {
+          "step": 40,
+          "losses": {
+            "language": 3.0517969131469727,
+            "semantic": 0.8082352876663208,
+            "memory": 2.513960838317871,
+            "correction": 2.4224114418029785
+          }
+        },
+        {
+          "step": 60,
+          "losses": {
+            "language": 2.62215518951416,
+            "semantic": 0.7322462201118469,
+            "memory": 2.192770004272461,
+            "correction": 2.2360851764678955
+          }
+        },
+        {
+          "step": 80,
+          "losses": {
+            "language": 2.6135005950927734,
+            "semantic": 0.7471768856048584,
+            "memory": 2.0772504806518555,
+            "correction": 2.3511040210723877
+          }
+        },
+        {
+          "step": 100,
+          "losses": {
+            "language": 2.4187817573547363,
+            "semantic": 0.7212830781936646,
+            "memory": 1.9600920677185059,
+            "correction": 2.373016357421875
+          }
+        },
+        {
+          "step": 120,
+          "losses": {
+            "language": 2.7447423934936523,
+            "semantic": 0.5619797110557556,
+            "memory": 1.6302363872528076,
+            "correction": 2.2769720554351807
+          }
+        },
+        {
+          "step": 140,
+          "losses": {
+            "language": 2.3909003734588623,
+            "semantic": 0.7014051675796509,
+            "memory": 1.7166324853897095,
+            "correction": 1.9139528274536133
+          }
+        },
+        {
+          "step": 150,
+          "losses": {
+            "language": 2.6331849098205566,
+            "semantic": 0.5665316581726074,
+            "memory": 1.4716572761535645,
+            "correction": 1.9181104898452759
+          }
+        }
+      ],
+      "held": {
+        "language": {
+          "bpb": 4.03992922304216,
+          "correct_bytes": 1263,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.464199579570198,
+          "correct_bytes": 16,
+          "target_bytes": 32,
+          "teacher_exact": 16,
+          "n": 32,
+          "greedy_exact": 16
+        },
+        "memory": {
+          "bpb": 2.218120614088096,
+          "correct_bytes": 17,
+          "target_bytes": 32,
+          "teacher_exact": 17,
+          "n": 32,
+          "greedy_exact": 17
+        },
+        "correction": {
+          "bpb": 3.015860592271376,
+          "correct_bytes": 8,
+          "target_bytes": 32,
+          "teacher_exact": 8,
+          "n": 32,
+          "greedy_exact": 8
+        }
+      },
+      "weight_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306"
+    },
+    {
+      "seed": 151,
+      "mode": "delta_language",
+      "parameters": 29409,
+      "steps": 150,
+      "supervised_bytes": {
+        "language": 153600,
+        "semantic": 0,
+        "memory": 0,
+        "correction": 0
+      },
+      "train_seconds": 4.228133178999997,
+      "curve": [
+        {
+          "step": 20,
+          "losses": {
+            "language": 2.901283025741577
+          }
+        },
+        {
+          "step": 40,
+          "losses": {
+            "language": 2.6954739093780518
+          }
+        },
+        {
+          "step": 60,
+          "losses": {
+            "language": 2.3649823665618896
+          }
+        },
+        {
+          "step": 80,
+          "losses": {
+            "language": 2.3177013397216797
+          }
+        },
+        {
+          "step": 100,
+          "losses": {
+            "language": 2.1349220275878906
+          }
+        },
+        {
+          "step": 120,
+          "losses": {
+            "language": 2.30600905418396
+          }
+        },
+        {
+          "step": 140,
+          "losses": {
+            "language": 2.0075583457946777
+          }
+        },
+        {
+          "step": 150,
+          "losses": {
+            "language": 2.106828451156616
+          }
+        }
+      ],
+      "held": {
+        "language": {
+          "bpb": 3.420774825636264,
+          "correct_bytes": 1699,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 7.303152462049513,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "teacher_exact": 0,
+          "n": 32,
+          "greedy_exact": 0
+        },
+        "memory": {
+          "bpb": 8.792548359884368,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "teacher_exact": 0,
+          "n": 32,
+          "greedy_exact": 0
+        },
+        "correction": {
+          "bpb": 9.104413443791744,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "teacher_exact": 0,
+          "n": 32,
+          "greedy_exact": 0
+        }
+      },
+      "weight_sha256": "318cf2aa2b83ce9c75c6791bccf9e408e9609865bb0cf21a62d9c5b7ff94d446"
+    },
+    {
+      "seed": 157,
+      "mode": "gru_joint",
+      "parameters": 29376,
+      "steps": 150,
+      "supervised_bytes": {
+        "language": 153600,
+        "semantic": 1200,
+        "memory": 1200,
+        "correction": 1200
+      },
+      "train_seconds": 12.420542675000036,
+      "curve": [
+        {
+          "step": 20,
+          "losses": {
+            "language": 3.9918947219848633,
+            "semantic": 1.8468784093856812,
+            "memory": 3.6124658584594727,
+            "correction": 3.271387815475464
+          }
+        },
+        {
+          "step": 40,
+          "losses": {
+            "language": 3.077761173248291,
+            "semantic": 0.8943907022476196,
+            "memory": 2.4301798343658447,
+            "correction": 2.452267646789551
+          }
+        },
+        {
+          "step": 60,
+          "losses": {
+            "language": 2.8664679527282715,
+            "semantic": 0.7605490684509277,
+            "memory": 2.203848361968994,
+            "correction": 2.2085165977478027
+          }
+        },
+        {
+          "step": 80,
+          "losses": {
+            "language": 2.87921142578125,
+            "semantic": 0.7331782579421997,
+            "memory": 2.5960235595703125,
+            "correction": 2.1864571571350098
+          }
+        },
+        {
+          "step": 100,
+          "losses": {
+            "language": 2.4370534420013428,
+            "semantic": 0.7089194655418396,
+            "memory": 1.6526741981506348,
+            "correction": 2.0760343074798584
+          }
+        },
+        {
+          "step": 120,
+          "losses": {
+            "language": 2.753161907196045,
+            "semantic": 0.7202737927436829,
+            "memory": 1.95797598361969,
+            "correction": 2.228783369064331
+          }
+        },
+        {
+          "step": 140,
+          "losses": {
+            "language": 2.4435853958129883,
+            "semantic": 0.7220413088798523,
+            "memory": 1.3973115682601929,
+            "correction": 1.60163152217865
+          }
+        },
+        {
+          "step": 150,
+          "losses": {
+            "language": 2.5065715312957764,
+            "semantic": 0.7176066040992737,
+            "memory": 1.5361099243164062,
+            "correction": 1.623902440071106
+          }
+        }
+      ],
+      "held": {
+        "language": {
+          "bpb": 3.987751406596892,
+          "correct_bytes": 1317,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.07036601641775,
+          "correct_bytes": 16,
+          "target_bytes": 32,
+          "teacher_exact": 16,
+          "n": 32,
+          "greedy_exact": 16
+        },
+        "memory": {
+          "bpb": 2.503137142403977,
+          "correct_bytes": 12,
+          "target_bytes": 32,
+          "teacher_exact": 12,
+          "n": 32,
+          "greedy_exact": 12
+        },
+        "correction": {
+          "bpb": 3.0330805271716654,
+          "correct_bytes": 7,
+          "target_bytes": 32,
+          "teacher_exact": 7,
+          "n": 32,
+          "greedy_exact": 7
+        }
+      }
+    },
+    {
+      "seed": 157,
+      "mode": "delta_joint",
+      "parameters": 29409,
+      "steps": 150,
+      "supervised_bytes": {
+        "language": 153600,
+        "semantic": 1200,
+        "memory": 1200,
+        "correction": 1200
+      },
+      "train_seconds": 9.259339400999977,
+      "curve": [
+        {
+          "step": 20,
+          "losses": {
+            "language": 3.821830987930298,
+            "semantic": 1.9634535312652588,
+            "memory": 3.378310203552246,
+            "correction": 3.3350627422332764
+          }
+        },
+        {
+          "step": 40,
+          "losses": {
+            "language": 2.83066463470459,
+            "semantic": 0.8593602776527405,
+            "memory": 2.4300949573516846,
+            "correction": 2.5164830684661865
+          }
+        },
+        {
+          "step": 60,
+          "losses": {
+            "language": 2.782773017883301,
+            "semantic": 0.7453346848487854,
+            "memory": 2.3491039276123047,
+            "correction": 2.1185100078582764
+          }
+        },
+        {
+          "step": 80,
+          "losses": {
+            "language": 2.8496689796447754,
+            "semantic": 0.6343249082565308,
+            "memory": 2.137641668319702,
+            "correction": 2.22408390045166
+          }
+        },
+        {
+          "step": 100,
+          "losses": {
+            "language": 2.3824076652526855,
+            "semantic": 0.6183615326881409,
+            "memory": 1.9778389930725098,
+            "correction": 1.9767776727676392
+          }
+        },
+        {
+          "step": 120,
+          "losses": {
+            "language": 2.749547243118286,
+            "semantic": 0.5555046796798706,
+            "memory": 1.7429766654968262,
+            "correction": 1.8065130710601807
+          }
+        },
+        {
+          "step": 140,
+          "losses": {
+            "language": 2.4008290767669678,
+            "semantic": 0.5420879125595093,
+            "memory": 1.544058084487915,
+            "correction": 1.5212771892547607
+          }
+        },
+        {
+          "step": 150,
+          "losses": {
+            "language": 2.454800605773926,
+            "semantic": 0.48734501004219055,
+            "memory": 1.4852964878082275,
+            "correction": 1.8221880197525024
+          }
+        }
+      ],
+      "held": {
+        "language": {
+          "bpb": 3.964724305507569,
+          "correct_bytes": 1315,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.7982511133694796,
+          "correct_bytes": 16,
+          "target_bytes": 32,
+          "teacher_exact": 16,
+          "n": 32,
+          "greedy_exact": 16
+        },
+        "memory": {
+          "bpb": 2.434101242555835,
+          "correct_bytes": 13,
+          "target_bytes": 32,
+          "teacher_exact": 13,
+          "n": 32,
+          "greedy_exact": 13
+        },
+        "correction": {
+          "bpb": 3.0077918542234965,
+          "correct_bytes": 11,
+          "target_bytes": 32,
+          "teacher_exact": 11,
+          "n": 32,
+          "greedy_exact": 11
+        }
+      }
+    },
+    {
+      "seed": 157,
+      "mode": "delta_language",
+      "parameters": 29409,
+      "steps": 150,
+      "supervised_bytes": {
+        "language": 153600,
+        "semantic": 0,
+        "memory": 0,
+        "correction": 0
+      },
+      "train_seconds": 6.2480679880000025,
+      "curve": [
+        {
+          "step": 20,
+          "losses": {
+            "language": 3.0322256088256836
+          }
+        },
+        {
+          "step": 40,
+          "losses": {
+            "language": 2.5184264183044434
+          }
+        },
+        {
+          "step": 60,
+          "losses": {
+            "language": 2.5732593536376953
+          }
+        },
+        {
+          "step": 80,
+          "losses": {
+            "language": 2.625715970993042
+          }
+        },
+        {
+          "step": 100,
+          "losses": {
+            "language": 2.0227041244506836
+          }
+        },
+        {
+          "step": 120,
+          "losses": {
+            "language": 2.3952291011810303
+          }
+        },
+        {
+          "step": 140,
+          "losses": {
+            "language": 2.0273351669311523
+          }
+        },
+        {
+          "step": 150,
+          "losses": {
+            "language": 2.1308913230895996
+          }
+        }
+      ],
+      "held": {
+        "language": {
+          "bpb": 3.482090768252476,
+          "correct_bytes": 1650,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 6.774914629230431,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "teacher_exact": 0,
+          "n": 32,
+          "greedy_exact": 0
+        },
+        "memory": {
+          "bpb": 10.898793743638253,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "teacher_exact": 0,
+          "n": 32,
+          "greedy_exact": 0
+        },
+        "correction": {
+          "bpb": 10.844479558703968,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "teacher_exact": 0,
+          "n": 32,
+          "greedy_exact": 0
+        }
+      }
+    },
+    {
+      "seed": 163,
+      "mode": "gru_joint",
+      "parameters": 29376,
+      "steps": 150,
+      "supervised_bytes": {
+        "language": 153600,
+        "semantic": 1200,
+        "memory": 1200,
+        "correction": 1200
+      },
+      "train_seconds": 11.713955467999995,
+      "curve": [
+        {
+          "step": 20,
+          "losses": {
+            "language": 3.6565535068511963,
+            "semantic": 1.8577511310577393,
+            "memory": 3.22686767578125,
+            "correction": 3.152186393737793
+          }
+        },
+        {
+          "step": 40,
+          "losses": {
+            "language": 2.953343629837036,
+            "semantic": 0.8341608047485352,
+            "memory": 2.3553712368011475,
+            "correction": 2.4545340538024902
+          }
+        },
+        {
+          "step": 60,
+          "losses": {
+            "language": 2.6701273918151855,
+            "semantic": 0.7440825700759888,
+            "memory": 2.1895251274108887,
+            "correction": 2.3438949584960938
+          }
+        },
+        {
+          "step": 80,
+          "losses": {
+            "language": 2.3575282096862793,
+            "semantic": 0.7428733110427856,
+            "memory": 2.123772144317627,
+            "correction": 2.292670488357544
+          }
+        },
+        {
+          "step": 100,
+          "losses": {
+            "language": 2.648224115371704,
+            "semantic": 0.9574625492095947,
+            "memory": 1.6815028190612793,
+            "correction": 1.6597000360488892
+          }
+        },
+        {
+          "step": 120,
+          "losses": {
+            "language": 2.6383702754974365,
+            "semantic": 0.7266634106636047,
+            "memory": 1.8945142030715942,
+            "correction": 2.4323580265045166
+          }
+        },
+        {
+          "step": 140,
+          "losses": {
+            "language": 2.4633541107177734,
+            "semantic": 0.6821514964103699,
+            "memory": 1.7098827362060547,
+            "correction": 2.3137900829315186
+          }
+        },
+        {
+          "step": 150,
+          "losses": {
+            "language": 2.681487560272217,
+            "semantic": 0.5403180122375488,
+            "memory": 1.7774088382720947,
+            "correction": 1.697469711303711
+          }
+        }
+      ],
+      "held": {
+        "language": {
+          "bpb": 3.7828072488003213,
+          "correct_bytes": 1364,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.4063071236020612,
+          "correct_bytes": 12,
+          "target_bytes": 32,
+          "teacher_exact": 12,
+          "n": 32,
+          "greedy_exact": 12
+        },
+        "memory": {
+          "bpb": 2.930845440366269,
+          "correct_bytes": 8,
+          "target_bytes": 32,
+          "teacher_exact": 8,
+          "n": 32,
+          "greedy_exact": 8
+        },
+        "correction": {
+          "bpb": 2.6656012414721326,
+          "correct_bytes": 8,
+          "target_bytes": 32,
+          "teacher_exact": 8,
+          "n": 32,
+          "greedy_exact": 8
+        }
+      }
+    },
+    {
+      "seed": 163,
+      "mode": "delta_joint",
+      "parameters": 29409,
+      "steps": 150,
+      "supervised_bytes": {
+        "language": 153600,
+        "semantic": 1200,
+        "memory": 1200,
+        "correction": 1200
+      },
+      "train_seconds": 9.676739754999971,
+      "curve": [
+        {
+          "step": 20,
+          "losses": {
+            "language": 3.5339314937591553,
+            "semantic": 1.6771917343139648,
+            "memory": 3.082610845565796,
+            "correction": 3.1116487979888916
+          }
+        },
+        {
+          "step": 40,
+          "losses": {
+            "language": 2.8761725425720215,
+            "semantic": 0.8220155835151672,
+            "memory": 2.3522791862487793,
+            "correction": 2.4022669792175293
+          }
+        },
+        {
+          "step": 60,
+          "losses": {
+            "language": 2.5919625759124756,
+            "semantic": 0.7533565163612366,
+            "memory": 2.220439910888672,
+            "correction": 2.3921210765838623
+          }
+        },
+        {
+          "step": 80,
+          "losses": {
+            "language": 2.274819850921631,
+            "semantic": 0.7459332942962646,
+            "memory": 2.43123459815979,
+            "correction": 2.338622570037842
+          }
+        },
+        {
+          "step": 100,
+          "losses": {
+            "language": 2.6273982524871826,
+            "semantic": 0.838358461856842,
+            "memory": 2.0197806358337402,
+            "correction": 1.8126925230026245
+          }
+        },
+        {
+          "step": 120,
+          "losses": {
+            "language": 2.5546088218688965,
+            "semantic": 0.688975989818573,
+            "memory": 1.6135674715042114,
+            "correction": 2.4198920726776123
+          }
+        },
+        {
+          "step": 140,
+          "losses": {
+            "language": 2.391890287399292,
+            "semantic": 0.5381953716278076,
+            "memory": 1.7041743993759155,
+            "correction": 2.007509231567383
+          }
+        },
+        {
+          "step": 150,
+          "losses": {
+            "language": 2.6043477058410645,
+            "semantic": 0.47420263290405273,
+            "memory": 1.8656402826309204,
+            "correction": 2.09924054145813
+          }
+        }
+      ],
+      "held": {
+        "language": {
+          "bpb": 3.692660822524071,
+          "correct_bytes": 1435,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.73956874108593,
+          "correct_bytes": 12,
+          "target_bytes": 32,
+          "teacher_exact": 12,
+          "n": 32,
+          "greedy_exact": 12
+        },
+        "memory": {
+          "bpb": 3.0716514202459693,
+          "correct_bytes": 6,
+          "target_bytes": 32,
+          "teacher_exact": 6,
+          "n": 32,
+          "greedy_exact": 6
+        },
+        "correction": {
+          "bpb": 2.563244218967274,
+          "correct_bytes": 12,
+          "target_bytes": 32,
+          "teacher_exact": 12,
+          "n": 32,
+          "greedy_exact": 12
+        }
+      }
+    },
+    {
+      "seed": 163,
+      "mode": "delta_language",
+      "parameters": 29409,
+      "steps": 150,
+      "supervised_bytes": {
+        "language": 153600,
+        "semantic": 0,
+        "memory": 0,
+        "correction": 0
+      },
+      "train_seconds": 5.675159790000009,
+      "curve": [
+        {
+          "step": 20,
+          "losses": {
+            "language": 2.8341224193573
+          }
+        },
+        {
+          "step": 40,
+          "losses": {
+            "language": 2.5814905166625977
+          }
+        },
+        {
+          "step": 60,
+          "losses": {
+            "language": 2.304955005645752
+          }
+        },
+        {
+          "step": 80,
+          "losses": {
+            "language": 1.9680535793304443
+          }
+        },
+        {
+          "step": 100,
+          "losses": {
+            "language": 2.1951687335968018
+          }
+        },
+        {
+          "step": 120,
+          "losses": {
+            "language": 2.2668604850769043
+          }
+        },
+        {
+          "step": 140,
+          "losses": {
+            "language": 2.0804176330566406
+          }
+        },
+        {
+          "step": 150,
+          "losses": {
+            "language": 2.27679443359375
+          }
+        }
+      ],
+      "held": {
+        "language": {
+          "bpb": 3.255132143214862,
+          "correct_bytes": 1714,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 6.987245785846862,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "teacher_exact": 0,
+          "n": 32,
+          "greedy_exact": 0
+        },
+        "memory": {
+          "bpb": 9.856003769425149,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "teacher_exact": 0,
+          "n": 32,
+          "greedy_exact": 0
+        },
+        "correction": {
+          "bpb": 9.906259851729674,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "teacher_exact": 0,
+          "n": 32,
+          "greedy_exact": 0
+        }
+      }
+    }
+  ],
+  "manifest": {
+    "context": 128,
+    "train_modules": [
+      "collections/__init__",
+      "copy",
+      "enum",
+      "fractions",
+      "heapq",
+      "inspect",
+      "shlex"
+    ],
+    "held_modules": [
+      "dis",
+      "weakref",
+      "dataclasses"
+    ],
+    "sources": {
+      "collections/__init__": {
+        "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+        "bytes": 52378
+      },
+      "copy": {
+        "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+        "bytes": 8412
+      },
+      "enum": {
+        "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+        "bytes": 81540
+      },
+      "fractions": {
+        "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+        "bytes": 38147
+      },
+      "heapq": {
+        "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+        "bytes": 23024
+      },
+      "inspect": {
+        "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+        "bytes": 127125
+      },
+      "shlex": {
+        "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+        "bytes": 13353
+      },
+      "dis": {
+        "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+        "bytes": 30227
+      },
+      "weakref": {
+        "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+        "bytes": 21513
+      },
+      "dataclasses": {
+        "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+        "bytes": 62085
+      }
+    },
+    "train_windows": 343083,
+    "held_windows": {
+      "dis": 25129,
+      "weakref": 11881,
+      "dataclasses": 51321
+    },
+    "overlap_screen_bytes": 32,
+    "semantic_train": [
+      "isalpha",
+      "isdigit",
+      "islower",
+      "isupper",
+      "startswith",
+      "isleap"
+    ],
+    "semantic_held": [
+      "isalnum",
+      "isspace",
+      "endswith",
+      "isabs"
+    ],
+    "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+    "synthetic_tasks": [
+      "memory",
+      "correction"
+    ]
+  },
+  "context": 128,
+  "batch_per_task": 8,
+  "width": 32,
+  "torch": "2.16.0+cpu",
+  "device": "CPU",
+  "threads": 1
+}

@@ -1,0 +1,18 @@
+gru_joint
+language [(4.051, 1254), (4.5673, 1047)]
+semantic [(1.3187, 14), (1.1342, 15)]
+memory [(2.486, 13), (2.8766, 11)]
+correction [(2.8698, 8), (3.6145, 1)]
+gradient cosine all {'language:semantic': 0.0094, 'language:memory': -0.0143, 'language:correction': -0.0178, 'semantic:memory': -0.027, 'semantic:correction': 0.0854, 'memory:correction': 0.0467}
+delta_joint
+language [(4.0399, 1263), (4.1572, 1190), (4.065, 1235)]
+semantic [(1.4642, 16), (1.331, 16), (1.6382, 16)]
+memory [(2.2181, 17), (2.5627, 16), (2.6447, 15)]
+correction [(3.0159, 8), (3.1712, 6), (3.3421, 7)]
+gradient cosine all {'language:semantic': 0.0027, 'language:memory': 0.0408, 'language:correction': -0.0239, 'semantic:memory': -0.1216, 'semantic:correction': 0.0023, 'memory:correction': 0.0201}
+delta_language
+language [(3.4208, 1699), (3.7473, 1460), (3.5039, 1610)]
+semantic [(7.3032, 0), (7.9565, 0), (8.1541, 0)]
+memory [(8.7925, 0), (8.4067, 0), (8.4542, 0)]
+correction [(9.1044, 0), (8.7093, 0), (8.7351, 0)]
+gradient cosine all {'language:semantic': 0.2247, 'language:memory': 0.0808, 'language:correction': 0.0737, 'semantic:memory': 0.0973, 'semantic:correction': 0.1052, 'memory:correction': 0.9453}

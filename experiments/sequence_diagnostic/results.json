@@ -1,0 +1,517 @@
+{
+  "seed": 151,
+  "rows": {
+    "gru_joint": {
+      "sha256": "1fd976d5f26bee115c1089096bbea5778eda90e3764c1d50b08c236b26674175",
+      "intact": {
+        "language": {
+          "bpb": 4.051048933316346,
+          "correct_bytes": 1254,
+          "target_bytes": 4096,
+          "exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.3186512640842813,
+          "correct_bytes": 14,
+          "target_bytes": 32,
+          "exact": 14,
+          "n": 32
+        },
+        "memory": {
+          "bpb": 2.4859976953842913,
+          "correct_bytes": 13,
+          "target_bytes": 32,
+          "exact": 13,
+          "n": 32
+        },
+        "correction": {
+          "bpb": 2.869827715666653,
+          "correct_bytes": 8,
+          "target_bytes": 32,
+          "exact": 8,
+          "n": 32
+        }
+      },
+      "context_off": {
+        "language": {
+          "bpb": 4.567265522805419,
+          "correct_bytes": 1047,
+          "target_bytes": 4096,
+          "exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.134173729670988,
+          "correct_bytes": 15,
+          "target_bytes": 32,
+          "exact": 15,
+          "n": 32
+        },
+        "memory": {
+          "bpb": 2.876595920908708,
+          "correct_bytes": 11,
+          "target_bytes": 32,
+          "exact": 11,
+          "n": 32
+        },
+        "correction": {
+          "bpb": 3.6145088102842955,
+          "correct_bytes": 1,
+          "target_bytes": 32,
+          "exact": 1,
+          "n": 32
+        }
+      },
+      "delta_reads_off": null,
+      "gradients": {
+        "norms": {
+          "language": {
+            "embedding": 0.034125518053770065,
+            "recurrent": 0.24226844310760498,
+            "context": 0.1355210840702057,
+            "norm": 0.04510558396577835,
+            "decoder": 0.21794116497039795,
+            "all": 0.35743165016174316
+          },
+          "semantic": {
+            "embedding": 0.2905667722225189,
+            "recurrent": 2.23124361038208,
+            "context": 1.0259722471237183,
+            "norm": 0.13751602172851562,
+            "decoder": 1.262246012687683,
+            "all": 2.7798690795898438
+          },
+          "memory": {
+            "embedding": 0.10421166568994522,
+            "recurrent": 0.815456211566925,
+            "context": 0.5519375801086426,
+            "norm": 0.15101544559001923,
+            "decoder": 1.1191385984420776,
+            "all": 1.5019124746322632
+          },
+          "correction": {
+            "embedding": 0.12473796308040619,
+            "recurrent": 1.0547728538513184,
+            "context": 0.6064239740371704,
+            "norm": 0.17944923043251038,
+            "decoder": 1.2862837314605713,
+            "all": 1.7839795351028442
+          }
+        },
+        "cosines": {
+          "language:semantic": {
+            "embedding": -0.013546527363359928,
+            "recurrent": -0.026736155152320862,
+            "context": 0.13802340626716614,
+            "norm": -0.07184076309204102,
+            "decoder": 0.01886240392923355,
+            "all": 0.009407510980963707
+          },
+          "language:memory": {
+            "embedding": -0.06144135817885399,
+            "recurrent": -0.038620397448539734,
+            "context": 0.026727482676506042,
+            "norm": 0.13784615695476532,
+            "decoder": -0.011343641206622124,
+            "all": -0.014300504699349403
+          },
+          "language:correction": {
+            "embedding": -0.11263789236545563,
+            "recurrent": -0.03276196867227554,
+            "context": -0.022642649710178375,
+            "norm": 0.01246136985719204,
+            "decoder": -0.0026088489685207605,
+            "all": -0.017788324505090714
+          },
+          "semantic:memory": {
+            "embedding": 0.012092869728803635,
+            "recurrent": 0.0481858104467392,
+            "context": 0.06578677892684937,
+            "norm": -0.35152897238731384,
+            "decoder": -0.16328170895576477,
+            "all": -0.026984594762325287
+          },
+          "semantic:correction": {
+            "embedding": 0.008290945552289486,
+            "recurrent": 0.08808276057243347,
+            "context": 0.07335416972637177,
+            "norm": 0.23507708311080933,
+            "decoder": 0.10128694027662277,
+            "all": 0.0853942334651947
+          },
+          "memory:correction": {
+            "embedding": 0.1771526038646698,
+            "recurrent": 0.21672268211841583,
+            "context": 0.2581005096435547,
+            "norm": -0.029104236513376236,
+            "decoder": -0.10371174663305283,
+            "all": 0.04665781930088997
+          }
+        }
+      }
+    },
+    "delta_joint": {
+      "sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+      "intact": {
+        "language": {
+          "bpb": 4.03992922304216,
+          "correct_bytes": 1263,
+          "target_bytes": 4096,
+          "exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.464199579570198,
+          "correct_bytes": 16,
+          "target_bytes": 32,
+          "exact": 16,
+          "n": 32
+        },
+        "memory": {
+          "bpb": 2.2181207860707466,
+          "correct_bytes": 17,
+          "target_bytes": 32,
+          "exact": 17,
+          "n": 32
+        },
+        "correction": {
+          "bpb": 3.015860592271376,
+          "correct_bytes": 8,
+          "target_bytes": 32,
+          "exact": 8,
+          "n": 32
+        }
+      },
+      "context_off": {
+        "language": {
+          "bpb": 4.157199721116586,
+          "correct_bytes": 1190,
+          "target_bytes": 4096,
+          "exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.3309534410744743,
+          "correct_bytes": 16,
+          "target_bytes": 32,
+          "exact": 16,
+          "n": 32
+        },
+        "memory": {
+          "bpb": 2.5627162322291253,
+          "correct_bytes": 16,
+          "target_bytes": 32,
+          "exact": 16,
+          "n": 32
+        },
+        "correction": {
+          "bpb": 3.171173652716656,
+          "correct_bytes": 6,
+          "target_bytes": 32,
+          "exact": 6,
+          "n": 32
+        }
+      },
+      "delta_reads_off": {
+        "language": {
+          "bpb": 4.065033874553905,
+          "correct_bytes": 1235,
+          "target_bytes": 4096,
+          "exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.6382014787367871,
+          "correct_bytes": 16,
+          "target_bytes": 32,
+          "exact": 16,
+          "n": 32
+        },
+        "memory": {
+          "bpb": 2.6447261592930555,
+          "correct_bytes": 15,
+          "target_bytes": 32,
+          "exact": 15,
+          "n": 32
+        },
+        "correction": {
+          "bpb": 3.3420635258158824,
+          "correct_bytes": 7,
+          "target_bytes": 32,
+          "exact": 7,
+          "n": 32
+        }
+      },
+      "gradients": {
+        "norms": {
+          "language": {
+            "embedding": 0.04248959943652153,
+            "recurrent": 0.3127327859401703,
+            "context": 0.16657736897468567,
+            "norm": 0.054377272725105286,
+            "decoder": 0.22645191848278046,
+            "all": 0.42613673210144043
+          },
+          "semantic": {
+            "embedding": 0.26488253474235535,
+            "recurrent": 2.3005459308624268,
+            "context": 1.2575830221176147,
+            "norm": 0.1648392379283905,
+            "decoder": 1.3508819341659546,
+            "all": 2.965846300125122
+          },
+          "memory": {
+            "embedding": 0.11408654600381851,
+            "recurrent": 0.9937586784362793,
+            "context": 0.5852339267730713,
+            "norm": 0.15009205043315887,
+            "decoder": 1.064934253692627,
+            "all": 1.5810387134552002
+          },
+          "correction": {
+            "embedding": 0.12577110528945923,
+            "recurrent": 1.0675325393676758,
+            "context": 0.6521670818328857,
+            "norm": 0.16161276400089264,
+            "decoder": 1.1865447759628296,
+            "all": 1.7363102436065674
+          }
+        },
+        "cosines": {
+          "language:semantic": {
+            "embedding": 0.03519979864358902,
+            "recurrent": 0.03677534684538841,
+            "context": -0.13564854860305786,
+            "norm": -0.01576291024684906,
+            "decoder": 0.01665220968425274,
+            "all": 0.0026829629205167294
+          },
+          "language:memory": {
+            "embedding": 0.07140398770570755,
+            "recurrent": 0.05946816876530647,
+            "context": 0.08077313005924225,
+            "norm": 0.1223345473408699,
+            "decoder": -0.0009348983876407146,
+            "all": 0.04077990725636482
+          },
+          "language:correction": {
+            "embedding": -0.08624468743801117,
+            "recurrent": -0.035777561366558075,
+            "context": -0.02561710588634014,
+            "norm": 0.0034033572301268578,
+            "decoder": -0.009473019279539585,
+            "all": -0.023926984518766403
+          },
+          "semantic:memory": {
+            "embedding": -0.06566564738750458,
+            "recurrent": -0.12143407762050629,
+            "context": -0.08269105851650238,
+            "norm": -0.4858555197715759,
+            "decoder": -0.1513267457485199,
+            "all": -0.12159723043441772
+          },
+          "semantic:correction": {
+            "embedding": 0.011808812618255615,
+            "recurrent": -0.04142182320356369,
+            "context": 0.06226344779133797,
+            "norm": -0.015328550711274147,
+            "decoder": 0.03896523267030716,
+            "all": 0.00228738971054554
+          },
+          "memory:correction": {
+            "embedding": 0.003650132566690445,
+            "recurrent": 0.10748977214097977,
+            "context": 0.3297436833381653,
+            "norm": 0.11624814569950104,
+            "decoder": -0.14855089783668518,
+            "all": 0.02005353569984436
+          }
+        }
+      }
+    },
+    "delta_language": {
+      "sha256": "318cf2aa2b83ce9c75c6791bccf9e408e9609865bb0cf21a62d9c5b7ff94d446",
+      "intact": {
+        "language": {
+          "bpb": 3.4207744816709624,
+          "correct_bytes": 1699,
+          "target_bytes": 4096,
+          "exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 7.303153149980116,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "exact": 0,
+          "n": 32
+        },
+        "memory": {
+          "bpb": 8.792548359884368,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "exact": 0,
+          "n": 32
+        },
+        "correction": {
+          "bpb": 9.104414131722347,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "exact": 0,
+          "n": 32
+        }
+      },
+      "context_off": {
+        "language": {
+          "bpb": 3.7473048701827114,
+          "correct_bytes": 1460,
+          "target_bytes": 4096,
+          "exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 7.956458142367841,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "exact": 0,
+          "n": 32
+        },
+        "memory": {
+          "bpb": 8.406740367134432,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "exact": 0,
+          "n": 32
+        },
+        "correction": {
+          "bpb": 8.709280551712027,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "exact": 0,
+          "n": 32
+        }
+      },
+      "delta_reads_off": {
+        "language": {
+          "bpb": 3.503893008902354,
+          "correct_bytes": 1610,
+          "target_bytes": 4096,
+          "exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 8.154069647862224,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "exact": 0,
+          "n": 32
+        },
+        "memory": {
+          "bpb": 8.454187628785068,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "exact": 0,
+          "n": 32
+        },
+        "correction": {
+          "bpb": 8.735080013133258,
+          "correct_bytes": 0,
+          "target_bytes": 32,
+          "exact": 0,
+          "n": 32
+        }
+      },
+      "gradients": {
+        "norms": {
+          "language": {
+            "embedding": 0.03706991672515869,
+            "recurrent": 0.3145279884338379,
+            "context": 0.13814832270145416,
+            "norm": 0.029949860647320747,
+            "decoder": 0.1871916651725769,
+            "all": 0.39411258697509766
+          },
+          "semantic": {
+            "embedding": 1.0271525382995605,
+            "recurrent": 8.374842643737793,
+            "context": 5.697937488555908,
+            "norm": 1.0038169622421265,
+            "decoder": 5.581537246704102,
+            "all": 11.654214859008789
+          },
+          "memory": {
+            "embedding": 1.146104097366333,
+            "recurrent": 7.6014180183410645,
+            "context": 3.7931652069091797,
+            "norm": 0.8801101446151733,
+            "decoder": 2.7655911445617676,
+            "all": 9.050209999084473
+          },
+          "correction": {
+            "embedding": 1.1348439455032349,
+            "recurrent": 7.657605171203613,
+            "context": 3.9730076789855957,
+            "norm": 0.8841140270233154,
+            "decoder": 2.8405511379241943,
+            "all": 9.195757865905762
+          }
+        },
+        "cosines": {
+          "language:semantic": {
+            "embedding": 0.1539653241634369,
+            "recurrent": 0.2624475955963135,
+            "context": 0.35894250869750977,
+            "norm": 0.13933950662612915,
+            "decoder": 0.04608970135450363,
+            "all": 0.22470170259475708
+          },
+          "language:memory": {
+            "embedding": 0.034311819821596146,
+            "recurrent": 0.0745820477604866,
+            "context": 0.22028525173664093,
+            "norm": 0.21925902366638184,
+            "decoder": -0.024650130420923233,
+            "all": 0.0808076485991478
+          },
+          "language:correction": {
+            "embedding": 0.032020386308431625,
+            "recurrent": 0.07115165889263153,
+            "context": 0.19571316242218018,
+            "norm": 0.16731031239032745,
+            "decoder": -0.032687731087207794,
+            "all": 0.07372384518384933
+          },
+          "semantic:memory": {
+            "embedding": 0.00016427846276201308,
+            "recurrent": 0.034675512462854385,
+            "context": 0.26017650961875916,
+            "norm": 0.5719884634017944,
+            "decoder": 0.12455986440181732,
+            "all": 0.09726635366678238
+          },
+          "semantic:correction": {
+            "embedding": 0.0012390823103487492,
+            "recurrent": 0.02934754267334938,
+            "context": 0.27093860507011414,
+            "norm": 0.571835994720459,
+            "decoder": 0.1731448918581009,
+            "all": 0.10515770316123962
+          },
+          "memory:correction": {
+            "embedding": 0.980048418045044,
+            "recurrent": 0.9620925784111023,
+            "context": 0.9680644273757935,
+            "norm": 0.9766625761985779,
+            "decoder": 0.7698421478271484,
+            "all": 0.9453274011611938
+          }
+        }
+      }
+    }
+  },
+  "task_panel": "same held batches as parent",
+  "context": 128,
+  "updates": 0,
+  "causality": "all checked"
+}
