@@ -3,6 +3,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 
 from agi_ai.active_mapping import ActiveSelection, select_active_mapping
+from agi_ai.family_certificate import FamilyCertificate, certify_mapping
 from agi_ai.mapping_verification import Verification, verify_mapping
 from agi_ai.numeric_cognition import Candidate, Observation, Query
 from agi_ai.sequential_evidence import Calibration
@@ -13,6 +14,7 @@ class NumericExecution:
     output: tuple[bytes, int] | None
     selection: ActiveSelection
     verification: Verification | None = None
+    certificate: FamilyCertificate | None = None
 
 
 def execute_with_evidence(
@@ -27,6 +29,7 @@ def execute_with_evidence(
     budget: int = 4096,
     alpha: float = 0.008,
     verification_queries: tuple[Query, ...] = (),
+    certify_singleton: bool = False,
 ) -> NumericExecution:
     """Execute only after selecting a mapping; otherwise return no output.
 
@@ -41,6 +44,13 @@ def execute_with_evidence(
             raise ValueError("input contains a symbol outside the candidate alphabet")
         if any(q.left not in symbols or q.right not in symbols for q in queries):
             raise ValueError("probe contains a symbol outside the candidate alphabet")
+    if len({c.mapping for c in candidates}) == 1 and certify_singleton:
+        mapping = candidates[0].mapping
+        certificate = certify_mapping(mapping, observe, calibration, budget=budget, alpha=alpha)
+        selected = mapping if certificate.accepted else None
+        selection = ActiveSelection(selected, (), 0, certificate.reason)
+        output = None if selected is None else selected.execute(op, left, right)
+        return NumericExecution(output, selection, certificate=certificate)
     if len({c.mapping for c in candidates}) == 1 and verification_queries:
         mapping = candidates[0].mapping
         verification = verify_mapping(
