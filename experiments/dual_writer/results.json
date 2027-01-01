@@ -1,0 +1,4175 @@
+{
+  "source_sha256": "dbc1e0e6611abf21570d61ed0c1c60ba3f255eb081d2e71ce6544542ea367ed3",
+  "rows": [
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.059005252999895674
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.060849940000025526
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.03572515899998052
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02581717199996092
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.026737387000025592
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.058697741999935715
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 62,
+        "8": 60,
+        "32": 55
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1096695630000113
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 63
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09002152499999738
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09553167299998222
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.11554947100000845
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09294900500003678
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09538248599994859
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 63,
+        "8": 63,
+        "32": 63
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17954184600000644
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 61,
+        "8": 60,
+        "32": 59
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16593746800003828
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1966729649999479
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.18074904299999162
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.19642833900002188
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1741049380000277
+    },
+    {
+      "seed": 0,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.027016765999974268
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.0257057530000111
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02803870500008543
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.026346642000021347
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.026599872999895524
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.023575299999947674
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 56
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08897879999994984
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 62
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08860387799995806
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08626816299999973
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09536757700004728
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08303494899996622
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.10131529399995998
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 63,
+        "8": 62,
+        "32": 63
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16542132399990805
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 63,
+        "8": 59,
+        "32": 61
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1650455479999664
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.15993190999995477
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1979185889999826
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1757387940000399
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17133445800004665
+    },
+    {
+      "seed": 0,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.024080250999986674
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.025975453000000925
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.03204970699994192
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02644977799991466
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.025663331999908223
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02547771800004739
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 63,
+        "8": 63,
+        "32": 61
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09029651299999841
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 63
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08354469599998993
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08635575299990705
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08704233200000999
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08912058699991121
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08960803600007239
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 63,
+        "32": 60
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17016373100000237
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 63,
+        "8": 62,
+        "32": 56
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.23713682699997207
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.2599621690000049
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.2736881570000378
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.23882224999999835
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.2422183149999455
+    },
+    {
+      "seed": 1,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.03448228199999903
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.03321626800004651
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.03917243299997608
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.03398075200004769
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.03548445299998093
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02389247200005684
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 59,
+        "32": 52
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09796070499999132
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08980774000008296
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 63
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08557557200003885
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 63
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09066247200007638
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.0877945180000097
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08680796199996621
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 62,
+        "8": 62,
+        "32": 59
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17246665599998323
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 62,
+        "8": 62,
+        "32": 60
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16937128400002166
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1673747510000112
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17879500300000473
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16342588299994532
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1825253449999309
+    },
+    {
+      "seed": 1,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 63,
+        "32": 63
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02434165500005747
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.024163278999935756
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02736591200005023
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.027497432000018307
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.028059991999953127
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02400441499992212
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 62,
+        "32": 53
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09016903300005197
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 63
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.0873433119999163
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.0908333259999381
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08893435699997099
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08336121100001037
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.0944740740000043
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 63,
+        "32": 63
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.18753221700001177
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 63,
+        "8": 61,
+        "32": 61
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17172385300000315
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16340723700000126
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17164163799998278
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1739582559999917
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1808024080000905
+    },
+    {
+      "seed": 2,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02373373000000356
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02565049400004682
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.026109360999953424
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.027128520000019307
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.025852815999996892
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.025074844000073426
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 60,
+        "32": 56
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08531749700000546
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 63,
+        "8": 63,
+        "32": 62
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.0843973679999408
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08706559400002334
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08489913000005345
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08189336199995978
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09450042800006031
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 63,
+        "8": 62,
+        "32": 60
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16220971000007012
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 63,
+        "8": 62,
+        "32": 59
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.22295768899994073
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16392524800005503
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16788854800006447
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16604156500000045
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17804691000003459
+    },
+    {
+      "seed": 2,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.022372159000042302
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.023791834999997263
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.027822682000078203
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.028966943000000356
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02728314900002715
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.023527621999960502
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 61,
+        "32": 59
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09354852100000244
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08350626500009639
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.10866620499996316
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09920556699989902
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08362697300003674
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08937167099998078
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 62,
+        "32": 60
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17191687100000763
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17337577300008888
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16587091099995632
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17215547299997525
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1652003250000007
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16512967799997114
+    },
+    {
+      "seed": 3,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 63
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.023535707999940314
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.022742040000025554
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02623774799997136
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.024662101999979313
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.023290238999948087
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.024496994000060113
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 62,
+        "8": 61,
+        "32": 48
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09032238500003587
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 60
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08835216900001797
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08357538800009934
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.10035763500002304
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08554333799997949
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.0874670780000315
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 61,
+        "8": 60,
+        "32": 60
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.21878437299994857
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 62,
+        "8": 59,
+        "32": 56
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.21718766399999367
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16334310799993546
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.169461321999961
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17188629500003572
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.16546963700000106
+    },
+    {
+      "seed": 3,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.023575874000016483
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02290316900007383
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.02493824600003336
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.024316048999935447
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.026198120000003655
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.022338440999988052
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 64,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 61,
+        "32": 55
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08563722199994572
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 63,
+        "32": 63
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09217309600001045
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.0832218410000678
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08432771699995101
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08104083199998513
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08352839999997741
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 63,
+        "8": 63,
+        "32": 62
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.169215797999982
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 63
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.19546153300007063
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.18469798399996762
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.18542166300005647
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.18610130499996558
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.17992445999993834
+    },
+    {
+      "seed": 4,
+      "kind": "trained",
+      "active": 256,
+      "delay": 512,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.027135275999967234
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.027802758999996513
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.028811550000000352
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.026274112999999488
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.024065969000048426
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.04124615300008827
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 64,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 61,
+        "32": 48
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.0904408850000209
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 61
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.11140235900006701
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08856074099992384
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.10126229499996953
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.08235957599993071
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.09567650600001798
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 0,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_learned",
+      "n": 64,
+      "hits": {
+        "1": 63,
+        "8": 61,
+        "32": 59
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1710594480000509
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta16_half",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 60
+      },
+      "bytes": 99584,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.19084206599995923
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_learned",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.19364097699997274
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "delta24_unit",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 98304,
+      "route_bytes": 256,
+      "dual_bytes": 0,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.19231301000002077
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_exact",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.1721297379999669
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "dual16_ridge",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 132352,
+      "matrix_bytes": 65536,
+      "route_bytes": 256,
+      "dual_bytes": 32768,
+      "codebook_bytes": 32768,
+      "rate_bytes": 1024,
+      "seconds": 0.2053870590000315
+    },
+    {
+      "seed": 4,
+      "kind": "random",
+      "active": 256,
+      "delay": 512,
+      "name": "latest_table",
+      "n": 64,
+      "hits": {
+        "1": 64,
+        "8": 64,
+        "32": 64
+      },
+      "bytes": 256,
+      "matrix_bytes": 0,
+      "route_bytes": 0,
+      "dual_bytes": 0,
+      "codebook_bytes": 0,
+      "rate_bytes": 0
+    }
+  ]
+}

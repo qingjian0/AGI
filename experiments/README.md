@@ -59,3 +59,13 @@ control. [Fusion transfer](fusion_transfer/README.md) tests three-expert robustn
 under new heldout files; no promotion. [Core transfer](transfer_core/README.md)
 measures matched task exposure, gradient interference, projection and alternation;
 negative transfer remains. All experiments use CPU and preserve failed arms.
+
+[Writer saturation](writer_saturation/README.md) tests frozen-codebook gain
+interventions: saturation aggravates fixed-route interference, while the
+overlap heuristic loses to simple fixed gains. [Dual writer](dual_writer/README.md)
+compares fixed dual directions with equal storage delta and exact table controls.
+[Partition transfer](partition_transfer/README.md) tests equal-parameter writer
+partitioning, reducing local training interference but not achieving positive
+transfer. [Nonlinear world](nonlinear_world/README.md) probes held coordinate
+pairs and unseen triple parity with raw observations and counterfactual tests.
+None promoted as a default model.
