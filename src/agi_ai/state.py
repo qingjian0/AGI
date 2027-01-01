@@ -15,11 +15,42 @@ class RelationState(UnifiedModel):
         self.embedding = nn.Embedding(symbols, width)
         self.write = nn.Linear(width, 5)
 
-    def encode(self, pairs, additive=False):
+    def encode(self, pairs, additive=False, *, initial_state=None, write_mask=None):
+        """Ordered delta writes, optionally continuing an existing state.
+
+        A false write mask marks padding, not a symbol observation. Carry is
+        differentiable and never modified in place; detach explicitly for TBPTT.
+        The same embedding and writer parameters must be used across chunks.
+        """
+        if pairs.ndim != 3 or pairs.size(-1) != 2 or pairs.dtype != torch.long:
+            raise ValueError("expected long symbol pairs shaped [batch, time, 2]")
+        if write_mask is not None:
+            if (
+                write_mask.shape != pairs.shape[:2]
+                or write_mask.dtype != torch.bool
+                or write_mask.device != pairs.device
+            ):
+                raise ValueError("expected a Boolean write mask shaped [batch, time]")
+            # Inactive payload may contain arbitrary padding IDs.
+            pairs = torch.where(write_mask[..., None], pairs, 0)
         e = F.normalize(self.embedding.weight, dim=-1)
-        keys, values = e[pairs].unbind(2)
+        # embedding rejects negative IDs; advanced indexing aliases -1 to
+        # the final symbol, turning malformed observations into valid writes.
+        keys, values = F.embedding(pairs, e).unbind(2)
         rates = self.score(self.write(keys)).sigmoid()
-        state = e.new_zeros(len(pairs), e.size(1), e.size(1))
+        if write_mask is not None:
+            rates = rates * write_mask[..., None]
+        shape = (len(pairs), e.size(1), e.size(1))
+        if initial_state is None:
+            state = e.new_zeros(shape)
+        else:
+            if (
+                initial_state.shape != shape
+                or initial_state.dtype != e.dtype
+                or initial_state.device != e.device
+            ):
+                raise ValueError("carry shape, dtype and device must match the current model")
+            state = initial_state
         for k, v, b in zip(keys.unbind(1), values.unbind(1), rates.unbind(1), strict=True):
             k = k.unsqueeze(1)
             residual = v.unsqueeze(1)
@@ -32,7 +63,7 @@ class RelationState(UnifiedModel):
         if hops < 1:
             raise ValueError("positive depth required")
         e = F.normalize(self.embedding.weight, dim=-1)
-        h = e[q].unsqueeze(1)
+        h = F.embedding(q, e).unsqueeze(1)
         for _ in range(hops):
             logits = 12 * h.bmm(state).squeeze(1) @ e.T
             h = (logits.softmax(-1) @ e).unsqueeze(1)

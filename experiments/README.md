@@ -51,3 +51,11 @@ Each experiment directory should contain:
 roles to existing numeric coordinates and the shared scorer, including the
 unchanged published hybrid checkpoint. It retains the supplied grammar and
 fixed latest-read baseline; there is no autonomous operator-discovery claim.
+
+[State stream](state_stream/README.md) adds exact state carry and masked writes to
+the shared RelationState implementation. [Adaptive memory](adaptive_memory/README.md)
+learns episode-conditioned slot reads, but does not beat the same-support analytic
+control. [Fusion transfer](fusion_transfer/README.md) tests three-expert robustness
+under new heldout files; no promotion. [Core transfer](transfer_core/README.md)
+measures matched task exposure, gradient interference, projection and alternation;
+negative transfer remains. All experiments use CPU and preserve failed arms.

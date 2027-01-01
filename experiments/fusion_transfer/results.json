@@ -1,0 +1,2048 @@
+{
+  "train": [
+    "cognition",
+    "composition",
+    "world_model",
+    "numeric_cognition"
+  ],
+  "calibration": [
+    "tests/test_unified.py",
+    "tests/test_silent_inversion.py",
+    "src/agi_ai/compact.py"
+  ],
+  "test": [
+    "src/agi_ai/core.py",
+    "src/agi_ai/state.py",
+    "src/agi_ai/retention.py",
+    "tests/test_core.py"
+  ],
+  "historic": [
+    "src/agi_ai/evidence_calibration.py"
+  ],
+  "seed_count": 10,
+  "torch": "2.16.0+cpu",
+  "backbone_parameters": 26098,
+  "gate_parameters": 39,
+  "constant_parameters": 3,
+  "gate_updates": 100,
+  "backbone_updates_per_seed": 160,
+  "suffix_entries": 46491,
+  "suffix_count_cells": 58733,
+  "suffix_payload_bytes": 621122,
+  "file_sha256": {
+    "src/agi_ai/cognition.py": "87024036f416f98e27dfe2819b165e4ec141a19ff611570430202f88b7b9cf04",
+    "src/agi_ai/composition.py": "4cde816d6c68fdaa1049d8b2f79e9d4f5cf74ab54bc10cf30c91cc8a5c93bb91",
+    "src/agi_ai/world_model.py": "7046e1a92166766ff790c2200cdd511e437f72429be3a1512ff9c417c92e7518",
+    "src/agi_ai/numeric_cognition.py": "408117706604b8652efa89c4535d306c2f63c00bbf2d19f3f4186a975bfdc78a",
+    "tests/test_unified.py": "f6682e70afa03b16bcd6cb05ac5e5b3b533c7e93bbcfcccff7d09fcec70359a4",
+    "tests/test_silent_inversion.py": "91cf1aa9f3dc5a57cb4f27f1a434ede693df58db4273eab7bf92b98cfc96d881",
+    "src/agi_ai/compact.py": "629c546de562a766e74690f2c3b7466e5352490845074b26221becb6a9e72382",
+    "src/agi_ai/core.py": "86ded5fdd5cdc8aa7e59b9cb61f38b5e79065f4e37071bc5dfdac8c8aeca3254",
+    "src/agi_ai/state.py": "fe047da4c385e7c34ad65e7372d42b4a625f34e4a4cffc007da28e9a730a08f3",
+    "src/agi_ai/retention.py": "0bff775fef38e2383ad67e4c45eef09c67f1f9538db3086f546cbb96ac9acdeb",
+    "tests/test_core.py": "4319c43147762246ab0d9d1fa6b5272f2b1e260990041ea230814037dac560d4",
+    "src/agi_ai/evidence_calibration.py": "790f57f7c03924bae0cb0eb816ec5ca98489f17415df499468bd6087a190afed"
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "document": "tests/test_unified.py",
+      "split": "cal",
+      "original": {
+        "n": 1997,
+        "hits": 653,
+        "bpb": 4.0425848960876465
+      },
+      "constant": {
+        "n": 1997,
+        "hits": 752,
+        "bpb": 3.88635516166687
+      },
+      "dynamic": {
+        "n": 1997,
+        "hits": 827,
+        "bpb": 3.782968759536743
+      },
+      "anchored": {
+        "n": 1997,
+        "hits": 823,
+        "bpb": 3.810683488845825
+      }
+    },
+    {
+      "seed": 0,
+      "document": "tests/test_silent_inversion.py",
+      "split": "cal",
+      "original": {
+        "n": 781,
+        "hits": 328,
+        "bpb": 3.4793477058410645
+      },
+      "constant": {
+        "n": 781,
+        "hits": 359,
+        "bpb": 3.339557409286499
+      },
+      "dynamic": {
+        "n": 781,
+        "hits": 395,
+        "bpb": 3.237917423248291
+      },
+      "anchored": {
+        "n": 781,
+        "hits": 385,
+        "bpb": 3.2616281509399414
+      }
+    },
+    {
+      "seed": 0,
+      "document": "src/agi_ai/compact.py",
+      "split": "cal",
+      "original": {
+        "n": 1473,
+        "hits": 861,
+        "bpb": 2.6718976497650146
+      },
+      "constant": {
+        "n": 1473,
+        "hits": 871,
+        "bpb": 2.696516752243042
+      },
+      "dynamic": {
+        "n": 1473,
+        "hits": 874,
+        "bpb": 2.6221354007720947
+      },
+      "anchored": {
+        "n": 1473,
+        "hits": 883,
+        "bpb": 2.62605357170105
+      }
+    },
+    {
+      "seed": 0,
+      "document": "src/agi_ai/core.py",
+      "split": "fresh",
+      "original": {
+        "n": 4630,
+        "hits": 1926,
+        "bpb": 3.6647491455078125
+      },
+      "constant": {
+        "n": 4630,
+        "hits": 2049,
+        "bpb": 3.576218605041504
+      },
+      "dynamic": {
+        "n": 4630,
+        "hits": 2144,
+        "bpb": 3.517801523208618
+      },
+      "anchored": {
+        "n": 4630,
+        "hits": 2129,
+        "bpb": 3.527973175048828
+      }
+    },
+    {
+      "seed": 0,
+      "document": "src/agi_ai/state.py",
+      "split": "fresh",
+      "original": {
+        "n": 5218,
+        "hits": 2463,
+        "bpb": 3.291806221008301
+      },
+      "constant": {
+        "n": 5218,
+        "hits": 2570,
+        "bpb": 3.239020824432373
+      },
+      "dynamic": {
+        "n": 5218,
+        "hits": 2656,
+        "bpb": 3.1623098850250244
+      },
+      "anchored": {
+        "n": 5218,
+        "hits": 2640,
+        "bpb": 3.1756937503814697
+      }
+    },
+    {
+      "seed": 0,
+      "document": "src/agi_ai/retention.py",
+      "split": "fresh",
+      "original": {
+        "n": 2363,
+        "hits": 1422,
+        "bpb": 2.5302064418792725
+      },
+      "constant": {
+        "n": 2363,
+        "hits": 1456,
+        "bpb": 2.5645864009857178
+      },
+      "dynamic": {
+        "n": 2363,
+        "hits": 1461,
+        "bpb": 2.481579542160034
+      },
+      "anchored": {
+        "n": 2363,
+        "hits": 1473,
+        "bpb": 2.484349250793457
+      }
+    },
+    {
+      "seed": 0,
+      "document": "tests/test_core.py",
+      "split": "fresh",
+      "original": {
+        "n": 907,
+        "hits": 320,
+        "bpb": 4.220609188079834
+      },
+      "constant": {
+        "n": 907,
+        "hits": 332,
+        "bpb": 4.145226955413818
+      },
+      "dynamic": {
+        "n": 907,
+        "hits": 332,
+        "bpb": 4.133169651031494
+      },
+      "anchored": {
+        "n": 907,
+        "hits": 331,
+        "bpb": 4.129481792449951
+      }
+    },
+    {
+      "seed": 0,
+      "document": "src/agi_ai/evidence_calibration.py",
+      "split": "historic",
+      "original": {
+        "n": 4520,
+        "hits": 2811,
+        "bpb": 2.2789435386657715
+      },
+      "constant": {
+        "n": 4520,
+        "hits": 2843,
+        "bpb": 2.36326003074646
+      },
+      "dynamic": {
+        "n": 4520,
+        "hits": 2855,
+        "bpb": 2.284179210662842
+      },
+      "anchored": {
+        "n": 4520,
+        "hits": 2877,
+        "bpb": 2.28096079826355
+      }
+    },
+    {
+      "seed": 1,
+      "document": "tests/test_unified.py",
+      "split": "cal",
+      "original": {
+        "n": 1997,
+        "hits": 654,
+        "bpb": 4.0988922119140625
+      },
+      "constant": {
+        "n": 1997,
+        "hits": 754,
+        "bpb": 3.9370265007019043
+      },
+      "dynamic": {
+        "n": 1997,
+        "hits": 819,
+        "bpb": 3.8562047481536865
+      },
+      "anchored": {
+        "n": 1997,
+        "hits": 811,
+        "bpb": 3.8828232288360596
+      }
+    },
+    {
+      "seed": 1,
+      "document": "tests/test_silent_inversion.py",
+      "split": "cal",
+      "original": {
+        "n": 781,
+        "hits": 325,
+        "bpb": 3.4891843795776367
+      },
+      "constant": {
+        "n": 781,
+        "hits": 367,
+        "bpb": 3.334969997406006
+      },
+      "dynamic": {
+        "n": 781,
+        "hits": 397,
+        "bpb": 3.243398427963257
+      },
+      "anchored": {
+        "n": 781,
+        "hits": 390,
+        "bpb": 3.2698960304260254
+      }
+    },
+    {
+      "seed": 1,
+      "document": "src/agi_ai/compact.py",
+      "split": "cal",
+      "original": {
+        "n": 1473,
+        "hits": 857,
+        "bpb": 2.7317585945129395
+      },
+      "constant": {
+        "n": 1473,
+        "hits": 873,
+        "bpb": 2.754223346710205
+      },
+      "dynamic": {
+        "n": 1473,
+        "hits": 873,
+        "bpb": 2.687594175338745
+      },
+      "anchored": {
+        "n": 1473,
+        "hits": 883,
+        "bpb": 2.692129135131836
+      }
+    },
+    {
+      "seed": 1,
+      "document": "src/agi_ai/core.py",
+      "split": "fresh",
+      "original": {
+        "n": 4630,
+        "hits": 1924,
+        "bpb": 3.675954580307007
+      },
+      "constant": {
+        "n": 4630,
+        "hits": 2057,
+        "bpb": 3.581724166870117
+      },
+      "dynamic": {
+        "n": 4630,
+        "hits": 2129,
+        "bpb": 3.527414560317993
+      },
+      "anchored": {
+        "n": 4630,
+        "hits": 2123,
+        "bpb": 3.5400478839874268
+      }
+    },
+    {
+      "seed": 1,
+      "document": "src/agi_ai/state.py",
+      "split": "fresh",
+      "original": {
+        "n": 5218,
+        "hits": 2455,
+        "bpb": 3.2994513511657715
+      },
+      "constant": {
+        "n": 5218,
+        "hits": 2576,
+        "bpb": 3.2383008003234863
+      },
+      "dynamic": {
+        "n": 5218,
+        "hits": 2632,
+        "bpb": 3.1756715774536133
+      },
+      "anchored": {
+        "n": 5218,
+        "hits": 2632,
+        "bpb": 3.1880393028259277
+      }
+    },
+    {
+      "seed": 1,
+      "document": "src/agi_ai/retention.py",
+      "split": "fresh",
+      "original": {
+        "n": 2363,
+        "hits": 1418,
+        "bpb": 2.563281297683716
+      },
+      "constant": {
+        "n": 2363,
+        "hits": 1445,
+        "bpb": 2.593721866607666
+      },
+      "dynamic": {
+        "n": 2363,
+        "hits": 1458,
+        "bpb": 2.5296366214752197
+      },
+      "anchored": {
+        "n": 2363,
+        "hits": 1464,
+        "bpb": 2.5311453342437744
+      }
+    },
+    {
+      "seed": 1,
+      "document": "tests/test_core.py",
+      "split": "fresh",
+      "original": {
+        "n": 907,
+        "hits": 320,
+        "bpb": 4.162398338317871
+      },
+      "constant": {
+        "n": 907,
+        "hits": 332,
+        "bpb": 4.081089496612549
+      },
+      "dynamic": {
+        "n": 907,
+        "hits": 329,
+        "bpb": 4.062901020050049
+      },
+      "anchored": {
+        "n": 907,
+        "hits": 333,
+        "bpb": 4.066146373748779
+      }
+    },
+    {
+      "seed": 1,
+      "document": "src/agi_ai/evidence_calibration.py",
+      "split": "historic",
+      "original": {
+        "n": 4520,
+        "hits": 2818,
+        "bpb": 2.254185199737549
+      },
+      "constant": {
+        "n": 4520,
+        "hits": 2857,
+        "bpb": 2.332576036453247
+      },
+      "dynamic": {
+        "n": 4520,
+        "hits": 2862,
+        "bpb": 2.259664297103882
+      },
+      "anchored": {
+        "n": 4520,
+        "hits": 2879,
+        "bpb": 2.257272481918335
+      }
+    },
+    {
+      "seed": 2,
+      "document": "tests/test_unified.py",
+      "split": "cal",
+      "original": {
+        "n": 1997,
+        "hits": 655,
+        "bpb": 4.037262439727783
+      },
+      "constant": {
+        "n": 1997,
+        "hits": 756,
+        "bpb": 3.88188099861145
+      },
+      "dynamic": {
+        "n": 1997,
+        "hits": 821,
+        "bpb": 3.787813663482666
+      },
+      "anchored": {
+        "n": 1997,
+        "hits": 815,
+        "bpb": 3.817530632019043
+      }
+    },
+    {
+      "seed": 2,
+      "document": "tests/test_silent_inversion.py",
+      "split": "cal",
+      "original": {
+        "n": 781,
+        "hits": 326,
+        "bpb": 3.5395407676696777
+      },
+      "constant": {
+        "n": 781,
+        "hits": 364,
+        "bpb": 3.3913636207580566
+      },
+      "dynamic": {
+        "n": 781,
+        "hits": 393,
+        "bpb": 3.298179864883423
+      },
+      "anchored": {
+        "n": 781,
+        "hits": 389,
+        "bpb": 3.325324773788452
+      }
+    },
+    {
+      "seed": 2,
+      "document": "src/agi_ai/compact.py",
+      "split": "cal",
+      "original": {
+        "n": 1473,
+        "hits": 859,
+        "bpb": 2.7145771980285645
+      },
+      "constant": {
+        "n": 1473,
+        "hits": 876,
+        "bpb": 2.7354161739349365
+      },
+      "dynamic": {
+        "n": 1473,
+        "hits": 878,
+        "bpb": 2.672708749771118
+      },
+      "anchored": {
+        "n": 1473,
+        "hits": 888,
+        "bpb": 2.6740310192108154
+      }
+    },
+    {
+      "seed": 2,
+      "document": "src/agi_ai/core.py",
+      "split": "fresh",
+      "original": {
+        "n": 4630,
+        "hits": 1933,
+        "bpb": 3.650557279586792
+      },
+      "constant": {
+        "n": 4630,
+        "hits": 2068,
+        "bpb": 3.553048610687256
+      },
+      "dynamic": {
+        "n": 4630,
+        "hits": 2165,
+        "bpb": 3.502243757247925
+      },
+      "anchored": {
+        "n": 4630,
+        "hits": 2143,
+        "bpb": 3.5122506618499756
+      }
+    },
+    {
+      "seed": 2,
+      "document": "src/agi_ai/state.py",
+      "split": "fresh",
+      "original": {
+        "n": 5218,
+        "hits": 2459,
+        "bpb": 3.258007049560547
+      },
+      "constant": {
+        "n": 5218,
+        "hits": 2580,
+        "bpb": 3.193693161010742
+      },
+      "dynamic": {
+        "n": 5218,
+        "hits": 2643,
+        "bpb": 3.1234190464019775
+      },
+      "anchored": {
+        "n": 5218,
+        "hits": 2630,
+        "bpb": 3.1364588737487793
+      }
+    },
+    {
+      "seed": 2,
+      "document": "src/agi_ai/retention.py",
+      "split": "fresh",
+      "original": {
+        "n": 2363,
+        "hits": 1425,
+        "bpb": 2.5726728439331055
+      },
+      "constant": {
+        "n": 2363,
+        "hits": 1453,
+        "bpb": 2.6024718284606934
+      },
+      "dynamic": {
+        "n": 2363,
+        "hits": 1465,
+        "bpb": 2.5311453342437744
+      },
+      "anchored": {
+        "n": 2363,
+        "hits": 1472,
+        "bpb": 2.532900094985962
+      }
+    },
+    {
+      "seed": 2,
+      "document": "tests/test_core.py",
+      "split": "fresh",
+      "original": {
+        "n": 907,
+        "hits": 322,
+        "bpb": 4.1506829261779785
+      },
+      "constant": {
+        "n": 907,
+        "hits": 329,
+        "bpb": 4.067548751831055
+      },
+      "dynamic": {
+        "n": 907,
+        "hits": 335,
+        "bpb": 4.0568671226501465
+      },
+      "anchored": {
+        "n": 907,
+        "hits": 335,
+        "bpb": 4.0554518699646
+      }
+    },
+    {
+      "seed": 2,
+      "document": "src/agi_ai/evidence_calibration.py",
+      "split": "historic",
+      "original": {
+        "n": 4520,
+        "hits": 2811,
+        "bpb": 2.270951271057129
+      },
+      "constant": {
+        "n": 4520,
+        "hits": 2857,
+        "bpb": 2.344527244567871
+      },
+      "dynamic": {
+        "n": 4520,
+        "hits": 2865,
+        "bpb": 2.2645466327667236
+      },
+      "anchored": {
+        "n": 4520,
+        "hits": 2887,
+        "bpb": 2.262624502182007
+      }
+    },
+    {
+      "seed": 3,
+      "document": "tests/test_unified.py",
+      "split": "cal",
+      "original": {
+        "n": 1997,
+        "hits": 662,
+        "bpb": 4.022264003753662
+      },
+      "constant": {
+        "n": 1997,
+        "hits": 777,
+        "bpb": 3.854503631591797
+      },
+      "dynamic": {
+        "n": 1997,
+        "hits": 837,
+        "bpb": 3.771909713745117
+      },
+      "anchored": {
+        "n": 1997,
+        "hits": 834,
+        "bpb": 3.797597646713257
+      }
+    },
+    {
+      "seed": 3,
+      "document": "tests/test_silent_inversion.py",
+      "split": "cal",
+      "original": {
+        "n": 781,
+        "hits": 327,
+        "bpb": 3.4368531703948975
+      },
+      "constant": {
+        "n": 781,
+        "hits": 377,
+        "bpb": 3.2702205181121826
+      },
+      "dynamic": {
+        "n": 781,
+        "hits": 400,
+        "bpb": 3.17488169670105
+      },
+      "anchored": {
+        "n": 781,
+        "hits": 398,
+        "bpb": 3.20332670211792
+      }
+    },
+    {
+      "seed": 3,
+      "document": "src/agi_ai/compact.py",
+      "split": "cal",
+      "original": {
+        "n": 1473,
+        "hits": 864,
+        "bpb": 2.692316770553589
+      },
+      "constant": {
+        "n": 1473,
+        "hits": 882,
+        "bpb": 2.7129197120666504
+      },
+      "dynamic": {
+        "n": 1473,
+        "hits": 883,
+        "bpb": 2.6323719024658203
+      },
+      "anchored": {
+        "n": 1473,
+        "hits": 887,
+        "bpb": 2.640486001968384
+      }
+    },
+    {
+      "seed": 3,
+      "document": "src/agi_ai/core.py",
+      "split": "fresh",
+      "original": {
+        "n": 4630,
+        "hits": 1924,
+        "bpb": 3.6256465911865234
+      },
+      "constant": {
+        "n": 4630,
+        "hits": 2092,
+        "bpb": 3.523477554321289
+      },
+      "dynamic": {
+        "n": 4630,
+        "hits": 2146,
+        "bpb": 3.473733425140381
+      },
+      "anchored": {
+        "n": 4630,
+        "hits": 2141,
+        "bpb": 3.4840948581695557
+      }
+    },
+    {
+      "seed": 3,
+      "document": "src/agi_ai/state.py",
+      "split": "fresh",
+      "original": {
+        "n": 5218,
+        "hits": 2458,
+        "bpb": 3.251046657562256
+      },
+      "constant": {
+        "n": 5218,
+        "hits": 2594,
+        "bpb": 3.1857151985168457
+      },
+      "dynamic": {
+        "n": 5218,
+        "hits": 2656,
+        "bpb": 3.1187827587127686
+      },
+      "anchored": {
+        "n": 5218,
+        "hits": 2652,
+        "bpb": 3.1310832500457764
+      }
+    },
+    {
+      "seed": 3,
+      "document": "src/agi_ai/retention.py",
+      "split": "fresh",
+      "original": {
+        "n": 2363,
+        "hits": 1429,
+        "bpb": 2.5554511547088623
+      },
+      "constant": {
+        "n": 2363,
+        "hits": 1465,
+        "bpb": 2.589312791824341
+      },
+      "dynamic": {
+        "n": 2363,
+        "hits": 1468,
+        "bpb": 2.5144927501678467
+      },
+      "anchored": {
+        "n": 2363,
+        "hits": 1482,
+        "bpb": 2.5133728981018066
+      }
+    },
+    {
+      "seed": 3,
+      "document": "tests/test_core.py",
+      "split": "fresh",
+      "original": {
+        "n": 907,
+        "hits": 321,
+        "bpb": 4.130404949188232
+      },
+      "constant": {
+        "n": 907,
+        "hits": 342,
+        "bpb": 4.044310092926025
+      },
+      "dynamic": {
+        "n": 907,
+        "hits": 337,
+        "bpb": 4.0348100662231445
+      },
+      "anchored": {
+        "n": 907,
+        "hits": 337,
+        "bpb": 4.02834415435791
+      }
+    },
+    {
+      "seed": 3,
+      "document": "src/agi_ai/evidence_calibration.py",
+      "split": "historic",
+      "original": {
+        "n": 4520,
+        "hits": 2824,
+        "bpb": 2.2687315940856934
+      },
+      "constant": {
+        "n": 4520,
+        "hits": 2859,
+        "bpb": 2.3597633838653564
+      },
+      "dynamic": {
+        "n": 4520,
+        "hits": 2860,
+        "bpb": 2.270036458969116
+      },
+      "anchored": {
+        "n": 4520,
+        "hits": 2893,
+        "bpb": 2.268939256668091
+      }
+    },
+    {
+      "seed": 4,
+      "document": "tests/test_unified.py",
+      "split": "cal",
+      "original": {
+        "n": 1997,
+        "hits": 656,
+        "bpb": 4.0343098640441895
+      },
+      "constant": {
+        "n": 1997,
+        "hits": 749,
+        "bpb": 3.8741776943206787
+      },
+      "dynamic": {
+        "n": 1997,
+        "hits": 824,
+        "bpb": 3.7854886054992676
+      },
+      "anchored": {
+        "n": 1997,
+        "hits": 819,
+        "bpb": 3.8113327026367188
+      }
+    },
+    {
+      "seed": 4,
+      "document": "tests/test_silent_inversion.py",
+      "split": "cal",
+      "original": {
+        "n": 781,
+        "hits": 323,
+        "bpb": 3.4394986629486084
+      },
+      "constant": {
+        "n": 781,
+        "hits": 365,
+        "bpb": 3.279365301132202
+      },
+      "dynamic": {
+        "n": 781,
+        "hits": 394,
+        "bpb": 3.177384376525879
+      },
+      "anchored": {
+        "n": 781,
+        "hits": 391,
+        "bpb": 3.2055258750915527
+      }
+    },
+    {
+      "seed": 4,
+      "document": "src/agi_ai/compact.py",
+      "split": "cal",
+      "original": {
+        "n": 1473,
+        "hits": 864,
+        "bpb": 2.696927785873413
+      },
+      "constant": {
+        "n": 1473,
+        "hits": 876,
+        "bpb": 2.71989107131958
+      },
+      "dynamic": {
+        "n": 1473,
+        "hits": 877,
+        "bpb": 2.6441490650177
+      },
+      "anchored": {
+        "n": 1473,
+        "hits": 884,
+        "bpb": 2.649508237838745
+      }
+    },
+    {
+      "seed": 4,
+      "document": "src/agi_ai/core.py",
+      "split": "fresh",
+      "original": {
+        "n": 4630,
+        "hits": 1926,
+        "bpb": 3.6344332695007324
+      },
+      "constant": {
+        "n": 4630,
+        "hits": 2052,
+        "bpb": 3.5411746501922607
+      },
+      "dynamic": {
+        "n": 4630,
+        "hits": 2135,
+        "bpb": 3.4883954524993896
+      },
+      "anchored": {
+        "n": 4630,
+        "hits": 2117,
+        "bpb": 3.4990429878234863
+      }
+    },
+    {
+      "seed": 4,
+      "document": "src/agi_ai/state.py",
+      "split": "fresh",
+      "original": {
+        "n": 5218,
+        "hits": 2461,
+        "bpb": 3.2790980339050293
+      },
+      "constant": {
+        "n": 5218,
+        "hits": 2553,
+        "bpb": 3.218536615371704
+      },
+      "dynamic": {
+        "n": 5218,
+        "hits": 2635,
+        "bpb": 3.1514670848846436
+      },
+      "anchored": {
+        "n": 5218,
+        "hits": 2629,
+        "bpb": 3.1634936332702637
+      }
+    },
+    {
+      "seed": 4,
+      "document": "src/agi_ai/retention.py",
+      "split": "fresh",
+      "original": {
+        "n": 2363,
+        "hits": 1428,
+        "bpb": 2.563077211380005
+      },
+      "constant": {
+        "n": 2363,
+        "hits": 1457,
+        "bpb": 2.595855474472046
+      },
+      "dynamic": {
+        "n": 2363,
+        "hits": 1473,
+        "bpb": 2.516432285308838
+      },
+      "anchored": {
+        "n": 2363,
+        "hits": 1472,
+        "bpb": 2.518399953842163
+      }
+    },
+    {
+      "seed": 4,
+      "document": "tests/test_core.py",
+      "split": "fresh",
+      "original": {
+        "n": 907,
+        "hits": 321,
+        "bpb": 4.147681713104248
+      },
+      "constant": {
+        "n": 907,
+        "hits": 332,
+        "bpb": 4.060370445251465
+      },
+      "dynamic": {
+        "n": 907,
+        "hits": 332,
+        "bpb": 4.040571689605713
+      },
+      "anchored": {
+        "n": 907,
+        "hits": 334,
+        "bpb": 4.041311740875244
+      }
+    },
+    {
+      "seed": 4,
+      "document": "src/agi_ai/evidence_calibration.py",
+      "split": "historic",
+      "original": {
+        "n": 4520,
+        "hits": 2805,
+        "bpb": 2.2612385749816895
+      },
+      "constant": {
+        "n": 4520,
+        "hits": 2853,
+        "bpb": 2.3475680351257324
+      },
+      "dynamic": {
+        "n": 4520,
+        "hits": 2865,
+        "bpb": 2.2644307613372803
+      },
+      "anchored": {
+        "n": 4520,
+        "hits": 2883,
+        "bpb": 2.261894941329956
+      }
+    },
+    {
+      "seed": 5,
+      "document": "tests/test_unified.py",
+      "split": "cal",
+      "original": {
+        "n": 1997,
+        "hits": 651,
+        "bpb": 4.107402324676514
+      },
+      "constant": {
+        "n": 1997,
+        "hits": 758,
+        "bpb": 3.9536983966827393
+      },
+      "dynamic": {
+        "n": 1997,
+        "hits": 816,
+        "bpb": 3.890907049179077
+      },
+      "anchored": {
+        "n": 1997,
+        "hits": 813,
+        "bpb": 3.904407262802124
+      }
+    },
+    {
+      "seed": 5,
+      "document": "tests/test_silent_inversion.py",
+      "split": "cal",
+      "original": {
+        "n": 781,
+        "hits": 330,
+        "bpb": 3.5531201362609863
+      },
+      "constant": {
+        "n": 781,
+        "hits": 368,
+        "bpb": 3.40512752532959
+      },
+      "dynamic": {
+        "n": 781,
+        "hits": 402,
+        "bpb": 3.3199024200439453
+      },
+      "anchored": {
+        "n": 781,
+        "hits": 397,
+        "bpb": 3.336057424545288
+      }
+    },
+    {
+      "seed": 5,
+      "document": "src/agi_ai/compact.py",
+      "split": "cal",
+      "original": {
+        "n": 1473,
+        "hits": 865,
+        "bpb": 2.72377872467041
+      },
+      "constant": {
+        "n": 1473,
+        "hits": 881,
+        "bpb": 2.740504026412964
+      },
+      "dynamic": {
+        "n": 1473,
+        "hits": 885,
+        "bpb": 2.677459955215454
+      },
+      "anchored": {
+        "n": 1473,
+        "hits": 890,
+        "bpb": 2.68141508102417
+      }
+    },
+    {
+      "seed": 5,
+      "document": "src/agi_ai/core.py",
+      "split": "fresh",
+      "original": {
+        "n": 4630,
+        "hits": 1919,
+        "bpb": 3.702517509460449
+      },
+      "constant": {
+        "n": 4630,
+        "hits": 2060,
+        "bpb": 3.616501569747925
+      },
+      "dynamic": {
+        "n": 4630,
+        "hits": 2133,
+        "bpb": 3.585862874984741
+      },
+      "anchored": {
+        "n": 4630,
+        "hits": 2126,
+        "bpb": 3.5889177322387695
+      }
+    },
+    {
+      "seed": 5,
+      "document": "src/agi_ai/state.py",
+      "split": "fresh",
+      "original": {
+        "n": 5218,
+        "hits": 2446,
+        "bpb": 3.333688974380493
+      },
+      "constant": {
+        "n": 5218,
+        "hits": 2560,
+        "bpb": 3.2803094387054443
+      },
+      "dynamic": {
+        "n": 5218,
+        "hits": 2633,
+        "bpb": 3.2341222763061523
+      },
+      "anchored": {
+        "n": 5218,
+        "hits": 2628,
+        "bpb": 3.2390024662017822
+      }
+    },
+    {
+      "seed": 5,
+      "document": "src/agi_ai/retention.py",
+      "split": "fresh",
+      "original": {
+        "n": 2363,
+        "hits": 1427,
+        "bpb": 2.6038424968719482
+      },
+      "constant": {
+        "n": 2363,
+        "hits": 1455,
+        "bpb": 2.635005474090576
+      },
+      "dynamic": {
+        "n": 2363,
+        "hits": 1462,
+        "bpb": 2.5790934562683105
+      },
+      "anchored": {
+        "n": 2363,
+        "hits": 1468,
+        "bpb": 2.575795888900757
+      }
+    },
+    {
+      "seed": 5,
+      "document": "tests/test_core.py",
+      "split": "fresh",
+      "original": {
+        "n": 907,
+        "hits": 319,
+        "bpb": 4.209911346435547
+      },
+      "constant": {
+        "n": 907,
+        "hits": 332,
+        "bpb": 4.136747360229492
+      },
+      "dynamic": {
+        "n": 907,
+        "hits": 335,
+        "bpb": 4.13969087600708
+      },
+      "anchored": {
+        "n": 907,
+        "hits": 334,
+        "bpb": 4.134399890899658
+      }
+    },
+    {
+      "seed": 5,
+      "document": "src/agi_ai/evidence_calibration.py",
+      "split": "historic",
+      "original": {
+        "n": 4520,
+        "hits": 2810,
+        "bpb": 2.2797348499298096
+      },
+      "constant": {
+        "n": 4520,
+        "hits": 2832,
+        "bpb": 2.36049485206604
+      },
+      "dynamic": {
+        "n": 4520,
+        "hits": 2852,
+        "bpb": 2.285914659500122
+      },
+      "anchored": {
+        "n": 4520,
+        "hits": 2873,
+        "bpb": 2.2842094898223877
+      }
+    },
+    {
+      "seed": 6,
+      "document": "tests/test_unified.py",
+      "split": "cal",
+      "original": {
+        "n": 1997,
+        "hits": 652,
+        "bpb": 4.08418607711792
+      },
+      "constant": {
+        "n": 1997,
+        "hits": 761,
+        "bpb": 3.9242324829101562
+      },
+      "dynamic": {
+        "n": 1997,
+        "hits": 830,
+        "bpb": 3.8488242626190186
+      },
+      "anchored": {
+        "n": 1997,
+        "hits": 822,
+        "bpb": 3.87457275390625
+      }
+    },
+    {
+      "seed": 6,
+      "document": "tests/test_silent_inversion.py",
+      "split": "cal",
+      "original": {
+        "n": 781,
+        "hits": 327,
+        "bpb": 3.4851949214935303
+      },
+      "constant": {
+        "n": 781,
+        "hits": 368,
+        "bpb": 3.332793712615967
+      },
+      "dynamic": {
+        "n": 781,
+        "hits": 395,
+        "bpb": 3.244610071182251
+      },
+      "anchored": {
+        "n": 781,
+        "hits": 394,
+        "bpb": 3.2701520919799805
+      }
+    },
+    {
+      "seed": 6,
+      "document": "src/agi_ai/compact.py",
+      "split": "cal",
+      "original": {
+        "n": 1473,
+        "hits": 861,
+        "bpb": 2.6845598220825195
+      },
+      "constant": {
+        "n": 1473,
+        "hits": 883,
+        "bpb": 2.701849937438965
+      },
+      "dynamic": {
+        "n": 1473,
+        "hits": 883,
+        "bpb": 2.626387357711792
+      },
+      "anchored": {
+        "n": 1473,
+        "hits": 886,
+        "bpb": 2.6326868534088135
+      }
+    },
+    {
+      "seed": 6,
+      "document": "src/agi_ai/core.py",
+      "split": "fresh",
+      "original": {
+        "n": 4630,
+        "hits": 1928,
+        "bpb": 3.6328673362731934
+      },
+      "constant": {
+        "n": 4630,
+        "hits": 2071,
+        "bpb": 3.5405831336975098
+      },
+      "dynamic": {
+        "n": 4630,
+        "hits": 2147,
+        "bpb": 3.4950146675109863
+      },
+      "anchored": {
+        "n": 4630,
+        "hits": 2127,
+        "bpb": 3.5038280487060547
+      }
+    },
+    {
+      "seed": 6,
+      "document": "src/agi_ai/state.py",
+      "split": "fresh",
+      "original": {
+        "n": 5218,
+        "hits": 2463,
+        "bpb": 3.2925589084625244
+      },
+      "constant": {
+        "n": 5218,
+        "hits": 2599,
+        "bpb": 3.238738536834717
+      },
+      "dynamic": {
+        "n": 5218,
+        "hits": 2656,
+        "bpb": 3.1752517223358154
+      },
+      "anchored": {
+        "n": 5218,
+        "hits": 2641,
+        "bpb": 3.1847357749938965
+      }
+    },
+    {
+      "seed": 6,
+      "document": "src/agi_ai/retention.py",
+      "split": "fresh",
+      "original": {
+        "n": 2363,
+        "hits": 1424,
+        "bpb": 2.5468504428863525
+      },
+      "constant": {
+        "n": 2363,
+        "hits": 1456,
+        "bpb": 2.579521894454956
+      },
+      "dynamic": {
+        "n": 2363,
+        "hits": 1463,
+        "bpb": 2.499066114425659
+      },
+      "anchored": {
+        "n": 2363,
+        "hits": 1470,
+        "bpb": 2.5010392665863037
+      }
+    },
+    {
+      "seed": 6,
+      "document": "tests/test_core.py",
+      "split": "fresh",
+      "original": {
+        "n": 907,
+        "hits": 318,
+        "bpb": 4.125197410583496
+      },
+      "constant": {
+        "n": 907,
+        "hits": 335,
+        "bpb": 4.053574562072754
+      },
+      "dynamic": {
+        "n": 907,
+        "hits": 334,
+        "bpb": 4.0334553718566895
+      },
+      "anchored": {
+        "n": 907,
+        "hits": 333,
+        "bpb": 4.030407905578613
+      }
+    },
+    {
+      "seed": 6,
+      "document": "src/agi_ai/evidence_calibration.py",
+      "split": "historic",
+      "original": {
+        "n": 4520,
+        "hits": 2820,
+        "bpb": 2.2619447708129883
+      },
+      "constant": {
+        "n": 4520,
+        "hits": 2850,
+        "bpb": 2.345057249069214
+      },
+      "dynamic": {
+        "n": 4520,
+        "hits": 2844,
+        "bpb": 2.2645041942596436
+      },
+      "anchored": {
+        "n": 4520,
+        "hits": 2884,
+        "bpb": 2.2609097957611084
+      }
+    },
+    {
+      "seed": 7,
+      "document": "tests/test_unified.py",
+      "split": "cal",
+      "original": {
+        "n": 1997,
+        "hits": 655,
+        "bpb": 4.1024169921875
+      },
+      "constant": {
+        "n": 1997,
+        "hits": 758,
+        "bpb": 3.952486753463745
+      },
+      "dynamic": {
+        "n": 1997,
+        "hits": 818,
+        "bpb": 3.8725504875183105
+      },
+      "anchored": {
+        "n": 1997,
+        "hits": 814,
+        "bpb": 3.8915460109710693
+      }
+    },
+    {
+      "seed": 7,
+      "document": "tests/test_silent_inversion.py",
+      "split": "cal",
+      "original": {
+        "n": 781,
+        "hits": 323,
+        "bpb": 3.5259013175964355
+      },
+      "constant": {
+        "n": 781,
+        "hits": 365,
+        "bpb": 3.3836681842803955
+      },
+      "dynamic": {
+        "n": 781,
+        "hits": 391,
+        "bpb": 3.3059446811676025
+      },
+      "anchored": {
+        "n": 781,
+        "hits": 378,
+        "bpb": 3.3252546787261963
+      }
+    },
+    {
+      "seed": 7,
+      "document": "src/agi_ai/compact.py",
+      "split": "cal",
+      "original": {
+        "n": 1473,
+        "hits": 862,
+        "bpb": 2.704385757446289
+      },
+      "constant": {
+        "n": 1473,
+        "hits": 878,
+        "bpb": 2.7256200313568115
+      },
+      "dynamic": {
+        "n": 1473,
+        "hits": 879,
+        "bpb": 2.6627719402313232
+      },
+      "anchored": {
+        "n": 1473,
+        "hits": 885,
+        "bpb": 2.667504072189331
+      }
+    },
+    {
+      "seed": 7,
+      "document": "src/agi_ai/core.py",
+      "split": "fresh",
+      "original": {
+        "n": 4630,
+        "hits": 1930,
+        "bpb": 3.707418441772461
+      },
+      "constant": {
+        "n": 4630,
+        "hits": 2068,
+        "bpb": 3.6184375286102295
+      },
+      "dynamic": {
+        "n": 4630,
+        "hits": 2154,
+        "bpb": 3.5750625133514404
+      },
+      "anchored": {
+        "n": 4630,
+        "hits": 2138,
+        "bpb": 3.5840375423431396
+      }
+    },
+    {
+      "seed": 7,
+      "document": "src/agi_ai/state.py",
+      "split": "fresh",
+      "original": {
+        "n": 5218,
+        "hits": 2472,
+        "bpb": 3.3209915161132812
+      },
+      "constant": {
+        "n": 5218,
+        "hits": 2582,
+        "bpb": 3.268108606338501
+      },
+      "dynamic": {
+        "n": 5218,
+        "hits": 2653,
+        "bpb": 3.214662551879883
+      },
+      "anchored": {
+        "n": 5218,
+        "hits": 2645,
+        "bpb": 3.2219884395599365
+      }
+    },
+    {
+      "seed": 7,
+      "document": "src/agi_ai/retention.py",
+      "split": "fresh",
+      "original": {
+        "n": 2363,
+        "hits": 1425,
+        "bpb": 2.576747179031372
+      },
+      "constant": {
+        "n": 2363,
+        "hits": 1454,
+        "bpb": 2.605374574661255
+      },
+      "dynamic": {
+        "n": 2363,
+        "hits": 1459,
+        "bpb": 2.5435447692871094
+      },
+      "anchored": {
+        "n": 2363,
+        "hits": 1472,
+        "bpb": 2.5430145263671875
+      }
+    },
+    {
+      "seed": 7,
+      "document": "tests/test_core.py",
+      "split": "fresh",
+      "original": {
+        "n": 907,
+        "hits": 318,
+        "bpb": 4.244776725769043
+      },
+      "constant": {
+        "n": 907,
+        "hits": 336,
+        "bpb": 4.172067165374756
+      },
+      "dynamic": {
+        "n": 907,
+        "hits": 336,
+        "bpb": 4.160002708435059
+      },
+      "anchored": {
+        "n": 907,
+        "hits": 337,
+        "bpb": 4.160551071166992
+      }
+    },
+    {
+      "seed": 7,
+      "document": "src/agi_ai/evidence_calibration.py",
+      "split": "historic",
+      "original": {
+        "n": 4520,
+        "hits": 2820,
+        "bpb": 2.273998737335205
+      },
+      "constant": {
+        "n": 4520,
+        "hits": 2845,
+        "bpb": 2.348299980163574
+      },
+      "dynamic": {
+        "n": 4520,
+        "hits": 2851,
+        "bpb": 2.2790584564208984
+      },
+      "anchored": {
+        "n": 4520,
+        "hits": 2880,
+        "bpb": 2.2762463092803955
+      }
+    },
+    {
+      "seed": 8,
+      "document": "tests/test_unified.py",
+      "split": "cal",
+      "original": {
+        "n": 1997,
+        "hits": 655,
+        "bpb": 4.033977031707764
+      },
+      "constant": {
+        "n": 1997,
+        "hits": 767,
+        "bpb": 3.8801865577697754
+      },
+      "dynamic": {
+        "n": 1997,
+        "hits": 828,
+        "bpb": 3.7896037101745605
+      },
+      "anchored": {
+        "n": 1997,
+        "hits": 826,
+        "bpb": 3.811781406402588
+      }
+    },
+    {
+      "seed": 8,
+      "document": "tests/test_silent_inversion.py",
+      "split": "cal",
+      "original": {
+        "n": 781,
+        "hits": 325,
+        "bpb": 3.4989120960235596
+      },
+      "constant": {
+        "n": 781,
+        "hits": 366,
+        "bpb": 3.3465216159820557
+      },
+      "dynamic": {
+        "n": 781,
+        "hits": 394,
+        "bpb": 3.2518675327301025
+      },
+      "anchored": {
+        "n": 781,
+        "hits": 395,
+        "bpb": 3.27457857131958
+      }
+    },
+    {
+      "seed": 8,
+      "document": "src/agi_ai/compact.py",
+      "split": "cal",
+      "original": {
+        "n": 1473,
+        "hits": 861,
+        "bpb": 2.7224299907684326
+      },
+      "constant": {
+        "n": 1473,
+        "hits": 881,
+        "bpb": 2.7521934509277344
+      },
+      "dynamic": {
+        "n": 1473,
+        "hits": 882,
+        "bpb": 2.6778552532196045
+      },
+      "anchored": {
+        "n": 1473,
+        "hits": 890,
+        "bpb": 2.6848604679107666
+      }
+    },
+    {
+      "seed": 8,
+      "document": "src/agi_ai/core.py",
+      "split": "fresh",
+      "original": {
+        "n": 4630,
+        "hits": 1926,
+        "bpb": 3.607992649078369
+      },
+      "constant": {
+        "n": 4630,
+        "hits": 2067,
+        "bpb": 3.5208895206451416
+      },
+      "dynamic": {
+        "n": 4630,
+        "hits": 2141,
+        "bpb": 3.4588406085968018
+      },
+      "anchored": {
+        "n": 4630,
+        "hits": 2133,
+        "bpb": 3.4707703590393066
+      }
+    },
+    {
+      "seed": 8,
+      "document": "src/agi_ai/state.py",
+      "split": "fresh",
+      "original": {
+        "n": 5218,
+        "hits": 2464,
+        "bpb": 3.29746413230896
+      },
+      "constant": {
+        "n": 5218,
+        "hits": 2595,
+        "bpb": 3.2480578422546387
+      },
+      "dynamic": {
+        "n": 5218,
+        "hits": 2649,
+        "bpb": 3.1760709285736084
+      },
+      "anchored": {
+        "n": 5218,
+        "hits": 2648,
+        "bpb": 3.187987804412842
+      }
+    },
+    {
+      "seed": 8,
+      "document": "src/agi_ai/retention.py",
+      "split": "fresh",
+      "original": {
+        "n": 2363,
+        "hits": 1427,
+        "bpb": 2.590529441833496
+      },
+      "constant": {
+        "n": 2363,
+        "hits": 1448,
+        "bpb": 2.630873203277588
+      },
+      "dynamic": {
+        "n": 2363,
+        "hits": 1458,
+        "bpb": 2.5433599948883057
+      },
+      "anchored": {
+        "n": 2363,
+        "hits": 1466,
+        "bpb": 2.547898054122925
+      }
+    },
+    {
+      "seed": 8,
+      "document": "tests/test_core.py",
+      "split": "fresh",
+      "original": {
+        "n": 907,
+        "hits": 320,
+        "bpb": 4.142889499664307
+      },
+      "constant": {
+        "n": 907,
+        "hits": 331,
+        "bpb": 4.0692644119262695
+      },
+      "dynamic": {
+        "n": 907,
+        "hits": 332,
+        "bpb": 4.0610737800598145
+      },
+      "anchored": {
+        "n": 907,
+        "hits": 332,
+        "bpb": 4.055100440979004
+      }
+    },
+    {
+      "seed": 8,
+      "document": "src/agi_ai/evidence_calibration.py",
+      "split": "historic",
+      "original": {
+        "n": 4520,
+        "hits": 2813,
+        "bpb": 2.269693613052368
+      },
+      "constant": {
+        "n": 4520,
+        "hits": 2850,
+        "bpb": 2.3547911643981934
+      },
+      "dynamic": {
+        "n": 4520,
+        "hits": 2865,
+        "bpb": 2.2688467502593994
+      },
+      "anchored": {
+        "n": 4520,
+        "hits": 2888,
+        "bpb": 2.2702579498291016
+      }
+    },
+    {
+      "seed": 9,
+      "document": "tests/test_unified.py",
+      "split": "cal",
+      "original": {
+        "n": 1997,
+        "hits": 661,
+        "bpb": 4.095873832702637
+      },
+      "constant": {
+        "n": 1997,
+        "hits": 767,
+        "bpb": 3.9377779960632324
+      },
+      "dynamic": {
+        "n": 1997,
+        "hits": 833,
+        "bpb": 3.8586339950561523
+      },
+      "anchored": {
+        "n": 1997,
+        "hits": 833,
+        "bpb": 3.8828864097595215
+      }
+    },
+    {
+      "seed": 9,
+      "document": "tests/test_silent_inversion.py",
+      "split": "cal",
+      "original": {
+        "n": 781,
+        "hits": 325,
+        "bpb": 3.527678966522217
+      },
+      "constant": {
+        "n": 781,
+        "hits": 368,
+        "bpb": 3.371619939804077
+      },
+      "dynamic": {
+        "n": 781,
+        "hits": 393,
+        "bpb": 3.28511643409729
+      },
+      "anchored": {
+        "n": 781,
+        "hits": 392,
+        "bpb": 3.308316707611084
+      }
+    },
+    {
+      "seed": 9,
+      "document": "src/agi_ai/compact.py",
+      "split": "cal",
+      "original": {
+        "n": 1473,
+        "hits": 864,
+        "bpb": 2.697993278503418
+      },
+      "constant": {
+        "n": 1473,
+        "hits": 873,
+        "bpb": 2.7191178798675537
+      },
+      "dynamic": {
+        "n": 1473,
+        "hits": 874,
+        "bpb": 2.6452102661132812
+      },
+      "anchored": {
+        "n": 1473,
+        "hits": 885,
+        "bpb": 2.6527767181396484
+      }
+    },
+    {
+      "seed": 9,
+      "document": "src/agi_ai/core.py",
+      "split": "fresh",
+      "original": {
+        "n": 4630,
+        "hits": 1931,
+        "bpb": 3.6615943908691406
+      },
+      "constant": {
+        "n": 4630,
+        "hits": 2081,
+        "bpb": 3.5684900283813477
+      },
+      "dynamic": {
+        "n": 4630,
+        "hits": 2161,
+        "bpb": 3.5162100791931152
+      },
+      "anchored": {
+        "n": 4630,
+        "hits": 2147,
+        "bpb": 3.5250117778778076
+      }
+    },
+    {
+      "seed": 9,
+      "document": "src/agi_ai/state.py",
+      "split": "fresh",
+      "original": {
+        "n": 5218,
+        "hits": 2468,
+        "bpb": 3.302600383758545
+      },
+      "constant": {
+        "n": 5218,
+        "hits": 2591,
+        "bpb": 3.2449095249176025
+      },
+      "dynamic": {
+        "n": 5218,
+        "hits": 2659,
+        "bpb": 3.184831142425537
+      },
+      "anchored": {
+        "n": 5218,
+        "hits": 2651,
+        "bpb": 3.1927671432495117
+      }
+    },
+    {
+      "seed": 9,
+      "document": "src/agi_ai/retention.py",
+      "split": "fresh",
+      "original": {
+        "n": 2363,
+        "hits": 1428,
+        "bpb": 2.5427968502044678
+      },
+      "constant": {
+        "n": 2363,
+        "hits": 1458,
+        "bpb": 2.5768845081329346
+      },
+      "dynamic": {
+        "n": 2363,
+        "hits": 1467,
+        "bpb": 2.504413604736328
+      },
+      "anchored": {
+        "n": 2363,
+        "hits": 1471,
+        "bpb": 2.5065746307373047
+      }
+    },
+    {
+      "seed": 9,
+      "document": "tests/test_core.py",
+      "split": "fresh",
+      "original": {
+        "n": 907,
+        "hits": 320,
+        "bpb": 4.267069339752197
+      },
+      "constant": {
+        "n": 907,
+        "hits": 332,
+        "bpb": 4.190557479858398
+      },
+      "dynamic": {
+        "n": 907,
+        "hits": 331,
+        "bpb": 4.1903839111328125
+      },
+      "anchored": {
+        "n": 907,
+        "hits": 333,
+        "bpb": 4.184709072113037
+      }
+    },
+    {
+      "seed": 9,
+      "document": "src/agi_ai/evidence_calibration.py",
+      "split": "historic",
+      "original": {
+        "n": 4520,
+        "hits": 2822,
+        "bpb": 2.2501637935638428
+      },
+      "constant": {
+        "n": 4520,
+        "hits": 2848,
+        "bpb": 2.332292318344116
+      },
+      "dynamic": {
+        "n": 4520,
+        "hits": 2848,
+        "bpb": 2.254287004470825
+      },
+      "anchored": {
+        "n": 4520,
+        "hits": 2889,
+        "bpb": 2.2506103515625
+      }
+    }
+  ]
+}
