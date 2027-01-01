@@ -1,0 +1,77 @@
+{
+  "seeds": [
+    {
+      "neural": {
+        "false_alarm": 0.4696048632218845,
+        "detection": 0.9949332105020727,
+        "accuracy": 0.9338
+      },
+      "threshold": {
+        "false_alarm": 0.05015197568389058,
+        "detection": 0.6503915246430216,
+        "accuracy": 0.6898
+      }
+    },
+    {
+      "neural": {
+        "false_alarm": 0.4200848656294201,
+        "detection": 0.9937106918238994,
+        "accuracy": 0.9352
+      },
+      "threshold": {
+        "false_alarm": 0.05799151343705799,
+        "detection": 0.6436058700209644,
+        "accuracy": 0.6858
+      }
+    },
+    {
+      "neural": {
+        "false_alarm": 0.5224489795918368,
+        "detection": 0.994841735052755,
+        "accuracy": 0.9188
+      },
+      "threshold": {
+        "false_alarm": 0.06938775510204082,
+        "detection": 0.6532239155920281,
+        "accuracy": 0.694
+      }
+    },
+    {
+      "neural": {
+        "false_alarm": 0.617231638418079,
+        "detection": 0.9958061509785647,
+        "accuracy": 0.909
+      },
+      "threshold": {
+        "false_alarm": 0.059322033898305086,
+        "detection": 0.6500465983224604,
+        "accuracy": 0.6912
+      }
+    },
+    {
+      "neural": {
+        "false_alarm": 0.4228571428571429,
+        "detection": 0.9937209302325581,
+        "accuracy": 0.9354
+      },
+      "threshold": {
+        "false_alarm": 0.06571428571428571,
+        "detection": 0.6490697674418605,
+        "accuracy": 0.689
+      }
+    }
+  ],
+  "means": {
+    "neural": {
+      "false_alarm": 0.49044549794367265,
+      "detection": 0.99460254371797,
+      "accuracy": 0.9264399999999998
+    },
+    "threshold": {
+      "false_alarm": 0.06051351276711604,
+      "detection": 0.649267535204067,
+      "accuracy": 0.6899599999999999
+    }
+  },
+  "note": "Random tasks from same fixed grammar; neural gate uses symbolic fit errors including expanded family."
+}

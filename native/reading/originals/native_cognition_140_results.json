@@ -1,0 +1,198 @@
+{
+  "means": {
+    "16_bayes": {
+      "detection": 0.6963408316430729,
+      "false_alarm": 0.029121360666972816,
+      "location": 0.6838073742194029
+    },
+    "16_neural": {
+      "detection": 0.6197451114315655,
+      "false_alarm": 0.1842134917659735,
+      "location": 0.4647650014713629
+    },
+    "48_bayes": {
+      "detection": 0.9890651512013775,
+      "false_alarm": 0.00013614703880190606,
+      "location": 0.9889319954091006
+    },
+    "48_neural": {
+      "detection": 0.8701177413638685,
+      "false_alarm": 0.10155136362228537,
+      "location": 0.7853872642048325
+    },
+    "112_bayes": {
+      "detection": 1.0,
+      "false_alarm": 0.0,
+      "location": 1.0
+    },
+    "112_neural": {
+      "detection": 0.9652082413136581,
+      "false_alarm": 0.016602216687067274,
+      "location": 0.9581529963843091
+    }
+  },
+  "runs": {
+    "16_bayes": [
+      {
+        "detection": 0.681757656458056,
+        "false_alarm": 0.022029372496662217,
+        "location": 0.666444740346205
+      },
+      {
+        "detection": 0.6917047681254083,
+        "false_alarm": 0.031994554118447927,
+        "location": 0.681907250163292
+      },
+      {
+        "detection": 0.6943037974683545,
+        "false_alarm": 0.03309859154929577,
+        "location": 0.6816455696202531
+      },
+      {
+        "detection": 0.7055771725032426,
+        "false_alarm": 0.026748971193415638,
+        "location": 0.6977950713359273
+      },
+      {
+        "detection": 0.7083607636603029,
+        "false_alarm": 0.03173531397704254,
+        "location": 0.6912442396313364
+      }
+    ],
+    "16_neural": [
+      {
+        "detection": 0.6804260985352862,
+        "false_alarm": 0.05941255006675567,
+        "location": 0.6398135818908123
+      },
+      {
+        "detection": 0.36969301110385366,
+        "false_alarm": 0.2906739278420694,
+        "location": 0.1619856303069889
+      },
+      {
+        "detection": 0.6772151898734177,
+        "false_alarm": 0.0323943661971831,
+        "location": 0.6639240506329114
+      },
+      {
+        "detection": 0.6024643320363164,
+        "false_alarm": 0.028120713305898493,
+        "location": 0.5888456549935149
+      },
+      {
+        "detection": 0.7689269256089533,
+        "false_alarm": 0.5104659014179609,
+        "location": 0.26925608953258723
+      }
+    ],
+    "48_bayes": [
+      {
+        "detection": 0.9900133155792277,
+        "false_alarm": 0.0,
+        "location": 0.9893475366178429
+      },
+      {
+        "detection": 0.9902024820378837,
+        "false_alarm": 0.0006807351940095302,
+        "location": 0.9902024820378837
+      },
+      {
+        "detection": 0.9879746835443038,
+        "false_alarm": 0.0,
+        "location": 0.9879746835443038
+      },
+      {
+        "detection": 0.9883268482490273,
+        "false_alarm": 0.0,
+        "location": 0.9883268482490273
+      },
+      {
+        "detection": 0.9888084265964451,
+        "false_alarm": 0.0,
+        "location": 0.9888084265964451
+      }
+    ],
+    "48_neural": [
+      {
+        "detection": 0.9647137150466045,
+        "false_alarm": 0.004005340453938585,
+        "location": 0.9640479360852197
+      },
+      {
+        "detection": 0.6048334421946441,
+        "false_alarm": 0.4200136147038802,
+        "location": 0.23122142390594383
+      },
+      {
+        "detection": 0.989240506329114,
+        "false_alarm": 0.0,
+        "location": 0.989240506329114
+      },
+      {
+        "detection": 0.9675745784695201,
+        "false_alarm": 0.0006858710562414266,
+        "location": 0.9675745784695201
+      },
+      {
+        "detection": 0.8242264647794602,
+        "false_alarm": 0.08305199189736664,
+        "location": 0.7748518762343647
+      }
+    ],
+    "112_bayes": [
+      {
+        "detection": 1.0,
+        "false_alarm": 0.0,
+        "location": 1.0
+      },
+      {
+        "detection": 1.0,
+        "false_alarm": 0.0,
+        "location": 1.0
+      },
+      {
+        "detection": 1.0,
+        "false_alarm": 0.0,
+        "location": 1.0
+      },
+      {
+        "detection": 1.0,
+        "false_alarm": 0.0,
+        "location": 1.0
+      },
+      {
+        "detection": 1.0,
+        "false_alarm": 0.0,
+        "location": 1.0
+      }
+    ],
+    "112_neural": [
+      {
+        "detection": 0.9986684420772304,
+        "false_alarm": 0.0,
+        "location": 0.9986684420772304
+      },
+      {
+        "detection": 0.8517308948399739,
+        "false_alarm": 0.07828454731109598,
+        "location": 0.8171129980404964
+      },
+      {
+        "detection": 1.0,
+        "false_alarm": 0.0,
+        "location": 1.0
+      },
+      {
+        "detection": 1.0,
+        "false_alarm": 0.0,
+        "location": 1.0
+      },
+      {
+        "detection": 0.9756418696510862,
+        "false_alarm": 0.004726536124240378,
+        "location": 0.9749835418038183
+      }
+    ]
+  }
+}

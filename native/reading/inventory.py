@@ -9,6 +9,10 @@ books=(d.parent/'books/answers21.md').read_text()
 assert '第961课' in books.split('## A513\n')[1].split('## A514')[0][:100]
 assert '第665–856课' in (d.parent/'books/answers20.md').read_text().split('## A497\n')[1][:100]
 groups['../books/answers20.md#a497']=(665,856)
+shared='../../native-cognition-1078/144-145.md'
+body=(d/shared).read_text()
+assert all(f'## 第{i}课｜' in body for i in (144,145))
+groups[shared]=(144,145)
 rows=[]
 for n in range(1,1213):
     single=d/f'answer{n:04}.md'
@@ -30,7 +34,9 @@ for key in ['单课文字','单课文字有断口','仅联合回答','未定位�
         a=[v for _,v in g]
         ranges.append(str(a[0]) if len(a)==1 else f'{a[0]}–{a[-1]}')
     s+=f'## {key} · {len(ids)}课\n\n'+'、'.join(ranges)+'\n\n'
-s+='''## 核查口径
+s+='''[缺口交付导航](gaps.md) · [第144–145课共同原答](../../native-cognition-1078/144-145.md)。第144课同时保留独立版本。第146课在共同原答中仅有研究方向。
+
+## 核查口径
 
 以 reading 中按消息定位的单课和联合回答为基础，另补回答册中的[第961课 A513](../books/answers21.md#a513)与[第665–856课 A497](../books/answers20.md#a497)。后者超过 rebuild.py 原有的区间长度限制。全历史回顾、实验报告、源码和自动生成的课程索引不计为原始问答。联合标题覆盖某课，不保证正文逐课展开。
 

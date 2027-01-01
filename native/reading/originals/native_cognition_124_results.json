@@ -1,0 +1,42 @@
+{
+  "lesson": 124,
+  "description": "symbolic active acquisition, no neural training",
+  "seeds": 5,
+  "tasks_per_seed": 500,
+  "initial_observations": 4,
+  "additional_observations": 4,
+  "candidate_rules": 256,
+  "elapsed_seconds": 3.71,
+  "results": {
+    "random_noise_0.0": {
+      "full_rule_accuracy": 0.6312,
+      "unseen_accuracy": 0.803,
+      "tasks": 2500
+    },
+    "active_noise_0.0": {
+      "full_rule_accuracy": 0.9944,
+      "unseen_accuracy": 0.9972,
+      "tasks": 2500
+    },
+    "oracle_noise_0.0": {
+      "full_rule_accuracy": 0.9976,
+      "unseen_accuracy": 0.9987,
+      "tasks": 2500
+    },
+    "random_noise_0.05": {
+      "full_rule_accuracy": 0.4264,
+      "unseen_accuracy": 0.7034,
+      "tasks": 2500
+    },
+    "active_noise_0.05": {
+      "full_rule_accuracy": 0.654,
+      "unseen_accuracy": 0.8393,
+      "tasks": 2500
+    },
+    "oracle_noise_0.05": {
+      "full_rule_accuracy": 0.6772,
+      "unseen_accuracy": 0.8412,
+      "tasks": 2500
+    }
+  }
+}

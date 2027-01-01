@@ -1,0 +1,169 @@
+{
+  "params": 65,
+  "updates": 1500,
+  "training_tasks": 96000,
+  "rows": [
+    {
+      "seed": 0,
+      "before": {
+        "train": {
+          "binding": 0.95996,
+          "query": 0.66211,
+          "oracle_binding": 0.95996,
+          "mean_nll": 0.59486
+        },
+        "ood": {
+          "binding": 0.95898,
+          "query": 0.67969,
+          "oracle_binding": 0.95898,
+          "mean_nll": 0.58215
+        }
+      },
+      "after": {
+        "train": {
+          "binding": 0.95996,
+          "query": 0.99609,
+          "oracle_binding": 0.95996,
+          "mean_nll": 0.01841
+        },
+        "ood": {
+          "binding": 0.95898,
+          "query": 0.99316,
+          "oracle_binding": 0.95898,
+          "mean_nll": 0.01139
+        }
+      },
+      "last_loss": 0.01336
+    },
+    {
+      "seed": 1,
+      "before": {
+        "train": {
+          "binding": 0.96484,
+          "query": 0.65625,
+          "oracle_binding": 0.96484,
+          "mean_nll": 0.5906
+        },
+        "ood": {
+          "binding": 0.96191,
+          "query": 0.67773,
+          "oracle_binding": 0.96191,
+          "mean_nll": 0.58584
+        }
+      },
+      "after": {
+        "train": {
+          "binding": 0.96484,
+          "query": 0.99219,
+          "oracle_binding": 0.96484,
+          "mean_nll": 0.01333
+        },
+        "ood": {
+          "binding": 0.96191,
+          "query": 0.99219,
+          "oracle_binding": 0.96191,
+          "mean_nll": 0.0143
+        }
+      },
+      "last_loss": 0.02423
+    },
+    {
+      "seed": 2,
+      "before": {
+        "train": {
+          "binding": 0.0,
+          "query": 0.63086,
+          "oracle_binding": 0.95801,
+          "mean_nll": 0.66028
+        },
+        "ood": {
+          "binding": 0.0,
+          "query": 0.61914,
+          "oracle_binding": 0.95801,
+          "mean_nll": 0.66798
+        }
+      },
+      "after": {
+        "train": {
+          "binding": 0.95801,
+          "query": 0.98828,
+          "oracle_binding": 0.95801,
+          "mean_nll": 0.0202
+        },
+        "ood": {
+          "binding": 0.95801,
+          "query": 0.9873,
+          "oracle_binding": 0.95801,
+          "mean_nll": 0.01732
+        }
+      },
+      "last_loss": 0.01537
+    },
+    {
+      "seed": 3,
+      "before": {
+        "train": {
+          "binding": 0.95605,
+          "query": 0.68359,
+          "oracle_binding": 0.95605,
+          "mean_nll": 0.59065
+        },
+        "ood": {
+          "binding": 0.97168,
+          "query": 0.68262,
+          "oracle_binding": 0.97168,
+          "mean_nll": 0.59142
+        }
+      },
+      "after": {
+        "train": {
+          "binding": 0.95605,
+          "query": 0.99121,
+          "oracle_binding": 0.95605,
+          "mean_nll": 0.01921
+        },
+        "ood": {
+          "binding": 0.97168,
+          "query": 0.99121,
+          "oracle_binding": 0.97168,
+          "mean_nll": 0.01168
+        }
+      },
+      "last_loss": 0.01348
+    },
+    {
+      "seed": 4,
+      "before": {
+        "train": {
+          "binding": 0.0,
+          "query": 0.55859,
+          "oracle_binding": 0.95703,
+          "mean_nll": 0.72134
+        },
+        "ood": {
+          "binding": 0.0,
+          "query": 0.56641,
+          "oracle_binding": 0.95508,
+          "mean_nll": 0.72099
+        }
+      },
+      "after": {
+        "train": {
+          "binding": 0.95703,
+          "query": 0.98828,
+          "oracle_binding": 0.95703,
+          "mean_nll": 0.02508
+        },
+        "ood": {
+          "binding": 0.95508,
+          "query": 0.9834,
+          "oracle_binding": 0.95508,
+          "mean_nll": 0.02571
+        }
+      },
+      "last_loss": 0.02519
+    }
+  ],
+  "seconds": 8.789,
+  "caveats": "Candidate truth tables and target operator template are supplied; supervised query prediction only; no free-form concept discovery."
+}
