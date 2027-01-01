@@ -55,3 +55,22 @@ trainable raw-byte model; retain earlier selector as baseline.
 Re-run: `PYTHONPATH=src python experiments/evidence_calibration/run.py`.
 Results are deterministic JSONL with calibration counts and per-seed outcomes.
 Full package regression: 36 pytest tests passed and Ruff passed. No paid compute.
+
+## Exact silent inversion regression
+
+Run `PYTHONPATH=src python experiments/evidence_calibration/silent_inversion.py`.
+Ten paired balanced binary episodes per world, same visible bytes, channel IDs,
+queries and candidate mappings. Only hidden labels flip, giving 20% and 80%
+shared source error. All four existing selectors answer every episode and
+have conditional errors 20% and 80%, summing to 100%. This is an exact
+counterexample, not a large sample or model training. Fit uses 125 weighted
+enumeration rows, not independent empirical observations. No unlabeled
+monitor can distinguish the paired traces.
+
+Positive control: independent known 90%-accurate anchor agrees 74% vs 26%;
+with 21 independent anchored episodes, one query per tick with three-tick
+label delay, a fixed block majority detector decides at tick 24, exact
+false-alarm probability 0.8803%, detection probability 99.1197%. Copied anchor
+agrees 100% in both worlds and cannot flag inversion. Anchor quality, independence,
+stationarity and cost are explicit assumptions; these are orientation
+detection outcomes rather than per-target accuracy. No general promotion.

@@ -27,6 +27,26 @@ class UnifiedModel(nn.Module):
         features[..., 0] = similarity
         return self(features, state.expand(len(similarity), -1), 2)
 
+    @staticmethod
+    def certified_transition(before, after, state):
+        """Certified coordinate-copy outputs on exact noiseless demonstrations.
+
+        Returns candidate values and a Boolean certification for each output.
+        Values at uncertified positions are placeholders, not valid predictions.
+        A conflicting/empty set or a set predicting both zero and one abstains.
+        This is a structural control, not a learned general world model.
+        """
+        if (
+            before.ndim != 2 or before.shape != after.shape or not before.numel()
+            or state.ndim != 1 or state.shape[0] != before.shape[1]
+            or any(not ((x == 0) | (x == 1)).all() for x in (before, after, state))
+        ):
+            raise ValueError("expected nonempty matched binary demonstrations and state")
+        matches = (after[:, :, None] == before[:, None, :]).all(0)
+        has_zero = (matches & (state == 0)[None, :]).any(1)
+        has_one = (matches & (state == 1)[None, :]).any(1)
+        return has_one.to(state.dtype), has_zero ^ has_one
+
     def calibrated_votes(self, features, votes):
         """Binary sources only. Requires fresh accuracy on separately resolved events."""
         corrected = features.clone()
@@ -69,10 +89,18 @@ class SuffixMemory:
 
         self.counts = defaultdict(Counter)
         for window in windows:
+            if not isinstance(window, bytes) or len(window) != 9:
+                raise ValueError("suffix training windows must be exactly nine bytes")
             for length in range(9):
                 self.counts[window[8 - length : 8]][window[8]] += 1
+        if not self.counts:
+            raise ValueError("suffix memory requires at least one training window")
 
     def read(self, values):
+        if values.ndim != 2 or values.shape[1] < 8:
+            raise ValueError("suffix queries require at least eight bytes per row")
+        if not len(values):
+            return torch.empty((0, 256), device=values.device)
         rows = []
         for tail in values[:, -8:].cpu().tolist():
             key = bytes(tail)

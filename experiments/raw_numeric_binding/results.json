@@ -1,0 +1,749 @@
+[
+  {
+    "seed": 271,
+    "regime": "iid",
+    "stats": {
+      "learned": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "no_context": {
+        "n": 200,
+        "correct": 0,
+        "pair_correct": 0,
+        "reject": 200
+      },
+      "oracle_roles": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "shared_reader": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "fixed_similarity": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "prior_hybrid": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      }
+    }
+  },
+  {
+    "seed": 271,
+    "regime": "long_names_values",
+    "stats": {
+      "learned": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "no_context": {
+        "n": 200,
+        "correct": 0,
+        "pair_correct": 0,
+        "reject": 200
+      },
+      "oracle_roles": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "shared_reader": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "fixed_similarity": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "prior_hybrid": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      }
+    }
+  },
+  {
+    "seed": 271,
+    "regime": "joint_long_dense_overwrite",
+    "stats": {
+      "learned": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "no_context": {
+        "n": 200,
+        "correct": 0,
+        "pair_correct": 0,
+        "reject": 200
+      },
+      "oracle_roles": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "shared_reader": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "fixed_similarity": {
+        "n": 200,
+        "correct": 0,
+        "pair_correct": 0,
+        "reject": 0
+      },
+      "prior_hybrid": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      }
+    }
+  },
+  {
+    "seed": 271,
+    "regime": "unknown_operators",
+    "stats": {
+      "learned": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "no_context": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "oracle_roles": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "shared_reader": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "fixed_similarity": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "prior_hybrid": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      }
+    }
+  },
+  {
+    "seed": 271,
+    "losses": [
+      [
+        1,
+        1.952075446655185,
+        1.4079097690297
+      ],
+      [
+        60,
+        0.35386378759748954,
+        0.05753124027710049
+      ],
+      [
+        120,
+        0.14756763376444487,
+        0.02410642503310438
+      ],
+      [
+        240,
+        0.06369093394379492,
+        0.012165212967555811
+      ]
+    ],
+    "ablation_losses": [
+      [
+        1,
+        1.952075446655185,
+        1.3941332755901268
+      ],
+      [
+        60,
+        0.35386378759748954,
+        0.33636965193038026
+      ],
+      [
+        120,
+        0.14756763376444487,
+        0.25958949688200955
+      ],
+      [
+        240,
+        0.06369093394379492,
+        0.2099884805195891
+      ]
+    ],
+    "updates": 480,
+    "params": 1888,
+    "reader_updates": 240,
+    "reader_params": 113,
+    "reader_losses": [
+      [
+        1,
+        0.6705640554428101
+      ],
+      [
+        60,
+        0.019367016851902008
+      ],
+      [
+        120,
+        0.0170456375926733
+      ],
+      [
+        240,
+        0.000418481242377311
+      ]
+    ],
+    "invalid_cases": {
+      "unseen_uppercase": true,
+      "unseen_digit_symbol": true,
+      "split_name": true,
+      "split_number": true,
+      "undefined_name": true,
+      "missing_operator": true,
+      "unsupported_nesting": true,
+      "malformed_double_equals": true
+    },
+    "train_programs": 320,
+    "seconds": 2.861065460000191
+  },
+  {
+    "seed": 349,
+    "regime": "iid",
+    "stats": {
+      "learned": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "no_context": {
+        "n": 200,
+        "correct": 0,
+        "pair_correct": 0,
+        "reject": 200
+      },
+      "oracle_roles": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "shared_reader": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "fixed_similarity": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "prior_hybrid": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      }
+    }
+  },
+  {
+    "seed": 349,
+    "regime": "long_names_values",
+    "stats": {
+      "learned": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "no_context": {
+        "n": 200,
+        "correct": 0,
+        "pair_correct": 0,
+        "reject": 200
+      },
+      "oracle_roles": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "shared_reader": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "fixed_similarity": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "prior_hybrid": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      }
+    }
+  },
+  {
+    "seed": 349,
+    "regime": "joint_long_dense_overwrite",
+    "stats": {
+      "learned": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "no_context": {
+        "n": 200,
+        "correct": 0,
+        "pair_correct": 0,
+        "reject": 200
+      },
+      "oracle_roles": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "shared_reader": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "fixed_similarity": {
+        "n": 200,
+        "correct": 0,
+        "pair_correct": 0,
+        "reject": 0
+      },
+      "prior_hybrid": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      }
+    }
+  },
+  {
+    "seed": 349,
+    "regime": "unknown_operators",
+    "stats": {
+      "learned": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "no_context": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "oracle_roles": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "shared_reader": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "fixed_similarity": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "prior_hybrid": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      }
+    }
+  },
+  {
+    "seed": 349,
+    "losses": [
+      [
+        1,
+        1.94626972453597,
+        1.374254544662195
+      ],
+      [
+        60,
+        0.35315911846492803,
+        0.05477222097906331
+      ],
+      [
+        120,
+        0.14741839654050187,
+        0.03234973965534205
+      ],
+      [
+        240,
+        0.06366070440408457,
+        0.014563068161049743
+      ]
+    ],
+    "ablation_losses": [
+      [
+        1,
+        1.94626972453597,
+        1.386534062959441
+      ],
+      [
+        60,
+        0.35315911846492803,
+        0.34600642600968956
+      ],
+      [
+        120,
+        0.14741839654050187,
+        0.3368013833855577
+      ],
+      [
+        240,
+        0.06366070440408457,
+        0.25845504165660416
+      ]
+    ],
+    "updates": 480,
+    "params": 1888,
+    "reader_updates": 240,
+    "reader_params": 113,
+    "reader_losses": [
+      [
+        1,
+        0.7243831157684326
+      ],
+      [
+        60,
+        0.00934416614472866
+      ],
+      [
+        120,
+        0.0024807050358504057
+      ],
+      [
+        240,
+        0.0014104737201705575
+      ]
+    ],
+    "invalid_cases": {
+      "unseen_uppercase": true,
+      "unseen_digit_symbol": true,
+      "split_name": true,
+      "split_number": true,
+      "undefined_name": true,
+      "missing_operator": true,
+      "unsupported_nesting": true,
+      "malformed_double_equals": true
+    },
+    "train_programs": 320,
+    "seconds": 1.8512832740002523
+  },
+  {
+    "seed": 503,
+    "regime": "iid",
+    "stats": {
+      "learned": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "no_context": {
+        "n": 200,
+        "correct": 0,
+        "pair_correct": 0,
+        "reject": 200
+      },
+      "oracle_roles": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "shared_reader": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "fixed_similarity": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "prior_hybrid": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      }
+    }
+  },
+  {
+    "seed": 503,
+    "regime": "long_names_values",
+    "stats": {
+      "learned": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "no_context": {
+        "n": 200,
+        "correct": 0,
+        "pair_correct": 0,
+        "reject": 200
+      },
+      "oracle_roles": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "shared_reader": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "fixed_similarity": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "prior_hybrid": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      }
+    }
+  },
+  {
+    "seed": 503,
+    "regime": "joint_long_dense_overwrite",
+    "stats": {
+      "learned": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "no_context": {
+        "n": 200,
+        "correct": 0,
+        "pair_correct": 0,
+        "reject": 200
+      },
+      "oracle_roles": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "shared_reader": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      },
+      "fixed_similarity": {
+        "n": 200,
+        "correct": 0,
+        "pair_correct": 0,
+        "reject": 0
+      },
+      "prior_hybrid": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 0
+      }
+    }
+  },
+  {
+    "seed": 503,
+    "regime": "unknown_operators",
+    "stats": {
+      "learned": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "no_context": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "oracle_roles": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "shared_reader": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "fixed_similarity": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      },
+      "prior_hybrid": {
+        "n": 200,
+        "correct": 200,
+        "pair_correct": 200,
+        "reject": 200
+      }
+    }
+  },
+  {
+    "seed": 503,
+    "losses": [
+      [
+        1,
+        1.9396032217013817,
+        1.3809996434907643
+      ],
+      [
+        60,
+        0.35235742536284476,
+        0.0572834427591332
+      ],
+      [
+        120,
+        0.14724843188547607,
+        0.03118022123705275
+      ],
+      [
+        240,
+        0.06362634739585325,
+        0.013122237669593041
+      ]
+    ],
+    "ablation_losses": [
+      [
+        1,
+        1.9396032217013817,
+        1.3836628836451443
+      ],
+      [
+        60,
+        0.35235742536284476,
+        0.3246936676353318
+      ],
+      [
+        120,
+        0.14724843188547607,
+        0.3100381987446395
+      ],
+      [
+        240,
+        0.06362634739585325,
+        0.26173057503513664
+      ]
+    ],
+    "updates": 480,
+    "params": 1888,
+    "reader_updates": 240,
+    "reader_params": 113,
+    "reader_losses": [
+      [
+        1,
+        1.2075221538543701
+      ],
+      [
+        60,
+        0.015004036948084831
+      ],
+      [
+        120,
+        0.0440448634326458
+      ],
+      [
+        240,
+        0.004272615537047386
+      ]
+    ],
+    "invalid_cases": {
+      "unseen_uppercase": true,
+      "unseen_digit_symbol": true,
+      "split_name": true,
+      "split_number": true,
+      "undefined_name": true,
+      "missing_operator": true,
+      "unsupported_nesting": true,
+      "malformed_double_equals": true
+    },
+    "train_programs": 320,
+    "seconds": 1.7417581449999489
+  }
+]

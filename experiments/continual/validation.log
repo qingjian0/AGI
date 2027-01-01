@@ -1,0 +1,6 @@
+............................................................             [100%]
+60 passed in 1.00s
+All checks passed!
+Raw role/binding repeat: exact metrics after timing removal.
+Continual repeat: byte-identical results.jsonl.
+Historical course SHA256: 643/643 checked (317 compact pages; previous original-answer gaps remain).

@@ -42,3 +42,12 @@ Each experiment directory should contain:
 [317 — learned numeric coordinates, independent evidence, and open-set challenges](317/README.md). The core implementation is in src/agi_ai/numeric_cognition.py, with deterministic CPU experiments and fixed-budget tests.
 
 [Evidence calibration — learned dependence and source-shift counterexamples](evidence_calibration/README.md). Optional research implementation; not promoted.
+
+[Unified reader](unified/README.md) and [hybrid byte generator](hybrid/README.md) are the existing shared-model benchmarks. The core is in src/agi_ai/unified.py; its given-similarity controls and source calibration are not autonomous cognitive discovery.
+
+[Continual adaptation](continual/README.md) extends HybridModel with a matched-target replay experiment and preserved weights. [Silent source inversion](evidence_calibration/README.md#exact-silent-inversion-regression) and the certified coordinate transition test are mandatory negative controls; do not promote an ambiguous or insufficiently grounded answer.
+
+[Raw numeric binding](raw_numeric_binding/README.md) connects learned byte/span
+roles to existing numeric coordinates and the shared scorer, including the
+unchanged published hybrid checkpoint. It retains the supplied grammar and
+fixed latest-read baseline; there is no autonomous operator-discovery claim.

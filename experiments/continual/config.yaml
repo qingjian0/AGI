@@ -1,0 +1,8 @@
+model: existing HybridModel
+seeds: [271, 349, 503, 601, 701]
+initial_joint_updates: 160
+adapt_updates: 120
+adapt_targets_per_update: 64
+arms: [frozen_initial, new_only, replay25]
+primary_gate: "replay25 improves new heldout BPB >=0.1 over frozen in all five seeds, with old code BPB regression <=0.1 and old memory/evidence accuracy regression <=2 percentage points"
+scope: "per-seed matched target budget; same initial weights; no compute-time equality claim"

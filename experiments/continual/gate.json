@@ -1,0 +1,45 @@
+{
+  "gate": [
+    {
+      "seed": 271,
+      "new_bpb_gain": 0.4232447147369385,
+      "old_bpb_regression": 0.023899316787719727,
+      "memory_gain": 0.0,
+      "evidence_gain": 0.0,
+      "pass": true
+    },
+    {
+      "seed": 349,
+      "new_bpb_gain": 0.5962753295898438,
+      "old_bpb_regression": -0.08760976791381836,
+      "memory_gain": 0.0,
+      "evidence_gain": 0.0,
+      "pass": true
+    },
+    {
+      "seed": 503,
+      "new_bpb_gain": 0.4401540756225586,
+      "old_bpb_regression": -0.04364323616027832,
+      "memory_gain": 0.0,
+      "evidence_gain": 0.0,
+      "pass": true
+    },
+    {
+      "seed": 601,
+      "new_bpb_gain": 0.5817849636077881,
+      "old_bpb_regression": -0.0009663105010986328,
+      "memory_gain": 0.0,
+      "evidence_gain": 0.0,
+      "pass": true
+    },
+    {
+      "seed": 701,
+      "new_bpb_gain": 0.5572190284729004,
+      "old_bpb_regression": -0.060323238372802734,
+      "memory_gain": 0.0,
+      "evidence_gain": 0.0,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

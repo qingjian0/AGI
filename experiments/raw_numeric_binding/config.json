@@ -1,0 +1,36 @@
+{
+  "base_commit": "71c9b470a826d8ad8cb5d2f6e56c6ad945f99a49",
+  "seeds": [
+    271,
+    349,
+    503
+  ],
+  "training_programs_per_seed": 320,
+  "tagger_sgd_steps_per_fit": 240,
+  "tagger_fits_per_seed": 2,
+  "role_batch": 128,
+  "role_rng_offset": 100000,
+  "reader_adam_steps_per_seed": 240,
+  "reader_batch": 32,
+  "reader_rng_offset": 300000,
+  "test_rng_offset": 90000,
+  "test_pairs_per_regime": 200,
+  "regimes": [
+    "iid",
+    "long_names_values",
+    "joint_long_dense_overwrite",
+    "unknown_operators"
+  ],
+  "arms": [
+    "learned",
+    "no_context",
+    "oracle_roles",
+    "shared_reader",
+    "fixed_similarity",
+    "prior_hybrid"
+  ],
+  "lexical_confidence": 0.6,
+  "span_role_confidence": 0.5,
+  "training_device": "CPU",
+  "prior_hybrid_weights_sha256": "4037cc9d400109b175108b72cbd16c8d665ac698bc26443fc0f4285c156181b7"
+}
