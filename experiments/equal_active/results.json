@@ -1,0 +1,1220 @@
+{
+  "config": {
+    "steps": 100,
+    "seeds": 5,
+    "batch": 32,
+    "width": 24,
+    "output": "experiments/equal_active/results.json",
+    "weights_dir": "experiments/equal_active/weights"
+  },
+  "torch": "2.16.0+cpu",
+  "source_sha256": {
+    "src/agi_ai/state.py": "d4ba39484e68548cfe0c8c07408550fe0becbd38808398d5ef647b4e62023f44",
+    "src/agi_ai/capacity.py": "79f74306e1835b77bc2c74c7e4ac13f1672031012c3a14a514db2570f66a9f3b",
+    "src/agi_ai/core.py": "9d9d04ea946e9a7f06b4f01adbb06d62522f72e012dff39e4ec3317ed7217601",
+    "experiments/partitioned_core/run.py": "965cc85511bcc37da8bc79932ee365f7b68f5314aa357937a582616947a41609"
+  },
+  "seconds": 67.84892440899998,
+  "rows": [
+    {
+      "seed": 0,
+      "mode": "full",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.384730577468872,
+      "rule_correct": 512,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "full",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.21042251586914,
+      "rule_correct": 547,
+      "graph_correct": {
+        "3": 177,
+        "6": 33,
+        "12": 0
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "full",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.235004425048828,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "full",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.8645715713500977,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 181,
+        "6": 41,
+        "12": 0
+      },
+      "writer_cosine_mean": [
+        -0.9396549463272095,
+        -0.27595168352127075,
+        0.2790382206439972
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.6000000238418579,
+        0.4000000059604645
+      ]
+    },
+    {
+      "seed": 0,
+      "mode": "fixed",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.403593063354492,
+      "rule_correct": 512,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "fixed",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.580572128295898,
+      "rule_correct": 548,
+      "graph_correct": {
+        "3": 96,
+        "6": 7,
+        "12": 0
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "fixed",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.524999618530273,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "fixed",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.681438684463501,
+      "rule_correct": 1022,
+      "graph_correct": {
+        "3": 88,
+        "6": 6,
+        "12": 0
+      },
+      "writer_cosine_mean": [
+        -0.9187188148498535,
+        0.04884080961346626,
+        -0.015624838881194592
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.4000000059604645,
+        0.6000000238418579
+      ]
+    },
+    {
+      "seed": 0,
+      "mode": "routed",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.403593063354492,
+      "rule_correct": 511,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "routed",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.586833000183105,
+      "rule_correct": 464,
+      "graph_correct": {
+        "3": 100,
+        "6": 11,
+        "12": 0
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "routed",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.334844589233398,
+      "rule_correct": 1022,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "routed",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.7390549182891846,
+      "rule_correct": 999,
+      "graph_correct": {
+        "3": 85,
+        "6": 5,
+        "12": 0
+      },
+      "writer_cosine_mean": [
+        -0.9242048263549805,
+        -0.24618884921073914,
+        0.23335394263267517
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "full",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.401841640472412,
+      "rule_correct": 631,
+      "graph_correct": {
+        "3": 239,
+        "6": 135,
+        "12": 6
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "full",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.639784812927246,
+      "rule_correct": 533,
+      "graph_correct": {
+        "3": 304,
+        "6": 123,
+        "12": 3
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "full",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.18980598449707,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 89,
+        "6": 12,
+        "12": 0
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "full",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.982611894607544,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 299,
+        "6": 134,
+        "12": 5
+      },
+      "writer_cosine_mean": [
+        -0.8458473086357117,
+        -0.21096590161323547,
+        0.09405146539211273
+      ],
+      "writer_cosine_negative_fraction": [
+        0.8999999761581421,
+        0.6000000238418579,
+        0.5
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "fixed",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.3804097175598145,
+      "rule_correct": 631,
+      "graph_correct": {
+        "3": 85,
+        "6": 11,
+        "12": 1
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "fixed",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 9.15678596496582,
+      "rule_correct": 514,
+      "graph_correct": {
+        "3": 162,
+        "6": 11,
+        "12": 0
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "fixed",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.348632335662842,
+      "rule_correct": 1002,
+      "graph_correct": {
+        "3": 41,
+        "6": 2,
+        "12": 0
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "fixed",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.785341262817383,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 130,
+        "6": 13,
+        "12": 0
+      },
+      "writer_cosine_mean": [
+        -0.9380426406860352,
+        -0.0018774926429614425,
+        -0.0022986591793596745
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.4000000059604645,
+        0.6000000238418579
+      ]
+    },
+    {
+      "seed": 1,
+      "mode": "routed",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.3804097175598145,
+      "rule_correct": 631,
+      "graph_correct": {
+        "3": 77,
+        "6": 9,
+        "12": 0
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "routed",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.934103012084961,
+      "rule_correct": 553,
+      "graph_correct": {
+        "3": 176,
+        "6": 8,
+        "12": 0
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "routed",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.8391313552856445,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 39,
+        "6": 2,
+        "12": 0
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "routed",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.8286709785461426,
+      "rule_correct": 1021,
+      "graph_correct": {
+        "3": 158,
+        "6": 19,
+        "12": 0
+      },
+      "writer_cosine_mean": [
+        -0.9431890249252319,
+        -0.1381523609161377,
+        0.15971630811691284
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.6000000238418579,
+        0.4000000059604645
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "full",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.3692891597747803,
+      "rule_correct": 417,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "full",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.188440322875977,
+      "rule_correct": 523,
+      "graph_correct": {
+        "3": 118,
+        "6": 17,
+        "12": 0
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "full",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.476001262664795,
+      "rule_correct": 1023,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "full",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.548537254333496,
+      "rule_correct": 1023,
+      "graph_correct": {
+        "3": 99,
+        "6": 10,
+        "12": 0
+      },
+      "writer_cosine_mean": [
+        -0.7675732374191284,
+        -0.224643737077713,
+        0.25756627321243286
+      ],
+      "writer_cosine_negative_fraction": [
+        0.8999999761581421,
+        0.699999988079071,
+        0.30000001192092896
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "fixed",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.3857319355010986,
+      "rule_correct": 392,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "fixed",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.652308464050293,
+      "rule_correct": 469,
+      "graph_correct": {
+        "3": 83,
+        "6": 5,
+        "12": 0
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "fixed",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.963022232055664,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 1,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "fixed",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.6766090393066406,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 62,
+        "6": 1,
+        "12": 0
+      },
+      "writer_cosine_mean": [
+        -0.8764522671699524,
+        -0.30203789472579956,
+        0.31694459915161133
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.699999988079071,
+        0.30000001192092896
+      ]
+    },
+    {
+      "seed": 2,
+      "mode": "routed",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.3857319355010986,
+      "rule_correct": 417,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "routed",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.883318901062012,
+      "rule_correct": 576,
+      "graph_correct": {
+        "3": 79,
+        "6": 3,
+        "12": 0
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "routed",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.764004707336426,
+      "rule_correct": 1022,
+      "graph_correct": {
+        "3": 1,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "routed",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.6816885471343994,
+      "rule_correct": 1005,
+      "graph_correct": {
+        "3": 57,
+        "6": 1,
+        "12": 0
+      },
+      "writer_cosine_mean": [
+        -0.8845974206924438,
+        -0.22091662883758545,
+        0.15971532464027405
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.6000000238418579,
+        0.4000000059604645
+      ]
+    },
+    {
+      "seed": 3,
+      "mode": "full",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.139646530151367,
+      "rule_correct": 423,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 3,
+      "mode": "full",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.54924488067627,
+      "rule_correct": 426,
+      "graph_correct": {
+        "3": 377,
+        "6": 180,
+        "12": 2
+      }
+    },
+    {
+      "seed": 3,
+      "mode": "full",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.882445812225342,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 3,
+      "mode": "full",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.406493663787842,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 311,
+        "6": 148,
+        "12": 2
+      },
+      "writer_cosine_mean": [
+        -0.7647927403450012,
+        -0.08557439595460892,
+        0.09398958832025528
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.6000000238418579,
+        0.4000000059604645
+      ]
+    },
+    {
+      "seed": 3,
+      "mode": "fixed",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.159924268722534,
+      "rule_correct": 409,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 3,
+      "mode": "fixed",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.428866386413574,
+      "rule_correct": 447,
+      "graph_correct": {
+        "3": 209,
+        "6": 24,
+        "12": 1
+      }
+    },
+    {
+      "seed": 3,
+      "mode": "fixed",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.1591267585754395,
+      "rule_correct": 1021,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 3,
+      "mode": "fixed",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.447371482849121,
+      "rule_correct": 1023,
+      "graph_correct": {
+        "3": 157,
+        "6": 23,
+        "12": 0
+      },
+      "writer_cosine_mean": [
+        -0.8673428297042847,
+        -0.02437617816030979,
+        0.013138210400938988
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.5,
+        0.4000000059604645
+      ]
+    },
+    {
+      "seed": 3,
+      "mode": "routed",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.159924268722534,
+      "rule_correct": 409,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 3,
+      "mode": "routed",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.710213661193848,
+      "rule_correct": 376,
+      "graph_correct": {
+        "3": 196,
+        "6": 18,
+        "12": 0
+      }
+    },
+    {
+      "seed": 3,
+      "mode": "routed",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.362984657287598,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 3,
+      "mode": "routed",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.465897560119629,
+      "rule_correct": 1008,
+      "graph_correct": {
+        "3": 158,
+        "6": 15,
+        "12": 1
+      },
+      "writer_cosine_mean": [
+        -0.8697592616081238,
+        0.09958931058645248,
+        -0.06808401644229889
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.4000000059604645,
+        0.6000000238418579
+      ]
+    },
+    {
+      "seed": 4,
+      "mode": "full",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.381505012512207,
+      "rule_correct": 657,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 4,
+      "mode": "full",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.662361145019531,
+      "rule_correct": 694,
+      "graph_correct": {
+        "3": 153,
+        "6": 35,
+        "12": 0
+      }
+    },
+    {
+      "seed": 4,
+      "mode": "full",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.325652599334717,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 4,
+      "mode": "full",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.7877910137176514,
+      "rule_correct": 1008,
+      "graph_correct": {
+        "3": 153,
+        "6": 40,
+        "12": 0
+      },
+      "writer_cosine_mean": [
+        -0.8682363629341125,
+        -0.27005550265312195,
+        0.23077508807182312
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.6000000238418579,
+        0.4000000059604645
+      ]
+    },
+    {
+      "seed": 4,
+      "mode": "fixed",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.3815882205963135,
+      "rule_correct": 657,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 4,
+      "mode": "fixed",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.723230361938477,
+      "rule_correct": 710,
+      "graph_correct": {
+        "3": 94,
+        "6": 7,
+        "12": 0
+      }
+    },
+    {
+      "seed": 4,
+      "mode": "fixed",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.88393497467041,
+      "rule_correct": 1012,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 4,
+      "mode": "fixed",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.705002546310425,
+      "rule_correct": 1014,
+      "graph_correct": {
+        "3": 75,
+        "6": 2,
+        "12": 0
+      },
+      "writer_cosine_mean": [
+        -0.917000949382782,
+        -0.3560523986816406,
+        0.37149518728256226
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.6000000238418579,
+        0.4000000059604645
+      ]
+    },
+    {
+      "seed": 4,
+      "mode": "routed",
+      "tasks": [
+        0
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.3815882205963135,
+      "rule_correct": 657,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 4,
+      "mode": "routed",
+      "tasks": [
+        1
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 9.043621063232422,
+      "rule_correct": 667,
+      "graph_correct": {
+        "3": 87,
+        "6": 3,
+        "12": 0
+      }
+    },
+    {
+      "seed": 4,
+      "mode": "routed",
+      "tasks": [
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.6861066818237305,
+      "rule_correct": 1018,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      }
+    },
+    {
+      "seed": 4,
+      "mode": "routed",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 28970,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.6949622631073,
+      "rule_correct": 1018,
+      "graph_correct": {
+        "3": 82,
+        "6": 6,
+        "12": 0
+      },
+      "writer_cosine_mean": [
+        -0.9256628155708313,
+        -0.1520797312259674,
+        0.1689530462026596
+      ],
+      "writer_cosine_negative_fraction": [
+        1.0,
+        0.5,
+        0.4000000059604645
+      ]
+    }
+  ]
+}

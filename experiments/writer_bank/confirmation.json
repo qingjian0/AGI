@@ -1,0 +1,1313 @@
+{
+  "config": {
+    "steps": 100,
+    "seeds": 5,
+    "seed_start": 5,
+    "batch": 32,
+    "width": 24,
+    "output": "experiments/writer_bank/confirmation.json",
+    "weights_dir": null
+  },
+  "torch": "2.16.0+cpu",
+  "source_sha256": {
+    "src/agi_ai/state.py": "d4ba39484e68548cfe0c8c07408550fe0becbd38808398d5ef647b4e62023f44",
+    "src/agi_ai/capacity.py": "79f74306e1835b77bc2c74c7e4ac13f1672031012c3a14a514db2570f66a9f3b",
+    "src/agi_ai/raw_numeric.py": "743a8c388d60eb1124fd4fa8e3a08e94196e6d2d4ded79811ac15dbbc1a33b29",
+    "src/agi_ai/cognition.py": "db5a754a625cd496f19b0bccaa6a46bad4874b80be610aef329b8099cfd42a04",
+    "src/agi_ai/core.py": "9d9d04ea946e9a7f06b4f01adbb06d62522f72e012dff39e4ec3317ed7217601",
+    "experiments/partitioned_core/run.py": "965cc85511bcc37da8bc79932ee365f7b68f5314aa357937a582616947a41609"
+  },
+  "seconds": 71.68963898499999,
+  "rows": [
+    {
+      "seed": 5,
+      "mode": "base",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.52616024017334,
+      "rule_correct": 637,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.581993103027344,
+        "cognition.py": 4.102009296417236
+      }
+    },
+    {
+      "seed": 5,
+      "mode": "base",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.750065803527832,
+      "rule_correct": 541,
+      "graph_correct": {
+        "3": 224,
+        "6": 73,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 9.822975158691406,
+        "cognition.py": 9.46517276763916
+      }
+    },
+    {
+      "seed": 5,
+      "mode": "base",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.420438289642334,
+      "rule_correct": 1023,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 8.437946319580078,
+        "cognition.py": 7.985403537750244
+      }
+    },
+    {
+      "seed": 5,
+      "mode": "base",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.884829044342041,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 197,
+        "6": 51,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.915724754333496,
+        "cognition.py": 4.51124906539917
+      }
+    },
+    {
+      "seed": 5,
+      "mode": "pooled",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.541485548019409,
+      "rule_correct": 645,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.5998711585998535,
+        "cognition.py": 4.100399971008301
+      }
+    },
+    {
+      "seed": 5,
+      "mode": "pooled",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.670357704162598,
+      "rule_correct": 542,
+      "graph_correct": {
+        "3": 226,
+        "6": 77,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 9.724989891052246,
+        "cognition.py": 9.372601509094238
+      }
+    },
+    {
+      "seed": 5,
+      "mode": "pooled",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.4248046875,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 8.340017318725586,
+        "cognition.py": 7.938251495361328
+      }
+    },
+    {
+      "seed": 5,
+      "mode": "pooled",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.925848960876465,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 199,
+        "6": 59,
+        "12": 2
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.94551944732666,
+        "cognition.py": 4.5346856117248535
+      }
+    },
+    {
+      "seed": 5,
+      "mode": "task",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.52616024017334,
+      "rule_correct": 517,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.581993103027344,
+        "cognition.py": 4.102009296417236
+      }
+    },
+    {
+      "seed": 5,
+      "mode": "task",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.242330551147461,
+      "rule_correct": 507,
+      "graph_correct": {
+        "3": 230,
+        "6": 81,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 8.073295593261719,
+        "cognition.py": 7.713029861450195
+      }
+    },
+    {
+      "seed": 5,
+      "mode": "task",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.249819755554199,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 8.088309288024902,
+        "cognition.py": 7.693763732910156
+      }
+    },
+    {
+      "seed": 5,
+      "mode": "task",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.5291974544525146,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 224,
+        "6": 82,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.578097820281982,
+        "cognition.py": 4.107705593109131
+      }
+    },
+    {
+      "seed": 6,
+      "mode": "base",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.375709056854248,
+      "rule_correct": 631,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.465440273284912,
+        "cognition.py": 4.171733856201172
+      }
+    },
+    {
+      "seed": 6,
+      "mode": "base",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.571988105773926,
+      "rule_correct": 626,
+      "graph_correct": {
+        "3": 310,
+        "6": 124,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 9.689925193786621,
+        "cognition.py": 9.4786376953125
+      }
+    },
+    {
+      "seed": 6,
+      "mode": "base",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.01082706451416,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 1,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 8.951605796813965,
+        "cognition.py": 8.736839294433594
+      }
+    },
+    {
+      "seed": 6,
+      "mode": "base",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.782869577407837,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 17,
+        "6": 5,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.818855285644531,
+        "cognition.py": 4.561784744262695
+      }
+    },
+    {
+      "seed": 6,
+      "mode": "pooled",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.374209403991699,
+      "rule_correct": 631,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.490663051605225,
+        "cognition.py": 4.180350303649902
+      }
+    },
+    {
+      "seed": 6,
+      "mode": "pooled",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.536224365234375,
+      "rule_correct": 626,
+      "graph_correct": {
+        "3": 306,
+        "6": 125,
+        "12": 2
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 9.63831901550293,
+        "cognition.py": 9.434809684753418
+      }
+    },
+    {
+      "seed": 6,
+      "mode": "pooled",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.809394836425781,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 1,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 8.677777290344238,
+        "cognition.py": 8.510916709899902
+      }
+    },
+    {
+      "seed": 6,
+      "mode": "pooled",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.810589075088501,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.878347873687744,
+        "cognition.py": 4.604628086090088
+      }
+    },
+    {
+      "seed": 6,
+      "mode": "task",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.375709056854248,
+      "rule_correct": 623,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.465440273284912,
+        "cognition.py": 4.171733856201172
+      }
+    },
+    {
+      "seed": 6,
+      "mode": "task",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.202521800994873,
+      "rule_correct": 631,
+      "graph_correct": {
+        "3": 85,
+        "6": 37,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 7.937951564788818,
+        "cognition.py": 7.842166900634766
+      }
+    },
+    {
+      "seed": 6,
+      "mode": "task",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.258969306945801,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 7.997308731079102,
+        "cognition.py": 7.8787641525268555
+      }
+    },
+    {
+      "seed": 6,
+      "mode": "task",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.3710455894470215,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 92,
+        "6": 49,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.46414041519165,
+        "cognition.py": 4.181791305541992
+      }
+    },
+    {
+      "seed": 7,
+      "mode": "base",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.287446975708008,
+      "rule_correct": 635,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.605387210845947,
+        "cognition.py": 4.09584903717041
+      }
+    },
+    {
+      "seed": 7,
+      "mode": "base",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.533935546875,
+      "rule_correct": 576,
+      "graph_correct": {
+        "3": 204,
+        "6": 68,
+        "12": 2
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 9.370986938476562,
+        "cognition.py": 9.577763557434082
+      }
+    },
+    {
+      "seed": 7,
+      "mode": "base",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.704089641571045,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 8.386747360229492,
+        "cognition.py": 8.54372787475586
+      }
+    },
+    {
+      "seed": 7,
+      "mode": "base",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.6256906986236572,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 208,
+        "6": 66,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.965295791625977,
+        "cognition.py": 4.743239879608154
+      }
+    },
+    {
+      "seed": 7,
+      "mode": "pooled",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.303771495819092,
+      "rule_correct": 635,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.602962017059326,
+        "cognition.py": 4.126018047332764
+      }
+    },
+    {
+      "seed": 7,
+      "mode": "pooled",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.499279022216797,
+      "rule_correct": 578,
+      "graph_correct": {
+        "3": 207,
+        "6": 70,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 9.331541061401367,
+        "cognition.py": 9.537428855895996
+      }
+    },
+    {
+      "seed": 7,
+      "mode": "pooled",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.521419048309326,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 8.165562629699707,
+        "cognition.py": 8.302200317382812
+      }
+    },
+    {
+      "seed": 7,
+      "mode": "pooled",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.6512739658355713,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 214,
+        "6": 77,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.997037887573242,
+        "cognition.py": 4.783382892608643
+      }
+    },
+    {
+      "seed": 7,
+      "mode": "task",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.287446975708008,
+      "rule_correct": 628,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.605387210845947,
+        "cognition.py": 4.09584903717041
+      }
+    },
+    {
+      "seed": 7,
+      "mode": "task",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.239710330963135,
+      "rule_correct": 629,
+      "graph_correct": {
+        "3": 208,
+        "6": 70,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 7.831981182098389,
+        "cognition.py": 7.951059341430664
+      }
+    },
+    {
+      "seed": 7,
+      "mode": "task",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.283957004547119,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 7.882177352905273,
+        "cognition.py": 7.990532875061035
+      }
+    },
+    {
+      "seed": 7,
+      "mode": "task",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.2908802032470703,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 201,
+        "6": 74,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.609076023101807,
+        "cognition.py": 4.101749420166016
+      }
+    },
+    {
+      "seed": 8,
+      "mode": "base",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.304262161254883,
+      "rule_correct": 472,
+      "graph_correct": {
+        "3": 13,
+        "6": 1,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.323709011077881,
+        "cognition.py": 4.257605075836182
+      }
+    },
+    {
+      "seed": 8,
+      "mode": "base",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.17143440246582,
+      "rule_correct": 547,
+      "graph_correct": {
+        "3": 390,
+        "6": 201,
+        "12": 2
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 9.800464630126953,
+        "cognition.py": 9.418351173400879
+      }
+    },
+    {
+      "seed": 8,
+      "mode": "base",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.667191028594971,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 137,
+        "6": 33,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 9.047018051147461,
+        "cognition.py": 8.723798751831055
+      }
+    },
+    {
+      "seed": 8,
+      "mode": "base",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.5393216609954834,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 337,
+        "6": 169,
+        "12": 8
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.677459239959717,
+        "cognition.py": 4.676295280456543
+      }
+    },
+    {
+      "seed": 8,
+      "mode": "pooled",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.2711985111236572,
+      "rule_correct": 472,
+      "graph_correct": {
+        "3": 43,
+        "6": 6,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.318201065063477,
+        "cognition.py": 4.249161720275879
+      }
+    },
+    {
+      "seed": 8,
+      "mode": "pooled",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.123100280761719,
+      "rule_correct": 549,
+      "graph_correct": {
+        "3": 390,
+        "6": 206,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 9.733002662658691,
+        "cognition.py": 9.357744216918945
+      }
+    },
+    {
+      "seed": 8,
+      "mode": "pooled",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.484334945678711,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 140,
+        "6": 36,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 8.783166885375977,
+        "cognition.py": 8.476397514343262
+      }
+    },
+    {
+      "seed": 8,
+      "mode": "pooled",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.5490164756774902,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 342,
+        "6": 181,
+        "12": 7
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.690545082092285,
+        "cognition.py": 4.6923651695251465
+      }
+    },
+    {
+      "seed": 8,
+      "mode": "task",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.304262161254883,
+      "rule_correct": 578,
+      "graph_correct": {
+        "3": 191,
+        "6": 63,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.323709011077881,
+        "cognition.py": 4.257605075836182
+      }
+    },
+    {
+      "seed": 8,
+      "mode": "task",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 6.837022304534912,
+      "rule_correct": 561,
+      "graph_correct": {
+        "3": 390,
+        "6": 214,
+        "12": 2
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 7.910992622375488,
+        "cognition.py": 7.7647600173950195
+      }
+    },
+    {
+      "seed": 8,
+      "mode": "task",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 6.847320556640625,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 199,
+        "6": 55,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 7.918876647949219,
+        "cognition.py": 7.809873104095459
+      }
+    },
+    {
+      "seed": 8,
+      "mode": "task",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.3110873699188232,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 396,
+        "6": 215,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.332599639892578,
+        "cognition.py": 4.261516571044922
+      }
+    },
+    {
+      "seed": 9,
+      "mode": "base",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.2726452350616455,
+      "rule_correct": 414,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.409656524658203,
+        "cognition.py": 4.148669719696045
+      }
+    },
+    {
+      "seed": 9,
+      "mode": "base",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.513751983642578,
+      "rule_correct": 395,
+      "graph_correct": {
+        "3": 267,
+        "6": 74,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 9.481427192687988,
+        "cognition.py": 9.628297805786133
+      }
+    },
+    {
+      "seed": 9,
+      "mode": "base",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.865041255950928,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 8.768461227416992,
+        "cognition.py": 8.873515129089355
+      }
+    },
+    {
+      "seed": 9,
+      "mode": "base",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.6197471618652344,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 236,
+        "6": 67,
+        "12": 3
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.922914028167725,
+        "cognition.py": 4.699594497680664
+      }
+    },
+    {
+      "seed": 9,
+      "mode": "pooled",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.279806137084961,
+      "rule_correct": 388,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.415199279785156,
+        "cognition.py": 4.1488356590271
+      }
+    },
+    {
+      "seed": 9,
+      "mode": "pooled",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 8.434662818908691,
+      "rule_correct": 395,
+      "graph_correct": {
+        "3": 264,
+        "6": 75,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 9.39040470123291,
+        "cognition.py": 9.534936904907227
+      }
+    },
+    {
+      "seed": 9,
+      "mode": "pooled",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.707062721252441,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 8.583736419677734,
+        "cognition.py": 8.666973114013672
+      }
+    },
+    {
+      "seed": 9,
+      "mode": "pooled",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.6297202110290527,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 241,
+        "6": 66,
+        "12": 4
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.918955326080322,
+        "cognition.py": 4.693968772888184
+      }
+    },
+    {
+      "seed": 9,
+      "mode": "task",
+      "tasks": [
+        0
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.2726452350616455,
+      "rule_correct": 366,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.409656524658203,
+        "cognition.py": 4.148669719696045
+      }
+    },
+    {
+      "seed": 9,
+      "mode": "task",
+      "tasks": [
+        1
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.007712364196777,
+      "rule_correct": 392,
+      "graph_correct": {
+        "3": 268,
+        "6": 79,
+        "12": 2
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 7.769708156585693,
+        "cognition.py": 7.824682235717773
+      }
+    },
+    {
+      "seed": 9,
+      "mode": "task",
+      "tasks": [
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 7.0157575607299805,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 0,
+        "6": 0,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 7.818019866943359,
+        "cognition.py": 7.867649078369141
+      }
+    },
+    {
+      "seed": 9,
+      "mode": "task",
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "parameters": 29232,
+      "updates": 100,
+      "examples_per_task": 3200,
+      "bpb": 3.2719647884368896,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 271,
+        "6": 90,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.413722038269043,
+        "cognition.py": 4.153425216674805
+      }
+    }
+  ]
+}
