@@ -1,0 +1,107 @@
+[
+  {
+    "banks": 1,
+    "geometry": false,
+    "length": 3,
+    "oracle_depth": 482,
+    "learned_stop": 352
+  },
+  {
+    "banks": 1,
+    "geometry": false,
+    "length": 6,
+    "oracle_depth": 407,
+    "learned_stop": 200
+  },
+  {
+    "banks": 1,
+    "geometry": false,
+    "length": 12,
+    "oracle_depth": 181,
+    "learned_stop": 6
+  },
+  {
+    "banks": 4,
+    "geometry": false,
+    "length": 3,
+    "oracle_depth": 508,
+    "learned_stop": 445
+  },
+  {
+    "banks": 4,
+    "geometry": false,
+    "length": 6,
+    "oracle_depth": 496,
+    "learned_stop": 403
+  },
+  {
+    "banks": 4,
+    "geometry": false,
+    "length": 12,
+    "oracle_depth": 446,
+    "learned_stop": 285
+  },
+  {
+    "banks": 4,
+    "geometry": true,
+    "length": 3,
+    "oracle_depth": 508,
+    "learned_stop": 457
+  },
+  {
+    "banks": 4,
+    "geometry": true,
+    "length": 6,
+    "oracle_depth": 500,
+    "learned_stop": 417
+  },
+  {
+    "banks": 4,
+    "geometry": true,
+    "length": 12,
+    "oracle_depth": 469,
+    "learned_stop": 302
+  },
+  {
+    "banks": 16,
+    "geometry": false,
+    "length": 3,
+    "oracle_depth": 511,
+    "learned_stop": 476
+  },
+  {
+    "banks": 16,
+    "geometry": false,
+    "length": 6,
+    "oracle_depth": 508,
+    "learned_stop": 454
+  },
+  {
+    "banks": 16,
+    "geometry": false,
+    "length": 12,
+    "oracle_depth": 496,
+    "learned_stop": 379
+  },
+  {
+    "banks": 16,
+    "geometry": true,
+    "length": 3,
+    "oracle_depth": 511,
+    "learned_stop": 479
+  },
+  {
+    "banks": 16,
+    "geometry": true,
+    "length": 6,
+    "oracle_depth": 510,
+    "learned_stop": 457
+  },
+  {
+    "banks": 16,
+    "geometry": true,
+    "length": 12,
+    "oracle_depth": 502,
+    "learned_stop": 384
+  }
+]

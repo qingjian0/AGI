@@ -271,9 +271,14 @@ def main():
     relation = parser.add_mutually_exclusive_group()
     relation.add_argument("--relation-state", action="store_true")
     relation.add_argument("--capacity", action="store_true")
+    relation.add_argument("--core", action="store_true")
     args = parser.parse_args()
-    if args.relation_state or args.capacity:
-        if args.capacity:
+    if args.relation_state or args.capacity or args.core:
+        if args.core:
+            from agi_ai.core import benchmark
+
+            args.output = args.output or Path("experiments/core")
+        elif args.capacity:
             from agi_ai.capacity import benchmark
 
             args.output = args.output or Path("experiments/capacity")
