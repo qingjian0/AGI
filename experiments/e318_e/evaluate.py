@@ -207,6 +207,17 @@ def _aggregate(rows, family_key):
             "abstain": abstain,
             "coverage": accepted / n if n else 0.0,
             "wrong_accepted_rate": wrong / accepted if accepted else 0.0,
+            "seed_ci95": {
+                "coverage": _seed_mean_ci([
+                    row[family_key][method]["coverage"] for row in rows
+                ]),
+                "wrong_accepted_rate": _seed_mean_ci([
+                    row[family_key][method]["wrong_accepted_rate"]
+                    for row in rows
+                    if row[family_key][method]["correct"]
+                    + row[family_key][method]["wrong"] > 0
+                ]),
+            },
         }
     return output
 
