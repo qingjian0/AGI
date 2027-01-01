@@ -1,6 +1,4 @@
 """Compare a structured 93-query ANF design with random GF(2) designs."""
-from __future__ import annotations
-
 import itertools
 import json
 import random

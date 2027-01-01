@@ -1,6 +1,4 @@
 """Sequential likelihood-ratio stopping for noisy Boolean ANF observations."""
-from __future__ import annotations
-
 import json
 import math
 import random

@@ -1,6 +1,4 @@
 """Analytic and Monte Carlo majority-vote reliability for noisy ANF queries."""
-from __future__ import annotations
-
 import json
 import math
 import random
