@@ -193,7 +193,7 @@ def _aggregate(rows, family_key):
     return output
 
 
-def _selector_measure(records, dependency_models=None, *, guarded=False):
+def _selector_measure(records, dependency_models=None, *, guarded=False, unanimous=False):
     correct = wrong = abstain = 0
     dependency_models = dependency_models or {}
     for family, votes, target, _identity in records:
@@ -215,6 +215,10 @@ def _selector_measure(records, dependency_models=None, *, guarded=False):
                     min_margin=1,
                 ).mapping
             )
+        elif unanimous:
+            selected = select_mapping(
+                _CANDIDATES, evidence, min_groups=3, min_margin=3
+            ).mapping
         else:
             selected = select_mapping(
                 _CANDIDATES, evidence, min_groups=2, min_margin=1
@@ -241,7 +245,12 @@ def _selector_measure(records, dependency_models=None, *, guarded=False):
 
 def _aggregate_selectors(rows, family_key):
     output = {}
-    for method in ("e317_supplied_groups", "e318d_context_guard", "always_abstain"):
+    for method in (
+        "e317_supplied_groups",
+        "e317_unanimous",
+        "e318d_context_guard",
+        "always_abstain",
+    ):
         selected = [row["selector_methods"][method][family_key] for row in rows]
         n = sum(item["n"] for item in selected)
         correct = sum(item["correct"] for item in selected)
@@ -397,6 +406,10 @@ def run() -> dict:
             "e317_supplied_groups": {
                 "seen_families": _selector_measure(seen_records),
                 "heldout_family": _selector_measure(heldout_records),
+            },
+            "e317_unanimous": {
+                "seen_families": _selector_measure(seen_records, unanimous=True),
+                "heldout_family": _selector_measure(heldout_records, unanimous=True),
             },
             "e318d_context_guard": {
                 "seen_families": _selector_measure(
