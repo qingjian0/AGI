@@ -1,0 +1,22 @@
+{
+  "same": {
+    "n": 1024,
+    "oracle_correct": 1004,
+    "normal_correct": 1004
+  },
+  "renamed": {
+    "n": 1024,
+    "oracle_correct": 1002,
+    "normal_correct": 508
+  },
+  "new_template": {
+    "n": 1024,
+    "oracle_correct": 996,
+    "normal_correct": 139
+  },
+  "joint": {
+    "n": 1024,
+    "oracle_correct": 1000,
+    "normal_correct": 525
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "updates": 1440,
+  "rows": [
+    {
+      "seed": 13,
+      "regime": "same_alphabet",
+      "n": 150,
+      "discovery_observations": 19,
+      "full": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 80
+      },
+      "no_context": {
+        "correct": 0,
+        "rejected": 150,
+        "pair_correct": 0,
+        "changed_pair_correct": 0
+      },
+      "exact": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 80
+      },
+      "changed_pairs": 80
+    },
+    {
+      "seed": 13,
+      "regime": "renamed_unseen",
+      "n": 150,
+      "discovery_observations": 15,
+      "full": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 59
+      },
+      "no_context": {
+        "correct": 0,
+        "rejected": 150,
+        "pair_correct": 0,
+        "changed_pair_correct": 0
+      },
+      "exact": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 59
+      },
+      "changed_pairs": 59
+    },
+    {
+      "seed": 13,
+      "regime": "fully_overlapping",
+      "n": 150,
+      "discovery_observations": 15,
+      "full": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 83
+      },
+      "no_context": {
+        "correct": 0,
+        "rejected": 150,
+        "pair_correct": 0,
+        "changed_pair_correct": 0
+      },
+      "exact": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 83
+      },
+      "changed_pairs": 83
+    },
+    {
+      "seed": 13,
+      "regime": "new_radix",
+      "n": 150,
+      "discovery_observations": 9,
+      "full": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 76
+      },
+      "no_context": {
+        "correct": 0,
+        "rejected": 150,
+        "pair_correct": 0,
+        "changed_pair_correct": 0
+      },
+      "exact": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 76
+      },
+      "changed_pairs": 76
+    },
+    {
+      "seed": 29,
+      "regime": "same_alphabet",
+      "n": 150,
+      "discovery_observations": 19,
+      "full": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 79
+      },
+      "no_context": {
+        "correct": 0,
+        "rejected": 150,
+        "pair_correct": 0,
+        "changed_pair_correct": 0
+      },
+      "exact": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 79
+      },
+      "changed_pairs": 79
+    },
+    {
+      "seed": 29,
+      "regime": "renamed_unseen",
+      "n": 150,
+      "discovery_observations": 15,
+      "full": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 69
+      },
+      "no_context": {
+        "correct": 0,
+        "rejected": 150,
+        "pair_correct": 0,
+        "changed_pair_correct": 0
+      },
+      "exact": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 69
+      },
+      "changed_pairs": 69
+    },
+    {
+      "seed": 29,
+      "regime": "fully_overlapping",
+      "n": 150,
+      "discovery_observations": 15,
+      "full": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 81
+      },
+      "no_context": {
+        "correct": 0,
+        "rejected": 150,
+        "pair_correct": 0,
+        "changed_pair_correct": 0
+      },
+      "exact": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 81
+      },
+      "changed_pairs": 81
+    },
+    {
+      "seed": 29,
+      "regime": "new_radix",
+      "n": 150,
+      "discovery_observations": 9,
+      "full": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 82
+      },
+      "no_context": {
+        "correct": 0,
+        "rejected": 150,
+        "pair_correct": 0,
+        "changed_pair_correct": 0
+      },
+      "exact": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 82
+      },
+      "changed_pairs": 82
+    },
+    {
+      "seed": 47,
+      "regime": "same_alphabet",
+      "n": 150,
+      "discovery_observations": 19,
+      "full": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 77
+      },
+      "no_context": {
+        "correct": 0,
+        "rejected": 150,
+        "pair_correct": 0,
+        "changed_pair_correct": 0
+      },
+      "exact": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 77
+      },
+      "changed_pairs": 77
+    },
+    {
+      "seed": 47,
+      "regime": "renamed_unseen",
+      "n": 150,
+      "discovery_observations": 15,
+      "full": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 88
+      },
+      "no_context": {
+        "correct": 0,
+        "rejected": 150,
+        "pair_correct": 0,
+        "changed_pair_correct": 0
+      },
+      "exact": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 88
+      },
+      "changed_pairs": 88
+    },
+    {
+      "seed": 47,
+      "regime": "fully_overlapping",
+      "n": 150,
+      "discovery_observations": 15,
+      "full": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 72
+      },
+      "no_context": {
+        "correct": 0,
+        "rejected": 150,
+        "pair_correct": 0,
+        "changed_pair_correct": 0
+      },
+      "exact": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 72
+      },
+      "changed_pairs": 72
+    },
+    {
+      "seed": 47,
+      "regime": "new_radix",
+      "n": 150,
+      "discovery_observations": 9,
+      "full": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 73
+      },
+      "no_context": {
+        "correct": 0,
+        "rejected": 150,
+        "pair_correct": 0,
+        "changed_pair_correct": 0
+      },
+      "exact": {
+        "correct": 150,
+        "rejected": 0,
+        "pair_correct": 150,
+        "changed_pair_correct": 73
+      },
+      "changed_pairs": 73
+    }
+  ],
+  "invalid_reject": 18
+}

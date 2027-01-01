@@ -1,0 +1,308 @@
+[
+  {
+    "seed": 13,
+    "supervised": false,
+    "steps": 240,
+    "params": 18203,
+    "train_pairs": 3000,
+    "role_labels_per_program": 0,
+    "role_label_exposures": 0,
+    "panels": {
+      "same": {
+        "n": 1024,
+        "correct": 505,
+        "pairs": 512,
+        "both": 76,
+        "pair_ranking": 264,
+        "role_correct": 2,
+        "role_total": 9216,
+        "sha256": "3a5af7b29ac08bee926680641296bf34c551a94b3329e5a6886da3b1bf390084"
+      },
+      "renamed": {
+        "n": 1024,
+        "correct": 516,
+        "pairs": 512,
+        "both": 22,
+        "pair_ranking": 243,
+        "role_correct": 30,
+        "role_total": 9216,
+        "sha256": "8d46158b37eef0a9f332207ec42eb92bc96dfb0711891a79516485d011ad85ec"
+      },
+      "new_template": {
+        "n": 1024,
+        "correct": 512,
+        "pairs": 512,
+        "both": 2,
+        "pair_ranking": 257,
+        "role_correct": 2,
+        "role_total": 9216,
+        "sha256": "3fca693585d2d2ca13f81cf7196a287408b38d01b994d556603722852f91ba22"
+      },
+      "joint": {
+        "n": 1024,
+        "correct": 509,
+        "pairs": 512,
+        "both": 28,
+        "pair_ranking": 261,
+        "role_correct": 169,
+        "role_total": 9216,
+        "sha256": "ec2af547a68bcd93a82c38d68c69c24529682bc383d8f3f28476357fce1538bc"
+      }
+    }
+  },
+  {
+    "seed": 13,
+    "supervised": true,
+    "steps": 240,
+    "params": 18203,
+    "train_pairs": 3000,
+    "role_labels_per_program": 9,
+    "role_label_exposures": 103680,
+    "panels": {
+      "same": {
+        "n": 1024,
+        "correct": 1004,
+        "pairs": 512,
+        "both": 502,
+        "pair_ranking": 502,
+        "role_correct": 9216,
+        "role_total": 9216,
+        "sha256": "3a5af7b29ac08bee926680641296bf34c551a94b3329e5a6886da3b1bf390084"
+      },
+      "renamed": {
+        "n": 1024,
+        "correct": 508,
+        "pairs": 512,
+        "both": 48,
+        "pair_ranking": 254,
+        "role_correct": 2699,
+        "role_total": 9216,
+        "sha256": "8d46158b37eef0a9f332207ec42eb92bc96dfb0711891a79516485d011ad85ec"
+      },
+      "new_template": {
+        "n": 1024,
+        "correct": 139,
+        "pairs": 512,
+        "both": 14,
+        "pair_ranking": 51,
+        "role_correct": 6716,
+        "role_total": 9216,
+        "sha256": "3fca693585d2d2ca13f81cf7196a287408b38d01b994d556603722852f91ba22"
+      },
+      "joint": {
+        "n": 1024,
+        "correct": 525,
+        "pairs": 512,
+        "both": 41,
+        "pair_ranking": 259,
+        "role_correct": 2190,
+        "role_total": 9216,
+        "sha256": "ec2af547a68bcd93a82c38d68c69c24529682bc383d8f3f28476357fce1538bc"
+      }
+    }
+  },
+  {
+    "seed": 29,
+    "supervised": false,
+    "steps": 240,
+    "params": 18203,
+    "train_pairs": 3000,
+    "role_labels_per_program": 0,
+    "role_label_exposures": 0,
+    "panels": {
+      "same": {
+        "n": 1024,
+        "correct": 703,
+        "pairs": 512,
+        "both": 278,
+        "pair_ranking": 378,
+        "role_correct": 341,
+        "role_total": 9216,
+        "sha256": "7f2871d3e5f7701089df0e4fa3d0509da6bda1ad13b8479c5aae02fbf5032276"
+      },
+      "renamed": {
+        "n": 1024,
+        "correct": 519,
+        "pairs": 512,
+        "both": 42,
+        "pair_ranking": 253,
+        "role_correct": 142,
+        "role_total": 9216,
+        "sha256": "6583415aaa6136532298bf63a35f3efb3070776a0a44a487cda58c0aeae4e7aa"
+      },
+      "new_template": {
+        "n": 1024,
+        "correct": 515,
+        "pairs": 512,
+        "both": 23,
+        "pair_ranking": 256,
+        "role_correct": 230,
+        "role_total": 9216,
+        "sha256": "bcadfa87d4b3d1c5798f24cee13013998c2187906cb65eb011df8e162ce4546a"
+      },
+      "joint": {
+        "n": 1024,
+        "correct": 503,
+        "pairs": 512,
+        "both": 60,
+        "pair_ranking": 261,
+        "role_correct": 631,
+        "role_total": 9216,
+        "sha256": "a4efbf922a76a897c56c150bc6d29008b3eefc30685295003a090d79b55db49e"
+      }
+    }
+  },
+  {
+    "seed": 29,
+    "supervised": true,
+    "steps": 240,
+    "params": 18203,
+    "train_pairs": 3000,
+    "role_labels_per_program": 9,
+    "role_label_exposures": 103680,
+    "panels": {
+      "same": {
+        "n": 1024,
+        "correct": 1024,
+        "pairs": 512,
+        "both": 512,
+        "pair_ranking": 512,
+        "role_correct": 9216,
+        "role_total": 9216,
+        "sha256": "7f2871d3e5f7701089df0e4fa3d0509da6bda1ad13b8479c5aae02fbf5032276"
+      },
+      "renamed": {
+        "n": 1024,
+        "correct": 506,
+        "pairs": 512,
+        "both": 70,
+        "pair_ranking": 260,
+        "role_correct": 2340,
+        "role_total": 9216,
+        "sha256": "6583415aaa6136532298bf63a35f3efb3070776a0a44a487cda58c0aeae4e7aa"
+      },
+      "new_template": {
+        "n": 1024,
+        "correct": 515,
+        "pairs": 512,
+        "both": 217,
+        "pair_ranking": 249,
+        "role_correct": 7408,
+        "role_total": 9216,
+        "sha256": "bcadfa87d4b3d1c5798f24cee13013998c2187906cb65eb011df8e162ce4546a"
+      },
+      "joint": {
+        "n": 1024,
+        "correct": 510,
+        "pairs": 512,
+        "both": 58,
+        "pair_ranking": 260,
+        "role_correct": 2088,
+        "role_total": 9216,
+        "sha256": "a4efbf922a76a897c56c150bc6d29008b3eefc30685295003a090d79b55db49e"
+      }
+    }
+  },
+  {
+    "seed": 47,
+    "supervised": false,
+    "steps": 240,
+    "params": 18203,
+    "train_pairs": 3000,
+    "role_labels_per_program": 0,
+    "role_label_exposures": 0,
+    "panels": {
+      "same": {
+        "n": 1024,
+        "correct": 515,
+        "pairs": 512,
+        "both": 10,
+        "pair_ranking": 252,
+        "role_correct": 205,
+        "role_total": 9216,
+        "sha256": "9b1698ba3801320c53dddf7490e88e880b19d10274948e4737f1c9da96db4eaa"
+      },
+      "renamed": {
+        "n": 1024,
+        "correct": 506,
+        "pairs": 512,
+        "both": 56,
+        "pair_ranking": 262,
+        "role_correct": 34,
+        "role_total": 9216,
+        "sha256": "87934aa1e52a45210dd8971575834ec46f4e6ef0c3797ac1fdb7e7c0762a4978"
+      },
+      "new_template": {
+        "n": 1024,
+        "correct": 526,
+        "pairs": 512,
+        "both": 102,
+        "pair_ranking": 245,
+        "role_correct": 42,
+        "role_total": 9216,
+        "sha256": "ca916fcc5105bd37568bbab41b9796ced1991e6c0225053df8556069be0ca811"
+      },
+      "joint": {
+        "n": 1024,
+        "correct": 488,
+        "pairs": 512,
+        "both": 31,
+        "pair_ranking": 233,
+        "role_correct": 52,
+        "role_total": 9216,
+        "sha256": "4c3bd9dc7eb149c765cb7f508a5b07dca86929326eb72efe287a83472a3dd822"
+      }
+    }
+  },
+  {
+    "seed": 47,
+    "supervised": true,
+    "steps": 240,
+    "params": 18203,
+    "train_pairs": 3000,
+    "role_labels_per_program": 9,
+    "role_label_exposures": 103680,
+    "panels": {
+      "same": {
+        "n": 1024,
+        "correct": 927,
+        "pairs": 512,
+        "both": 415,
+        "pair_ranking": 478,
+        "role_correct": 9216,
+        "role_total": 9216,
+        "sha256": "9b1698ba3801320c53dddf7490e88e880b19d10274948e4737f1c9da96db4eaa"
+      },
+      "renamed": {
+        "n": 1024,
+        "correct": 507,
+        "pairs": 512,
+        "both": 51,
+        "pair_ranking": 271,
+        "role_correct": 3656,
+        "role_total": 9216,
+        "sha256": "87934aa1e52a45210dd8971575834ec46f4e6ef0c3797ac1fdb7e7c0762a4978"
+      },
+      "new_template": {
+        "n": 1024,
+        "correct": 327,
+        "pairs": 512,
+        "both": 56,
+        "pair_ranking": 165,
+        "role_correct": 6596,
+        "role_total": 9216,
+        "sha256": "ca916fcc5105bd37568bbab41b9796ced1991e6c0225053df8556069be0ca811"
+      },
+      "joint": {
+        "n": 1024,
+        "correct": 504,
+        "pairs": 512,
+        "both": 36,
+        "pair_ranking": 230,
+        "role_correct": 2170,
+        "role_total": 9216,
+        "sha256": "4c3bd9dc7eb149c765cb7f508a5b07dca86929326eb72efe287a83472a3dd822"
+      }
+    }
+  }
+]
