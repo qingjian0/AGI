@@ -1,0 +1,62 @@
+{
+  "hidden=3,capacity=32": {
+    "localized": 446,
+    "actions": 652,
+    "solved": 64,
+    "resamples": 141,
+    "restarts": 0,
+    "prior_error": 0.14583,
+    "map_error": 0.12455,
+    "episodes": 64
+  },
+  "hidden=3,capacity=128": {
+    "localized": 482,
+    "actions": 611,
+    "solved": 64,
+    "resamples": 0,
+    "restarts": 0,
+    "prior_error": 0.14583,
+    "map_error": 0.11892,
+    "episodes": 64
+  },
+  "hidden=32,capacity=32": {
+    "localized": 546,
+    "actions": 949,
+    "solved": 58,
+    "resamples": 505,
+    "restarts": 5,
+    "prior_error": 0.18433,
+    "map_error": 0.16687,
+    "episodes": 64
+  },
+  "hidden=32,capacity=128": {
+    "localized": 595,
+    "actions": 859,
+    "solved": 62,
+    "resamples": 365,
+    "restarts": 1,
+    "prior_error": 0.18433,
+    "map_error": 0.15494,
+    "episodes": 64
+  },
+  "hidden=80,capacity=32": {
+    "localized": 220,
+    "actions": 1263,
+    "solved": 55,
+    "resamples": 882,
+    "restarts": 4,
+    "prior_error": 0.1832,
+    "map_error": 0.18894,
+    "episodes": 64
+  },
+  "hidden=80,capacity=128": {
+    "localized": 325,
+    "actions": 1176,
+    "solved": 59,
+    "resamples": 859,
+    "restarts": 4,
+    "prior_error": 0.1832,
+    "map_error": 0.16767,
+    "episodes": 64
+  }
+}
