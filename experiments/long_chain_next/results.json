@@ -1,0 +1,3468 @@
+{
+  "updates": 960,
+  "rows": [
+    {
+      "seed": 13,
+      "depth": 1,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 13,
+      "depth": 1,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 1,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 13,
+      "depth": 1,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 13,
+      "depth": 1,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 13,
+      "depth": 1,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 1,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 2.0
+    },
+    {
+      "seed": 13,
+      "depth": 1,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 2.0
+    },
+    {
+      "seed": 13,
+      "depth": 1,
+      "case": "missing",
+      "arm": "self",
+      "correct": 17,
+      "n": 48,
+      "reasons": [
+        0,
+        31,
+        0,
+        0,
+        17
+      ],
+      "mean_hops": 45.97916793823242
+    },
+    {
+      "seed": 13,
+      "depth": 1,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 1,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 13,
+      "depth": 1,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 13,
+      "depth": 7,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 13,
+      "depth": 7,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 7,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 13,
+      "depth": 7,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 13,
+      "depth": 7,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 13,
+      "depth": 7,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 7,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 8.0
+    },
+    {
+      "seed": 13,
+      "depth": 7,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 8.0
+    },
+    {
+      "seed": 13,
+      "depth": 7,
+      "case": "missing",
+      "arm": "self",
+      "correct": 41,
+      "n": 48,
+      "reasons": [
+        0,
+        7,
+        0,
+        0,
+        41
+      ],
+      "mean_hops": 110.35416412353516
+    },
+    {
+      "seed": 13,
+      "depth": 7,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 7,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 13,
+      "depth": 7,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 13,
+      "depth": 16,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 13,
+      "depth": 16,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 16,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 13,
+      "depth": 16,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 13,
+      "depth": 16,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 13,
+      "depth": 16,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 16,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 17.0
+    },
+    {
+      "seed": 13,
+      "depth": 16,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 17.0
+    },
+    {
+      "seed": 13,
+      "depth": 16,
+      "case": "missing",
+      "arm": "self",
+      "correct": 44,
+      "n": 48,
+      "reasons": [
+        0,
+        4,
+        0,
+        0,
+        44
+      ],
+      "mean_hops": 118.66666412353516
+    },
+    {
+      "seed": 13,
+      "depth": 16,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 16,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 13,
+      "depth": 16,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 13,
+      "depth": 32,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 13,
+      "depth": 32,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 32,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 13,
+      "depth": 32,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 13,
+      "depth": 32,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 13,
+      "depth": 32,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 32,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 33.0
+    },
+    {
+      "seed": 13,
+      "depth": 32,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 33.0
+    },
+    {
+      "seed": 13,
+      "depth": 32,
+      "case": "missing",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 13,
+      "depth": 32,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 32,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 13,
+      "depth": 32,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 13,
+      "depth": 64,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 13,
+      "depth": 64,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 64,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 13,
+      "depth": 64,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 13,
+      "depth": 64,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 13,
+      "depth": 64,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 64,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 65.0
+    },
+    {
+      "seed": 13,
+      "depth": 64,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 65.0
+    },
+    {
+      "seed": 13,
+      "depth": 64,
+      "case": "missing",
+      "arm": "self",
+      "correct": 47,
+      "n": 48,
+      "reasons": [
+        0,
+        1,
+        0,
+        0,
+        47
+      ],
+      "mean_hops": 126.66666412353516
+    },
+    {
+      "seed": 13,
+      "depth": 64,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 64,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 13,
+      "depth": 64,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 13,
+      "depth": 96,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 13,
+      "depth": 96,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 96,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 13,
+      "depth": 96,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 13,
+      "depth": 96,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 13,
+      "depth": 96,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 96,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 97.0
+    },
+    {
+      "seed": 13,
+      "depth": 96,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 97.0
+    },
+    {
+      "seed": 13,
+      "depth": 96,
+      "case": "missing",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 13,
+      "depth": 96,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 13,
+      "depth": 96,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 13,
+      "depth": 96,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 29,
+      "depth": 1,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 29,
+      "depth": 1,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 1,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 29,
+      "depth": 1,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 29,
+      "depth": 1,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 29,
+      "depth": 1,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 1,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 2.0
+    },
+    {
+      "seed": 29,
+      "depth": 1,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 2.0
+    },
+    {
+      "seed": 29,
+      "depth": 1,
+      "case": "missing",
+      "arm": "self",
+      "correct": 16,
+      "n": 48,
+      "reasons": [
+        0,
+        32,
+        0,
+        0,
+        16
+      ],
+      "mean_hops": 43.33333206176758
+    },
+    {
+      "seed": 29,
+      "depth": 1,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 1,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 29,
+      "depth": 1,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 29,
+      "depth": 7,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 29,
+      "depth": 7,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 7,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 29,
+      "depth": 7,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 29,
+      "depth": 7,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 29,
+      "depth": 7,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 7,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 8.0
+    },
+    {
+      "seed": 29,
+      "depth": 7,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 8.0
+    },
+    {
+      "seed": 29,
+      "depth": 7,
+      "case": "missing",
+      "arm": "self",
+      "correct": 38,
+      "n": 48,
+      "reasons": [
+        0,
+        10,
+        0,
+        0,
+        38
+      ],
+      "mean_hops": 102.79166412353516
+    },
+    {
+      "seed": 29,
+      "depth": 7,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 7,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 29,
+      "depth": 7,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 29,
+      "depth": 16,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 29,
+      "depth": 16,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 16,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 29,
+      "depth": 16,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 29,
+      "depth": 16,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 29,
+      "depth": 16,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 16,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 17.0
+    },
+    {
+      "seed": 29,
+      "depth": 16,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 17.0
+    },
+    {
+      "seed": 29,
+      "depth": 16,
+      "case": "missing",
+      "arm": "self",
+      "correct": 45,
+      "n": 48,
+      "reasons": [
+        0,
+        3,
+        0,
+        0,
+        45
+      ],
+      "mean_hops": 121.0
+    },
+    {
+      "seed": 29,
+      "depth": 16,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 16,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 29,
+      "depth": 16,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 29,
+      "depth": 32,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 29,
+      "depth": 32,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 32,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 29,
+      "depth": 32,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 29,
+      "depth": 32,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 29,
+      "depth": 32,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 32,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 33.0
+    },
+    {
+      "seed": 29,
+      "depth": 32,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 33.0
+    },
+    {
+      "seed": 29,
+      "depth": 32,
+      "case": "missing",
+      "arm": "self",
+      "correct": 47,
+      "n": 48,
+      "reasons": [
+        0,
+        1,
+        0,
+        0,
+        47
+      ],
+      "mean_hops": 126.0
+    },
+    {
+      "seed": 29,
+      "depth": 32,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 32,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 29,
+      "depth": 32,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 29,
+      "depth": 64,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 29,
+      "depth": 64,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 64,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 29,
+      "depth": 64,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 29,
+      "depth": 64,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 29,
+      "depth": 64,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 64,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 65.0
+    },
+    {
+      "seed": 29,
+      "depth": 64,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 65.0
+    },
+    {
+      "seed": 29,
+      "depth": 64,
+      "case": "missing",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 29,
+      "depth": 64,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 64,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 29,
+      "depth": 64,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 29,
+      "depth": 96,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 29,
+      "depth": 96,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 96,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 29,
+      "depth": 96,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 29,
+      "depth": 96,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 29,
+      "depth": 96,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 96,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 97.0
+    },
+    {
+      "seed": 29,
+      "depth": 96,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 97.0
+    },
+    {
+      "seed": 29,
+      "depth": 96,
+      "case": "missing",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 29,
+      "depth": 96,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 29,
+      "depth": 96,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 29,
+      "depth": 96,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 47,
+      "depth": 1,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 47,
+      "depth": 1,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 47,
+      "depth": 1,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 47,
+      "depth": 1,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 47,
+      "depth": 1,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 47,
+      "depth": 1,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 47,
+      "depth": 1,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 2.0
+    },
+    {
+      "seed": 47,
+      "depth": 1,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 2.0
+    },
+    {
+      "seed": 47,
+      "depth": 1,
+      "case": "missing",
+      "arm": "self",
+      "correct": 14,
+      "n": 48,
+      "reasons": [
+        0,
+        34,
+        0,
+        0,
+        14
+      ],
+      "mean_hops": 38.04166793823242
+    },
+    {
+      "seed": 47,
+      "depth": 1,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.0
+    },
+    {
+      "seed": 47,
+      "depth": 1,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 47,
+      "depth": 1,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 1.0
+    },
+    {
+      "seed": 47,
+      "depth": 7,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 47,
+      "depth": 7,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 7,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 47,
+      "depth": 7,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 47,
+      "depth": 7,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 47,
+      "depth": 7,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 7,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 8.0
+    },
+    {
+      "seed": 47,
+      "depth": 7,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 8.0
+    },
+    {
+      "seed": 47,
+      "depth": 7,
+      "case": "missing",
+      "arm": "self",
+      "correct": 45,
+      "n": 48,
+      "reasons": [
+        0,
+        3,
+        0,
+        0,
+        45
+      ],
+      "mean_hops": 120.4375
+    },
+    {
+      "seed": 47,
+      "depth": 7,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 7,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 47,
+      "depth": 7,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 7.0
+    },
+    {
+      "seed": 47,
+      "depth": 16,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 47,
+      "depth": 16,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 16,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 47,
+      "depth": 16,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 47,
+      "depth": 16,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 47,
+      "depth": 16,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 16,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 17.0
+    },
+    {
+      "seed": 47,
+      "depth": 16,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 17.0
+    },
+    {
+      "seed": 47,
+      "depth": 16,
+      "case": "missing",
+      "arm": "self",
+      "correct": 47,
+      "n": 48,
+      "reasons": [
+        0,
+        1,
+        0,
+        0,
+        47
+      ],
+      "mean_hops": 125.66666412353516
+    },
+    {
+      "seed": 47,
+      "depth": 16,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 16,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 47,
+      "depth": 16,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 16.0
+    },
+    {
+      "seed": 47,
+      "depth": 32,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 47,
+      "depth": 32,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 32,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 47,
+      "depth": 32,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 47,
+      "depth": 32,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 47,
+      "depth": 32,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 32,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 33.0
+    },
+    {
+      "seed": 47,
+      "depth": 32,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 33.0
+    },
+    {
+      "seed": 47,
+      "depth": 32,
+      "case": "missing",
+      "arm": "self",
+      "correct": 46,
+      "n": 48,
+      "reasons": [
+        0,
+        2,
+        0,
+        0,
+        46
+      ],
+      "mean_hops": 124.0
+    },
+    {
+      "seed": 47,
+      "depth": 32,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 32,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 47,
+      "depth": 32,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 32.0
+    },
+    {
+      "seed": 47,
+      "depth": 64,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 47,
+      "depth": 64,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 64,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 47,
+      "depth": 64,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 47,
+      "depth": 64,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 47,
+      "depth": 64,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 64,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 65.0
+    },
+    {
+      "seed": 47,
+      "depth": 64,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 65.0
+    },
+    {
+      "seed": 47,
+      "depth": 64,
+      "case": "missing",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 47,
+      "depth": 64,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 64,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 47,
+      "depth": 64,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 64.0
+    },
+    {
+      "seed": 47,
+      "depth": 96,
+      "case": "terminal",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 47,
+      "depth": 96,
+      "case": "terminal",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 96,
+      "case": "terminal",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 47,
+      "depth": 96,
+      "case": "terminal",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 47,
+      "depth": 96,
+      "case": "cycle",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 47,
+      "depth": 96,
+      "case": "cycle",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 96,
+      "case": "cycle",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 97.0
+    },
+    {
+      "seed": 47,
+      "depth": 96,
+      "case": "cycle",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "mean_hops": 97.0
+    },
+    {
+      "seed": 47,
+      "depth": 96,
+      "case": "missing",
+      "arm": "self",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        0,
+        0,
+        48
+      ],
+      "mean_hops": 128.0
+    },
+    {
+      "seed": 47,
+      "depth": 96,
+      "case": "missing",
+      "arm": "peak",
+      "correct": 0,
+      "n": 48,
+      "reasons": [
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      "mean_hops": 0.02083333395421505
+    },
+    {
+      "seed": 47,
+      "depth": 96,
+      "case": "missing",
+      "arm": "self_guard",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    },
+    {
+      "seed": 47,
+      "depth": 96,
+      "case": "missing",
+      "arm": "exact",
+      "correct": 48,
+      "n": 48,
+      "reasons": [
+        0,
+        0,
+        48,
+        0,
+        0
+      ],
+      "mean_hops": 96.0
+    }
+  ],
+  "embedding": "random frozen, 6144 floats",
+  "head_parameters": 2,
+  "source_sha256": {
+    "src/agi_ai/core.py": "9d9d04ea946e9a7f06b4f01adbb06d62522f72e012dff39e4ec3317ed7217601",
+    "src/agi_ai/pair_memory.py": "12857cb24bd8c0be56d460eab792397ae23b58ea7509f815483a873de2970b8d",
+    "src/agi_ai/long_chain_next.py": "3e986fbd07eaf4b3d780c40bd9346112a36726f7092ff56182348e9ab2e8770d"
+  }
+}

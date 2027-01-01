@@ -1,0 +1,518 @@
+[
+  {
+    "seed": 13,
+    "keys": 4096,
+    "writes": 16384,
+    "sparse_domain": false,
+    "domain": 65503,
+    "retained_pair_bytes": 262144,
+    "sparse_bytes": 65536,
+    "jump_bytes": 458856,
+    "sparse_build_seconds": 0.0025376500000220403,
+    "jump_build_seconds": 0.0022278099999653023,
+    "onehop": {
+      "queries": 256,
+      "exact_scan_seconds": 0.014415399500023796,
+      "sparse_seconds": 4.094199999826742e-05,
+      "dense_seconds": 5.380999994031299e-06
+    },
+    "dense_bytes": 524296,
+    "dense_build_seconds": 0.0008999570000014501,
+    "long_hops": [
+      {
+        "hops": 64,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.019832903000008173,
+        "jump_query_seconds": 0.00010521500001914319,
+        "dense_iteration_seconds": 0.00014497400002255745
+      },
+      {
+        "hops": 1024,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.1848567750000143,
+        "jump_query_seconds": 0.00010423399999126559,
+        "dense_iteration_seconds": 0.0022554099999751998
+      },
+      {
+        "hops": 4096,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.8306286284999942,
+        "jump_query_seconds": 0.00013783999997940555,
+        "dense_iteration_seconds": 0.019263769000019693
+      }
+    ]
+  },
+  {
+    "seed": 13,
+    "keys": 4096,
+    "writes": 16384,
+    "sparse_domain": true,
+    "domain": 549470601218,
+    "retained_pair_bytes": 262144,
+    "sparse_bytes": 65536,
+    "jump_bytes": 458856,
+    "sparse_build_seconds": 0.004898569999966185,
+    "jump_build_seconds": 0.004232139000009738,
+    "onehop": {
+      "queries": 256,
+      "exact_scan_seconds": 0.01963514100000907,
+      "sparse_seconds": 2.8430999975626037e-05
+    },
+    "long_hops": [
+      {
+        "hops": 64,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.03375003900001161,
+        "jump_query_seconds": 0.00012286700001595818
+      },
+      {
+        "hops": 1024,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.44644658650003066,
+        "jump_query_seconds": 0.00027597100000775754
+      },
+      {
+        "hops": 4096,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 1.925485495500027,
+        "jump_query_seconds": 0.0001589540000281886
+      }
+    ]
+  },
+  {
+    "seed": 13,
+    "keys": 65536,
+    "writes": 262144,
+    "sparse_domain": false,
+    "domain": 1048567,
+    "retained_pair_bytes": 4194304,
+    "sparse_bytes": 1048576,
+    "jump_bytes": 7340136,
+    "sparse_build_seconds": 0.22183759400002145,
+    "jump_build_seconds": 0.22834083500004,
+    "onehop": {
+      "queries": 256,
+      "exact_scan_seconds": 0.33938216650000186,
+      "sparse_seconds": 4.965800002310061e-05,
+      "dense_seconds": 6.605999999464984e-06
+    },
+    "dense_bytes": 8388616,
+    "dense_build_seconds": 0.0553094089999604,
+    "long_hops": [
+      {
+        "hops": 64,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.036627519500001426,
+        "jump_query_seconds": 0.00017566899998655572,
+        "dense_iteration_seconds": 0.0027760899999975663
+      },
+      {
+        "hops": 1024,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.7357363775000181,
+        "jump_query_seconds": 0.00015640499998426094,
+        "dense_iteration_seconds": 0.01611685400001761
+      },
+      {
+        "hops": 4096,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 2.9071038229999715,
+        "jump_query_seconds": 0.0005442240000093079,
+        "dense_iteration_seconds": 0.03367644599995856
+      }
+    ]
+  },
+  {
+    "seed": 13,
+    "keys": 65536,
+    "writes": 262144,
+    "sparse_domain": true,
+    "domain": 8796009136130,
+    "retained_pair_bytes": 4194304,
+    "sparse_bytes": 1048576,
+    "jump_bytes": 7340136,
+    "sparse_build_seconds": 0.07349794999998949,
+    "jump_build_seconds": 0.08465616099999806,
+    "onehop": {
+      "queries": 256,
+      "exact_scan_seconds": 0.13465364099999988,
+      "sparse_seconds": 4.9622000005911104e-05
+    },
+    "long_hops": [
+      {
+        "hops": 64,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.014209053999991283,
+        "jump_query_seconds": 0.00025493800001186173
+      },
+      {
+        "hops": 1024,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.49497804349999797,
+        "jump_query_seconds": 0.00021599399997285218
+      },
+      {
+        "hops": 4096,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 1.4337748705000024,
+        "jump_query_seconds": 0.0003114479999908326
+      }
+    ]
+  },
+  {
+    "seed": 29,
+    "keys": 4096,
+    "writes": 16384,
+    "sparse_domain": false,
+    "domain": 65526,
+    "retained_pair_bytes": 262144,
+    "sparse_bytes": 65536,
+    "jump_bytes": 458856,
+    "sparse_build_seconds": 0.0029592749999665102,
+    "jump_build_seconds": 0.0017964419999998427,
+    "onehop": {
+      "queries": 256,
+      "exact_scan_seconds": 0.011884198000018387,
+      "sparse_seconds": 3.303500000129134e-05,
+      "dense_seconds": 4.416000024320965e-06
+    },
+    "dense_bytes": 524296,
+    "dense_build_seconds": 0.001859367999998085,
+    "long_hops": [
+      {
+        "hops": 64,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.013002492499992968,
+        "jump_query_seconds": 0.0004905440000015915,
+        "dense_iteration_seconds": 8.14100000070539e-05
+      },
+      {
+        "hops": 1024,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.243060794999991,
+        "jump_query_seconds": 0.0001974269999891476,
+        "dense_iteration_seconds": 0.001997214000027725
+      },
+      {
+        "hops": 4096,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 1.1344447010000067,
+        "jump_query_seconds": 0.0010395620000167582,
+        "dense_iteration_seconds": 0.01899647099997992
+      }
+    ]
+  },
+  {
+    "seed": 29,
+    "keys": 4096,
+    "writes": 16384,
+    "sparse_domain": true,
+    "domain": 549663539202,
+    "retained_pair_bytes": 262144,
+    "sparse_bytes": 65536,
+    "jump_bytes": 458856,
+    "sparse_build_seconds": 0.008052485999996861,
+    "jump_build_seconds": 0.005275007000022924,
+    "onehop": {
+      "queries": 256,
+      "exact_scan_seconds": 0.03322848749999707,
+      "sparse_seconds": 0.00011861600000884209
+    },
+    "long_hops": [
+      {
+        "hops": 64,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.020713776500002723,
+        "jump_query_seconds": 0.00014938399999664398
+      },
+      {
+        "hops": 1024,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.40424974600000496,
+        "jump_query_seconds": 0.0006134980000069845
+      },
+      {
+        "hops": 4096,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 1.1049311145000047,
+        "jump_query_seconds": 0.00013403299999481533
+      }
+    ]
+  },
+  {
+    "seed": 29,
+    "keys": 65536,
+    "writes": 262144,
+    "sparse_domain": false,
+    "domain": 1048565,
+    "retained_pair_bytes": 4194304,
+    "sparse_bytes": 1048576,
+    "jump_bytes": 7340136,
+    "sparse_build_seconds": 0.043595601999982136,
+    "jump_build_seconds": 0.04377518199999031,
+    "onehop": {
+      "queries": 256,
+      "exact_scan_seconds": 0.14289236400000505,
+      "sparse_seconds": 4.1619000000991946e-05,
+      "dense_seconds": 5.424999983461021e-06
+    },
+    "dense_bytes": 8388616,
+    "dense_build_seconds": 0.015535013000032905,
+    "long_hops": [
+      {
+        "hops": 64,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.024360644000012144,
+        "jump_query_seconds": 0.0001835400000231857,
+        "dense_iteration_seconds": 0.000341754000032779
+      },
+      {
+        "hops": 1024,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.37208361900002274,
+        "jump_query_seconds": 0.0009882439999842063,
+        "dense_iteration_seconds": 0.008116321000045446
+      },
+      {
+        "hops": 4096,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 1.3939627194999957,
+        "jump_query_seconds": 0.0002449020000199198,
+        "dense_iteration_seconds": 0.029774544000019887
+      }
+    ]
+  },
+  {
+    "seed": 29,
+    "keys": 65536,
+    "writes": 262144,
+    "sparse_domain": true,
+    "domain": 8795992358914,
+    "retained_pair_bytes": 4194304,
+    "sparse_bytes": 1048576,
+    "jump_bytes": 7340136,
+    "sparse_build_seconds": 0.05774265700000569,
+    "jump_build_seconds": 0.05599457000005259,
+    "onehop": {
+      "queries": 256,
+      "exact_scan_seconds": 0.2550669010000206,
+      "sparse_seconds": 0.0007303630000023986
+    },
+    "long_hops": [
+      {
+        "hops": 64,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.028191153999983953,
+        "jump_query_seconds": 0.0005644600000209721
+      },
+      {
+        "hops": 1024,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.5235017560000301,
+        "jump_query_seconds": 0.0003133479999632982
+      },
+      {
+        "hops": 4096,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 1.3232052234999685,
+        "jump_query_seconds": 0.0003529049999997369
+      }
+    ]
+  },
+  {
+    "seed": 47,
+    "keys": 4096,
+    "writes": 16384,
+    "sparse_domain": false,
+    "domain": 65523,
+    "retained_pair_bytes": 262144,
+    "sparse_bytes": 65536,
+    "jump_bytes": 458856,
+    "sparse_build_seconds": 0.0021055189999970025,
+    "jump_build_seconds": 0.001805128999990302,
+    "onehop": {
+      "queries": 256,
+      "exact_scan_seconds": 0.013779487499988363,
+      "sparse_seconds": 5.3976000003785884e-05,
+      "dense_seconds": 7.042999982331821e-06
+    },
+    "dense_bytes": 524296,
+    "dense_build_seconds": 0.0023930620000101044,
+    "long_hops": [
+      {
+        "hops": 64,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.014116868000030536,
+        "jump_query_seconds": 0.0002107569999907355,
+        "dense_iteration_seconds": 0.00014875199997277377
+      },
+      {
+        "hops": 1024,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.18432347449999043,
+        "jump_query_seconds": 0.00013892200001919264,
+        "dense_iteration_seconds": 0.0017723470000419184
+      },
+      {
+        "hops": 4096,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.737523652999954,
+        "jump_query_seconds": 0.00010644500002854329,
+        "dense_iteration_seconds": 0.00946005100001912
+      }
+    ]
+  },
+  {
+    "seed": 47,
+    "keys": 4096,
+    "writes": 16384,
+    "sparse_domain": true,
+    "domain": 549638373378,
+    "retained_pair_bytes": 262144,
+    "sparse_bytes": 65536,
+    "jump_bytes": 458856,
+    "sparse_build_seconds": 0.002234525999995185,
+    "jump_build_seconds": 0.0009316530000091916,
+    "onehop": {
+      "queries": 256,
+      "exact_scan_seconds": 0.008812385000027234,
+      "sparse_seconds": 3.1298000010338e-05
+    },
+    "long_hops": [
+      {
+        "hops": 64,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.011100451000004341,
+        "jump_query_seconds": 0.00013887900001918752
+      },
+      {
+        "hops": 1024,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.28107956549996516,
+        "jump_query_seconds": 0.0001303640000287487
+      },
+      {
+        "hops": 4096,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 1.8472051214999965,
+        "jump_query_seconds": 0.00021244099997375088
+      }
+    ]
+  },
+  {
+    "seed": 47,
+    "keys": 65536,
+    "writes": 262144,
+    "sparse_domain": false,
+    "domain": 1048576,
+    "retained_pair_bytes": 4194304,
+    "sparse_bytes": 1048576,
+    "jump_bytes": 7340136,
+    "sparse_build_seconds": 0.07397616999998036,
+    "jump_build_seconds": 0.04975973199998407,
+    "onehop": {
+      "queries": 256,
+      "exact_scan_seconds": 0.2305613740000183,
+      "sparse_seconds": 7.752699997354284e-05,
+      "dense_seconds": 7.766000010178686e-06
+    },
+    "dense_bytes": 8388616,
+    "dense_build_seconds": 0.026333311000030335,
+    "long_hops": [
+      {
+        "hops": 64,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.029001912000012453,
+        "jump_query_seconds": 0.000484548999963863,
+        "dense_iteration_seconds": 0.0013356129999806399
+      },
+      {
+        "hops": 1024,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.40648845600000527,
+        "jump_query_seconds": 0.00028300599996100573,
+        "dense_iteration_seconds": 0.007289465999974709
+      },
+      {
+        "hops": 4096,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 1.4821148205000156,
+        "jump_query_seconds": 0.00019808700000112367,
+        "dense_iteration_seconds": 0.016126280999969822
+      }
+    ]
+  },
+  {
+    "seed": 47,
+    "keys": 65536,
+    "writes": 262144,
+    "sparse_domain": true,
+    "domain": 8796084633602,
+    "retained_pair_bytes": 4194304,
+    "sparse_bytes": 1048576,
+    "jump_bytes": 7340136,
+    "sparse_build_seconds": 0.04175118100005193,
+    "jump_build_seconds": 0.028408967000018492,
+    "onehop": {
+      "queries": 256,
+      "exact_scan_seconds": 0.11255798199999845,
+      "sparse_seconds": 4.0663999982371024e-05
+    },
+    "long_hops": [
+      {
+        "hops": 64,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.01996607899999958,
+        "jump_query_seconds": 0.0004006239999512218
+      },
+      {
+        "hops": 1024,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 0.2802585645000022,
+        "jump_query_seconds": 0.00020800199996529045
+      },
+      {
+        "hops": 4096,
+        "queries": 1024,
+        "exact_correct": 1024,
+        "sparse_iteration_seconds": 1.0222032589999799,
+        "jump_query_seconds": 0.0001544219999800589
+      }
+    ]
+  }
+]

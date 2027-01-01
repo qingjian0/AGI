@@ -1,0 +1,17 @@
+{
+  "scope": "oracle manual branch pointer swap, not autonomous performance",
+  "ordinary": 5,
+  "oracle_swap": 507,
+  "n": 512,
+  "per_role_correct": [
+    512,
+    512,
+    512,
+    512,
+    512,
+    512,
+    512,
+    0,
+    0
+  ]
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "seed": 13,
+    "n": 4096,
+    "compressed_direct_bytes": 65536,
+    "jump_bytes": 458856,
+    "base_build": 0.00478216499999462,
+    "edge_build": 0.0003799159999857693,
+    "jump_build": 0.0017259560000297824,
+    "results": [
+      {
+        "hops": 64,
+        "compressed_direct_time": 0.00016969000000699452,
+        "jump_query_time": 0.00013937500000338332,
+        "correct": 1024
+      },
+      {
+        "hops": 1024,
+        "compressed_direct_time": 0.0024568430000044827,
+        "jump_query_time": 0.00010587400004169467,
+        "correct": 1024
+      },
+      {
+        "hops": 4096,
+        "compressed_direct_time": 0.014682358000015938,
+        "jump_query_time": 0.00011683899998615743,
+        "correct": 1024
+      }
+    ]
+  },
+  {
+    "seed": 13,
+    "n": 65536,
+    "compressed_direct_bytes": 1048576,
+    "jump_bytes": 7340136,
+    "base_build": 0.07396541500003195,
+    "edge_build": 0.0171134610000081,
+    "jump_build": 0.042648274999976366,
+    "results": [
+      {
+        "hops": 64,
+        "compressed_direct_time": 0.0002621010000325441,
+        "jump_query_time": 0.00015279399997325527,
+        "correct": 1024
+      },
+      {
+        "hops": 1024,
+        "compressed_direct_time": 0.00263141599998562,
+        "jump_query_time": 0.00021876300002077187,
+        "correct": 1024
+      },
+      {
+        "hops": 4096,
+        "compressed_direct_time": 0.009695109999995566,
+        "jump_query_time": 0.0001718269999742006,
+        "correct": 1024
+      }
+    ]
+  },
+  {
+    "seed": 29,
+    "n": 4096,
+    "compressed_direct_bytes": 65536,
+    "jump_bytes": 458856,
+    "base_build": 0.002763840000000073,
+    "edge_build": 0.00038873199997624397,
+    "jump_build": 0.0009674390000213862,
+    "results": [
+      {
+        "hops": 64,
+        "compressed_direct_time": 0.0005759829999760768,
+        "jump_query_time": 9.762500002352681e-05,
+        "correct": 1024
+      },
+      {
+        "hops": 1024,
+        "compressed_direct_time": 0.0029675219999489855,
+        "jump_query_time": 0.00010855099998252626,
+        "correct": 1024
+      },
+      {
+        "hops": 4096,
+        "compressed_direct_time": 0.011426948000007542,
+        "jump_query_time": 0.00013516500001742315,
+        "correct": 1024
+      }
+    ]
+  },
+  {
+    "seed": 29,
+    "n": 65536,
+    "compressed_direct_bytes": 1048576,
+    "jump_bytes": 7340136,
+    "base_build": 0.06963528400001451,
+    "edge_build": 0.011389147999977922,
+    "jump_build": 0.042046570999957567,
+    "results": [
+      {
+        "hops": 64,
+        "compressed_direct_time": 0.00040747100001681247,
+        "jump_query_time": 0.00024023800000350093,
+        "correct": 1024
+      },
+      {
+        "hops": 1024,
+        "compressed_direct_time": 0.0017151549999994131,
+        "jump_query_time": 0.00023594200001753052,
+        "correct": 1024
+      },
+      {
+        "hops": 4096,
+        "compressed_direct_time": 0.010751099000003705,
+        "jump_query_time": 0.0006882419999669764,
+        "correct": 1024
+      }
+    ]
+  },
+  {
+    "seed": 47,
+    "n": 4096,
+    "compressed_direct_bytes": 65536,
+    "jump_bytes": 458856,
+    "base_build": 0.0018552739999790901,
+    "edge_build": 0.00046313600000758015,
+    "jump_build": 0.0011546339999881639,
+    "results": [
+      {
+        "hops": 64,
+        "compressed_direct_time": 0.00016432799998256087,
+        "jump_query_time": 0.00011818199999424905,
+        "correct": 1024
+      },
+      {
+        "hops": 1024,
+        "compressed_direct_time": 0.0014899429999672975,
+        "jump_query_time": 9.718600000496735e-05,
+        "correct": 1024
+      },
+      {
+        "hops": 4096,
+        "compressed_direct_time": 0.006101601000011669,
+        "jump_query_time": 0.00013439899998957117,
+        "correct": 1024
+      }
+    ]
+  },
+  {
+    "seed": 47,
+    "n": 65536,
+    "compressed_direct_bytes": 1048576,
+    "jump_bytes": 7340136,
+    "base_build": 0.03601180399999748,
+    "edge_build": 0.012356664999970235,
+    "jump_build": 0.030494047999980012,
+    "results": [
+      {
+        "hops": 64,
+        "compressed_direct_time": 0.0003221339999868178,
+        "jump_query_time": 0.0001446119999855,
+        "correct": 1024
+      },
+      {
+        "hops": 1024,
+        "compressed_direct_time": 0.0019013450000215926,
+        "jump_query_time": 0.00020591300000205592,
+        "correct": 1024
+      },
+      {
+        "hops": 4096,
+        "compressed_direct_time": 0.006720438000002105,
+        "jump_query_time": 0.00016397599995343626,
+        "correct": 1024
+      }
+    ]
+  }
+]

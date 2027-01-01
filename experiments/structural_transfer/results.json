@@ -1,0 +1,1182 @@
+{
+  "summary": [
+    {
+      "seed": 13,
+      "regime": "related",
+      "support": 4,
+      "mean_mse": {
+        "raw": 3.2825213521996357,
+        "learned": 0.9141607558305821,
+        "unrelated_source": 4.852343595140131,
+        "random": 4.739433814407101,
+        "oracle": 0.9100974622862114,
+        "support_loo": 1.1158762431310192
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "related",
+      "support": 8,
+      "mean_mse": {
+        "raw": 3.2326297220662084,
+        "learned": 0.22869469914290072,
+        "unrelated_source": 4.601285719453888,
+        "random": 4.756772664786505,
+        "oracle": 0.22962338693271878,
+        "support_loo": 0.24731607443690684
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "related",
+      "support": 16,
+      "mean_mse": {
+        "raw": 3.0045708661809676,
+        "learned": 0.030271813435119078,
+        "unrelated_source": 4.461904945899435,
+        "random": 4.428835490923761,
+        "oracle": 0.02952083349891148,
+        "support_loo": 0.030271813435119168
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "related",
+      "support": 32,
+      "mean_mse": {
+        "raw": 2.6506105495505627,
+        "learned": 0.00714429901033744,
+        "unrelated_source": 3.9137704558295408,
+        "random": 3.6609495870300606,
+        "oracle": 0.006201894512321319,
+        "support_loo": 0.007341834843027365
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "related",
+      "support": 64,
+      "mean_mse": {
+        "raw": 1.967299941174974,
+        "learned": 0.0027045954523579386,
+        "unrelated_source": 3.5860107162210078,
+        "random": 3.427454945021692,
+        "oracle": 0.0017539558859950707,
+        "support_loo": 0.0030407175875134425
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "related",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.5191840267228843,
+        "learned": 0.0015562856978075558,
+        "unrelated_source": 3.4041916907632044,
+        "random": 3.345642502606932,
+        "oracle": 0.0005847104835118923,
+        "support_loo": 0.0015562856978076488
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "permuted",
+      "support": 4,
+      "mean_mse": {
+        "raw": 3.175395804608788,
+        "learned": 4.88024754981086,
+        "unrelated_source": 4.947488902112908,
+        "random": 5.08264779972404,
+        "oracle": 0.9982798467709139,
+        "support_loo": 4.172734217468616
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "permuted",
+      "support": 8,
+      "mean_mse": {
+        "raw": 3.091377571663392,
+        "learned": 4.483633336235279,
+        "unrelated_source": 4.804220408876125,
+        "random": 4.619382511601391,
+        "oracle": 0.3006576841848095,
+        "support_loo": 3.5871140261114127
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "permuted",
+      "support": 16,
+      "mean_mse": {
+        "raw": 2.889941203074167,
+        "learned": 4.216279947902932,
+        "unrelated_source": 3.9429251007720842,
+        "random": 3.810327508685724,
+        "oracle": 0.03784162052038429,
+        "support_loo": 3.2389890920789886
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "permuted",
+      "support": 32,
+      "mean_mse": {
+        "raw": 2.4872508736080703,
+        "learned": 3.910140222325131,
+        "unrelated_source": 3.566868243406425,
+        "random": 3.4634907059182383,
+        "oracle": 0.008272213967455068,
+        "support_loo": 2.6453551591592217
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "permuted",
+      "support": 64,
+      "mean_mse": {
+        "raw": 1.7868181539595216,
+        "learned": 3.439074470866436,
+        "unrelated_source": 3.344048068778894,
+        "random": 3.3935759036689053,
+        "oracle": 0.0018219763534441044,
+        "support_loo": 1.8313735696728743
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "permuted",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.4419654979526806,
+        "learned": 3.3209200693922782,
+        "unrelated_source": 3.249727732897489,
+        "random": 3.281616840647368,
+        "oracle": 0.0005665304215286983,
+        "support_loo": 0.44393573968271544
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "unrelated_target",
+      "support": 4,
+      "mean_mse": {
+        "raw": 5.190561797234484,
+        "learned": 7.834251312370685,
+        "unrelated_source": 1.4521449465712253,
+        "random": 7.592120820630325,
+        "oracle": 1.44402028275658,
+        "support_loo": 6.570305917504246
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "unrelated_target",
+      "support": 8,
+      "mean_mse": {
+        "raw": 5.076393388214341,
+        "learned": 7.444088337250953,
+        "unrelated_source": 0.47779606557518434,
+        "random": 7.77350272182131,
+        "oracle": 0.46871594812827166,
+        "support_loo": 5.7728143161567305
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "unrelated_target",
+      "support": 16,
+      "mean_mse": {
+        "raw": 4.820347907276041,
+        "learned": 6.41405573831904,
+        "unrelated_source": 0.05653577945637361,
+        "random": 6.9616817188621924,
+        "oracle": 0.05304501948110252,
+        "support_loo": 5.316610711797618
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "unrelated_target",
+      "support": 32,
+      "mean_mse": {
+        "raw": 4.2577261910880315,
+        "learned": 5.815136960009819,
+        "unrelated_source": 0.010961016758456335,
+        "random": 5.931373706845531,
+        "oracle": 0.008810998403332321,
+        "support_loo": 4.379415437854935
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "unrelated_target",
+      "support": 64,
+      "mean_mse": {
+        "raw": 3.0390231889150243,
+        "learned": 5.554607397629866,
+        "unrelated_source": 0.00407520623033548,
+        "random": 5.50683928934196,
+        "oracle": 0.002208297777930682,
+        "support_loo": 3.0524144364487014
+      }
+    },
+    {
+      "seed": 13,
+      "regime": "unrelated_target",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.7192747699210226,
+        "learned": 5.45777456947802,
+        "unrelated_source": 0.0023969345248873943,
+        "random": 5.335200460953028,
+        "oracle": 0.0006879986546063973,
+        "support_loo": 0.7325481853824719
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "related",
+      "support": 4,
+      "mean_mse": {
+        "raw": 4.387674059772401,
+        "learned": 1.2759583965841101,
+        "unrelated_source": 7.023628601367719,
+        "random": 6.433527340839884,
+        "oracle": 1.2813451345660962,
+        "support_loo": 1.9006303520434438
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "related",
+      "support": 8,
+      "mean_mse": {
+        "raw": 4.296904578951227,
+        "learned": 0.3291360643297441,
+        "unrelated_source": 6.0046767187557775,
+        "random": 5.76673707778157,
+        "oracle": 0.3307022716003329,
+        "support_loo": 0.32913606432974424
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "related",
+      "support": 16,
+      "mean_mse": {
+        "raw": 4.028725766166667,
+        "learned": 0.05192121359206797,
+        "unrelated_source": 5.320181561207289,
+        "random": 5.190414893857458,
+        "oracle": 0.05004744313582105,
+        "support_loo": 0.051921213592067916
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "related",
+      "support": 32,
+      "mean_mse": {
+        "raw": 3.5380274603026343,
+        "learned": 0.00934958464675277,
+        "unrelated_source": 4.865758909014658,
+        "random": 5.041834596934939,
+        "oracle": 0.00784447042086924,
+        "support_loo": 0.009880857330679354
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "related",
+      "support": 64,
+      "mean_mse": {
+        "raw": 2.596268659688215,
+        "learned": 0.003438150826570679,
+        "unrelated_source": 4.553139225135706,
+        "random": 4.616769418540758,
+        "oracle": 0.0020075199525410982,
+        "support_loo": 0.004290051375531385
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "related",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.5404538358740645,
+        "learned": 0.0019553569660588853,
+        "unrelated_source": 4.460869715810735,
+        "random": 4.4937868186868775,
+        "oracle": 0.0006115554531470887,
+        "support_loo": 0.001955356966058851
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "permuted",
+      "support": 4,
+      "mean_mse": {
+        "raw": 3.534235801172448,
+        "learned": 5.641407498209425,
+        "unrelated_source": 5.5075119980800125,
+        "random": 5.3826563659402,
+        "oracle": 1.0631768919219555,
+        "support_loo": 4.217416899083047
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "permuted",
+      "support": 8,
+      "mean_mse": {
+        "raw": 3.409238664256924,
+        "learned": 5.383086708757901,
+        "unrelated_source": 5.203977677168759,
+        "random": 6.117005492526087,
+        "oracle": 0.209480008234421,
+        "support_loo": 3.6114440806778276
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "permuted",
+      "support": 16,
+      "mean_mse": {
+        "raw": 3.217829259516327,
+        "learned": 4.5624348498194385,
+        "unrelated_source": 4.50947678207144,
+        "random": 4.716955338599146,
+        "oracle": 0.03054753604501168,
+        "support_loo": 3.6969289721332204
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "permuted",
+      "support": 32,
+      "mean_mse": {
+        "raw": 2.8430855768055654,
+        "learned": 4.139004794086037,
+        "unrelated_source": 4.006713692822643,
+        "random": 3.914514198900602,
+        "oracle": 0.006716259466827951,
+        "support_loo": 3.143720720556928
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "permuted",
+      "support": 64,
+      "mean_mse": {
+        "raw": 1.967601018869231,
+        "learned": 3.8695457135567266,
+        "unrelated_source": 3.7227734136165154,
+        "random": 3.7890358682973253,
+        "oracle": 0.0016087049970548034,
+        "support_loo": 2.010579074997494
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "permuted",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.500296722121477,
+        "learned": 3.689063099587593,
+        "unrelated_source": 3.5340998713042766,
+        "random": 3.648411161296051,
+        "oracle": 0.0006122113127624686,
+        "support_loo": 0.510275762208154
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "unrelated_target",
+      "support": 4,
+      "mean_mse": {
+        "raw": 3.586113540389972,
+        "learned": 5.108295415628774,
+        "unrelated_source": 1.1230445732063705,
+        "random": 5.790130159083501,
+        "oracle": 1.1189584996359887,
+        "support_loo": 3.9363885562122722
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "unrelated_target",
+      "support": 8,
+      "mean_mse": {
+        "raw": 3.4073224272907985,
+        "learned": 5.019109473834487,
+        "unrelated_source": 0.1704460419251378,
+        "random": 5.887837664965332,
+        "oracle": 0.16674912255682886,
+        "support_loo": 4.175651141223238
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "unrelated_target",
+      "support": 16,
+      "mean_mse": {
+        "raw": 3.2000395917588977,
+        "learned": 4.563654250997196,
+        "unrelated_source": 0.027343025349947148,
+        "random": 4.655161105318972,
+        "oracle": 0.025937221572450375,
+        "support_loo": 3.599441839196556
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "unrelated_target",
+      "support": 32,
+      "mean_mse": {
+        "raw": 2.7731604520404853,
+        "learned": 4.012874224119977,
+        "unrelated_source": 0.007647099281167242,
+        "random": 4.148157154214129,
+        "oracle": 0.005457902624545094,
+        "support_loo": 2.8715218968536624
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "unrelated_target",
+      "support": 64,
+      "mean_mse": {
+        "raw": 1.9464408040030896,
+        "learned": 3.8138686085622617,
+        "unrelated_source": 0.0032667336789318213,
+        "random": 3.8426424014983223,
+        "oracle": 0.0014872264614935616,
+        "support_loo": 2.062683074094236
+      }
+    },
+    {
+      "seed": 29,
+      "regime": "unrelated_target",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.49673227378953305,
+        "learned": 3.6500656253545194,
+        "unrelated_source": 0.002150667856453421,
+        "random": 3.7501357509081323,
+        "oracle": 0.00047692372929352566,
+        "support_loo": 0.5044529644902793
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "related",
+      "support": 4,
+      "mean_mse": {
+        "raw": 4.138789535079649,
+        "learned": 1.1415442518722836,
+        "unrelated_source": 6.3350856773552024,
+        "random": 6.764053417871968,
+        "oracle": 1.1454409076596443,
+        "support_loo": 1.7064932230761503
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "related",
+      "support": 8,
+      "mean_mse": {
+        "raw": 4.054042732364004,
+        "learned": 0.2382846504199302,
+        "unrelated_source": 7.279828734690099,
+        "random": 6.076260143294054,
+        "oracle": 0.23351339818188874,
+        "support_loo": 0.23828465041993027
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "related",
+      "support": 16,
+      "mean_mse": {
+        "raw": 3.75741434613726,
+        "learned": 0.03230364463573663,
+        "unrelated_source": 5.1943553114350784,
+        "random": 5.332789468258642,
+        "oracle": 0.02870989249558824,
+        "support_loo": 0.03244429560550837
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "related",
+      "support": 32,
+      "mean_mse": {
+        "raw": 3.3575403906550374,
+        "learned": 0.009068301983531118,
+        "unrelated_source": 4.537608460725623,
+        "random": 4.704497755409586,
+        "oracle": 0.007332427851958829,
+        "support_loo": 0.010078238181300834
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "related",
+      "support": 64,
+      "mean_mse": {
+        "raw": 2.3717275764212524,
+        "learned": 0.003611764294399956,
+        "unrelated_source": 4.325352917992192,
+        "random": 4.519893236214025,
+        "oracle": 0.002222773342308495,
+        "support_loo": 0.004095326487707769
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "related",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.621987481313751,
+        "learned": 0.0018842572409864353,
+        "unrelated_source": 4.229258533445731,
+        "random": 4.3139084126448966,
+        "oracle": 0.0006163651870621525,
+        "support_loo": 0.0018842572409865479
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "permuted",
+      "support": 4,
+      "mean_mse": {
+        "raw": 4.618080443842103,
+        "learned": 7.004637190965656,
+        "unrelated_source": 7.531468950034781,
+        "random": 6.9988062907940005,
+        "oracle": 1.3869149496429525,
+        "support_loo": 5.267548848913358
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "permuted",
+      "support": 8,
+      "mean_mse": {
+        "raw": 4.467064909199667,
+        "learned": 6.650814062591512,
+        "unrelated_source": 7.610519409577031,
+        "random": 6.460613893115055,
+        "oracle": 0.3497636250584321,
+        "support_loo": 5.401495691355287
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "permuted",
+      "support": 16,
+      "mean_mse": {
+        "raw": 4.1889724857621795,
+        "learned": 5.901624887840989,
+        "unrelated_source": 5.845683079939847,
+        "random": 5.78567050986895,
+        "oracle": 0.04298002065513882,
+        "support_loo": 4.4607449268379105
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "permuted",
+      "support": 32,
+      "mean_mse": {
+        "raw": 3.6634338246750127,
+        "learned": 5.162766165658167,
+        "unrelated_source": 5.2141183956451895,
+        "random": 5.088227977707282,
+        "oracle": 0.008240199988104694,
+        "support_loo": 3.7033590866331276
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "permuted",
+      "support": 64,
+      "mean_mse": {
+        "raw": 2.6323486046211717,
+        "learned": 4.8825377016125335,
+        "unrelated_source": 4.911865308882084,
+        "random": 4.891281737111097,
+        "oracle": 0.002339223099301871,
+        "support_loo": 2.707214589844721
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "permuted",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.5801577869161479,
+        "learned": 4.743236164480121,
+        "unrelated_source": 4.753491221440387,
+        "random": 4.665311883106451,
+        "oracle": 0.0006688146866062807,
+        "support_loo": 0.5921742890262343
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "unrelated_target",
+      "support": 4,
+      "mean_mse": {
+        "raw": 3.6136228778683726,
+        "learned": 5.473191001357833,
+        "unrelated_source": 1.3690971985462241,
+        "random": 4.82338568699006,
+        "oracle": 1.3559478565719332,
+        "support_loo": 4.687103505723092
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "unrelated_target",
+      "support": 8,
+      "mean_mse": {
+        "raw": 3.5256490094716955,
+        "learned": 5.746899630571039,
+        "unrelated_source": 0.20763153376223017,
+        "random": 4.739653487070977,
+        "oracle": 0.20342169553803222,
+        "support_loo": 4.394636121835254
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "unrelated_target",
+      "support": 16,
+      "mean_mse": {
+        "raw": 3.2601836397110557,
+        "learned": 4.439721679940221,
+        "unrelated_source": 0.042741122845711695,
+        "random": 4.441450862738452,
+        "oracle": 0.04047651066425847,
+        "support_loo": 3.5766556293920275
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "unrelated_target",
+      "support": 32,
+      "mean_mse": {
+        "raw": 2.8077913612594396,
+        "learned": 3.8854493068745715,
+        "unrelated_source": 0.009639952720159972,
+        "random": 4.141969140083708,
+        "oracle": 0.007888866374050557,
+        "support_loo": 3.0483144686380523
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "unrelated_target",
+      "support": 64,
+      "mean_mse": {
+        "raw": 1.950216596556869,
+        "learned": 3.7120754851248865,
+        "unrelated_source": 0.003106605567078761,
+        "random": 3.8039526969879702,
+        "oracle": 0.0016460956543069896,
+        "support_loo": 2.027738466663683
+      }
+    },
+    {
+      "seed": 47,
+      "regime": "unrelated_target",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.4583583352844138,
+        "learned": 3.6260822821709993,
+        "unrelated_source": 0.0018832633814475233,
+        "random": 3.720676888499831,
+        "oracle": 0.0005919148139954119,
+        "support_loo": 0.4682183798048827
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "related",
+      "support": 4,
+      "mean_mse": {
+        "raw": 5.471565025252051,
+        "learned": 2.0629739575131705,
+        "unrelated_source": 7.516338769540867,
+        "random": 7.809625351444848,
+        "oracle": 2.071587827723548,
+        "support_loo": 2.327595751581797
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "related",
+      "support": 8,
+      "mean_mse": {
+        "raw": 5.326291806214628,
+        "learned": 0.5966230895435753,
+        "unrelated_source": 7.66044558068554,
+        "random": 8.736349766066125,
+        "oracle": 0.595686185909253,
+        "support_loo": 0.5966230895435756
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "related",
+      "support": 16,
+      "mean_mse": {
+        "raw": 4.988905353374363,
+        "learned": 0.042399975911708576,
+        "unrelated_source": 6.6043565618573945,
+        "random": 6.852852925258385,
+        "oracle": 0.04037702744372428,
+        "support_loo": 0.04239997591170852
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "related",
+      "support": 32,
+      "mean_mse": {
+        "raw": 4.372588441849198,
+        "learned": 0.010438877709492275,
+        "unrelated_source": 5.822421586354099,
+        "random": 5.964790495934213,
+        "oracle": 0.009570592507130212,
+        "support_loo": 0.010654780220364847
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "related",
+      "support": 64,
+      "mean_mse": {
+        "raw": 3.1824356114898413,
+        "learned": 0.0036584378101617195,
+        "unrelated_source": 5.539518071001791,
+        "random": 5.667569477526221,
+        "oracle": 0.002575673795327929,
+        "support_loo": 0.004088606864337344
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "related",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.6397561612257278,
+        "learned": 0.0019302729510845891,
+        "unrelated_source": 5.3654400278870895,
+        "random": 5.503710285499785,
+        "oracle": 0.000676244112940172,
+        "support_loo": 0.0019302729510845562
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "permuted",
+      "support": 4,
+      "mean_mse": {
+        "raw": 2.907368922633306,
+        "learned": 4.433020574590899,
+        "unrelated_source": 4.356045236158418,
+        "random": 4.816141092327072,
+        "oracle": 0.8956610688955035,
+        "support_loo": 3.279483648958769
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "permuted",
+      "support": 8,
+      "mean_mse": {
+        "raw": 2.8202166513895137,
+        "learned": 4.4184346739590685,
+        "unrelated_source": 4.211622009170382,
+        "random": 4.97216560148962,
+        "oracle": 0.20333200300718227,
+        "support_loo": 3.267944475856068
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "permuted",
+      "support": 16,
+      "mean_mse": {
+        "raw": 2.6339146810748946,
+        "learned": 3.6036950675333053,
+        "unrelated_source": 3.6589058146101876,
+        "random": 4.054066967183676,
+        "oracle": 0.023414381513954058,
+        "support_loo": 3.0393201368142435
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "permuted",
+      "support": 32,
+      "mean_mse": {
+        "raw": 2.290344226888697,
+        "learned": 3.163753414521826,
+        "unrelated_source": 3.1633911227073415,
+        "random": 3.404848352715914,
+        "oracle": 0.005727929342409458,
+        "support_loo": 2.575797999179821
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "permuted",
+      "support": 64,
+      "mean_mse": {
+        "raw": 1.717418492288453,
+        "learned": 3.0451941190247447,
+        "unrelated_source": 3.0624775597729275,
+        "random": 3.1269057662788384,
+        "oracle": 0.001460191169456752,
+        "support_loo": 1.9182125836732649
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "permuted",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.42804678599552065,
+        "learned": 2.9229525919221104,
+        "unrelated_source": 2.963499414976423,
+        "random": 3.052428685404484,
+        "oracle": 0.0005024800372770516,
+        "support_loo": 0.42964961061850054
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "unrelated_target",
+      "support": 4,
+      "mean_mse": {
+        "raw": 3.9266671673658338,
+        "learned": 5.555380981728596,
+        "unrelated_source": 1.2394923283808195,
+        "random": 5.457206381514676,
+        "oracle": 1.2371037694792555,
+        "support_loo": 4.502722598451369
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "unrelated_target",
+      "support": 8,
+      "mean_mse": {
+        "raw": 3.8245655812365027,
+        "learned": 5.571105426826808,
+        "unrelated_source": 0.3212764184777713,
+        "random": 6.096178766492019,
+        "oracle": 0.31602152354132096,
+        "support_loo": 4.324882713220464
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "unrelated_target",
+      "support": 16,
+      "mean_mse": {
+        "raw": 3.6133498798966883,
+        "learned": 4.67585235533443,
+        "unrelated_source": 0.059053123739699974,
+        "random": 4.955773843053183,
+        "oracle": 0.05710238202856497,
+        "support_loo": 3.858126700441469
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "unrelated_target",
+      "support": 32,
+      "mean_mse": {
+        "raw": 3.200520660659049,
+        "learned": 4.362098978005196,
+        "unrelated_source": 0.008874412887108156,
+        "random": 4.1452936082162015,
+        "oracle": 0.00795864330798899,
+        "support_loo": 3.3998172448673745
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "unrelated_target",
+      "support": 64,
+      "mean_mse": {
+        "raw": 2.2306588604753492,
+        "learned": 4.180361830881538,
+        "unrelated_source": 0.003282499435911242,
+        "random": 4.069923545530453,
+        "oracle": 0.001844584760555644,
+        "support_loo": 2.3191232619844624
+      }
+    },
+    {
+      "seed": 71,
+      "regime": "unrelated_target",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.5731979423034507,
+        "learned": 4.0660916224703305,
+        "unrelated_source": 0.0017576427742419102,
+        "random": 3.976697241608704,
+        "oracle": 0.0005435073121999788,
+        "support_loo": 0.5783798051163849
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "related",
+      "support": 4,
+      "mean_mse": {
+        "raw": 3.9026017254741574,
+        "learned": 1.169043044560855,
+        "unrelated_source": 6.3677037978690025,
+        "random": 5.820037064131792,
+        "oracle": 1.1689930501437134,
+        "support_loo": 1.520488409658287
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "related",
+      "support": 8,
+      "mean_mse": {
+        "raw": 3.8518397971885445,
+        "learned": 0.2823360881364916,
+        "unrelated_source": 5.5638849971118605,
+        "random": 5.228355005245967,
+        "oracle": 0.2819719563953225,
+        "support_loo": 0.28233608813649164
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "related",
+      "support": 16,
+      "mean_mse": {
+        "raw": 3.6625338975103787,
+        "learned": 0.04775062951192328,
+        "unrelated_source": 4.87416030285666,
+        "random": 4.8132792678328915,
+        "oracle": 0.045079756225687106,
+        "support_loo": 0.04775062951192325
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "related",
+      "support": 32,
+      "mean_mse": {
+        "raw": 3.104242490483125,
+        "learned": 0.007347114271318292,
+        "unrelated_source": 4.575621884054443,
+        "random": 4.234196811129685,
+        "oracle": 0.006291468477462384,
+        "support_loo": 0.00795467345193343
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "related",
+      "support": 64,
+      "mean_mse": {
+        "raw": 2.2093491838258608,
+        "learned": 0.0025827301319739566,
+        "unrelated_source": 4.201675941018606,
+        "random": 4.052584500073255,
+        "oracle": 0.0015008890326165196,
+        "support_loo": 0.00297208048886661
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "related",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.5134469731938104,
+        "learned": 0.001726181382662618,
+        "unrelated_source": 4.0222559612175015,
+        "random": 4.020496973517283,
+        "oracle": 0.0006413138743933334,
+        "support_loo": 0.0017261813826624404
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "permuted",
+      "support": 4,
+      "mean_mse": {
+        "raw": 3.57799019563608,
+        "learned": 5.851730726606102,
+        "unrelated_source": 5.702545181796549,
+        "random": 5.951183293321587,
+        "oracle": 1.1413604117835845,
+        "support_loo": 4.158666834188158
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "permuted",
+      "support": 8,
+      "mean_mse": {
+        "raw": 3.4733097712947587,
+        "learned": 5.365545886191636,
+        "unrelated_source": 4.7547675055055745,
+        "random": 5.319950108493449,
+        "oracle": 0.25094153870539543,
+        "support_loo": 3.995875734512025
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "permuted",
+      "support": 16,
+      "mean_mse": {
+        "raw": 3.262856137096811,
+        "learned": 4.754654405096701,
+        "unrelated_source": 4.435552129178638,
+        "random": 4.807161561299193,
+        "oracle": 0.04007824537522692,
+        "support_loo": 3.532333117039992
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "permuted",
+      "support": 32,
+      "mean_mse": {
+        "raw": 2.819147650825718,
+        "learned": 4.184214454968377,
+        "unrelated_source": 3.9521125528678467,
+        "random": 4.046758182422632,
+        "oracle": 0.006835847064877546,
+        "support_loo": 2.917131895836892
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "permuted",
+      "support": 64,
+      "mean_mse": {
+        "raw": 1.9583157063874497,
+        "learned": 3.8776727255582233,
+        "unrelated_source": 3.7466653178715084,
+        "random": 3.770724688771693,
+        "oracle": 0.0018087583412073355,
+        "support_loo": 1.9692401511851385
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "permuted",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.513149358793317,
+        "learned": 3.684512727318593,
+        "unrelated_source": 3.6771386299698055,
+        "random": 3.6440134581822528,
+        "oracle": 0.0005161980183510851,
+        "support_loo": 0.5270803166612998
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "unrelated_target",
+      "support": 4,
+      "mean_mse": {
+        "raw": 2.9807057408861133,
+        "learned": 4.355773351350943,
+        "unrelated_source": 0.9692722669917062,
+        "random": 4.6693070972555155,
+        "oracle": 0.96496328792631,
+        "support_loo": 3.7810785267228546
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "unrelated_target",
+      "support": 8,
+      "mean_mse": {
+        "raw": 2.8876916393311824,
+        "learned": 4.492057099975789,
+        "unrelated_source": 0.12669448426688554,
+        "random": 4.829261032513309,
+        "oracle": 0.1249024859636945,
+        "support_loo": 3.701992814672842
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "unrelated_target",
+      "support": 16,
+      "mean_mse": {
+        "raw": 2.766971640899222,
+        "learned": 3.9556612161141267,
+        "unrelated_source": 0.030754177608446804,
+        "random": 3.591927094682305,
+        "oracle": 0.030327639161218573,
+        "support_loo": 3.3003025476187915
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "unrelated_target",
+      "support": 32,
+      "mean_mse": {
+        "raw": 2.4402181955792255,
+        "learned": 3.385381897243503,
+        "unrelated_source": 0.008743156596431023,
+        "random": 3.3808334048138184,
+        "oracle": 0.0075083678352306955,
+        "support_loo": 2.7188264821577577
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "unrelated_target",
+      "support": 64,
+      "mean_mse": {
+        "raw": 1.757615641976754,
+        "learned": 3.2010112366784162,
+        "unrelated_source": 0.0029632437261743493,
+        "random": 3.254395092377577,
+        "oracle": 0.0017738351294093481,
+        "support_loo": 1.7706502136693925
+      }
+    },
+    {
+      "seed": 101,
+      "regime": "unrelated_target",
+      "support": 128,
+      "mean_mse": {
+        "raw": 0.3907769031889822,
+        "learned": 3.139627922094111,
+        "unrelated_source": 0.0017364886785307995,
+        "random": 3.114419117485896,
+        "oracle": 0.0004560856842923456,
+        "support_loo": 0.39262634501902066
+      }
+    }
+  ],
+  "raw_file": "raw_results.npz",
+  "raw_rows": 12960,
+  "source_labels_per_learned_arm_per_seed": 9216,
+  "source_tasks": 24,
+  "target_tasks_per_regime_per_seed": 24,
+  "feature_dimension": 144,
+  "rank_supplied": 4,
+  "seconds": 5.016826605000006
+}
