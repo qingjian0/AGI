@@ -24,6 +24,8 @@ PYTHONPATH=src python -m pytest tests/test_e318_e.py
   coverage, and wrong-accepted rate for seen and held-out families.
 - A separate 100-stream-per-seed anchor control estimates false alarms under
   the frozen 0.74 baseline and detection under the declared 0.26 shift.
+- Anchor budget/delay sweep: 15, 21, and 31 verified outcomes crossed with
+  0, 3, and 7 verification-delay ticks; 100 streams per seed, mode, and cell.
 - E317 majority, E317 unanimity, and the E318-D context-specific dependency
   guard process the same three-channel observations with the same discriminating
   query budget. The unanimity control uses min_groups=3/min_margin=3; in the
@@ -43,7 +45,9 @@ thresholds selected only on the separate validation split; actual test coverage
 is reported and may differ from 25%.
 
 Anchor stream results are synthetic and assume independently grounded labels,
-stationary baseline agreement, and independent anchor outcomes. The positive
+stationary baseline agreement, and independent anchor outcomes. The budget/
+delay sweep exposes the detection/false-alarm trade-off; decision tick is
+sample size plus configured verification delay. The positive
 control does not establish real-world anchor quality. E318-E is not complete
 until output has been reproduced from the recorded main commit, calibration
 plots and per-seed intervals are recorded, CPU/memory costs are reviewed, and

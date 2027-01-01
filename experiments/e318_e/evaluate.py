@@ -36,6 +36,8 @@ METHODS = (
 )
 SEED_COUNT = 10
 TARGET_COVERAGE = 0.25
+ANCHOR_SAMPLE_SIZES = (15, 21, 31)
+ANCHOR_DELAYS = (0, 3, 7)
 T_CRITICAL_DF9_95 = 2.2621571627409915
 _FIRST_MAPPING = Mapping(b"ab", (0, 1))
 _SECOND_MAPPING = Mapping(b"ab", (1, 0))
@@ -309,33 +311,95 @@ def _aggregate_selectors(rows, family_key):
     return output
 
 
-def _anchor_streams(seed: int, mode: str, count: int = 100):
+def _anchor_streams(
+    seed: int,
+    mode: str,
+    count: int = 100,
+    *,
+    sample_size: int = 21,
+    delay_ticks: int = 3,
+):
     rng = random.Random((seed + 1) * 900_001 + (0 if mode == "stable" else 1))
     probability = 0.74 if mode == "stable" else 0.26
     detections = 0
     delays = []
     for stream in range(count):
         monitor = DelayedAnchorDriftMonitor(
-            0.74, sample_size=21, false_alarm_alpha=0.01
+            0.74, sample_size=sample_size, false_alarm_alpha=0.01
         )
-        for index in range(21):
+        for index in range(sample_size):
             monitor.submit(
                 AnchorOutcome(
                     episode_id=f"{mode}-{seed}-{stream}-{index}",
                     issued_tick=index + 1,
-                    verified_tick=index + 4,
+                    verified_tick=index + 1 + delay_ticks,
                     agreement=rng.random() < probability,
                     anchor_id=f"independent-anchor-{stream}",
                     independently_grounded=True,
                 )
             )
-        assert monitor.advance(23) is None
-        decision = monitor.advance(24)
+        decision_tick = sample_size + delay_ticks
+        assert monitor.advance(decision_tick - 1) is None
+        decision = monitor.advance(decision_tick)
         if decision is not None and decision.detected:
             detections += 1
             delays.append(decision.tick)
-    return {"streams": count, "detections": detections, "rate": detections / count,
-            "mean_decision_tick": sum(delays) / len(delays) if delays else None}
+    return {
+        "streams": count,
+        "detections": detections,
+        "rate": detections / count,
+        "mean_decision_tick": sum(delays) / len(delays) if delays else None,
+        "sample_size": sample_size,
+        "delay_ticks": delay_ticks,
+        "expected_decision_tick": sample_size + delay_ticks,
+    }
+
+
+def _anchor_parameter_sweep(seed: int, count: int = 100):
+    """Run stable and shifted anchor streams across declared budget/delay cells."""
+    results = {}
+    for sample_size in ANCHOR_SAMPLE_SIZES:
+        for delay_ticks in ANCHOR_DELAYS:
+            cell = {}
+            for mode in ("stable", "shifted"):
+                cell[mode] = _anchor_streams(
+                    seed,
+                    mode,
+                    count,
+                    sample_size=sample_size,
+                    delay_ticks=delay_ticks,
+                )
+            results[f"n{sample_size}_delay{delay_ticks}"] = cell
+    return results
+
+
+def _aggregate_anchor_sweep(per_seed):
+    summary = []
+    for sample_size in ANCHOR_SAMPLE_SIZES:
+        for delay_ticks in ANCHOR_DELAYS:
+            cell = {
+                "sample_size": sample_size,
+                "delay_ticks": delay_ticks,
+            }
+            key = f"n{sample_size}_delay{delay_ticks}"
+            for mode in ("stable", "shifted"):
+                streams = sum(
+                    seed[key][mode]["streams"] for seed in per_seed
+                )
+                detections = sum(
+                    seed[key][mode]["detections"] for seed in per_seed
+                )
+                cell[mode] = {
+                    "streams": streams,
+                    "detections": detections,
+                    "rate": detections / streams if streams else 0.0,
+                    "seed_ci95": _seed_mean_ci([
+                        seed[key][mode]["rate"] for seed in per_seed
+                    ]),
+                    "decision_tick": sample_size + delay_ticks,
+                }
+            summary.append(cell)
+    return summary
 
 
 def _silent_inversion():
@@ -382,6 +446,7 @@ def run() -> dict:
         "shifted": {"streams": 0, "detections": 0},
     }
     anchor_per_seed = []
+    anchor_sweep_per_seed = []
 
     for seed in range(SEED_COUNT):
         training = (
@@ -493,6 +558,7 @@ def run() -> dict:
             anchor_totals[key]["streams"] += outcome["streams"]
             anchor_totals[key]["detections"] += outcome["detections"]
         anchor_per_seed.append(seed_anchor)
+        anchor_sweep_per_seed.append(_anchor_parameter_sweep(seed))
 
     for key, value in anchor_totals.items():
         value["rate"] = value["detections"] / value["streams"]
@@ -509,6 +575,9 @@ def run() -> dict:
             "heldout_episodes_per_seed": 256,
             "target_validation_coverage": TARGET_COVERAGE,
             "anchor_streams_per_seed_per_mode": 100,
+            "anchor_sweep_sample_sizes": list(ANCHOR_SAMPLE_SIZES),
+            "anchor_sweep_delays": list(ANCHOR_DELAYS),
+            "anchor_sweep_streams_per_seed_per_mode_cell": 100,
             "thresholds_fitted_before_test": True,
             "heldout_family_used_for_training_or_thresholds": False,
         },
@@ -520,11 +589,13 @@ def run() -> dict:
                 "heldout_family": _aggregate_selectors(per_seed, "heldout_family"),
             },
             "anchor_streams": anchor_totals,
+            "anchor_sweep": _aggregate_anchor_sweep(anchor_sweep_per_seed),
             "silent_inversion": _silent_inversion(),
             "runtime_seconds": time.perf_counter() - started,
         },
         "per_seed": per_seed,
         "anchor_per_seed": anchor_per_seed,
+        "anchor_sweep_per_seed": anchor_sweep_per_seed,
         "interpretation": (
             "Synthetic protocol benchmark only. Context models abstain on an "
             "unseen family by construction; pooled methods are distribution-"

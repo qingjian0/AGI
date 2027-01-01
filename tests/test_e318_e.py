@@ -58,6 +58,15 @@ def test_e318_e_multiseed_holdout_threshold_and_anchor_protocol():
     anchors = result["summary"]["anchor_streams"]
     assert anchors["stable"]["streams"] == 1000
     assert anchors["shifted"]["streams"] == 1000
+    sweep = result["summary"]["anchor_sweep"]
+    assert len(sweep) == 9
+    assert all(
+        cell[mode]["streams"] == 1000
+        and cell[mode]["seed_ci95"]["n_seeds"] == 10
+        and cell[mode]["decision_tick"] == cell["sample_size"] + cell["delay_ticks"]
+        for cell in sweep
+        for mode in ("stable", "shifted")
+    )
     assert anchors["stable"]["rate"] <= 0.03
     assert anchors["shifted"]["rate"] >= 0.90
     assert result["summary"]["silent_inversion"]["opposite_orientation"]
