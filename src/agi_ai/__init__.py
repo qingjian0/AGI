@@ -25,6 +25,7 @@ from agi_ai.source_stability import (
     DriftDecision,
     PairwiseDependencyModel,
     ResolvedEvidenceEpisode,
+    select_mapping_with_dependency_guard,
 )
 from agi_ai.world_model import ActionSchema, WorldState, find_plan, simulate
 
@@ -55,5 +56,6 @@ __all__ = [
     "find_relation_paths",
     "learn_candidates",
     "select_mapping",
+    "select_mapping_with_dependency_guard",
     "simulate",
 ]
