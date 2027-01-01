@@ -1,0 +1,6 @@
+batch,n,task,model
+601,512,quadratic,mlp
+601,512,quadratic,bilinear
+601,512,cubic,mlp
+601,512,cubic,bilinear
+631,512,3,recursive
