@@ -19,7 +19,10 @@ from agi_ai.numeric_cognition import (
     select_mapping,
 )
 from agi_ai.source_stability import (
+    AnchorOutcome,
+    DelayedAnchorDriftMonitor,
     DependencyEdge,
+    DriftDecision,
     PairwiseDependencyModel,
     ResolvedEvidenceEpisode,
 )
@@ -29,9 +32,12 @@ __version__ = "0.3.0"
 
 __all__ = [
     "ActionSchema",
+    "AnchorOutcome",
     "CognitiveState",
     "Concept",
+    "DelayedAnchorDriftMonitor",
     "DependencyEdge",
+    "DriftDecision",
     "EvidenceCalibration",
     "NumericCandidate",
     "NumericEvidence",
