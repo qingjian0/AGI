@@ -1,0 +1,34 @@
+[
+  {
+    "path": "src/agi_ai/numeric_cognition.py",
+    "sha256": "408117706604b8652efa89c4535d306c2f63c00bbf2d19f3f4186a975bfdc78a"
+  },
+  {
+    "path": "src/agi_ai/__init__.py",
+    "sha256": "2b9a130464866d0d2098c9ed408ef416227efbe0efa9098cc428271cc28d5c32"
+  },
+  {
+    "path": "tests/test_numeric_cognition.py",
+    "sha256": "13d884f6843f875cc96347b7b26d43d701520a68452a3b86721f621efea08d61"
+  },
+  {
+    "path": ".github/workflows/tests.yml",
+    "sha256": "a2be1e52e28bb5581584bfda2b2395315676c1682ad65eb49a23a2960e8b0e97"
+  },
+  {
+    "path": "experiments/317/fit.py",
+    "sha256": "a5aa75248c332d13b96b6f4a9a42fe1b4bb7833ef3a9568867c520a78b43fa76"
+  },
+  {
+    "path": "experiments/317/challenge.py",
+    "sha256": "0c9dd23b9d50de15b2c27a72ef3f30a2ad6ca49aa164199eef478df59c52b327"
+  },
+  {
+    "path": "experiments/317/open_set.py",
+    "sha256": "682960e1388da48a9cf222461e133c550f711641d71969f9c41f540e8b67f670"
+  },
+  {
+    "path": "experiments/317/config.yaml",
+    "sha256": "1cf298747af81377a8ed18a39dc17cf55299c4738c5c49a38ccc7d4d6490800d"
+  }
+]

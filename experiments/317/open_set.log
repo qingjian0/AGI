@@ -1,0 +1,1 @@
+[{'strategy': 'random', 'margin': 1, 'worlds': 400, 'false_accept': 53}, {'strategy': 'random', 'margin': 3, 'worlds': 400, 'false_accept': 47}, {'strategy': 'disagreement', 'margin': 1, 'worlds': 400, 'false_accept': 296}, {'strategy': 'disagreement', 'margin': 3, 'worlds': 400, 'false_accept': 275}]

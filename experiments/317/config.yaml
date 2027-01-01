@@ -1,0 +1,29 @@
+experiment_id: nc317-native-numeric-cognition
+base_commit: d0392a1685764fd0091c3d115b703bc39ab46132
+task: ten unknown raw-byte numeric symbols, two consistent mappings, target hidden
+observation_budgets: [48, 96]
+candidate_search_attempts: [48, 192]
+mixture_alternate_fraction: 0.6
+query_budget: 5
+independent_query_error: 0.2
+exploratory_worlds: 200
+exploratory_start_seed: 317000
+confirmation_worlds: 200
+confirmation_offset: 10000
+frozen_final_worlds: 200
+frozen_final_offset: 20000
+final_gate:
+  minimum_target_candidate_recall: 0.75
+  minimum_correct_all_worlds_strict_margin: 0.50
+  maximum_wrong_all_worlds_strict_margin: 0.01
+  shared_known_group_wrong: 0
+  minimum_raw_pair64_equals_correct: true
+  challenge_worlds_each_condition: 400
+  challenge_final_offset: 10000
+  maximum_open_set_false_accept: 0.10
+  minimum_closed_set_correct: 0.85
+limitations:
+  - known arithmetic family and radix; raw byte digits, not arbitrary text
+  - source grouping supplied, target channel given
+  - no gradient training in this module; fitted coordinates per world
+  - no learned source independence, no complete AGI claim

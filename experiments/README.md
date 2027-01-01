@@ -36,3 +36,7 @@ Each experiment directory should contain:
 - Do not compare different hardware or context budgets without clearly labeling the difference.
 - Preserve negative results and failed replications.
 - An experiment is not complete until its result is reproducible from the recorded configuration.
+
+## Implemented benchmark
+
+[317 — learned numeric coordinates, independent evidence, and open-set challenges](317/README.md). The core implementation is in src/agi_ai/numeric_cognition.py, with deterministic CPU experiments and fixed-budget tests.

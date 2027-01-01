@@ -1,6 +1,8 @@
 # AGI-AI
 
-[原生认知研读指南](native/course/guide.md) · [315课完整目录](native/course/README.md)
+[原生认知研读指南](native/course/guide.md) · [317课完整目录](native/course/README.md)
+
+Current implementation: [learned numeric coordinates and grouped evidence](native/course/317.md) · [reproducible experiment](experiments/317/README.md). This integrates a bounded learned cognitive primitive into the package; no AGI or general language capability is claimed.
 
 Research and engineering project for a **personal-computer, fully local, general-purpose intelligence system**.
 

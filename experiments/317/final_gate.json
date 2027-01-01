@@ -1,0 +1,74 @@
+{
+  "checks": {
+    "recall": true,
+    "correct": true,
+    "wrong": true,
+    "group": true,
+    "raw": true,
+    "open": true,
+    "closed": true
+  },
+  "pass_all": true,
+  "strict": {
+    "method": "residual96_192",
+    "scenario": "independent",
+    "strategy": "strict_margin",
+    "worlds": 200,
+    "target_present": 160,
+    "alternate_present": 199,
+    "both_present": 160,
+    "correct": 116,
+    "wrong": 1,
+    "reject": 83,
+    "raw_pair8": 116,
+    "raw_pair64": 116
+  },
+  "known_group": {
+    "method": "residual96_192",
+    "scenario": "shared_known",
+    "strategy": "strict_margin",
+    "worlds": 200,
+    "target_present": 160,
+    "alternate_present": 199,
+    "both_present": 160,
+    "correct": 0,
+    "wrong": 0,
+    "reject": 200,
+    "raw_pair8": 0,
+    "raw_pair64": 0
+  },
+  "challenge": [
+    {
+      "mode": "closed",
+      "policy": "disagree",
+      "worlds": 400,
+      "correct": 376,
+      "wrong": 24,
+      "reject": 0
+    },
+    {
+      "mode": "closed",
+      "policy": "challenge",
+      "worlds": 400,
+      "correct": 353,
+      "wrong": 47,
+      "reject": 0
+    },
+    {
+      "mode": "open",
+      "policy": "disagree",
+      "worlds": 400,
+      "correct": 0,
+      "wrong": 301,
+      "reject": 99
+    },
+    {
+      "mode": "open",
+      "policy": "challenge",
+      "worlds": 400,
+      "correct": 0,
+      "wrong": 20,
+      "reject": 380
+    }
+  ]
+}

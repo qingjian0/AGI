@@ -59,9 +59,16 @@ assert sorted(back)==list(range(1,1233))
 with open('对应表.csv','w') as f:
  w=csv.writer(f,lineterminator='\n');w.writerow(['旧课号','新课号（可多项）'])
  for n in sorted(back):w.writerow([n,' / '.join(map(str,back[n]))])
+continuations=[]
+for page in sorted(Path('.').glob('[0-9][0-9][0-9].md')):
+ n=int(page.stem)
+ if n<=len(index):continue
+ title=page.read_text().splitlines()[0].strip('# ').split('｜',1)[-1].replace('|','／')
+ continuations.append(f'|[{n}]({page.name})|新增|续研|{title}|')
+latest=int(continuations[-1].split(']')[0].split('[')[-1]) if continuations else len(index)
 Path('README.md').write_text(f"""# 原生认知课程合编本
 
-[续研第316课 · 分歧提问](316.md) · [找回的附件](archive.md) · [研读指南](guide.md) · [从第一课读起](001.md) · [旧课号反查](对应表.csv) · [原始档案](../reading/README.md)
+[最新课程第{latest}课]({latest:03}.md) · [找回的附件](archive.md) · [研读指南](guide.md) · [从第一课读起](001.md) · [旧课号反查](对应表.csv) · [原始档案](../reading/README.md)
 
 原有1232个编号合编为{len(index)}课。每份联合回答集中讲一次，单课续答与正文合并。同号不同研究分别保留，反查表允许一对多。阅读时以页首新编号为准，正文中的编号沿用历史记录。
 
@@ -69,5 +76,5 @@ Path('README.md').write_text(f"""# 原生认知课程合编本
 
 |新课|旧课|来源类型|主题或开头摘录|
 |---|---|---|---|
-"""+'\n'.join(index)+'\n|[316](316.md)|新增|续研|两套规律都自洽，应该问什么？|\n')
+"""+'\n'.join(index+continuations)+'\n')
 print(len(index))

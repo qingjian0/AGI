@@ -6,6 +6,17 @@ It does not claim to implement artificial general intelligence.
 
 from agi_ai.cognition import CognitiveState, Concept, Relation
 from agi_ai.composition import find_relation_paths
+from agi_ai.numeric_cognition import Candidate as NumericCandidate
+from agi_ai.numeric_cognition import Evidence as NumericEvidence
+from agi_ai.numeric_cognition import Mapping as NumericMapping
+from agi_ai.numeric_cognition import Observation as NumericObservation
+from agi_ai.numeric_cognition import Query as NumericQuery
+from agi_ai.numeric_cognition import (
+    agreement_probe,
+    disagreement_query,
+    learn_candidates,
+    select_mapping,
+)
 from agi_ai.world_model import ActionSchema, WorldState, find_plan, simulate
 
 __version__ = "0.3.0"
@@ -14,10 +25,19 @@ __all__ = [
     "ActionSchema",
     "CognitiveState",
     "Concept",
+    "NumericCandidate",
+    "NumericEvidence",
+    "NumericMapping",
+    "NumericObservation",
+    "NumericQuery",
     "Relation",
     "WorldState",
     "__version__",
+    "agreement_probe",
+    "disagreement_query",
     "find_plan",
     "find_relation_paths",
+    "learn_candidates",
+    "select_mapping",
     "simulate",
 ]
