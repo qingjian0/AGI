@@ -1,5 +1,6 @@
-import numpy as np
 from itertools import combinations, product
+
+import numpy as np
 
 def run():
     x=np.array(list(product(range(2),repeat=8)),dtype=np.uint8)

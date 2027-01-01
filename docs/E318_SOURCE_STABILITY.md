@@ -159,4 +159,4 @@ E318-F: promotion review. Keep the existing selector as default unless the full 
 
 ## 13. Immediate next deliverable
 
-Run E318-A/B/C/D/E against the existing E317 and evidence-calibration fixtures, preserve both baselines, and complete multi-seed source-family holdout, silent-inversion, calibration, and matched-budget comparisons before any promotion. The adapter must be compared with supplied-group E317, independent marginal calibration, full joint calibration, and always-abstain controls.
+Run E318-A/B/C/D/E against the existing E317 and evidence-calibration fixtures, preserve both baselines, and reproduce the 10-seed evaluator from the recorded commit, add calibration plots and per-seed intervals, complete anchor-budget/delay sweeps and resource profiling, and review every gate before any promotion. The adapter must be compared with supplied-group E317, independent marginal calibration, full joint calibration, and always-abstain controls.

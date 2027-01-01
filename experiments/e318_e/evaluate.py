@@ -1,0 +1,322 @@
+"""Multi-seed E318-E holdout, matched-coverage, and anchor-stream study."""
+from __future__ import annotations
+
+import json
+import random
+import time
+from itertools import product
+
+from agi_ai.evidence_calibration import EvidenceCalibration
+from agi_ai.source_context import ContextCalibration
+from agi_ai.source_stability import (
+    AnchorOutcome,
+    DelayedAnchorDriftMonitor,
+    PairwiseDependencyModel,
+    ResolvedEvidenceEpisode,
+)
+
+CHANNELS = ("a", "b", "c")
+VERSIONS = tuple((channel, "v1") for channel in CHANNELS)
+METHODS = (
+    "pooled_joint",
+    "pooled_marginal",
+    "context_joint",
+    "context_marginal",
+)
+SEED_COUNT = 10
+TARGET_COVERAGE = 0.25
+
+
+def _pattern(rng: random.Random, family: str) -> tuple[bool, bool, bool]:
+    """Sample correctness patterns from distinct source-dependency families."""
+    if family == "alpha":
+        shared = rng.random() < 0.80
+        return shared, shared, rng.random() < 0.75
+    if family == "beta":
+        shared = rng.random() < 0.70
+        return rng.random() < 0.80, shared, shared
+    if family == "gamma":
+        left, middle = rng.choice((False, True)), rng.choice((False, True))
+        parity = left ^ middle
+        return left, middle, parity if rng.random() < 0.92 else not parity
+    raise ValueError(f"unknown source family: {family}")
+
+
+def _episodes(
+    seed: int, family: str, count: int, split: str
+) -> tuple[ResolvedEvidenceEpisode, ...]:
+    rng = random.Random((seed + 1) * 100_003 + sum(map(ord, split + family)))
+    return tuple(
+        ResolvedEvidenceEpisode(
+            episode_id=f"{split}-{seed}-{family}-{index}",
+            channel_ids=CHANNELS,
+            correctness=_pattern(rng, family),
+            query_family=family,
+            target_verified=True,
+            verification_id=f"verified-{split}-{seed}-{family}-{index}",
+            source_versions=VERSIONS,
+        )
+        for index in range(count)
+    )
+
+
+def _records(episodes, seed: int, split: str):
+    rng = random.Random((seed + 1) * 200_003 + sum(map(ord, split)))
+    records = []
+    for episode in episodes:
+        target = bool(rng.getrandbits(1))
+        votes = (
+            episode.correctness
+            if target
+            else tuple(not value for value in episode.correctness)
+        )
+        records.append((episode.query_family, votes, target))
+    return records
+
+
+def _posterior_map(record, pooled, contextual):
+    family, votes, _target = record
+    return {
+        "pooled_joint": pooled.posterior(votes),
+        "pooled_marginal": pooled.posterior(votes, independent=True),
+        "context_joint": contextual.posterior(family=family, versions=VERSIONS, votes=votes),
+        "context_marginal": contextual.posterior(
+            family=family, versions=VERSIONS, votes=votes, independent=True
+        ),
+    }
+
+
+def _confidence(probability):
+    return None if probability is None else max(probability, 1.0 - probability)
+
+
+def _select_threshold(probabilities, target_coverage=TARGET_COVERAGE):
+    scores = sorted(
+        (score for score in map(_confidence, probabilities) if score is not None),
+        reverse=True,
+    )
+    if not scores:
+        return 1.0, 0.0
+    rank = max(0, min(len(scores) - 1, int(target_coverage * len(scores) + 0.999999) - 1))
+    threshold = scores[rank]
+    achieved = sum(score >= threshold for score in scores) / len(probabilities)
+    return threshold, achieved
+
+
+def _measure(records, probabilities, threshold):
+    correct = wrong = abstain = 0
+    for record, probability in zip(records, probabilities, strict=True):
+        target = record[2]
+        score = _confidence(probability)
+        if probability is None or score < threshold:
+            abstain += 1
+        elif (probability >= 0.5) == target:
+            correct += 1
+        else:
+            wrong += 1
+    total = len(records)
+    accepted = correct + wrong
+    return {
+        "n": total,
+        "correct": correct,
+        "wrong": wrong,
+        "abstain": abstain,
+        "coverage": accepted / total if total else 0.0,
+        "wrong_accepted_rate": wrong / accepted if accepted else 0.0,
+    }
+
+
+def _aggregate(rows, family_key):
+    output = {}
+    for method in METHODS:
+        selected = [row[family_key][method] for row in rows]
+        n = sum(item["n"] for item in selected)
+        correct = sum(item["correct"] for item in selected)
+        wrong = sum(item["wrong"] for item in selected)
+        abstain = sum(item["abstain"] for item in selected)
+        accepted = correct + wrong
+        output[method] = {
+            "n": n,
+            "correct": correct,
+            "wrong": wrong,
+            "abstain": abstain,
+            "coverage": accepted / n if n else 0.0,
+            "wrong_accepted_rate": wrong / accepted if accepted else 0.0,
+        }
+    return output
+
+
+def _anchor_streams(seed: int, mode: str, count: int = 100):
+    rng = random.Random((seed + 1) * 900_001 + (0 if mode == "stable" else 1))
+    probability = 0.74 if mode == "stable" else 0.26
+    detections = 0
+    delays = []
+    for stream in range(count):
+        monitor = DelayedAnchorDriftMonitor(
+            0.74, sample_size=21, false_alarm_alpha=0.01
+        )
+        for index in range(21):
+            monitor.submit(
+                AnchorOutcome(
+                    episode_id=f"{mode}-{seed}-{stream}-{index}",
+                    issued_tick=index + 1,
+                    verified_tick=index + 4,
+                    agreement=rng.random() < probability,
+                    anchor_id=f"independent-anchor-{stream}",
+                    independently_grounded=True,
+                )
+            )
+        assert monitor.advance(23) is None
+        decision = monitor.advance(24)
+        if decision is not None and decision.detected:
+            detections += 1
+            delays.append(decision.tick)
+    return {"streams": count, "detections": detections, "rate": detections / count,
+            "mean_decision_tick": sum(delays) / len(delays) if delays else None}
+
+
+def _silent_inversion():
+    channels = CHANNELS
+    patterns = tuple(product((False, True), repeat=3))
+    even = tuple(row for row in patterns if sum(row) % 2 == 0)
+    odd = tuple(tuple(not bit for bit in row) for row in even)
+
+    def fit(rows):
+        episodes = tuple(
+            ResolvedEvidenceEpisode(
+                episode_id=f"parity-{index}",
+                channel_ids=channels,
+                correctness=row,
+                query_family="parity",
+                target_verified=True,
+                verification_id=f"parity-check-{index}",
+            )
+            for index, row in enumerate(rows * 16)
+        )
+        return (
+            PairwiseDependencyModel.fit(channels, episodes),
+            EvidenceCalibration.fit(channels, rows * 16),
+        )
+
+    even_pairwise, even_joint = fit(even)
+    odd_pairwise, odd_joint = fit(odd)
+    p_even = even_joint.posterior((False, False, False))
+    p_odd = odd_joint.posterior((False, False, False))
+    return {
+        "pairwise_models_equal": even_pairwise == odd_pairwise,
+        "even_joint_posterior": p_even,
+        "odd_joint_posterior": p_odd,
+        "opposite_orientation": p_even > 0.5 > p_odd,
+    }
+
+
+def run() -> dict:
+    """Run 10-seed holdout and prospective threshold evaluation."""
+    started = time.perf_counter()
+    per_seed = []
+    anchor_totals = {
+        "stable": {"streams": 0, "detections": 0},
+        "shifted": {"streams": 0, "detections": 0},
+    }
+
+    for seed in range(SEED_COUNT):
+        training = (
+            _episodes(seed, "alpha", 128, "train")
+            + _episodes(seed, "beta", 128, "train")
+        )
+        pooled = EvidenceCalibration.fit(
+            CHANNELS, tuple(item.correctness for item in training)
+        )
+        contextual = ContextCalibration.fit(CHANNELS, training, minimum=16)
+
+        validation_episodes = (
+            _episodes(seed, "alpha", 128, "validation")
+            + _episodes(seed, "beta", 128, "validation")
+        )
+        validation_records = _records(validation_episodes, seed, "validation")
+        validation_probabilities = [
+            _posterior_map(record, pooled, contextual)
+            for record in validation_records
+        ]
+        thresholds = {}
+        validation_coverage = {}
+        for method in METHODS:
+            probabilities = [item[method] for item in validation_probabilities]
+            thresholds[method], validation_coverage[method] = _select_threshold(
+                probabilities
+            )
+
+        seen_episodes = (
+            _episodes(seed, "alpha", 128, "test-seen")
+            + _episodes(seed, "beta", 128, "test-seen")
+        )
+        heldout_episodes = _episodes(seed, "gamma", 256, "test-heldout")
+        seen_records = _records(seen_episodes, seed, "test-seen")
+        heldout_records = _records(heldout_episodes, seed, "test-heldout")
+        seen_probabilities = [
+            _posterior_map(record, pooled, contextual) for record in seen_records
+        ]
+        heldout_probabilities = [
+            _posterior_map(record, pooled, contextual) for record in heldout_records
+        ]
+
+        measured = {"seen_families": {}, "heldout_family": {}}
+        for method in METHODS:
+            measured["seen_families"][method] = _measure(
+                seen_records,
+                [item[method] for item in seen_probabilities],
+                thresholds[method],
+            )
+            measured["heldout_family"][method] = _measure(
+                heldout_records,
+                [item[method] for item in heldout_probabilities],
+                thresholds[method],
+            )
+
+        per_seed.append({
+            "seed": seed,
+            "thresholds_frozen_from_validation": thresholds,
+            "validation_coverage": validation_coverage,
+            **measured,
+        })
+
+        for mode, key in (("stable", "stable"), ("shifted", "shifted")):
+            outcome = _anchor_streams(seed, mode)
+            anchor_totals[key]["streams"] += outcome["streams"]
+            anchor_totals[key]["detections"] += outcome["detections"]
+
+    for value in anchor_totals.values():
+        value["rate"] = value["detections"] / value["streams"]
+
+    return {
+        "config": {
+            "seed_count": SEED_COUNT,
+            "train_episodes_per_family_seed": 128,
+            "validation_episodes_per_family_seed": 128,
+            "test_episodes_per_seen_family_seed": 128,
+            "heldout_episodes_per_seed": 256,
+            "target_validation_coverage": TARGET_COVERAGE,
+            "anchor_streams_per_seed_per_mode": 100,
+            "thresholds_fitted_before_test": True,
+            "heldout_family_used_for_training_or_thresholds": False,
+        },
+        "summary": {
+            "seen_families": _aggregate(per_seed, "seen_families"),
+            "heldout_family": _aggregate(per_seed, "heldout_family"),
+            "anchor_streams": anchor_totals,
+            "silent_inversion": _silent_inversion(),
+            "runtime_seconds": time.perf_counter() - started,
+        },
+        "per_seed": per_seed,
+        "interpretation": (
+            "Synthetic protocol benchmark only. Context models abstain on an "
+            "unseen family by construction; pooled methods are distribution-"
+            "shift comparators. Prospective thresholds come from a separate "
+            "validation split, not test labels. Anchor results assume truly "
+            "independent and stationary ground truth."
+        ),
+    }
+
+
+if __name__ == "__main__":
+    print(json.dumps(run(), indent=2, sort_keys=True))

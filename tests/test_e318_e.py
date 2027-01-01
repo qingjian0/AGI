@@ -1,8 +1,9 @@
-from experiments.e318_e.run import run
+from experiments.e318_e.evaluate import run as run_evaluation
+from experiments.e318_e.run import run as run_controls
 
 
-def test_e318_e_source_family_holdout_and_silent_inversion_controls():
-    result = run()
+def test_e318_e_deterministic_protocol_controls():
+    result = run_controls()
     holdout = result["source_family_holdout"]
     assert holdout["heldout_abstains"]
     assert holdout["heldout_family_posterior"] is None
@@ -17,3 +18,24 @@ def test_e318_e_source_family_holdout_and_silent_inversion_controls():
     assert anchor["decision_tick"] == 24
     assert anchor["agreements"] == 10
     assert anchor["detected"]
+
+
+def test_e318_e_multiseed_holdout_threshold_and_anchor_protocol():
+    result = run_evaluation()
+    config = result["config"]
+    assert config["seed_count"] == 10
+    assert config["thresholds_fitted_before_test"]
+    assert not config["heldout_family_used_for_training_or_thresholds"]
+
+    for method in ("pooled_joint", "pooled_marginal", "context_joint", "context_marginal"):
+        assert result["summary"]["seen_families"][method]["n"] == 2560
+        assert result["summary"]["heldout_family"][method]["n"] == 2560
+
+    context_joint = result["summary"]["heldout_family"]["context_joint"]
+    assert context_joint["coverage"] == 0.0
+    anchors = result["summary"]["anchor_streams"]
+    assert anchors["stable"]["streams"] == 1000
+    assert anchors["shifted"]["streams"] == 1000
+    assert anchors["stable"]["rate"] <= 0.03
+    assert anchors["shifted"]["rate"] >= 0.90
+    assert result["summary"]["silent_inversion"]["opposite_orientation"]

@@ -1,39 +1,42 @@
-# E318-E — source-family holdout and silent-inversion controls
+# E318-E — source-family holdout and robustness evaluation
 
-This first executable E318-E slice adds three deterministic controls without
-changing E317 or the E318-A/B/C/D implementations:
-
-1. **Source-family holdout:** fit pooled and context-conditioned calibration on
-   families alpha/beta, then query unseen family gamma. Context calibration
-   must return no posterior and therefore abstain. Pooled calibration is
-   reported as a comparator, not treated as evidence that family transfer works.
-2. **Exact silent inversion:** even- and odd-parity correctness worlds have
-   identical pairwise correlation structure but opposite joint orientation.
-   The pairwise models must be identical while the full-joint posteriors reverse.
-   This is an identifiability counterexample, not a stochastic performance claim.
-3. **Delayed anchor:** a fixed 21-outcome block with 10 agreements and a
-   three-tick verification delay must not decide before the final label arrives;
-   it should detect the declared downward shift at tick 24.
+E318-E contains deterministic identifiability controls plus a 10-seed CPU
+benchmark. It keeps E317, pooled evidence calibration, and context calibration
+as separate baselines.
 
 ## Reproduce
 
 ```bash
 PYTHONPATH=src python -m experiments.e318_e.run
+PYTHONPATH=src python -m experiments.e318_e.evaluate > /tmp/e318-e.json
 PYTHONPATH=src python -m pytest tests/test_e318_e.py
 ```
 
-The JSON output records each invariant. This is an initial protocol-control
-slice, not completion of the full E318-E acceptance gate. Still pending:
-10-seed source-family holdout, multiple unseen dependency combinations,
-matched-coverage prospective thresholds, false-alarm estimation across stable
-streams, delay/anchor-budget sweeps, per-seed intervals, and CPU/runtime
-measurements. E318-F promotion remains blocked.
+## Evaluation protocol
 
-## Interpretation
+- Ten independent seeds.
+- Train on alpha/beta only; gamma is held out by source family.
+- Separate validation episodes select each method's confidence threshold for
+  a planned 25% coverage. Thresholds are frozen before test evaluation.
+- Test reports full denominator, correct/wrong/abstained decisions, realized
+  coverage, and wrong-accepted rate for seen and held-out families.
+- A separate 100-stream-per-seed anchor control estimates false alarms under
+  the frozen 0.74 baseline and detection under the declared 0.26 shift.
+- Exact parity fixtures test the inability of pairwise correlations to orient
+  higher-order silent inversion.
 
-A context-keyed model that has no calibration for a held-out family should
-abstain. The pooled model can emit a posterior, but this experiment does not
-establish that the posterior is valid for the held-out family. Pairwise
-correctness correlations cannot orient all higher-order dependence patterns.
-A delayed anchor can orient the declared positive-control shift only after
-independent labels arrive; it cannot solve global inversion before grounding.
+## Interpretation and limits
+
+The held-out context model abstains because the family key was absent from its
+fit data. This is correct open-set behavior, not evidence that it learned the
+new family. Pooled methods are exposed to a distribution shift and serve as
+comparators. Matched-coverage comparisons apply to the seen-family test using
+thresholds selected only on the separate validation split; actual test coverage
+is reported and may differ from 25%.
+
+Anchor stream results are synthetic and assume independently grounded labels,
+stationary baseline agreement, and independent anchor outcomes. The positive
+control does not establish real-world anchor quality. E318-E is not complete
+until output has been reproduced from the recorded main commit, calibration
+plots and per-seed intervals are recorded, CPU/memory costs are reviewed, and
+all declared acceptance gates pass. No E318-F promotion is implied.
