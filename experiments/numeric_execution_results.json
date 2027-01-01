@@ -1,0 +1,14 @@
+{
+  "trials": 40,
+  "truth_in_candidates": 34,
+  "top_support_correct": 34,
+  "selected": 5,
+  "correct": 5,
+  "candidate_counts": {
+    "empty": 5,
+    "single": 29,
+    "multiple": 6
+  },
+  "response_calls": 23,
+  "calibration_calls": 10240
+}
