@@ -1,0 +1,116 @@
+[
+  {
+    "seed": 51,
+    "byte_weight": 0.0,
+    "before_byte_bpb": 3.692792937446681,
+    "seen_style": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024,
+      "oracle_correct": 1024,
+      "byte_bpb": 4.648894594289014
+    },
+    "held_branch": {
+      "n": 1024,
+      "all_pointers": 0,
+      "correct": 960,
+      "oracle_correct": 1024,
+      "byte_bpb": 4.648894594289014
+    }
+  },
+  {
+    "seed": 51,
+    "byte_weight": 0.05,
+    "before_byte_bpb": 3.692792937446681,
+    "seen_style": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024,
+      "oracle_correct": 1024,
+      "byte_bpb": 3.274038282015536
+    },
+    "held_branch": {
+      "n": 1024,
+      "all_pointers": 0,
+      "correct": 980,
+      "oracle_correct": 1024,
+      "byte_bpb": 3.274038282015536
+    }
+  },
+  {
+    "seed": 71,
+    "byte_weight": 0.0,
+    "before_byte_bpb": 3.7882616731979772,
+    "seen_style": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024,
+      "oracle_correct": 1024,
+      "byte_bpb": 4.387960447233692
+    },
+    "held_branch": {
+      "n": 1024,
+      "all_pointers": 504,
+      "correct": 923,
+      "oracle_correct": 1024,
+      "byte_bpb": 4.387960447233692
+    }
+  },
+  {
+    "seed": 71,
+    "byte_weight": 0.05,
+    "before_byte_bpb": 3.7882616731979772,
+    "seen_style": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024,
+      "oracle_correct": 1024,
+      "byte_bpb": 3.317242683299265
+    },
+    "held_branch": {
+      "n": 1024,
+      "all_pointers": 504,
+      "correct": 931,
+      "oracle_correct": 1024,
+      "byte_bpb": 3.317242683299265
+    }
+  },
+  {
+    "seed": 89,
+    "byte_weight": 0.0,
+    "before_byte_bpb": 3.6888992932268097,
+    "seen_style": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024,
+      "oracle_correct": 1024,
+      "byte_bpb": 4.173106396494887
+    },
+    "held_branch": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024,
+      "oracle_correct": 1024,
+      "byte_bpb": 4.173106396494887
+    }
+  },
+  {
+    "seed": 89,
+    "byte_weight": 0.05,
+    "before_byte_bpb": 3.6888992932268097,
+    "seen_style": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024,
+      "oracle_correct": 1024,
+      "byte_bpb": 3.308281032825937
+    },
+    "held_branch": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024,
+      "oracle_correct": 1024,
+      "byte_bpb": 3.308281032825937
+    }
+  }
+]
