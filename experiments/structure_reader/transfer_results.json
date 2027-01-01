@@ -1,0 +1,62 @@
+[
+  {
+    "seed": 51,
+    "seen_style": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024,
+      "oracle_correct": 1024
+    },
+    "held_branch": {
+      "n": 1024,
+      "all_pointers": 0,
+      "correct": 797,
+      "oracle_correct": 1024
+    },
+    "held_constrained": {
+      "n": 1024,
+      "all_pointers": 504,
+      "correct": 897
+    }
+  },
+  {
+    "seed": 71,
+    "seen_style": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024,
+      "oracle_correct": 1024
+    },
+    "held_branch": {
+      "n": 1024,
+      "all_pointers": 504,
+      "correct": 916,
+      "oracle_correct": 1024
+    },
+    "held_constrained": {
+      "n": 1024,
+      "all_pointers": 504,
+      "correct": 901
+    }
+  },
+  {
+    "seed": 89,
+    "seen_style": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024,
+      "oracle_correct": 1024
+    },
+    "held_branch": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024,
+      "oracle_correct": 1024
+    },
+    "held_constrained": {
+      "n": 1024,
+      "all_pointers": 1024,
+      "correct": 1024
+    }
+  }
+]
