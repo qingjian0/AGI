@@ -1,0 +1,227 @@
+[
+  {
+    "seed": 13,
+    "mixed": {
+      "n": 128,
+      "correct": 128,
+      "first_value": 1,
+      "literal_only": 55
+    },
+    "initial_loss": 3.3626099776494467,
+    "final_loss": 0.023910363641021077,
+    "opcode_logits": [
+      [
+        3.4375420119307414,
+        -1.719092005610432,
+        -1.7188874560004965
+      ],
+      [
+        -1.7758834575970197,
+        3.566496827742526,
+        -1.7930156975794287
+      ]
+    ],
+    "held": [
+      {
+        "depth": 1,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.9793906031188298,
+        "literal_only": 2
+      },
+      {
+        "depth": 4,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.9521795832193285,
+        "literal_only": 0
+      },
+      {
+        "depth": 12,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.8830878868007033,
+        "literal_only": 1
+      },
+      {
+        "depth": 48,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.6299488044076822,
+        "literal_only": 0
+      },
+      {
+        "depth": 96,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.4017301448352253,
+        "literal_only": 1
+      }
+    ]
+  },
+  {
+    "seed": 29,
+    "mixed": {
+      "n": 128,
+      "correct": 128,
+      "first_value": 0,
+      "literal_only": 54
+    },
+    "initial_loss": 3.3203862706003617,
+    "final_loss": 0.01616631520282131,
+    "opcode_logits": [
+      [
+        3.4334477613296897,
+        -1.723820261206779,
+        -1.7247131116512395
+      ],
+      [
+        -1.801594923189364,
+        3.630335116184424,
+        -1.8101809623647254
+      ]
+    ],
+    "held": [
+      {
+        "depth": 1,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.9801506789878154,
+        "literal_only": 2
+      },
+      {
+        "depth": 4,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.954974891739542,
+        "literal_only": 1
+      },
+      {
+        "depth": 12,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.8914991879111445,
+        "literal_only": 0
+      },
+      {
+        "depth": 48,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.6533057957731301,
+        "literal_only": 0
+      },
+      {
+        "depth": 96,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.4322139987499891,
+        "literal_only": 2
+      }
+    ]
+  },
+  {
+    "seed": 47,
+    "mixed": {
+      "n": 128,
+      "correct": 128,
+      "first_value": 5,
+      "literal_only": 44
+    },
+    "initial_loss": 1.5583987880368768,
+    "final_loss": 0.016994980609937933,
+    "opcode_logits": [
+      [
+        3.433494615387977,
+        -1.72423570024636,
+        -1.7232246189196567
+      ],
+      [
+        -1.7809137615525188,
+        3.5707304134933513,
+        -1.7910515467286556
+      ]
+    ],
+    "held": [
+      {
+        "depth": 1,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.9794507976885015,
+        "literal_only": 2
+      },
+      {
+        "depth": 4,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.9522498053433003,
+        "literal_only": 1
+      },
+      {
+        "depth": 12,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.8835595641688371,
+        "literal_only": 0
+      },
+      {
+        "depth": 48,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.631383285489188,
+        "literal_only": 1
+      },
+      {
+        "depth": 96,
+        "n": 128,
+        "correct": 128,
+        "both": 128,
+        "intervened": 128,
+        "overwritten": 128,
+        "mean_true_probability": 0.4040012170801201,
+        "literal_only": 1
+      }
+    ]
+  }
+]
