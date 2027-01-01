@@ -1,0 +1,579 @@
+{
+  "config": {
+    "seed_start": 25,
+    "seeds": 5,
+    "steps": 100,
+    "batch": 32,
+    "width": 24,
+    "output": "experiments/auto_writer/confirmation.json",
+    "weights_dir": null
+  },
+  "torch": "2.16.0+cpu",
+  "rows": [
+    {
+      "seed": 25,
+      "mode": "base",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.5584933757781982,
+      "rule_correct": 1023,
+      "graph_correct": {
+        "3": 163,
+        "6": 40,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 5.056005954742432,
+        "cognition.py": 4.427250862121582
+      }
+    },
+    {
+      "seed": 25,
+      "mode": "pooled",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.564208745956421,
+      "rule_correct": 1023,
+      "graph_correct": {
+        "3": 170,
+        "6": 41,
+        "12": 1
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 5.068980693817139,
+        "cognition.py": 4.440659999847412
+      }
+    },
+    {
+      "seed": 25,
+      "mode": "oracle",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.351717948913574,
+      "rule_correct": 979,
+      "graph_correct": {
+        "3": 202,
+        "6": 58,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.655606269836426,
+        "cognition.py": 4.233903408050537
+      }
+    },
+    {
+      "seed": 25,
+      "mode": "auto",
+      "updates": 100,
+      "parameters": 30899,
+      "bpb": 3.363584280014038,
+      "rule_correct": 1004,
+      "graph_correct": {
+        "3": 193,
+        "6": 47,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.779898643493652,
+        "cognition.py": 4.228960990905762
+      },
+      "routing": {
+        "assignment": [
+          2,
+          0,
+          1
+        ],
+        "mean_probabilities": [
+          [
+            0.025948064401745796,
+            0.02648662030696869,
+            0.9475653767585754
+          ],
+          [
+            0.8227272033691406,
+            0.12293921411037445,
+            0.05433352291584015
+          ],
+          [
+            0.26180151104927063,
+            0.24430780112743378,
+            0.493890643119812
+          ]
+        ],
+        "aligned_accuracy": [
+          0.998046875,
+          0.9814453125,
+          0.0
+        ],
+        "entropy_nats": 0.5769370198249817
+      },
+      "hard": {
+        "bpb": 3.363152265548706,
+        "rule_correct": 926,
+        "graph_correct": {
+          "3": 191,
+          "6": 44,
+          "12": 0
+        },
+        "extra_bpb": {
+          "raw_numeric.py": 4.740729808807373,
+          "cognition.py": 4.233460426330566
+        }
+      }
+    },
+    {
+      "seed": 26,
+      "mode": "base",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.7190942764282227,
+      "rule_correct": 1019,
+      "graph_correct": {
+        "3": 346,
+        "6": 172,
+        "12": 6
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 5.124481201171875,
+        "cognition.py": 4.8501129150390625
+      }
+    },
+    {
+      "seed": 26,
+      "mode": "pooled",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.706892967224121,
+      "rule_correct": 1023,
+      "graph_correct": {
+        "3": 351,
+        "6": 174,
+        "12": 7
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 5.104023456573486,
+        "cognition.py": 4.827645301818848
+      }
+    },
+    {
+      "seed": 26,
+      "mode": "oracle",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.218827247619629,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 382,
+        "6": 214,
+        "12": 8
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.564199447631836,
+        "cognition.py": 4.245048999786377
+      }
+    },
+    {
+      "seed": 26,
+      "mode": "auto",
+      "updates": 100,
+      "parameters": 30899,
+      "bpb": 3.2867259979248047,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 385,
+        "6": 217,
+        "12": 9
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.621047019958496,
+        "cognition.py": 4.336311340332031
+      },
+      "routing": {
+        "assignment": [
+          0,
+          2,
+          1
+        ],
+        "mean_probabilities": [
+          [
+            0.9180222749710083,
+            0.054498091340065,
+            0.0274796299636364
+          ],
+          [
+            0.013785967603325844,
+            0.9730138778686523,
+            0.013200214132666588
+          ],
+          [
+            0.0005548346671275795,
+            0.9973750114440918,
+            0.002070270013064146
+          ]
+        ],
+        "aligned_accuracy": [
+          0.96875,
+          0.0,
+          1.0
+        ],
+        "entropy_nats": 0.1202862486243248
+      },
+      "hard": {
+        "bpb": 3.34220290184021,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 382,
+          "6": 216,
+          "12": 9
+        },
+        "extra_bpb": {
+          "raw_numeric.py": 4.654819488525391,
+          "cognition.py": 4.3671650886535645
+        }
+      }
+    },
+    {
+      "seed": 27,
+      "mode": "base",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.6594409942626953,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 309,
+        "6": 114,
+        "12": 8
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 5.001825332641602,
+        "cognition.py": 4.8353495597839355
+      }
+    },
+    {
+      "seed": 27,
+      "mode": "pooled",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.6518633365631104,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 313,
+        "6": 126,
+        "12": 7
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.98828125,
+        "cognition.py": 4.846254825592041
+      }
+    },
+    {
+      "seed": 27,
+      "mode": "oracle",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.2655746936798096,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 350,
+        "6": 171,
+        "12": 8
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.42544412612915,
+        "cognition.py": 4.213150501251221
+      }
+    },
+    {
+      "seed": 27,
+      "mode": "auto",
+      "updates": 100,
+      "parameters": 30899,
+      "bpb": 3.365891456604004,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 339,
+        "6": 157,
+        "12": 7
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.594095230102539,
+        "cognition.py": 4.286900997161865
+      },
+      "routing": {
+        "assignment": [
+          1,
+          2,
+          0
+        ],
+        "mean_probabilities": [
+          [
+            0.019411997869610786,
+            0.9491956830024719,
+            0.031392283737659454
+          ],
+          [
+            0.40111202001571655,
+            0.018270213156938553,
+            0.5806177258491516
+          ],
+          [
+            0.425805002450943,
+            2.313449112989474e-05,
+            0.5741719007492065
+          ]
+        ],
+        "aligned_accuracy": [
+          0.990234375,
+          0.9921875,
+          0.0
+        ],
+        "entropy_nats": 0.5214276313781738
+      },
+      "hard": {
+        "bpb": 3.3511159420013428,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 355,
+          "6": 172,
+          "12": 9
+        },
+        "extra_bpb": {
+          "raw_numeric.py": 4.568484783172607,
+          "cognition.py": 4.269458770751953
+        }
+      }
+    },
+    {
+      "seed": 28,
+      "mode": "base",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.5764095783233643,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 256,
+        "6": 79,
+        "12": 5
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.9323201179504395,
+        "cognition.py": 4.580246448516846
+      }
+    },
+    {
+      "seed": 28,
+      "mode": "pooled",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.6175293922424316,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 294,
+        "6": 120,
+        "12": 10
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.965954780578613,
+        "cognition.py": 4.624492645263672
+      }
+    },
+    {
+      "seed": 28,
+      "mode": "oracle",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.273043394088745,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 214,
+        "6": 57,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.493664264678955,
+        "cognition.py": 4.042474746704102
+      }
+    },
+    {
+      "seed": 28,
+      "mode": "auto",
+      "updates": 100,
+      "parameters": 30899,
+      "bpb": 3.3522372245788574,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 182,
+        "6": 49,
+        "12": 2
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.561653137207031,
+        "cognition.py": 4.069610118865967
+      },
+      "routing": {
+        "assignment": [
+          0,
+          2,
+          1
+        ],
+        "mean_probabilities": [
+          [
+            0.8027900457382202,
+            0.03687314689159393,
+            0.16033680737018585
+          ],
+          [
+            0.013413907028734684,
+            0.9755868911743164,
+            0.010999206453561783
+          ],
+          [
+            2.171249207094661e-06,
+            0.9999952912330627,
+            2.67800851361244e-06
+          ]
+        ],
+        "aligned_accuracy": [
+          0.978515625,
+          0.0,
+          1.0
+        ],
+        "entropy_nats": 0.18991516530513763
+      },
+      "hard": {
+        "bpb": 3.373739242553711,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 179,
+          "6": 49,
+          "12": 2
+        },
+        "extra_bpb": {
+          "raw_numeric.py": 4.58817720413208,
+          "cognition.py": 4.093380451202393
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "mode": "base",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.515171527862549,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 82,
+        "6": 5,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.798054218292236,
+        "cognition.py": 4.379637718200684
+      }
+    },
+    {
+      "seed": 29,
+      "mode": "pooled",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.5106375217437744,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 78,
+        "6": 5,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.804087162017822,
+        "cognition.py": 4.389206886291504
+      }
+    },
+    {
+      "seed": 29,
+      "mode": "oracle",
+      "updates": 100,
+      "parameters": 29232,
+      "bpb": 3.232515335083008,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 95,
+        "6": 8,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.495745658874512,
+        "cognition.py": 4.1401143074035645
+      }
+    },
+    {
+      "seed": 29,
+      "mode": "auto",
+      "updates": 100,
+      "parameters": 30899,
+      "bpb": 3.329277276992798,
+      "rule_correct": 1024,
+      "graph_correct": {
+        "3": 95,
+        "6": 7,
+        "12": 0
+      },
+      "extra_bpb": {
+        "raw_numeric.py": 4.604468822479248,
+        "cognition.py": 4.198570251464844
+      },
+      "routing": {
+        "assignment": [
+          2,
+          1,
+          0
+        ],
+        "mean_probabilities": [
+          [
+            0.014787411317229271,
+            0.007734993472695351,
+            0.9774775505065918
+          ],
+          [
+            0.7075115442276001,
+            0.24822130799293518,
+            0.04426722228527069
+          ],
+          [
+            0.7540178298950195,
+            0.2402353137731552,
+            0.005746789742261171
+          ]
+        ],
+        "aligned_accuracy": [
+          0.99609375,
+          0.0,
+          1.0
+        ],
+        "entropy_nats": 0.448763370513916
+      },
+      "hard": {
+        "bpb": 3.323901891708374,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 98,
+          "6": 7,
+          "12": 0
+        },
+        "extra_bpb": {
+          "raw_numeric.py": 4.578555107116699,
+          "cognition.py": 4.169878005981445
+        }
+      }
+    }
+  ],
+  "source_sha256": {
+    "src/agi_ai/writer_core.py": "37511f71f3f282c287db00c604972c0be8d79d86a86b7635ef48e0765627eb5e",
+    "src/agi_ai/core.py": "9d9d04ea946e9a7f06b4f01adbb06d62522f72e012dff39e4ec3317ed7217601",
+    "src/agi_ai/state.py": "d4ba39484e68548cfe0c8c07408550fe0becbd38808398d5ef647b4e62023f44",
+    "src/agi_ai/capacity.py": "79f74306e1835b77bc2c74c7e4ac13f1672031012c3a14a514db2570f66a9f3b",
+    "src/agi_ai/raw_numeric.py": "743a8c388d60eb1124fd4fa8e3a08e94196e6d2d4ded79811ac15dbbc1a33b29",
+    "src/agi_ai/cognition.py": "db5a754a625cd496f19b0bccaa6a46bad4874b80be610aef329b8099cfd42a04",
+    "experiments/partitioned_core/run.py": "965cc85511bcc37da8bc79932ee365f7b68f5314aa357937a582616947a41609"
+  },
+  "seconds": 41.0096165089999
+}
