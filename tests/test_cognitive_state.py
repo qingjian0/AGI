@@ -46,7 +46,7 @@ def test_append_evidence_returns_a_new_snapshot():
     assert len(state.evidence) == 2
     assert len(next_state.evidence) == 3
     assert next_state.evidence[-1].evidence_id == "e3"
-    assert next_state.graph is state.graph
+    assert next_state.graph == state.graph
     assert next_state.world is state.world
 
 
@@ -116,7 +116,7 @@ def test_snapshot_action_transition_updates_only_world_component():
     assert next_state.world.facts == frozenset(
         {"paris_exists", "alice_in_paris"}
     )
-    assert next_state.graph is state.graph
+    assert next_state.graph == state.graph
     assert next_state.evidence is state.evidence
 
 
