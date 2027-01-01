@@ -75,13 +75,22 @@ class CognitiveSnapshot:
     evidence: tuple[EvidenceObservation, ...] = ()
 
     def __post_init__(self) -> None:
+        if not isinstance(self.graph, CognitiveState):
+            raise ValueError("graph must be a CognitiveState")
+        if not isinstance(self.world, WorldState):
+            raise ValueError("world must be a WorldState")
+        evidence = tuple(self.evidence)
+        if any(not isinstance(item, EvidenceObservation) for item in evidence):
+            raise ValueError("evidence must contain EvidenceObservation values")
+        object.__setattr__(self, "evidence", evidence)
+
         concept_ids = {
             concept.concept_id for concept in self.graph.concepts
         }
-        evidence_ids = [item.evidence_id for item in self.evidence]
+        evidence_ids = [item.evidence_id for item in evidence]
         if len(evidence_ids) != len(set(evidence_ids)):
             raise ValueError("evidence_id values must be unique")
-        for item in self.evidence:
+        for item in evidence:
             if item.claim.subject_id not in concept_ids:
                 raise ValueError(
                     f"unknown evidence subject: {item.claim.subject_id}"

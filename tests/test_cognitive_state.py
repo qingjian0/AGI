@@ -80,3 +80,20 @@ def test_evidence_observation_validates_provenance_and_confidence():
         EvidenceObservation("e2", claim, "source-a", True, 0.5, -1)
     with pytest.raises(ValueError, match="verification_id"):
         EvidenceObservation("e3", claim, "source-a", True, 0.5, 0, verification_id=" ")
+
+
+def test_snapshot_freezes_mutable_evidence_input():
+    state = sample_snapshot()
+    incoming = [state.evidence[0]]
+    snapshot = CognitiveSnapshot(graph=state.graph, world=state.world, evidence=incoming)
+    incoming.append(state.evidence[1])
+
+    assert len(snapshot.evidence) == 1
+    assert isinstance(snapshot.evidence, tuple)
+
+
+def test_snapshot_rejects_untyped_components():
+    with pytest.raises(ValueError, match="graph must be a CognitiveState"):
+        CognitiveSnapshot(graph=object())
+    with pytest.raises(ValueError, match="world must be a WorldState"):
+        CognitiveSnapshot(world=object())
