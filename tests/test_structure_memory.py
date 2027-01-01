@@ -1,4 +1,6 @@
-import torch
+import pytest
+
+torch = pytest.importorskip("torch")
 from torch.nn import functional as F
 
 from experiments.structure_memory.run import MemoryReader

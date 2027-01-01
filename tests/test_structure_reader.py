@@ -1,4 +1,6 @@
-import torch
+import pytest
+
+torch = pytest.importorskip("torch")
 
 from experiments.structure_reader.constraints import constrained
 from experiments.structure_reader.run import Reader, dataset

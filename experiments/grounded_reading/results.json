@@ -1,0 +1,1466 @@
+{
+  "source_manifest": {
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "train": [
+      "base64",
+      "fnmatch",
+      "json/__init__",
+      "statistics",
+      "textwrap"
+    ],
+    "held": [
+      "calendar",
+      "difflib",
+      "html/__init__",
+      "posixpath"
+    ],
+    "sources": {
+      "statistics": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6",
+      "textwrap": "62867e40cdea6669b361f72af4d7daf0359f207c92cbeddfc7c7506397c1f31c",
+      "json/__init__": "d5d41e2c29049515d295d81a6d40b4890fbec8d8482cfb401630f8ef2f77e4d5",
+      "base64": "8d1f608dbf030d11d6ec4df9e4c55b73fb68cdfbd9f53a7c91684a93b55564b5",
+      "fnmatch": "6683da36e47af523f3f41e18ad244d837783e19e98911cc0b7415dea81494ebc",
+      "calendar": "0010004d32c694e4afa554db2434952040819c09c438e88d465dcf6d9fb63718",
+      "posixpath": "03825681086638649a43480954f7f6a16b4da3bd41ece956864ae96e4f795cd9",
+      "html/__init__": "923d82d821e75e8d235392c10c145ab8587927b3faf9c952bbd48081eebd8522",
+      "difflib": "3eb2d371b4a171b063921de6bbf115108bc39de8bf72866315868ce2599213b7"
+    },
+    "documentation": {
+      "statistics.mean": "427268ba08e94ced3b8aaa270fc27c4ded456ce9ba5d702bfd572f28d6f2fb07",
+      "statistics.median": "7fdaff6a268c0f9966ec068df1b55d369a1355982747787ae16450531e163c55",
+      "statistics.variance": "705ca2a610c6105c455b26684c7b8b29eb9e1fdee635342402bed50212018fc4",
+      "statistics.pvariance": "1ed8f7c3e9c2bdb876c6e07266a5a5367c99c3e74238c75037b3b20f55c4e05d",
+      "statistics.mode": "75254b2a3b52903ccb5f93940f329f8b4a6d91cd0160aeb9b5d708ce0a68a01d",
+      "statistics.multimode": "1b44cabe72cd1788d5c2f7532d145128a403e5e1896828040e6afae9a5d317ed",
+      "textwrap.wrap": "cf5e0be54b86257d559ec890266e7ba734560acc9a76149119b441122a70dd2a",
+      "textwrap.fill": "88a5e698f8a8d4bc8523fea6828564c650eb3db16dda9a9e6e9b683dddd85a7a",
+      "textwrap.dedent": "b69cedd01e93ddcca6745a15b8f1b9dd59dbddb6eff75812c127264ac7e2047d",
+      "textwrap.indent": "52065cc225af68857352d1d80e56d572dab9dfcff0a70068bfc52fed60bfb8af",
+      "json.dump": "59c12400f18a40587758f7f5e1d951dac9dcee9a2d4b71a54410b0f07b824428",
+      "json.dumps": "e5c4875818a4fedabe76f677a61acb204f07608e6536b106cfcb319bcf093f80",
+      "json.load": "beab14d5a5639a83564c673e844a49591ed7a7dfc3f3bbd307429222795601dd",
+      "json.loads": "a8d3ac4a9457cccffd627fd9457f9b444ba5eabd314413a02452140b9118f5fb",
+      "base64.b64encode": "336ffc52305a9d48cdf6ef301802a2e61cb5f013f6ef72aa43154d2df3dfd5d6",
+      "base64.b64decode": "743234393e595971f213fe73377b1ae4a839864df22c3c19ed83bceb8c890c91",
+      "base64.b16encode": "9223c81116fbb52944afcbebcaeeca51ba6c80fd6465ddded66003855c1f190e",
+      "base64.b16decode": "11d17229a2b6d084467973a824cd04d14d72c4fb0cb6cd8218927317e760416c",
+      "fnmatch.filter": "438e88f46592b3157d9f4776a0343ad2fb41a31e3f6513cab32559fc75c1336c",
+      "fnmatch.translate": "1d86b64f4046a3c880512ed40fc161dafaa7f3d783f452a8b6978dc62aecabe1",
+      "calendar.isleap": "04a28cd71fc33d1e3b2f4a8de582ec19f1e5e336f8525273daac2799f7879873",
+      "calendar.leapdays": "d9580f19dfb5d3a851e5f654eb577c957ed04c0726f365a0ef026f01dd93ad8e",
+      "calendar.weekday": "3928694ca85576c1424e70b2b99678bb58225db9b62d4dcc4d82dde78c9f4b13",
+      "calendar.monthrange": "b405415a509d48e07c2f895e6ceeb0aaa59bf4648676c88c3dc01502627077b6",
+      "posixpath.basename": "c84353f6326fb92aae45df341afe46723afe311db7b30c5ec3ccf8f2bcb4dbd0",
+      "posixpath.dirname": "cd2cb51783f35ab0a9203eb05cdcf7a1b4eb2b902abf6f7c9b0ec37e7283244c",
+      "posixpath.abspath": "12971377f7621f8cd3260b901082be0524496dab8e3d66d2ec82417840521735",
+      "posixpath.relpath": "752f2eaf69a729e432d101699931dcb7ddad6fce138e30b7a753b50f8b131779",
+      "html.escape": "5eb68deeabfe3e3af369ad5b11fd63b396ff7c3e314c61550951dd3622ed5bf0",
+      "html.unescape": "c126ddf721a94d5cbd35a23740fc766df383bc07e35d1b384e86df25bafa0318",
+      "difflib.unified_diff": "58a0ed4fafa240f41ffba1026ae16a645b28afbfea835a41278e81c7355e11fa",
+      "difflib.context_diff": "08b06c8a61ff17fe9b98d75a650d30295c7a0638c4984067de15eb994cb49933"
+    }
+  },
+  "old_code_manifest": {
+    "context": 128,
+    "train_modules": [
+      "collections/__init__",
+      "copy",
+      "enum",
+      "fractions",
+      "heapq",
+      "inspect",
+      "shlex"
+    ],
+    "held_modules": [
+      "dis",
+      "weakref",
+      "dataclasses"
+    ],
+    "sources": {
+      "collections/__init__": {
+        "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+        "bytes": 52378
+      },
+      "copy": {
+        "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+        "bytes": 8412
+      },
+      "enum": {
+        "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+        "bytes": 81540
+      },
+      "fractions": {
+        "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+        "bytes": 38147
+      },
+      "heapq": {
+        "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+        "bytes": 23024
+      },
+      "inspect": {
+        "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+        "bytes": 127125
+      },
+      "shlex": {
+        "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+        "bytes": 13353
+      },
+      "dis": {
+        "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+        "bytes": 30227
+      },
+      "weakref": {
+        "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+        "bytes": 21513
+      },
+      "dataclasses": {
+        "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+        "bytes": 62085
+      }
+    },
+    "train_windows": 343083,
+    "held_windows": {
+      "dis": 25129,
+      "weakref": 11881,
+      "dataclasses": 51321
+    },
+    "overlap_screen_bytes": 32,
+    "semantic_train": [
+      "isalpha",
+      "isdigit",
+      "islower",
+      "isupper",
+      "startswith",
+      "isleap"
+    ],
+    "semantic_held": [
+      "isalnum",
+      "isspace",
+      "endswith",
+      "isabs"
+    ],
+    "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+    "synthetic_tasks": [
+      "memory",
+      "correction"
+    ]
+  },
+  "checkpoint_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+  "steps_per_arm": 120,
+  "paired_data_seeds": [
+    293,
+    307
+  ],
+  "held_digest": "ed676ee2c13665d33d7254c9d1e56711c85a065493f2af26ebe284050c4fa086",
+  "seen_digest": "1af76ad99e874a850f8611bb28156744a4e722cf813390c289e39ef691568e7d",
+  "generation_budget_bytes": 32,
+  "rows": [
+    {
+      "seed": 293,
+      "arm": "ordered",
+      "steps": 120,
+      "unique_training_prompts": 960,
+      "parameters": 29409,
+      "train_seconds": 37.638213694,
+      "counts": {
+        "reading_output_bytes": 15003,
+        "code_output_bytes": 122880,
+        "memory_correction_bytes": 960,
+        "reading_observed_bytes": 297221
+      },
+      "last_loss": 2.0159943103790283,
+      "held": {
+        "free": {
+          "n": 144,
+          "exact": 0,
+          "paired": 0,
+          "pairs": 72
+        },
+        "mean_byte_rank": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "bpb": 4.901744101424963,
+        "lexical": {
+          "n": 144,
+          "exact": 144,
+          "paired": 72,
+          "pairs": 72
+        },
+        "registry_first": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "generated_examples": [
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          }
+        ]
+      },
+      "seen": {
+        "free": {
+          "n": 160,
+          "exact": 0,
+          "paired": 0,
+          "pairs": 80
+        },
+        "mean_byte_rank": {
+          "n": 160,
+          "exact": 80,
+          "paired": 0,
+          "pairs": 80
+        },
+        "bpb": 2.3886017521273284,
+        "lexical": {
+          "n": 160,
+          "exact": 160,
+          "paired": 80,
+          "pairs": 80
+        },
+        "registry_first": {
+          "n": 160,
+          "exact": 80,
+          "paired": 0,
+          "pairs": 80
+        },
+        "generated_examples": [
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          }
+        ]
+      },
+      "held_scrambled": {
+        "free": {
+          "n": 144,
+          "exact": 0,
+          "paired": 0,
+          "pairs": 72
+        },
+        "mean_byte_rank": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "bpb": 4.891565739812753,
+        "lexical": {
+          "n": 144,
+          "exact": 144,
+          "paired": 72,
+          "pairs": 72
+        },
+        "registry_first": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "generated_examples": [
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stextististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stextististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stextististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stextististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stextististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stextististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stextististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stextintistististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stextististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stextististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          }
+        ]
+      },
+      "old": {
+        "language": {
+          "bpb": 3.9308351241550525,
+          "correct_bytes": 1815,
+          "target_bytes": 6144,
+          "teacher_exact": 0,
+          "n": 48
+        },
+        "memory": {
+          "bpb": 2.2945842726443515,
+          "correct_bytes": 19,
+          "target_bytes": 48,
+          "teacher_exact": 19,
+          "n": 48,
+          "greedy_exact": 19
+        },
+        "correction": {
+          "bpb": 2.435149304830193,
+          "correct_bytes": 18,
+          "target_bytes": 48,
+          "teacher_exact": 18,
+          "n": 48,
+          "greedy_exact": 18
+        },
+        "semantic": {
+          "bpb": 1.542293805639284,
+          "correct_bytes": 26,
+          "target_bytes": 48,
+          "teacher_exact": 26,
+          "n": 48,
+          "greedy_exact": 26
+        }
+      },
+      "weight_sha256": "81ff80f14caa406b09f53de902f4bdb4c2d2bca10a6b9e808c14d508d1339d51"
+    },
+    {
+      "seed": 293,
+      "arm": "scrambled",
+      "steps": 120,
+      "unique_training_prompts": 960,
+      "parameters": 29409,
+      "train_seconds": 51.52982095499999,
+      "counts": {
+        "reading_output_bytes": 15003,
+        "code_output_bytes": 122880,
+        "memory_correction_bytes": 960,
+        "reading_observed_bytes": 297221
+      },
+      "last_loss": 2.0125064849853516,
+      "held": {
+        "free": {
+          "n": 144,
+          "exact": 0,
+          "paired": 0,
+          "pairs": 72
+        },
+        "mean_byte_rank": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "bpb": 4.916307635566103,
+        "lexical": {
+          "n": 144,
+          "exact": 144,
+          "paired": 72,
+          "pairs": 72
+        },
+        "registry_first": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "generated_examples": [
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          }
+        ]
+      },
+      "seen": {
+        "free": {
+          "n": 160,
+          "exact": 0,
+          "paired": 0,
+          "pairs": 80
+        },
+        "mean_byte_rank": {
+          "n": 160,
+          "exact": 81,
+          "paired": 1,
+          "pairs": 80
+        },
+        "bpb": 2.445569412065712,
+        "lexical": {
+          "n": 160,
+          "exact": 160,
+          "paired": 80,
+          "pairs": 80
+        },
+        "registry_first": {
+          "n": 160,
+          "exact": 80,
+          "paired": 0,
+          "pairs": 80
+        },
+        "generated_examples": [
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          }
+        ]
+      },
+      "held_scrambled": {
+        "free": {
+          "n": 144,
+          "exact": 0,
+          "paired": 0,
+          "pairs": 72
+        },
+        "mean_byte_rank": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "bpb": 4.918666052045466,
+        "lexical": {
+          "n": 144,
+          "exact": 144,
+          "paired": 72,
+          "pairs": 72
+        },
+        "registry_first": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "generated_examples": [
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          }
+        ]
+      },
+      "old": {
+        "language": {
+          "bpb": 3.9294599508787535,
+          "correct_bytes": 1816,
+          "target_bytes": 6144,
+          "teacher_exact": 0,
+          "n": 48
+        },
+        "memory": {
+          "bpb": 2.2920547518154613,
+          "correct_bytes": 19,
+          "target_bytes": 48,
+          "teacher_exact": 19,
+          "n": 48,
+          "greedy_exact": 19
+        },
+        "correction": {
+          "bpb": 2.435737313513493,
+          "correct_bytes": 19,
+          "target_bytes": 48,
+          "teacher_exact": 19,
+          "n": 48,
+          "greedy_exact": 19
+        },
+        "semantic": {
+          "bpb": 1.5482741583577364,
+          "correct_bytes": 26,
+          "target_bytes": 48,
+          "teacher_exact": 26,
+          "n": 48,
+          "greedy_exact": 26
+        }
+      },
+      "weight_sha256": "28345f7b8ac3fd56a51855cbe25cacfa919b5550c4661edb5f2e13434675bfd2"
+    },
+    {
+      "seed": 307,
+      "arm": "ordered",
+      "steps": 120,
+      "unique_training_prompts": 960,
+      "parameters": 29409,
+      "train_seconds": 46.01905993700001,
+      "counts": {
+        "reading_output_bytes": 14983,
+        "code_output_bytes": 122880,
+        "memory_correction_bytes": 960,
+        "reading_observed_bytes": 300391
+      },
+      "last_loss": 1.9235645532608032,
+      "held": {
+        "free": {
+          "n": 144,
+          "exact": 0,
+          "paired": 0,
+          "pairs": 72
+        },
+        "mean_byte_rank": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "bpb": 4.854424963604266,
+        "lexical": {
+          "n": 144,
+          "exact": 144,
+          "paired": 72,
+          "pairs": 72
+        },
+        "registry_first": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "generated_examples": [
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          }
+        ]
+      },
+      "seen": {
+        "free": {
+          "n": 160,
+          "exact": 0,
+          "paired": 0,
+          "pairs": 80
+        },
+        "mean_byte_rank": {
+          "n": 160,
+          "exact": 82,
+          "paired": 2,
+          "pairs": 80
+        },
+        "bpb": 2.4047345939731173,
+        "lexical": {
+          "n": 160,
+          "exact": 160,
+          "paired": 80,
+          "pairs": 80
+        },
+        "registry_first": {
+          "n": 160,
+          "exact": 80,
+          "paired": 0,
+          "pairs": 80
+        },
+        "generated_examples": [
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          }
+        ]
+      },
+      "held_scrambled": {
+        "free": {
+          "n": 144,
+          "exact": 0,
+          "paired": 0,
+          "pairs": 72
+        },
+        "mean_byte_rank": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "bpb": 4.837414611737916,
+        "lexical": {
+          "n": 144,
+          "exact": 144,
+          "paired": 72,
+          "pairs": 72
+        },
+        "registry_first": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "generated_examples": [
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stextintistististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          }
+        ]
+      },
+      "old": {
+        "language": {
+          "bpb": 3.918163442439481,
+          "correct_bytes": 1854,
+          "target_bytes": 6144,
+          "teacher_exact": 0,
+          "n": 48
+        },
+        "memory": {
+          "bpb": 2.3707512611278685,
+          "correct_bytes": 15,
+          "target_bytes": 48,
+          "teacher_exact": 15,
+          "n": 48,
+          "greedy_exact": 15
+        },
+        "correction": {
+          "bpb": 2.6875694453800936,
+          "correct_bytes": 14,
+          "target_bytes": 48,
+          "teacher_exact": 14,
+          "n": 48,
+          "greedy_exact": 14
+        },
+        "semantic": {
+          "bpb": 1.5827482527058374,
+          "correct_bytes": 26,
+          "target_bytes": 48,
+          "teacher_exact": 26,
+          "n": 48,
+          "greedy_exact": 26
+        }
+      }
+    },
+    {
+      "seed": 307,
+      "arm": "scrambled",
+      "steps": 120,
+      "unique_training_prompts": 960,
+      "parameters": 29409,
+      "train_seconds": 33.72260494100004,
+      "counts": {
+        "reading_output_bytes": 14983,
+        "code_output_bytes": 122880,
+        "memory_correction_bytes": 960,
+        "reading_observed_bytes": 300391
+      },
+      "last_loss": 1.9263782501220703,
+      "held": {
+        "free": {
+          "n": 144,
+          "exact": 0,
+          "paired": 0,
+          "pairs": 72
+        },
+        "mean_byte_rank": {
+          "n": 144,
+          "exact": 73,
+          "paired": 1,
+          "pairs": 72
+        },
+        "bpb": 4.883381701999771,
+        "lexical": {
+          "n": 144,
+          "exact": 144,
+          "paired": 72,
+          "pairs": 72
+        },
+        "registry_first": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "generated_examples": [
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          }
+        ]
+      },
+      "seen": {
+        "free": {
+          "n": 160,
+          "exact": 0,
+          "paired": 0,
+          "pairs": 80
+        },
+        "mean_byte_rank": {
+          "n": 160,
+          "exact": 80,
+          "paired": 0,
+          "pairs": 80
+        },
+        "bpb": 2.465499543486285,
+        "lexical": {
+          "n": 160,
+          "exact": 160,
+          "paired": 80,
+          "pairs": 80
+        },
+        "registry_first": {
+          "n": 160,
+          "exact": 80,
+          "paired": 0,
+          "pairs": 80
+        },
+        "generated_examples": [
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.mean\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "statistics.median\n",
+            "got": "stistististististististististist"
+          }
+        ]
+      },
+      "held_scrambled": {
+        "free": {
+          "n": 144,
+          "exact": 0,
+          "paired": 0,
+          "pairs": 72
+        },
+        "mean_byte_rank": {
+          "n": 144,
+          "exact": 75,
+          "paired": 3,
+          "pairs": 72
+        },
+        "bpb": 4.878515306870602,
+        "lexical": {
+          "n": 144,
+          "exact": 144,
+          "paired": 72,
+          "pairs": 72
+        },
+        "registry_first": {
+          "n": 144,
+          "exact": 72,
+          "paired": 0,
+          "pairs": 72
+        },
+        "generated_examples": [
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.isleap\n",
+            "got": "stistististististististististist"
+          },
+          {
+            "expected": "calendar.leapdays\n",
+            "got": "stistististististististististist"
+          }
+        ]
+      },
+      "old": {
+        "language": {
+          "bpb": 3.915662126765332,
+          "correct_bytes": 1855,
+          "target_bytes": 6144,
+          "teacher_exact": 0,
+          "n": 48
+        },
+        "memory": {
+          "bpb": 2.37101061096537,
+          "correct_bytes": 16,
+          "target_bytes": 48,
+          "teacher_exact": 16,
+          "n": 48,
+          "greedy_exact": 16
+        },
+        "correction": {
+          "bpb": 2.687317834761881,
+          "correct_bytes": 14,
+          "target_bytes": 48,
+          "teacher_exact": 14,
+          "n": 48,
+          "greedy_exact": 14
+        },
+        "semantic": {
+          "bpb": 1.5899082344265578,
+          "correct_bytes": 26,
+          "target_bytes": 48,
+          "teacher_exact": 26,
+          "n": 48,
+          "greedy_exact": 26
+        }
+      }
+    }
+  ],
+  "initial": {
+    "held": {
+      "free": {
+        "n": 144,
+        "exact": 0,
+        "paired": 0,
+        "pairs": 72
+      },
+      "mean_byte_rank": {
+        "n": 144,
+        "exact": 72,
+        "paired": 0,
+        "pairs": 72
+      },
+      "bpb": 4.831685283382351,
+      "lexical": {
+        "n": 144,
+        "exact": 144,
+        "paired": 72,
+        "pairs": 72
+      },
+      "registry_first": {
+        "n": 144,
+        "exact": 72,
+        "paired": 0,
+        "pairs": 72
+      },
+      "generated_examples": [
+        {
+          "expected": "calendar.isleap\n",
+          "got": "                                "
+        },
+        {
+          "expected": "calendar.leapdays\n",
+          "got": "                                "
+        },
+        {
+          "expected": "calendar.isleap\n",
+          "got": "                                "
+        },
+        {
+          "expected": "calendar.leapdays\n",
+          "got": "                                "
+        },
+        {
+          "expected": "calendar.isleap\n",
+          "got": "                                "
+        },
+        {
+          "expected": "calendar.leapdays\n",
+          "got": "                                "
+        },
+        {
+          "expected": "calendar.isleap\n",
+          "got": "                                "
+        },
+        {
+          "expected": "calendar.leapdays\n",
+          "got": "                                "
+        },
+        {
+          "expected": "calendar.isleap\n",
+          "got": "                                "
+        },
+        {
+          "expected": "calendar.leapdays\n",
+          "got": "                                "
+        },
+        {
+          "expected": "calendar.isleap\n",
+          "got": "                                "
+        },
+        {
+          "expected": "calendar.leapdays\n",
+          "got": "                                "
+        }
+      ]
+    },
+    "seen": {
+      "free": {
+        "n": 160,
+        "exact": 0,
+        "paired": 0,
+        "pairs": 80
+      },
+      "mean_byte_rank": {
+        "n": 160,
+        "exact": 80,
+        "paired": 0,
+        "pairs": 80
+      },
+      "bpb": 4.917738955970527,
+      "lexical": {
+        "n": 160,
+        "exact": 160,
+        "paired": 80,
+        "pairs": 80
+      },
+      "registry_first": {
+        "n": 160,
+        "exact": 80,
+        "paired": 0,
+        "pairs": 80
+      },
+      "generated_examples": [
+        {
+          "expected": "statistics.mean\n",
+          "got": "                                "
+        },
+        {
+          "expected": "statistics.median\n",
+          "got": "                                "
+        },
+        {
+          "expected": "statistics.mean\n",
+          "got": "                                "
+        },
+        {
+          "expected": "statistics.median\n",
+          "got": "                                "
+        },
+        {
+          "expected": "statistics.mean\n",
+          "got": "                                "
+        },
+        {
+          "expected": "statistics.median\n",
+          "got": "                                "
+        },
+        {
+          "expected": "statistics.mean\n",
+          "got": "                                "
+        },
+        {
+          "expected": "statistics.median\n",
+          "got": "                                "
+        },
+        {
+          "expected": "statistics.mean\n",
+          "got": "                                "
+        },
+        {
+          "expected": "statistics.median\n",
+          "got": "                                "
+        },
+        {
+          "expected": "statistics.mean\n",
+          "got": "                                "
+        },
+        {
+          "expected": "statistics.median\n",
+          "got": "                                "
+        }
+      ]
+    },
+    "old": {
+      "language": {
+        "bpb": 3.9786590278110774,
+        "correct_bytes": 1879,
+        "target_bytes": 6144,
+        "teacher_exact": 0,
+        "n": 48
+      },
+      "memory": {
+        "bpb": 2.4705412705859486,
+        "correct_bytes": 19,
+        "target_bytes": 48,
+        "teacher_exact": 19,
+        "n": 48,
+        "greedy_exact": 19
+      },
+      "correction": {
+        "bpb": 2.7165072462142694,
+        "correct_bytes": 15,
+        "target_bytes": 48,
+        "teacher_exact": 15,
+        "n": 48,
+        "greedy_exact": 15
+      },
+      "semantic": {
+        "bpb": 1.6173184853557705,
+        "correct_bytes": 23,
+        "target_bytes": 48,
+        "teacher_exact": 23,
+        "n": 48,
+        "greedy_exact": 23
+      }
+    }
+  }
+}

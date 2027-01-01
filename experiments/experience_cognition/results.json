@@ -1,0 +1,2093 @@
+{
+  "rows": [
+    {
+      "seed": 301,
+      "mode": "observed",
+      "steps": 150,
+      "parameters": 29409,
+      "behavior_labels": 3600,
+      "code_target_bytes": 153600,
+      "training_seconds": 17.64259800399998,
+      "losses": [
+        {
+          "step": 50,
+          "behavior": 1.6481813192367554,
+          "code_bpb": 3.138663084293456
+        },
+        {
+          "step": 100,
+          "behavior": 1.2501031160354614,
+          "code_bpb": 3.1611394969347164
+        },
+        {
+          "step": 150,
+          "behavior": 1.3990157842636108,
+          "code_bpb": 3.3922484073029517
+        }
+      ],
+      "initial_behavior": {
+        "one": {
+          "correct": 19,
+          "n": 128,
+          "old_world": 27,
+          "oracle": 128,
+          "majority_label": 38,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 67
+        },
+        "two": {
+          "correct": 29,
+          "n": 128,
+          "old_world": 40,
+          "oracle": 128,
+          "majority_label": 35,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 57
+        },
+        "three": {
+          "correct": 20,
+          "n": 128,
+          "old_world": 30,
+          "oracle": 128,
+          "majority_label": 41,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 64
+        },
+        "four": {
+          "correct": 20,
+          "n": 128,
+          "old_world": 27,
+          "oracle": 128,
+          "majority_label": 35,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 60
+        },
+        "plan_two": {
+          "correct": 0,
+          "n": 128,
+          "old_world": 54,
+          "oracle": 128,
+          "majority_label": 60,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 60
+        },
+        "plan_four": {
+          "correct": 0,
+          "n": 128,
+          "old_world": 78,
+          "oracle": 128,
+          "majority_label": 84,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 84
+        },
+        "incomplete": {
+          "correct": 11,
+          "n": 128,
+          "old_world": 65,
+          "oracle": 128,
+          "majority_label": 71,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 71,
+          "visible_mode": 25
+        },
+        "intervention": {
+          "pair_n": 128,
+          "both_correct": 0,
+          "changed_prediction": 18,
+          "correct": 34,
+          "n": 256,
+          "oracle_both_correct": 128
+        }
+      },
+      "behavior": {
+        "one": {
+          "correct": 44,
+          "n": 128,
+          "old_world": 27,
+          "oracle": 128,
+          "majority_label": 38,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 67
+        },
+        "two": {
+          "correct": 49,
+          "n": 128,
+          "old_world": 40,
+          "oracle": 128,
+          "majority_label": 35,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 57
+        },
+        "three": {
+          "correct": 48,
+          "n": 128,
+          "old_world": 30,
+          "oracle": 128,
+          "majority_label": 41,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 64
+        },
+        "four": {
+          "correct": 49,
+          "n": 128,
+          "old_world": 27,
+          "oracle": 128,
+          "majority_label": 35,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 60
+        },
+        "plan_two": {
+          "correct": 55,
+          "n": 128,
+          "old_world": 54,
+          "oracle": 128,
+          "majority_label": 60,
+          "abstain_correct": 52,
+          "abstain_predicted": 114,
+          "abstain_required": 60
+        },
+        "plan_four": {
+          "correct": 82,
+          "n": 128,
+          "old_world": 78,
+          "oracle": 128,
+          "majority_label": 84,
+          "abstain_correct": 80,
+          "abstain_predicted": 121,
+          "abstain_required": 84
+        },
+        "incomplete": {
+          "correct": 27,
+          "n": 128,
+          "old_world": 65,
+          "oracle": 128,
+          "majority_label": 71,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 71,
+          "visible_mode": 25
+        },
+        "intervention": {
+          "pair_n": 128,
+          "both_correct": 1,
+          "changed_prediction": 16,
+          "correct": 80,
+          "n": 256,
+          "oracle_both_correct": 128
+        }
+      },
+      "initial_old": {
+        "language": {
+          "bpb": 3.9093255979769426,
+          "correct_bytes": 2627,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.678454362136529,
+          "correct_bytes": 26,
+          "target_bytes": 64,
+          "teacher_exact": 26,
+          "n": 64,
+          "greedy_exact": 26
+        },
+        "memory": {
+          "bpb": 2.5340400170069115,
+          "correct_bytes": 19,
+          "target_bytes": 64,
+          "teacher_exact": 19,
+          "n": 64,
+          "greedy_exact": 19
+        },
+        "correction": {
+          "bpb": 3.163212575808217,
+          "correct_bytes": 10,
+          "target_bytes": 64,
+          "teacher_exact": 10,
+          "n": 64,
+          "greedy_exact": 10
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.522824859109332,
+          "correct_bytes": 3154,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.9286401040864198,
+          "correct_bytes": 28,
+          "target_bytes": 64,
+          "teacher_exact": 28,
+          "n": 64,
+          "greedy_exact": 28
+        },
+        "memory": {
+          "bpb": 4.456081146779725,
+          "correct_bytes": 15,
+          "target_bytes": 64,
+          "teacher_exact": 15,
+          "n": 64,
+          "greedy_exact": 15
+        },
+        "correction": {
+          "bpb": 5.017360974413174,
+          "correct_bytes": 14,
+          "target_bytes": 64,
+          "teacher_exact": 14,
+          "n": 64,
+          "greedy_exact": 14
+        }
+      },
+      "sources": {
+        "context": 128,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 343083,
+        "held_windows": {
+          "dis": 25129,
+          "weakref": 11881,
+          "dataclasses": 51321
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      },
+      "weight_sha256": "bd695b0ea3564d0c64b607d3749888df0f431f702aba843c33133348c82a4530"
+    },
+    {
+      "seed": 301,
+      "mode": "scrambled",
+      "steps": 150,
+      "parameters": 29409,
+      "behavior_labels": 3600,
+      "code_target_bytes": 153600,
+      "training_seconds": 18.307616999000004,
+      "losses": [
+        {
+          "step": 50,
+          "behavior": 1.6247221231460571,
+          "code_bpb": 3.1375262789712526
+        },
+        {
+          "step": 100,
+          "behavior": 1.2634707689285278,
+          "code_bpb": 3.1616798664237273
+        },
+        {
+          "step": 150,
+          "behavior": 1.4094232320785522,
+          "code_bpb": 3.390356254178159
+        }
+      ],
+      "initial_behavior": {
+        "one": {
+          "correct": 19,
+          "n": 128,
+          "old_world": 27,
+          "oracle": 128,
+          "majority_label": 38,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 67
+        },
+        "two": {
+          "correct": 29,
+          "n": 128,
+          "old_world": 40,
+          "oracle": 128,
+          "majority_label": 35,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 57
+        },
+        "three": {
+          "correct": 20,
+          "n": 128,
+          "old_world": 30,
+          "oracle": 128,
+          "majority_label": 41,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 64
+        },
+        "four": {
+          "correct": 20,
+          "n": 128,
+          "old_world": 27,
+          "oracle": 128,
+          "majority_label": 35,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 60
+        },
+        "plan_two": {
+          "correct": 0,
+          "n": 128,
+          "old_world": 54,
+          "oracle": 128,
+          "majority_label": 60,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 60
+        },
+        "plan_four": {
+          "correct": 0,
+          "n": 128,
+          "old_world": 78,
+          "oracle": 128,
+          "majority_label": 84,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 84
+        },
+        "incomplete": {
+          "correct": 11,
+          "n": 128,
+          "old_world": 65,
+          "oracle": 128,
+          "majority_label": 71,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 71,
+          "visible_mode": 25
+        },
+        "intervention": {
+          "pair_n": 128,
+          "both_correct": 0,
+          "changed_prediction": 18,
+          "correct": 34,
+          "n": 256,
+          "oracle_both_correct": 128
+        }
+      },
+      "behavior": {
+        "one": {
+          "correct": 44,
+          "n": 128,
+          "old_world": 27,
+          "oracle": 128,
+          "majority_label": 38,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 67
+        },
+        "two": {
+          "correct": 43,
+          "n": 128,
+          "old_world": 40,
+          "oracle": 128,
+          "majority_label": 35,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 57
+        },
+        "three": {
+          "correct": 48,
+          "n": 128,
+          "old_world": 30,
+          "oracle": 128,
+          "majority_label": 41,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 64
+        },
+        "four": {
+          "correct": 49,
+          "n": 128,
+          "old_world": 27,
+          "oracle": 128,
+          "majority_label": 35,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 60
+        },
+        "plan_two": {
+          "correct": 55,
+          "n": 128,
+          "old_world": 54,
+          "oracle": 128,
+          "majority_label": 60,
+          "abstain_correct": 51,
+          "abstain_predicted": 110,
+          "abstain_required": 60
+        },
+        "plan_four": {
+          "correct": 81,
+          "n": 128,
+          "old_world": 78,
+          "oracle": 128,
+          "majority_label": 84,
+          "abstain_correct": 79,
+          "abstain_predicted": 120,
+          "abstain_required": 84
+        },
+        "incomplete": {
+          "correct": 26,
+          "n": 128,
+          "old_world": 65,
+          "oracle": 128,
+          "majority_label": 71,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 71,
+          "visible_mode": 25
+        },
+        "intervention": {
+          "pair_n": 128,
+          "both_correct": 2,
+          "changed_prediction": 15,
+          "correct": 81,
+          "n": 256,
+          "oracle_both_correct": 128
+        }
+      },
+      "initial_old": {
+        "language": {
+          "bpb": 3.9093255979769426,
+          "correct_bytes": 2627,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.678454362136529,
+          "correct_bytes": 26,
+          "target_bytes": 64,
+          "teacher_exact": 26,
+          "n": 64,
+          "greedy_exact": 26
+        },
+        "memory": {
+          "bpb": 2.5340400170069115,
+          "correct_bytes": 19,
+          "target_bytes": 64,
+          "teacher_exact": 19,
+          "n": 64,
+          "greedy_exact": 19
+        },
+        "correction": {
+          "bpb": 3.163212575808217,
+          "correct_bytes": 10,
+          "target_bytes": 64,
+          "teacher_exact": 10,
+          "n": 64,
+          "greedy_exact": 10
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.5214421185963953,
+          "correct_bytes": 3151,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.8815282086049672,
+          "correct_bytes": 28,
+          "target_bytes": 64,
+          "teacher_exact": 28,
+          "n": 64,
+          "greedy_exact": 28
+        },
+        "memory": {
+          "bpb": 4.3262947832714085,
+          "correct_bytes": 14,
+          "target_bytes": 64,
+          "teacher_exact": 14,
+          "n": 64,
+          "greedy_exact": 14
+        },
+        "correction": {
+          "bpb": 4.913857343575013,
+          "correct_bytes": 13,
+          "target_bytes": 64,
+          "teacher_exact": 13,
+          "n": 64,
+          "greedy_exact": 13
+        }
+      },
+      "sources": {
+        "context": 128,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 343083,
+        "held_windows": {
+          "dis": 25129,
+          "weakref": 11881,
+          "dataclasses": 51321
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      },
+      "weight_sha256": "896421d90da79f1d236bb2aaccf72c454fd525bceba440ba238308aa7c436751"
+    },
+    {
+      "seed": 307,
+      "mode": "observed",
+      "steps": 150,
+      "parameters": 29409,
+      "behavior_labels": 3600,
+      "code_target_bytes": 153600,
+      "training_seconds": 33.436462713000026,
+      "losses": [
+        {
+          "step": 50,
+          "behavior": 1.6817375421524048,
+          "code_bpb": 3.9735401361907967
+        },
+        {
+          "step": 100,
+          "behavior": 1.4007048606872559,
+          "code_bpb": 3.311621908682562
+        },
+        {
+          "step": 150,
+          "behavior": 1.391854166984558,
+          "code_bpb": 3.435716678343225
+        }
+      ],
+      "initial_behavior": {
+        "one": {
+          "correct": 14,
+          "n": 128,
+          "old_world": 25,
+          "oracle": 128,
+          "majority_label": 39,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 53
+        },
+        "two": {
+          "correct": 34,
+          "n": 128,
+          "old_world": 38,
+          "oracle": 128,
+          "majority_label": 39,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 55
+        },
+        "three": {
+          "correct": 30,
+          "n": 128,
+          "old_world": 37,
+          "oracle": 128,
+          "majority_label": 43,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 56
+        },
+        "four": {
+          "correct": 21,
+          "n": 128,
+          "old_world": 39,
+          "oracle": 128,
+          "majority_label": 40,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 60
+        },
+        "plan_two": {
+          "correct": 0,
+          "n": 128,
+          "old_world": 58,
+          "oracle": 128,
+          "majority_label": 69,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 69
+        },
+        "plan_four": {
+          "correct": 0,
+          "n": 128,
+          "old_world": 77,
+          "oracle": 128,
+          "majority_label": 90,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 90
+        },
+        "incomplete": {
+          "correct": 9,
+          "n": 128,
+          "old_world": 79,
+          "oracle": 128,
+          "majority_label": 88,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 88,
+          "visible_mode": 18
+        },
+        "intervention": {
+          "pair_n": 128,
+          "both_correct": 0,
+          "changed_prediction": 19,
+          "correct": 39,
+          "n": 256,
+          "oracle_both_correct": 128
+        }
+      },
+      "behavior": {
+        "one": {
+          "correct": 33,
+          "n": 128,
+          "old_world": 25,
+          "oracle": 128,
+          "majority_label": 39,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 53
+        },
+        "two": {
+          "correct": 50,
+          "n": 128,
+          "old_world": 38,
+          "oracle": 128,
+          "majority_label": 39,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 55
+        },
+        "three": {
+          "correct": 63,
+          "n": 128,
+          "old_world": 37,
+          "oracle": 128,
+          "majority_label": 43,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 56
+        },
+        "four": {
+          "correct": 52,
+          "n": 128,
+          "old_world": 39,
+          "oracle": 128,
+          "majority_label": 40,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 60
+        },
+        "plan_two": {
+          "correct": 69,
+          "n": 128,
+          "old_world": 58,
+          "oracle": 128,
+          "majority_label": 69,
+          "abstain_correct": 69,
+          "abstain_predicted": 128,
+          "abstain_required": 69
+        },
+        "plan_four": {
+          "correct": 90,
+          "n": 128,
+          "old_world": 77,
+          "oracle": 128,
+          "majority_label": 90,
+          "abstain_correct": 90,
+          "abstain_predicted": 128,
+          "abstain_required": 90
+        },
+        "incomplete": {
+          "correct": 19,
+          "n": 128,
+          "old_world": 79,
+          "oracle": 128,
+          "majority_label": 88,
+          "abstain_correct": 4,
+          "abstain_predicted": 7,
+          "abstain_required": 88,
+          "visible_mode": 18
+        },
+        "intervention": {
+          "pair_n": 128,
+          "both_correct": 2,
+          "changed_prediction": 15,
+          "correct": 81,
+          "n": 256,
+          "oracle_both_correct": 128
+        }
+      },
+      "initial_old": {
+        "language": {
+          "bpb": 3.9051526109364074,
+          "correct_bytes": 2606,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.8075208062683343,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        },
+        "memory": {
+          "bpb": 2.6703297324749546,
+          "correct_bytes": 19,
+          "target_bytes": 64,
+          "teacher_exact": 19,
+          "n": 64,
+          "greedy_exact": 19
+        },
+        "correction": {
+          "bpb": 2.811546062959614,
+          "correct_bytes": 16,
+          "target_bytes": 64,
+          "teacher_exact": 16,
+          "n": 64,
+          "greedy_exact": 16
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.46635848328215,
+          "correct_bytes": 3250,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 2.2534652846148644,
+          "correct_bytes": 23,
+          "target_bytes": 64,
+          "teacher_exact": 23,
+          "n": 64,
+          "greedy_exact": 23
+        },
+        "memory": {
+          "bpb": 5.337145859392782,
+          "correct_bytes": 9,
+          "target_bytes": 64,
+          "teacher_exact": 9,
+          "n": 64,
+          "greedy_exact": 9
+        },
+        "correction": {
+          "bpb": 5.546246837860707,
+          "correct_bytes": 9,
+          "target_bytes": 64,
+          "teacher_exact": 9,
+          "n": 64,
+          "greedy_exact": 9
+        }
+      },
+      "sources": {
+        "context": 128,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 343083,
+        "held_windows": {
+          "dis": 25129,
+          "weakref": 11881,
+          "dataclasses": 51321
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      }
+    },
+    {
+      "seed": 307,
+      "mode": "scrambled",
+      "steps": 150,
+      "parameters": 29409,
+      "behavior_labels": 3600,
+      "code_target_bytes": 153600,
+      "training_seconds": 24.586153845999945,
+      "losses": [
+        {
+          "step": 50,
+          "behavior": 1.7356986999511719,
+          "code_bpb": 3.9743986735839036
+        },
+        {
+          "step": 100,
+          "behavior": 1.426754117012024,
+          "code_bpb": 3.312281978096573
+        },
+        {
+          "step": 150,
+          "behavior": 1.3843564987182617,
+          "code_bpb": 3.437024090455084
+        }
+      ],
+      "initial_behavior": {
+        "one": {
+          "correct": 14,
+          "n": 128,
+          "old_world": 25,
+          "oracle": 128,
+          "majority_label": 39,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 53
+        },
+        "two": {
+          "correct": 34,
+          "n": 128,
+          "old_world": 38,
+          "oracle": 128,
+          "majority_label": 39,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 55
+        },
+        "three": {
+          "correct": 30,
+          "n": 128,
+          "old_world": 37,
+          "oracle": 128,
+          "majority_label": 43,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 56
+        },
+        "four": {
+          "correct": 21,
+          "n": 128,
+          "old_world": 39,
+          "oracle": 128,
+          "majority_label": 40,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 60
+        },
+        "plan_two": {
+          "correct": 0,
+          "n": 128,
+          "old_world": 58,
+          "oracle": 128,
+          "majority_label": 69,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 69
+        },
+        "plan_four": {
+          "correct": 0,
+          "n": 128,
+          "old_world": 77,
+          "oracle": 128,
+          "majority_label": 90,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 90
+        },
+        "incomplete": {
+          "correct": 9,
+          "n": 128,
+          "old_world": 79,
+          "oracle": 128,
+          "majority_label": 88,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 88,
+          "visible_mode": 18
+        },
+        "intervention": {
+          "pair_n": 128,
+          "both_correct": 0,
+          "changed_prediction": 19,
+          "correct": 39,
+          "n": 256,
+          "oracle_both_correct": 128
+        }
+      },
+      "behavior": {
+        "one": {
+          "correct": 33,
+          "n": 128,
+          "old_world": 25,
+          "oracle": 128,
+          "majority_label": 39,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 53
+        },
+        "two": {
+          "correct": 52,
+          "n": 128,
+          "old_world": 38,
+          "oracle": 128,
+          "majority_label": 39,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 55
+        },
+        "three": {
+          "correct": 63,
+          "n": 128,
+          "old_world": 37,
+          "oracle": 128,
+          "majority_label": 43,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 56
+        },
+        "four": {
+          "correct": 53,
+          "n": 128,
+          "old_world": 39,
+          "oracle": 128,
+          "majority_label": 40,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 60
+        },
+        "plan_two": {
+          "correct": 69,
+          "n": 128,
+          "old_world": 58,
+          "oracle": 128,
+          "majority_label": 69,
+          "abstain_correct": 69,
+          "abstain_predicted": 128,
+          "abstain_required": 69
+        },
+        "plan_four": {
+          "correct": 90,
+          "n": 128,
+          "old_world": 77,
+          "oracle": 128,
+          "majority_label": 90,
+          "abstain_correct": 90,
+          "abstain_predicted": 128,
+          "abstain_required": 90
+        },
+        "incomplete": {
+          "correct": 20,
+          "n": 128,
+          "old_world": 79,
+          "oracle": 128,
+          "majority_label": 88,
+          "abstain_correct": 6,
+          "abstain_predicted": 12,
+          "abstain_required": 88,
+          "visible_mode": 18
+        },
+        "intervention": {
+          "pair_n": 128,
+          "both_correct": 2,
+          "changed_prediction": 16,
+          "correct": 82,
+          "n": 256,
+          "oracle_both_correct": 128
+        }
+      },
+      "initial_old": {
+        "language": {
+          "bpb": 3.9051526109364074,
+          "correct_bytes": 2606,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.8075208062683343,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        },
+        "memory": {
+          "bpb": 2.6703297324749546,
+          "correct_bytes": 19,
+          "target_bytes": 64,
+          "teacher_exact": 19,
+          "n": 64,
+          "greedy_exact": 19
+        },
+        "correction": {
+          "bpb": 2.811546062959614,
+          "correct_bytes": 16,
+          "target_bytes": 64,
+          "teacher_exact": 16,
+          "n": 64,
+          "greedy_exact": 16
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.465793692256716,
+          "correct_bytes": 3251,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 2.1879104856028366,
+          "correct_bytes": 25,
+          "target_bytes": 64,
+          "teacher_exact": 25,
+          "n": 64,
+          "greedy_exact": 25
+        },
+        "memory": {
+          "bpb": 5.282373512676598,
+          "correct_bytes": 8,
+          "target_bytes": 64,
+          "teacher_exact": 8,
+          "n": 64,
+          "greedy_exact": 8
+        },
+        "correction": {
+          "bpb": 5.476491018636054,
+          "correct_bytes": 9,
+          "target_bytes": 64,
+          "teacher_exact": 9,
+          "n": 64,
+          "greedy_exact": 9
+        }
+      },
+      "sources": {
+        "context": 128,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 343083,
+        "held_windows": {
+          "dis": 25129,
+          "weakref": 11881,
+          "dataclasses": 51321
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      }
+    },
+    {
+      "seed": 311,
+      "mode": "observed",
+      "steps": 150,
+      "parameters": 29409,
+      "behavior_labels": 3600,
+      "code_target_bytes": 153600,
+      "training_seconds": 22.64028896000002,
+      "losses": [
+        {
+          "step": 50,
+          "behavior": 1.5576127767562866,
+          "code_bpb": 3.5073388532950416
+        },
+        {
+          "step": 100,
+          "behavior": 1.130785584449768,
+          "code_bpb": 3.734477372185458
+        },
+        {
+          "step": 150,
+          "behavior": 1.315769076347351,
+          "code_bpb": 3.058166604557118
+        }
+      ],
+      "initial_behavior": {
+        "one": {
+          "correct": 20,
+          "n": 128,
+          "old_world": 26,
+          "oracle": 128,
+          "majority_label": 37,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 58
+        },
+        "two": {
+          "correct": 22,
+          "n": 128,
+          "old_world": 33,
+          "oracle": 128,
+          "majority_label": 36,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 68
+        },
+        "three": {
+          "correct": 29,
+          "n": 128,
+          "old_world": 33,
+          "oracle": 128,
+          "majority_label": 35,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 66
+        },
+        "four": {
+          "correct": 20,
+          "n": 128,
+          "old_world": 43,
+          "oracle": 128,
+          "majority_label": 41,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 56
+        },
+        "plan_two": {
+          "correct": 0,
+          "n": 128,
+          "old_world": 57,
+          "oracle": 128,
+          "majority_label": 59,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 59
+        },
+        "plan_four": {
+          "correct": 0,
+          "n": 128,
+          "old_world": 75,
+          "oracle": 128,
+          "majority_label": 88,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 88
+        },
+        "incomplete": {
+          "correct": 11,
+          "n": 128,
+          "old_world": 77,
+          "oracle": 128,
+          "majority_label": 83,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 83,
+          "visible_mode": 28
+        },
+        "intervention": {
+          "pair_n": 128,
+          "both_correct": 0,
+          "changed_prediction": 14,
+          "correct": 39,
+          "n": 256,
+          "oracle_both_correct": 128
+        }
+      },
+      "behavior": {
+        "one": {
+          "correct": 46,
+          "n": 128,
+          "old_world": 26,
+          "oracle": 128,
+          "majority_label": 37,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 58
+        },
+        "two": {
+          "correct": 50,
+          "n": 128,
+          "old_world": 33,
+          "oracle": 128,
+          "majority_label": 36,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 68
+        },
+        "three": {
+          "correct": 56,
+          "n": 128,
+          "old_world": 33,
+          "oracle": 128,
+          "majority_label": 35,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 66
+        },
+        "four": {
+          "correct": 42,
+          "n": 128,
+          "old_world": 43,
+          "oracle": 128,
+          "majority_label": 41,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 56
+        },
+        "plan_two": {
+          "correct": 65,
+          "n": 128,
+          "old_world": 57,
+          "oracle": 128,
+          "majority_label": 59,
+          "abstain_correct": 40,
+          "abstain_predicted": 74,
+          "abstain_required": 59
+        },
+        "plan_four": {
+          "correct": 58,
+          "n": 128,
+          "old_world": 75,
+          "oracle": 128,
+          "majority_label": 88,
+          "abstain_correct": 47,
+          "abstain_predicted": 70,
+          "abstain_required": 88
+        },
+        "incomplete": {
+          "correct": 25,
+          "n": 128,
+          "old_world": 77,
+          "oracle": 128,
+          "majority_label": 83,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 83,
+          "visible_mode": 28
+        },
+        "intervention": {
+          "pair_n": 128,
+          "both_correct": 4,
+          "changed_prediction": 20,
+          "correct": 82,
+          "n": 256,
+          "oracle_both_correct": 128
+        }
+      },
+      "initial_old": {
+        "language": {
+          "bpb": 3.798715300039829,
+          "correct_bytes": 2740,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.5756293748386732,
+          "correct_bytes": 29,
+          "target_bytes": 64,
+          "teacher_exact": 29,
+          "n": 64,
+          "greedy_exact": 29
+        },
+        "memory": {
+          "bpb": 2.3301538964784485,
+          "correct_bytes": 26,
+          "target_bytes": 64,
+          "teacher_exact": 26,
+          "n": 64,
+          "greedy_exact": 26
+        },
+        "correction": {
+          "bpb": 2.9775597119589268,
+          "correct_bytes": 14,
+          "target_bytes": 64,
+          "teacher_exact": 14,
+          "n": 64,
+          "greedy_exact": 14
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.449611500671733,
+          "correct_bytes": 3235,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 2.1841994439625187,
+          "correct_bytes": 27,
+          "target_bytes": 64,
+          "teacher_exact": 27,
+          "n": 64,
+          "greedy_exact": 27
+        },
+        "memory": {
+          "bpb": 4.342816812574497,
+          "correct_bytes": 13,
+          "target_bytes": 64,
+          "teacher_exact": 13,
+          "n": 64,
+          "greedy_exact": 13
+        },
+        "correction": {
+          "bpb": 5.164221775499151,
+          "correct_bytes": 6,
+          "target_bytes": 64,
+          "teacher_exact": 6,
+          "n": 64,
+          "greedy_exact": 6
+        }
+      },
+      "sources": {
+        "context": 128,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 343083,
+        "held_windows": {
+          "dis": 25129,
+          "weakref": 11881,
+          "dataclasses": 51321
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      }
+    },
+    {
+      "seed": 311,
+      "mode": "scrambled",
+      "steps": 150,
+      "parameters": 29409,
+      "behavior_labels": 3600,
+      "code_target_bytes": 153600,
+      "training_seconds": 35.893125043,
+      "losses": [
+        {
+          "step": 50,
+          "behavior": 1.5395156145095825,
+          "code_bpb": 3.5062498591497784
+        },
+        {
+          "step": 100,
+          "behavior": 1.1882073879241943,
+          "code_bpb": 3.735071400261538
+        },
+        {
+          "step": 150,
+          "behavior": 1.372909665107727,
+          "code_bpb": 3.056925921713794
+        }
+      ],
+      "initial_behavior": {
+        "one": {
+          "correct": 20,
+          "n": 128,
+          "old_world": 26,
+          "oracle": 128,
+          "majority_label": 37,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 58
+        },
+        "two": {
+          "correct": 22,
+          "n": 128,
+          "old_world": 33,
+          "oracle": 128,
+          "majority_label": 36,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 68
+        },
+        "three": {
+          "correct": 29,
+          "n": 128,
+          "old_world": 33,
+          "oracle": 128,
+          "majority_label": 35,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 66
+        },
+        "four": {
+          "correct": 20,
+          "n": 128,
+          "old_world": 43,
+          "oracle": 128,
+          "majority_label": 41,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 56
+        },
+        "plan_two": {
+          "correct": 0,
+          "n": 128,
+          "old_world": 57,
+          "oracle": 128,
+          "majority_label": 59,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 59
+        },
+        "plan_four": {
+          "correct": 0,
+          "n": 128,
+          "old_world": 75,
+          "oracle": 128,
+          "majority_label": 88,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 88
+        },
+        "incomplete": {
+          "correct": 11,
+          "n": 128,
+          "old_world": 77,
+          "oracle": 128,
+          "majority_label": 83,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 83,
+          "visible_mode": 28
+        },
+        "intervention": {
+          "pair_n": 128,
+          "both_correct": 0,
+          "changed_prediction": 14,
+          "correct": 39,
+          "n": 256,
+          "oracle_both_correct": 128
+        }
+      },
+      "behavior": {
+        "one": {
+          "correct": 47,
+          "n": 128,
+          "old_world": 26,
+          "oracle": 128,
+          "majority_label": 37,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 58
+        },
+        "two": {
+          "correct": 52,
+          "n": 128,
+          "old_world": 33,
+          "oracle": 128,
+          "majority_label": 36,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 68
+        },
+        "three": {
+          "correct": 54,
+          "n": 128,
+          "old_world": 33,
+          "oracle": 128,
+          "majority_label": 35,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 66
+        },
+        "four": {
+          "correct": 40,
+          "n": 128,
+          "old_world": 43,
+          "oracle": 128,
+          "majority_label": 41,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 0,
+          "visible_mode": 56
+        },
+        "plan_two": {
+          "correct": 63,
+          "n": 128,
+          "old_world": 57,
+          "oracle": 128,
+          "majority_label": 59,
+          "abstain_correct": 47,
+          "abstain_predicted": 94,
+          "abstain_required": 59
+        },
+        "plan_four": {
+          "correct": 68,
+          "n": 128,
+          "old_world": 75,
+          "oracle": 128,
+          "majority_label": 88,
+          "abstain_correct": 58,
+          "abstain_predicted": 83,
+          "abstain_required": 88
+        },
+        "incomplete": {
+          "correct": 26,
+          "n": 128,
+          "old_world": 77,
+          "oracle": 128,
+          "majority_label": 83,
+          "abstain_correct": 0,
+          "abstain_predicted": 0,
+          "abstain_required": 83,
+          "visible_mode": 28
+        },
+        "intervention": {
+          "pair_n": 128,
+          "both_correct": 3,
+          "changed_prediction": 21,
+          "correct": 81,
+          "n": 256,
+          "oracle_both_correct": 128
+        }
+      },
+      "initial_old": {
+        "language": {
+          "bpb": 3.798715300039829,
+          "correct_bytes": 2740,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 1.5756293748386732,
+          "correct_bytes": 29,
+          "target_bytes": 64,
+          "teacher_exact": 29,
+          "n": 64,
+          "greedy_exact": 29
+        },
+        "memory": {
+          "bpb": 2.3301538964784485,
+          "correct_bytes": 26,
+          "target_bytes": 64,
+          "teacher_exact": 26,
+          "n": 64,
+          "greedy_exact": 26
+        },
+        "correction": {
+          "bpb": 2.9775597119589268,
+          "correct_bytes": 14,
+          "target_bytes": 64,
+          "teacher_exact": 14,
+          "n": 64,
+          "greedy_exact": 14
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.4496596558139743,
+          "correct_bytes": 3234,
+          "target_bytes": 8192,
+          "teacher_exact": 0,
+          "n": 64
+        },
+        "semantic": {
+          "bpb": 2.1166585892983276,
+          "correct_bytes": 27,
+          "target_bytes": 64,
+          "teacher_exact": 27,
+          "n": 64,
+          "greedy_exact": 27
+        },
+        "memory": {
+          "bpb": 4.482492522472727,
+          "correct_bytes": 12,
+          "target_bytes": 64,
+          "teacher_exact": 12,
+          "n": 64,
+          "greedy_exact": 12
+        },
+        "correction": {
+          "bpb": 5.263177497117895,
+          "correct_bytes": 5,
+          "target_bytes": 64,
+          "teacher_exact": 5,
+          "n": 64,
+          "greedy_exact": 5
+        }
+      },
+      "sources": {
+        "context": 128,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 343083,
+        "held_windows": {
+          "dis": 25129,
+          "weakref": 11881,
+          "dataclasses": 51321
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      }
+    }
+  ],
+  "updates": 900,
+  "initial_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+  "scope": "one inherited initialization; paired data seeds; simulated worlds; exact table oracle",
+  "torch": "2.16.0+cpu",
+  "threads": 1
+}

@@ -1,0 +1,6 @@
+301 observed {'one': 44, 'two': 49, 'three': 48, 'four': 49, 'plan_two': 55, 'plan_four': 82, 'incomplete': 27, 'intervention': 80} paired 1 code 3.522824859109332
+301 scrambled {'one': 44, 'two': 43, 'three': 48, 'four': 49, 'plan_two': 55, 'plan_four': 81, 'incomplete': 26, 'intervention': 81} paired 2 code 3.5214421185963953
+307 observed {'one': 33, 'two': 50, 'three': 63, 'four': 52, 'plan_two': 69, 'plan_four': 90, 'incomplete': 19, 'intervention': 81} paired 2 code 3.46635848328215
+307 scrambled {'one': 33, 'two': 52, 'three': 63, 'four': 53, 'plan_two': 69, 'plan_four': 90, 'incomplete': 20, 'intervention': 82} paired 2 code 3.465793692256716
+311 observed {'one': 46, 'two': 50, 'three': 56, 'four': 42, 'plan_two': 65, 'plan_four': 58, 'incomplete': 25, 'intervention': 82} paired 4 code 3.449611500671733
+311 scrambled {'one': 47, 'two': 52, 'three': 54, 'four': 40, 'plan_two': 63, 'plan_four': 68, 'incomplete': 26, 'intervention': 81} paired 3 code 3.4496596558139743

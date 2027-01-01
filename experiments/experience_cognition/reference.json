@@ -1,0 +1,136 @@
+{
+  "rows": [
+    {
+      "seed": 301,
+      "results": {
+        "one": {
+          "n": 128,
+          "correct": 128
+        },
+        "two": {
+          "n": 128,
+          "correct": 128
+        },
+        "three": {
+          "n": 128,
+          "correct": 128
+        },
+        "four": {
+          "n": 128,
+          "correct": 128
+        },
+        "plan_two": {
+          "n": 128,
+          "correct": 128
+        },
+        "plan_four": {
+          "n": 128,
+          "correct": 128
+        },
+        "incomplete": {
+          "n": 128,
+          "correct": 128
+        },
+        "intervention": {
+          "n": 128,
+          "correct": 128
+        }
+      },
+      "training_control": {
+        "distinct_current_worlds": 3485,
+        "examples": 3600,
+        "changed_prompt": 3556,
+        "changed_answer": 2046,
+        "corrupted_held_hash": 731
+      }
+    },
+    {
+      "seed": 307,
+      "results": {
+        "one": {
+          "n": 128,
+          "correct": 128
+        },
+        "two": {
+          "n": 128,
+          "correct": 128
+        },
+        "three": {
+          "n": 128,
+          "correct": 128
+        },
+        "four": {
+          "n": 128,
+          "correct": 128
+        },
+        "plan_two": {
+          "n": 128,
+          "correct": 128
+        },
+        "plan_four": {
+          "n": 128,
+          "correct": 128
+        },
+        "incomplete": {
+          "n": 128,
+          "correct": 128
+        },
+        "intervention": {
+          "n": 128,
+          "correct": 128
+        }
+      },
+      "training_control": {
+        "distinct_current_worlds": 3501,
+        "examples": 3600,
+        "changed_prompt": 3557,
+        "changed_answer": 2035,
+        "corrupted_held_hash": 687
+      }
+    },
+    {
+      "seed": 311,
+      "results": {
+        "one": {
+          "n": 128,
+          "correct": 128
+        },
+        "two": {
+          "n": 128,
+          "correct": 128
+        },
+        "three": {
+          "n": 128,
+          "correct": 128
+        },
+        "four": {
+          "n": 128,
+          "correct": 128
+        },
+        "plan_two": {
+          "n": 128,
+          "correct": 128
+        },
+        "plan_four": {
+          "n": 128,
+          "correct": 128
+        },
+        "incomplete": {
+          "n": 128,
+          "correct": 128
+        },
+        "intervention": {
+          "n": 128,
+          "correct": 128
+        }
+      },
+      "training_control": {
+        "distinct_current_worlds": 3493,
+        "examples": 3600,
+        "changed_prompt": 3557,
+        "changed_answer": 2045,
+        "corrupted_held_hash": 678
+      }
+    }
+  ]
+}

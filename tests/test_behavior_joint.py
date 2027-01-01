@@ -1,4 +1,6 @@
-import torch
+import pytest
+
+torch = pytest.importorskip("torch")
 
 from experiments.behavior_joint.run import programs
 from experiments.behavior_joint.structured import features

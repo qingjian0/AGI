@@ -1,0 +1,1 @@
+{'delta32': 0, 'delta64': 0, 'copy31': 0} {'same_length': {'answer_bytes': 634, 'present_in_prefix': 634}, 'long_seen': {'answer_bytes': 1166, 'present_in_prefix': 1166}, 'held': {'answer_bytes': 428, 'present_in_prefix': 428}}

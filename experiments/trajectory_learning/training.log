@@ -1,0 +1,6 @@
+281 False 16.48 3.4185 {'seen': (4, 0, 0), 'composition': (2, 0, 0), 'depth3': (0, 0, 0), 'api': (6, 0, 0)}
+281 True 16.36 3.5029 {'seen': (4, 0, 0), 'composition': (2, 0, 0), 'depth3': (1, 0, 0), 'api': (7, 0, 0)}
+283 False 19.38 3.4487 {'seen': (4, 0, 0), 'composition': (2, 0, 0), 'depth3': (1, 0, 0), 'api': (1, 0, 0)}
+283 True 24.83 3.4958 {'seen': (3, 0, 0), 'composition': (2, 0, 1), 'depth3': (1, 0, 0), 'api': (2, 0, 0)}
+293 False 33.01 3.3657 {'seen': (4, 0, 0), 'composition': (3, 0, 0), 'depth3': (2, 0, 0), 'api': (5, 0, 0)}
+293 True 29.81 3.4634 {'seen': (6, 0, 0), 'composition': (3, 0, 0), 'depth3': (1, 0, 0), 'api': (6, 0, 0)}

@@ -1,0 +1,123 @@
+{
+  "delta32": {
+    "parameter_count": 29409,
+    "updates": 280,
+    "mean_train_seconds": 34.41761648149998,
+    "code_bpb": 4.057199892824453,
+    "diagnostic_correct": {
+      "semantic": 32,
+      "memory": 11,
+      "correction": 14
+    },
+    "seen_long": {
+      "exact": 0,
+      "paired_exact": 0,
+      "n": 160,
+      "paired_rank": 1,
+      "pairs": 80,
+      "macro_answer_bpb": 3.8780595206463038
+    },
+    "held_families": {
+      "exact": 0,
+      "paired_exact": 0,
+      "n": 96,
+      "paired_rank": 0,
+      "pairs": 48,
+      "macro_answer_bpb": 3.7209819784487346
+    },
+    "independent_source": {
+      "exact": 0,
+      "paired_exact": 0,
+      "n": 48,
+      "paired_rank": 1,
+      "pairs": 24,
+      "macro_answer_bpb": 7.637545789869553
+    }
+  },
+  "delta64": {
+    "parameter_count": 83137,
+    "updates": 280,
+    "mean_train_seconds": 34.67679857999997,
+    "code_bpb": 3.747979902087348,
+    "diagnostic_correct": {
+      "semantic": 29,
+      "memory": 19,
+      "correction": 16
+    },
+    "seen_long": {
+      "exact": 0,
+      "paired_exact": 0,
+      "n": 160,
+      "paired_rank": 0,
+      "pairs": 80,
+      "macro_answer_bpb": 3.848628882197806
+    },
+    "held_families": {
+      "exact": 0,
+      "paired_exact": 0,
+      "n": 96,
+      "paired_rank": 0,
+      "pairs": 48,
+      "macro_answer_bpb": 3.5798516027280645
+    },
+    "independent_source": {
+      "exact": 0,
+      "paired_exact": 0,
+      "n": 48,
+      "paired_rank": 0,
+      "pairs": 24,
+      "macro_answer_bpb": 7.996563849225458
+    }
+  },
+  "copy31": {
+    "parameter_count": 30080,
+    "updates": 280,
+    "mean_train_seconds": 38.852341296499986,
+    "code_bpb": 3.938909021682458,
+    "diagnostic_correct": {
+      "semantic": 34,
+      "memory": 31,
+      "correction": 20
+    },
+    "seen_long": {
+      "exact": 0,
+      "paired_exact": 0,
+      "n": 160,
+      "paired_rank": 60,
+      "pairs": 80,
+      "macro_answer_bpb": 2.3842525969826314
+    },
+    "held_families": {
+      "exact": 0,
+      "paired_exact": 0,
+      "n": 96,
+      "paired_rank": 15,
+      "pairs": 48,
+      "macro_answer_bpb": 2.589776886528561
+    },
+    "independent_source": {
+      "exact": 0,
+      "paired_exact": 0,
+      "n": 48,
+      "paired_rank": 6,
+      "pairs": 24,
+      "macro_answer_bpb": 7.667282034969977
+    },
+    "copy_disabled_held": {
+      "exact": 0,
+      "paired_exact": 0,
+      "n": 96,
+      "paired_rank": 0,
+      "pairs": 48,
+      "macro_answer_bpb": 6.24223816996293
+    }
+  },
+  "total_updates": 840,
+  "total_target_bytes": {
+    "behavior": 52695,
+    "language": 430080,
+    "semantic": 3360,
+    "memory": 3360,
+    "correction": 3360
+  }
+}

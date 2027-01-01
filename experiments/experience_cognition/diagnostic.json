@@ -1,0 +1,81 @@
+{
+  "seed": 301,
+  "rows": {
+    "observed": {
+      "one": {
+        "n": 101,
+        "follows_current": 30,
+        "follows_stale": 22,
+        "no_old_current": 35
+      },
+      "two": {
+        "n": 88,
+        "follows_current": 32,
+        "follows_stale": 22,
+        "no_old_current": 31
+      },
+      "three": {
+        "n": 98,
+        "follows_current": 38,
+        "follows_stale": 20,
+        "no_old_current": 37
+      },
+      "four": {
+        "n": 101,
+        "follows_current": 39,
+        "follows_stale": 25,
+        "no_old_current": 42
+      },
+      "plan_two": {
+        "n": 74,
+        "follows_current": 13,
+        "follows_stale": 48,
+        "no_old_current": 14
+      },
+      "plan_four": {
+        "n": 50,
+        "follows_current": 15,
+        "follows_stale": 29,
+        "no_old_current": 14
+      }
+    },
+    "scrambled": {
+      "one": {
+        "n": 101,
+        "follows_current": 31,
+        "follows_stale": 23,
+        "no_old_current": 36
+      },
+      "two": {
+        "n": 88,
+        "follows_current": 28,
+        "follows_stale": 23,
+        "no_old_current": 36
+      },
+      "three": {
+        "n": 98,
+        "follows_current": 37,
+        "follows_stale": 19,
+        "no_old_current": 39
+      },
+      "four": {
+        "n": 101,
+        "follows_current": 39,
+        "follows_stale": 24,
+        "no_old_current": 41
+      },
+      "plan_two": {
+        "n": 74,
+        "follows_current": 14,
+        "follows_stale": 47,
+        "no_old_current": 14
+      },
+      "plan_four": {
+        "n": 50,
+        "follows_current": 15,
+        "follows_stale": 29,
+        "no_old_current": 14
+      }
+    }
+  }
+}

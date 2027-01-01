@@ -1,0 +1,4 @@
+293 ordered {'n': 144, 'exact': 0, 'paired': 0, 'pairs': 72} {'n': 160, 'exact': 0, 'paired': 0, 'pairs': 80} {'n': 144, 'exact': 72, 'paired': 0, 'pairs': 72} 3.9308351241550525
+293 scrambled {'n': 144, 'exact': 0, 'paired': 0, 'pairs': 72} {'n': 160, 'exact': 0, 'paired': 0, 'pairs': 80} {'n': 144, 'exact': 72, 'paired': 0, 'pairs': 72} 3.9294599508787535
+307 ordered {'n': 144, 'exact': 0, 'paired': 0, 'pairs': 72} {'n': 160, 'exact': 0, 'paired': 0, 'pairs': 80} {'n': 144, 'exact': 72, 'paired': 0, 'pairs': 72} 3.918163442439481
+307 scrambled {'n': 144, 'exact': 0, 'paired': 0, 'pairs': 72} {'n': 160, 'exact': 0, 'paired': 0, 'pairs': 80} {'n': 144, 'exact': 73, 'paired': 1, 'pairs': 72} 3.915662126765332

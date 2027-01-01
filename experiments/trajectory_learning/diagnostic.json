@@ -1,0 +1,326 @@
+[
+  {
+    "seed": 281,
+    "trace_supervised": false,
+    "scores": {
+      "seen": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 96,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 2,
+        "trace_prediction_changed_pairs": 4
+      },
+      "composition": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 96,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 8,
+        "trace_prediction_changed_pairs": 7
+      },
+      "depth3": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 144,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 1,
+        "trace_prediction_changed_pairs": 4
+      },
+      "api": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 96,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 5,
+        "trace_prediction_changed_pairs": 7
+      }
+    }
+  },
+  {
+    "seed": 281,
+    "trace_supervised": true,
+    "scores": {
+      "seen": {
+        "n": 48,
+        "well_formed_trace": 47,
+        "first_exact": 2,
+        "last_exact": 4,
+        "states_exact": 6,
+        "states_total": 96,
+        "direct_trace_consistent": 31,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 9,
+        "trace_prediction_changed_pairs": 10
+      },
+      "composition": {
+        "n": 48,
+        "well_formed_trace": 48,
+        "first_exact": 4,
+        "last_exact": 1,
+        "states_exact": 5,
+        "states_total": 96,
+        "direct_trace_consistent": 32,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 6,
+        "trace_prediction_changed_pairs": 9
+      },
+      "depth3": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 144,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 4,
+        "trace_prediction_changed_pairs": 9
+      },
+      "api": {
+        "n": 48,
+        "well_formed_trace": 48,
+        "first_exact": 7,
+        "last_exact": 4,
+        "states_exact": 11,
+        "states_total": 96,
+        "direct_trace_consistent": 27,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 5,
+        "trace_prediction_changed_pairs": 10
+      }
+    }
+  },
+  {
+    "seed": 283,
+    "trace_supervised": false,
+    "scores": {
+      "seen": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 96,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 1,
+        "trace_prediction_changed_pairs": 2
+      },
+      "composition": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 96,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 2,
+        "trace_prediction_changed_pairs": 2
+      },
+      "depth3": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 144,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 4,
+        "trace_prediction_changed_pairs": 1
+      },
+      "api": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 96,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 1,
+        "trace_prediction_changed_pairs": 0
+      }
+    }
+  },
+  {
+    "seed": 283,
+    "trace_supervised": true,
+    "scores": {
+      "seen": {
+        "n": 48,
+        "well_formed_trace": 48,
+        "first_exact": 3,
+        "last_exact": 3,
+        "states_exact": 6,
+        "states_total": 96,
+        "direct_trace_consistent": 43,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 4,
+        "trace_prediction_changed_pairs": 7
+      },
+      "composition": {
+        "n": 48,
+        "well_formed_trace": 48,
+        "first_exact": 3,
+        "last_exact": 2,
+        "states_exact": 5,
+        "states_total": 96,
+        "direct_trace_consistent": 43,
+        "complete_exact": 1,
+        "final_prediction_changed_pairs": 3,
+        "trace_prediction_changed_pairs": 7
+      },
+      "depth3": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 144,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 5,
+        "trace_prediction_changed_pairs": 7
+      },
+      "api": {
+        "n": 48,
+        "well_formed_trace": 43,
+        "first_exact": 2,
+        "last_exact": 3,
+        "states_exact": 5,
+        "states_total": 96,
+        "direct_trace_consistent": 37,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 2,
+        "trace_prediction_changed_pairs": 11
+      }
+    }
+  },
+  {
+    "seed": 293,
+    "trace_supervised": false,
+    "scores": {
+      "seen": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 96,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 2,
+        "trace_prediction_changed_pairs": 4
+      },
+      "composition": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 96,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 5,
+        "trace_prediction_changed_pairs": 2
+      },
+      "depth3": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 144,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 4,
+        "trace_prediction_changed_pairs": 2
+      },
+      "api": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 96,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 2,
+        "trace_prediction_changed_pairs": 3
+      }
+    }
+  },
+  {
+    "seed": 293,
+    "trace_supervised": true,
+    "scores": {
+      "seen": {
+        "n": 48,
+        "well_formed_trace": 48,
+        "first_exact": 4,
+        "last_exact": 6,
+        "states_exact": 10,
+        "states_total": 96,
+        "direct_trace_consistent": 40,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 2,
+        "trace_prediction_changed_pairs": 8
+      },
+      "composition": {
+        "n": 48,
+        "well_formed_trace": 48,
+        "first_exact": 2,
+        "last_exact": 4,
+        "states_exact": 6,
+        "states_total": 96,
+        "direct_trace_consistent": 40,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 4,
+        "trace_prediction_changed_pairs": 7
+      },
+      "depth3": {
+        "n": 48,
+        "well_formed_trace": 0,
+        "first_exact": 0,
+        "last_exact": 0,
+        "states_exact": 0,
+        "states_total": 144,
+        "direct_trace_consistent": 0,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 1,
+        "trace_prediction_changed_pairs": 10
+      },
+      "api": {
+        "n": 48,
+        "well_formed_trace": 48,
+        "first_exact": 7,
+        "last_exact": 7,
+        "states_exact": 14,
+        "states_total": 96,
+        "direct_trace_consistent": 38,
+        "complete_exact": 0,
+        "final_prediction_changed_pairs": 5,
+        "trace_prediction_changed_pairs": 6
+      }
+    }
+  }
+]

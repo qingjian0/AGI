@@ -1,0 +1,54 @@
+{
+  "seen": {
+    "intact_lexical": {
+      "n": 160,
+      "exact": 160,
+      "paired": 80,
+      "pairs": 80
+    },
+    "name_only": {
+      "n": 160,
+      "exact": 128,
+      "paired": 56,
+      "pairs": 80
+    },
+    "doc_byte_bag": {
+      "n": 160,
+      "exact": 160,
+      "paired": 80,
+      "pairs": 80
+    },
+    "query_only_train_nearest": {
+      "n": 160,
+      "exact": 128,
+      "paired": 48,
+      "pairs": 80
+    }
+  },
+  "held": {
+    "intact_lexical": {
+      "n": 144,
+      "exact": 144,
+      "paired": 72,
+      "pairs": 72
+    },
+    "name_only": {
+      "n": 144,
+      "exact": 144,
+      "paired": 72,
+      "pairs": 72
+    },
+    "doc_byte_bag": {
+      "n": 144,
+      "exact": 144,
+      "paired": 72,
+      "pairs": 72
+    },
+    "query_only_train_nearest": {
+      "n": 144,
+      "exact": 0,
+      "paired": 0,
+      "pairs": 72
+    }
+  }
+}

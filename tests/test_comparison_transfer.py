@@ -1,4 +1,6 @@
-import torch
+import pytest
+
+torch = pytest.importorskip("torch")
 
 from experiments.comparison_transfer.run import GT, ComparisonModel, make_data
 from experiments.structure_reader.run import TOKEN_IDS
