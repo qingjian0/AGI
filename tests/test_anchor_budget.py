@@ -1,7 +1,12 @@
-import numpy as np
+import importlib
+
 import pytest
 
-from agi_ai.anchor_budget import choose, information_gain, target_probability
+np = pytest.importorskip("numpy")
+anchor = importlib.import_module("agi_ai.anchor_budget")
+choose = anchor.choose
+information_gain = anchor.information_gain
+target_probability = anchor.target_probability
 
 
 def test_orientation_nonidentifiability():
