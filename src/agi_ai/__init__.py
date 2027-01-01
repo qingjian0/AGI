@@ -5,6 +5,7 @@ It does not claim to implement artificial general intelligence.
 """
 
 from agi_ai.cognition import CognitiveState, Concept, Relation
+from agi_ai.cognitive_state import ClaimKey, CognitiveSnapshot, EvidenceObservation
 from agi_ai.composition import find_relation_paths
 from agi_ai.evidence_calibration import EvidenceCalibration
 from agi_ai.numeric_cognition import Candidate as NumericCandidate
@@ -34,12 +35,15 @@ __version__ = "0.3.0"
 __all__ = [
     "ActionSchema",
     "AnchorOutcome",
+    "ClaimKey",
+    "CognitiveSnapshot",
     "CognitiveState",
     "Concept",
     "DelayedAnchorDriftMonitor",
     "DependencyEdge",
     "DriftDecision",
     "EvidenceCalibration",
+    "EvidenceObservation",
     "NumericCandidate",
     "NumericEvidence",
     "NumericMapping",

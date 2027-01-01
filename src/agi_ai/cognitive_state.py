@@ -1,0 +1,141 @@
+"""Immutable cross-module snapshot for the symbolic cognition baseline.
+
+The snapshot composes existing concept/relation and world-state structures with
+provenance-bearing observations. It deliberately does not infer source
+independence or collapse conflicting observations into a probability.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from math import isfinite
+
+from agi_ai.cognition import CognitiveState, Concept, Relation
+from agi_ai.world_model import WorldState
+
+
+@dataclass(frozen=True, slots=True)
+class ClaimKey:
+    """Identity of a directed claim, independent of any confidence estimate."""
+
+    subject_id: str
+    relation_type: str
+    object_id: str
+
+    def __post_init__(self) -> None:
+        if not self.subject_id.strip() or not self.object_id.strip():
+            raise ValueError("claim endpoints must not be empty")
+        if not self.relation_type.strip():
+            raise ValueError("claim relation_type must not be empty")
+
+
+@dataclass(frozen=True, slots=True)
+class EvidenceObservation:
+    """One source's observation about a claim.
+
+    confidence describes the strength assigned to this observation, not the
+    probability that the claim is true. A verification_id links to an external
+    grounding event; it does not itself prove source independence.
+    """
+
+    evidence_id: str
+    claim: ClaimKey
+    source_id: str
+    supports: bool
+    confidence: float = 1.0
+    observed_at: int = 0
+    source_version: str | None = None
+    verification_id: str | None = None
+
+    def __post_init__(self) -> None:
+        if not self.evidence_id.strip() or not self.source_id.strip():
+            raise ValueError("evidence_id and source_id must not be empty")
+        if type(self.supports) is not bool:
+            raise ValueError("supports must be Boolean")
+        if not isfinite(self.confidence) or not 0.0 <= self.confidence <= 1.0:
+            raise ValueError("confidence must be finite and in [0, 1]")
+        if type(self.observed_at) is not int or self.observed_at < 0:
+            raise ValueError("observed_at must be a nonnegative integer")
+        if self.source_version is not None and not self.source_version.strip():
+            raise ValueError("source_version must not be empty when provided")
+        if self.verification_id is not None and not self.verification_id.strip():
+            raise ValueError("verification_id must not be empty when provided")
+
+
+@dataclass(frozen=True, slots=True)
+class CognitiveSnapshot:
+    """Immutable envelope joining graph, world state, and raw source evidence.
+
+    Existing submodules remain usable independently. The envelope provides a
+    common serializable boundary for later memory, planning, calibration, and
+    learning adapters without imposing a single model or inference rule.
+    """
+
+    graph: CognitiveState = field(default_factory=CognitiveState)
+    world: WorldState = field(default_factory=WorldState)
+    evidence: tuple[EvidenceObservation, ...] = ()
+
+    def __post_init__(self) -> None:
+        concept_ids = {
+            concept.concept_id for concept in self.graph.concepts
+        }
+        evidence_ids = [item.evidence_id for item in self.evidence]
+        if len(evidence_ids) != len(set(evidence_ids)):
+            raise ValueError("evidence_id values must be unique")
+        for item in self.evidence:
+            if item.claim.subject_id not in concept_ids:
+                raise ValueError(
+                    f"unknown evidence subject: {item.claim.subject_id}"
+                )
+            if item.claim.object_id not in concept_ids:
+                raise ValueError(
+                    f"unknown evidence object: {item.claim.object_id}"
+                )
+
+    @property
+    def concepts(self) -> tuple[Concept, ...]:
+        """Expose graph concepts through the shared snapshot interface."""
+        return self.graph.concepts
+
+    @property
+    def relations(self) -> tuple[Relation, ...]:
+        """Expose accepted graph relations through the shared snapshot interface."""
+        return self.graph.relations
+
+    def get_concept(self, concept_id: str) -> Concept | None:
+        return self.graph.get_concept(concept_id)
+
+    def outgoing(
+        self,
+        concept_id: str,
+        relation_type: str | None = None,
+    ) -> tuple[Relation, ...]:
+        return self.graph.outgoing(concept_id, relation_type)
+
+    def evidence_for(self, claim: ClaimKey) -> tuple[EvidenceObservation, ...]:
+        """Return all matching support and refutation observations in input order."""
+        return tuple(item for item in self.evidence if item.claim == claim)
+
+    def evidence_from_source(
+        self,
+        source_id: str,
+    ) -> tuple[EvidenceObservation, ...]:
+        """Return all observations attributed to one source identifier."""
+        return tuple(item for item in self.evidence if item.source_id == source_id)
+
+    def append_evidence(
+        self,
+        observation: EvidenceObservation,
+    ) -> CognitiveSnapshot:
+        """Return a new snapshot with one observation; the old snapshot is unchanged."""
+        return CognitiveSnapshot(
+            graph=self.graph,
+            world=self.world,
+            evidence=(*self.evidence, observation),
+        )
+
+
+__all__ = [
+    "ClaimKey",
+    "CognitiveSnapshot",
+    "EvidenceObservation",
+]
