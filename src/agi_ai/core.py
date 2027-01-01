@@ -4,12 +4,12 @@ import json
 from pathlib import Path
 
 import torch
-from agi_ai.state import RelationState
 from torch import nn
 from torch.nn import functional as F
 
 from agi_ai.mapping_discovery import discover_mapping
 from agi_ai.numeric_execution import execute_with_evidence
+from agi_ai.state import RelationState
 
 
 class Core(RelationState):
