@@ -1,0 +1,42 @@
+[
+  {
+    "noise": 0.05,
+    "trials": 100,
+    "decisions": 8,
+    "completed": 100,
+    "correct": 100,
+    "mean_observations": 296.36
+  },
+  {
+    "noise": 0.1,
+    "trials": 100,
+    "decisions": 8,
+    "completed": 100,
+    "correct": 100,
+    "mean_observations": 316.78
+  },
+  {
+    "noise": 0.2,
+    "trials": 100,
+    "decisions": 8,
+    "completed": 100,
+    "correct": 100,
+    "mean_observations": 625.12
+  },
+  {
+    "noise": 0.3,
+    "trials": 100,
+    "decisions": 8,
+    "completed": 100,
+    "correct": 100,
+    "mean_observations": 4213.16
+  },
+  {
+    "noise": 0.45,
+    "trials": 100,
+    "decisions": 8,
+    "completed": 0,
+    "correct": 0,
+    "mean_observations": 16384
+  }
+]
