@@ -1,6 +1,6 @@
 # E318 — Source stability, dependency learning, and anchored evidence selection
 
-Status: E318-A/B prototype committed; GitHub Actions validation pending. E318-C/D/E/F and all promotion gates remain pending. This experiment extends the E317 candidate selector and the optional evidence-calibration component. It does not replace either baseline.
+Status: E318-A/B and an initial E318-C prototype committed. E318-D/E/F and all promotion gates remain pending; latest full CI is pending. This experiment extends the E317 candidate selector and the optional evidence-calibration component. It does not replace either baseline.
 
 ## 1. Research question
 
@@ -141,7 +141,7 @@ E318-A: typed channel/dependency/verification records and deterministic fixtures
 
 E318-B: pairwise dependency estimator and small-channel joint-model comparison.
 
-E318-C: delayed-anchor stream simulator and drift detector (not implemented).
+E318-C: delayed-anchor drift monitor prototype committed in `src/agi_ai/source_stability.py`. It queues independently grounded anchor outcomes, reveals them only at their declared verification tick, and makes a one-shot exact-binomial fixed-block decision against a frozen baseline. The deterministic test reproduces the 21-observation, three-tick-delay example (10 agreements; p-value 0.008803244; decision at tick 24). This is a conditional synthetic positive control, not proof that real anchors are independent or stationary. Full stream-scenario evaluation remains pending.
 
 E318-D: integration adapter for E317 selection without changing its candidate-generation algorithm (not implemented).
 
