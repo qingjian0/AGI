@@ -162,7 +162,7 @@ def test_dependency_guard_collapses_copied_channels_before_e317_voting():
     candidates = (Candidate(first, 1, 1), Candidate(second, 1, 1))
     query = Query("+", ord("a"), ord("a"), 0)
     first_answer = Observation(query, ord("a"), 0)
-    second_answer = Observation(query, ord("b"), 0)
+    second_answer = Observation(query, ord("b"), 1)
     evidence = (
         Evidence("a", first_answer),
         Evidence("b", first_answer),
@@ -170,7 +170,7 @@ def test_dependency_guard_collapses_copied_channels_before_e317_voting():
     )
 
     ordinary = __import__("agi_ai.numeric_cognition", fromlist=["select_mapping"]).select_mapping(
-        candidates, evidence, min_groups=3, min_margin=1
+        candidates, evidence, min_groups=2, min_margin=1
     )
     guarded = select_mapping_with_dependency_guard(
         candidates, evidence, model, dependence_threshold=0.25,
