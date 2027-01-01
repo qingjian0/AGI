@@ -1,0 +1,206 @@
+{
+  "initial_rules": 4,
+  "probes": 188,
+  "challenge_reverse": "0=a;a=b;1=a;b=c;?c",
+  "sample_traces": {
+    "first": [
+      [
+        "a=0;a=1;?a",
+        48,
+        2
+      ]
+    ],
+    "snapshot": [
+      [
+        "a=0;a=1;?a",
+        49,
+        2
+      ],
+      [
+        "a=0;b=a;a=1;?b",
+        48,
+        1
+      ]
+    ],
+    "live": [
+      [
+        "a=0;a=1;?a",
+        49,
+        2
+      ],
+      [
+        "a=0;b=a;a=1;?b",
+        49,
+        1
+      ]
+    ],
+    "one_hop": [
+      [
+        "a=0;a=1;?a",
+        49,
+        2
+      ],
+      [
+        "a=0;b=a;a=1;?b",
+        49,
+        1
+      ]
+    ]
+  },
+  "summary": {
+    "first/active/0": {
+      "sessions": 192,
+      "queries": 0,
+      "unique": 0,
+      "reject": 576
+    },
+    "first/random/1": {
+      "sessions": 192,
+      "queries": 192,
+      "unique": 0,
+      "reject": 414,
+      "correct": 162
+    },
+    "first/active/1": {
+      "sessions": 192,
+      "queries": 192,
+      "unique": 0,
+      "correct": 576
+    },
+    "first/random/2": {
+      "sessions": 192,
+      "queries": 384,
+      "unique": 0,
+      "correct": 312,
+      "reject": 264
+    },
+    "first/active/2": {
+      "sessions": 192,
+      "queries": 192,
+      "unique": 0,
+      "correct": 576
+    },
+    "first/challenge/3": {
+      "queries": 384,
+      "empty": 0,
+      "sessions": 192,
+      "unique": 0,
+      "correct": 576
+    },
+    "snapshot/active/0": {
+      "sessions": 192,
+      "queries": 0,
+      "unique": 0,
+      "reject": 576
+    },
+    "snapshot/random/1": {
+      "sessions": 192,
+      "queries": 192,
+      "unique": 0,
+      "reject": 576
+    },
+    "snapshot/active/1": {
+      "sessions": 192,
+      "queries": 192,
+      "unique": 0,
+      "reject": 576
+    },
+    "snapshot/random/2": {
+      "sessions": 192,
+      "queries": 384,
+      "unique": 0,
+      "reject": 576
+    },
+    "snapshot/active/2": {
+      "sessions": 192,
+      "queries": 384,
+      "unique": 192,
+      "correct": 576
+    },
+    "snapshot/challenge/3": {
+      "queries": 576,
+      "empty": 0,
+      "sessions": 192,
+      "unique": 192,
+      "correct": 576
+    },
+    "live/active/0": {
+      "sessions": 192,
+      "queries": 0,
+      "unique": 0,
+      "reject": 576
+    },
+    "live/random/1": {
+      "sessions": 192,
+      "queries": 192,
+      "unique": 8,
+      "reject": 552,
+      "correct": 24
+    },
+    "live/active/1": {
+      "sessions": 192,
+      "queries": 192,
+      "unique": 0,
+      "reject": 576
+    },
+    "live/random/2": {
+      "sessions": 192,
+      "queries": 376,
+      "unique": 8,
+      "reject": 552,
+      "correct": 24
+    },
+    "live/active/2": {
+      "sessions": 192,
+      "queries": 384,
+      "unique": 192,
+      "correct": 576
+    },
+    "live/challenge/3": {
+      "queries": 576,
+      "empty": 0,
+      "sessions": 192,
+      "unique": 192,
+      "correct": 576
+    },
+    "one_hop/active/0": {
+      "sessions": 192,
+      "queries": 0,
+      "unique": 0,
+      "reject": 576
+    },
+    "one_hop/random/1": {
+      "sessions": 192,
+      "queries": 192,
+      "unique": 8,
+      "reject": 552,
+      "wrong": 24
+    },
+    "one_hop/active/1": {
+      "sessions": 192,
+      "queries": 192,
+      "unique": 0,
+      "reject": 576
+    },
+    "one_hop/random/2": {
+      "sessions": 192,
+      "queries": 376,
+      "unique": 8,
+      "reject": 552,
+      "wrong": 24
+    },
+    "one_hop/active/2": {
+      "sessions": 192,
+      "queries": 384,
+      "unique": 192,
+      "wrong": 576
+    },
+    "one_hop/challenge/3": {
+      "queries": 576,
+      "empty": 0,
+      "sessions": 192,
+      "unique": 192,
+      "wrong": 576
+    }
+  }
+}
