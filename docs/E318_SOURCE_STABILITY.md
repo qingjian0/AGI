@@ -1,6 +1,6 @@
 # E318 — Source stability, dependency learning, and anchored evidence selection
 
-Status: E318-A/B/C prototypes and an initial E318-D adapter committed. E318-E/F and all promotion gates remain pending; latest full CI is pending. This experiment extends the E317 candidate selector and the optional evidence-calibration component. It does not replace either baseline.
+Status: E318-A/B/C prototypes and an initial E318-D adapter are committed. E318-E now has an initial deterministic protocol-control slice in `experiments/e318_e/`: source-family holdout, exact silent-inversion pair, and delayed-anchor positive control. The full E318-E acceptance gate remains pending; E318-F promotion review has not started. This experiment extends the E317 candidate selector and optional evidence-calibration component without replacing either baseline.
 
 ## 1. Research question
 
@@ -145,7 +145,7 @@ E318-C: delayed-anchor drift monitor prototype committed in `src/agi_ai/source_s
 
 E318-D: initial adapter committed as `select_mapping_with_dependency_guard` in `src/agi_ai/source_stability.py`. It keeps E317 candidate generation unchanged, merges channels whose shrunk pairwise dependence reaches a frozen threshold, and conservatively merges under-observed pairs rather than treating missing evidence as independence. Unknown channel IDs abstain. This connected-component guard is a predictive heuristic; it is not causal source discovery. Synthetic unit coverage is committed, while source-family holdout and matched-budget performance evaluation remain pending.
 
-E318-E: source-family holdout, silent-inversion controls, calibration plots, and CPU reproduction (not implemented).
+E318-E: initial deterministic source-family holdout, silent-inversion, and delayed-anchor controls committed in `experiments/e318_e/`. Multi-seed evaluation, matched-coverage prospective thresholds, false-alarm estimation, calibration plots, anchor-budget/delay sweeps, and CPU cost reporting remain pending.
 
 E318-F: promotion review. Keep the existing selector as default unless the full gates pass (not implemented).
 
@@ -159,4 +159,4 @@ E318-F: promotion review. Keep the existing selector as default unless the full 
 
 ## 13. Immediate next deliverable
 
-Run E318-A/B/C/D against the existing E317 and evidence-calibration fixtures, preserve both baselines, and complete source-family holdout, silent-inversion, calibration, and matched-budget comparisons before any promotion. The adapter must be compared with supplied-group E317, independent marginal calibration, full joint calibration, and always-abstain controls.
+Run E318-A/B/C/D/E against the existing E317 and evidence-calibration fixtures, preserve both baselines, and complete multi-seed source-family holdout, silent-inversion, calibration, and matched-budget comparisons before any promotion. The adapter must be compared with supplied-group E317, independent marginal calibration, full joint calibration, and always-abstain controls.
