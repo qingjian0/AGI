@@ -1,0 +1,381 @@
+{
+  "source": {
+    "probes": 52,
+    "stages": [
+      [
+        "base",
+        651,
+        651
+      ],
+      [
+        "expand",
+        3645,
+        2
+      ]
+    ],
+    "expr": [
+      "modpoly",
+      11,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "correct": 60,
+    "solved": 360,
+    "tasks": 360,
+    "actions": 554
+  },
+  "gap": {
+    "cold": {
+      "probes": 24,
+      "stages": [
+        [
+          "base",
+          651,
+          651
+        ],
+        [
+          "expand",
+          3645,
+          0
+        ]
+      ],
+      "expr": null
+    },
+    "warm": {
+      "probes": 56,
+      "stages": [
+        [
+          "base",
+          651,
+          651
+        ],
+        [
+          "reuse",
+          25,
+          1
+        ]
+      ],
+      "expr": [
+        "gap",
+        [
+          "modpoly",
+          11,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "old"
+      ],
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 588
+    },
+    "full": {
+      "probes": 56,
+      "stages": [
+        [
+          "base",
+          651,
+          651
+        ],
+        [
+          "expand",
+          3645,
+          0
+        ],
+        [
+          "compose",
+          91125,
+          1
+        ]
+      ],
+      "expr": [
+        "gap",
+        [
+          "modpoly",
+          11,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "old"
+      ],
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 588
+    }
+  },
+  "floor": {
+    "cold": {
+      "probes": 16,
+      "stages": [
+        [
+          "base",
+          651,
+          651
+        ],
+        [
+          "expand",
+          3645,
+          0
+        ]
+      ],
+      "expr": null
+    },
+    "warm": {
+      "probes": 48,
+      "stages": [
+        [
+          "base",
+          651,
+          651
+        ],
+        [
+          "reuse",
+          25,
+          1
+        ]
+      ],
+      "expr": [
+        "max",
+        [
+          "modpoly",
+          11,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        3
+      ],
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 540
+    },
+    "full": {
+      "probes": 52,
+      "stages": [
+        [
+          "base",
+          651,
+          651
+        ],
+        [
+          "expand",
+          3645,
+          0
+        ],
+        [
+          "compose",
+          91125,
+          7
+        ]
+      ],
+      "expr": [
+        "max",
+        [
+          "modpoly",
+          11,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        3
+      ],
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 540
+    }
+  },
+  "offset": {
+    "cold": {
+      "probes": 16,
+      "stages": [
+        [
+          "base",
+          651,
+          651
+        ],
+        [
+          "expand",
+          3645,
+          0
+        ]
+      ],
+      "expr": null
+    },
+    "warm": {
+      "probes": 48,
+      "stages": [
+        [
+          "base",
+          651,
+          651
+        ],
+        [
+          "reuse",
+          25,
+          1
+        ]
+      ],
+      "expr": [
+        "add",
+        [
+          "modpoly",
+          11,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        2
+      ],
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 494
+    },
+    "full": {
+      "probes": 56,
+      "stages": [
+        [
+          "base",
+          651,
+          651
+        ],
+        [
+          "expand",
+          3645,
+          0
+        ],
+        [
+          "compose",
+          91125,
+          4
+        ]
+      ],
+      "expr": [
+        "add",
+        [
+          "modpoly",
+          11,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        2
+      ],
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 494
+    }
+  },
+  "negative": {
+    "probes": 8,
+    "stages": [
+      [
+        "base",
+        651,
+        651
+      ],
+      [
+        "reuse",
+        25,
+        0
+      ],
+      [
+        "expand",
+        3645,
+        0
+      ]
+    ],
+    "expr": null
+  },
+  "distance": {
+    "probes": 48,
+    "stages": [
+      [
+        "base",
+        651,
+        651
+      ]
+    ],
+    "expr": [
+      "add",
+      "copy",
+      [
+        "gap",
+        "old",
+        "new"
+      ]
+    ],
+    "correct": 60,
+    "solved": 360,
+    "tasks": 360,
+    "actions": 576
+  },
+  "upper": {
+    "probes": 48,
+    "stages": [
+      [
+        "base",
+        651,
+        651
+      ]
+    ],
+    "expr": [
+      "add",
+      "copy",
+      [
+        "max",
+        "old",
+        "new"
+      ]
+    ],
+    "correct": 60,
+    "solved": 360,
+    "tasks": 360,
+    "actions": 498
+  },
+  "lower": {
+    "probes": 48,
+    "stages": [
+      [
+        "base",
+        651,
+        651
+      ]
+    ],
+    "expr": [
+      "add",
+      2,
+      [
+        "min",
+        "old",
+        "new"
+      ]
+    ],
+    "correct": 60,
+    "solved": 360,
+    "tasks": 360,
+    "actions": 582
+  }
+}
