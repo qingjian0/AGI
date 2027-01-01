@@ -41,16 +41,18 @@ def compositions(macros):
                     for arg in ("old", "new", "copy", 1, 2, 3))
 
 
-def stages(library, exhaustive):
+def stages(library, exhaustive, reserve=()):
     yield "base", grammar().values()
     if library:
         yield "reuse", compositions(library)
+    if reserve:
+        yield "reserve", compositions(reserve)
     yield "expand", polynomials()
     if exhaustive:
         yield "compose", compositions(polynomials())
 
 
-def learn(train, answer, library=(), *, seed=42, budget=24, exhaustive=False):
+def learn(train, answer, library=(), *, seed=42, budget=24, exhaustive=False, reserve=()):
     """Budget counts measured transitions including eight fresh checks."""
     observed = {}
     trace = []
@@ -62,7 +64,7 @@ def learn(train, answer, library=(), *, seed=42, budget=24, exhaustive=False):
         observed[i] = measure(answer, *DOMAIN[i])
         return observed[i]
 
-    for name, expressions in stages(library, exhaustive):
+    for name, expressions in stages(library, exhaustive, reserve):
         pool = {}
         scanned = 0
         for expr in expressions:

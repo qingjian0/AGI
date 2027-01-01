@@ -1,0 +1,128 @@
+{
+  "1_fixed": {
+    "tasks": 5120,
+    "solved": 5120,
+    "retries": 2874,
+    "phase_retries": [
+      321,
+      1120,
+      1111,
+      322
+    ],
+    "first_pass": 0.4387,
+    "probes_per_task": 49.61,
+    "scans_per_task": 704.07
+  },
+  "1_frequency": {
+    "tasks": 5120,
+    "solved": 5120,
+    "retries": 2928,
+    "phase_retries": [
+      331,
+      1065,
+      1099,
+      433
+    ],
+    "first_pass": 0.4281,
+    "probes_per_task": 49.98,
+    "scans_per_task": 704.59
+  },
+  "1_lru": {
+    "tasks": 5120,
+    "solved": 5120,
+    "retries": 2128,
+    "phase_retries": [
+      542,
+      524,
+      553,
+      509
+    ],
+    "first_pass": 0.5844,
+    "probes_per_task": 51.14,
+    "scans_per_task": 696.78
+  },
+  "1_decay": {
+    "tasks": 5120,
+    "solved": 5120,
+    "retries": 1581,
+    "phase_retries": [
+      355,
+      403,
+      403,
+      420
+    ],
+    "first_pass": 0.6912,
+    "probes_per_task": 50.62,
+    "scans_per_task": 691.44
+  },
+  "2_fixed": {
+    "tasks": 5120,
+    "solved": 5120,
+    "retries": 1438,
+    "phase_retries": [
+      164,
+      151,
+      958,
+      165
+    ],
+    "first_pass": 0.7191,
+    "probes_per_task": 49.61,
+    "scans_per_task": 708.02
+  },
+  "2_frequency": {
+    "tasks": 5120,
+    "solved": 5120,
+    "retries": 1412,
+    "phase_retries": [
+      167,
+      189,
+      868,
+      188
+    ],
+    "first_pass": 0.7242,
+    "probes_per_task": 50.38,
+    "scans_per_task": 707.89
+  },
+  "2_lru": {
+    "tasks": 5120,
+    "solved": 5120,
+    "retries": 789,
+    "phase_retries": [
+      175,
+      214,
+      210,
+      190
+    ],
+    "first_pass": 0.8459,
+    "probes_per_task": 51.09,
+    "scans_per_task": 704.85
+  },
+  "2_decay": {
+    "tasks": 5120,
+    "solved": 5120,
+    "retries": 715,
+    "phase_retries": [
+      162,
+      186,
+      198,
+      169
+    ],
+    "first_pass": 0.8604,
+    "probes_per_task": 51.01,
+    "scans_per_task": 704.49
+  },
+  "full": {
+    "tasks": 5120,
+    "solved": 5120,
+    "retries": 0,
+    "phase_retries": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "first_pass": 1.0,
+    "probes_per_task": 51.36,
+    "scans_per_task": 726.0
+  }
+}

@@ -1,0 +1,7 @@
+# ASC-10 — Online macro routing
+
+Run `PYTHONPATH=src:. python experiments/asc_routing/run.py` from the repository root on Python 3.12. The ASC-9 archive stays intact. Capacity limits the first lookup only. A miss consults the remaining definitions before polynomial expansion, retaining measurements and the original ASC-8 budget. Existing callers get an empty reserve by default.
+
+Each policy starts fresh for each of 32 seeds. Four 40-task phases favor source, gap, floor and source children in turn (75% vs 12.5% each). Selection precedes observation. Only the returned program credits a matching direct macro. The default score multiplies previous scores by 0.8 then adds one for use. Fixed, cumulative frequency, recency and full lookup provide controls. Deterministic search results are memoized by selected subset and task in the simulator, charging full logical work for each replay. Held-out answers never update scores.
+
+First pass counts tasks that avoid reserve lookup. All returned programs match all 60 held-out transitions on this stream. With two slots, decay reduces reserve lookups from 1438 fixed to 715 but uses 51.01 vs 49.61 probes per task. With one slot it scans 691.44 candidates on average vs 726 for full lookup. Counts exclude routing and enumeration overhead and do not establish a runtime improvement. Only three recurring synthetic rules were used. This measures adaptation to changing frequencies, not acquisition of new tasks or forgetting after permanent deletion.
