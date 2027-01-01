@@ -268,7 +268,23 @@ def main():
     parser.add_argument(
         "--retention", choices=["gain", "random", "frequency", "diverse"], default="diverse"
     )
+    parser.add_argument("--relation-state", action="store_true")
     args = parser.parse_args()
+    if args.relation_state:
+        from agi_ai.state import benchmark
+
+        if (
+            args.hybrid
+            or args.routing
+            or args.compact
+            or args.offset_support is not None
+            or args.replay_budget is not None
+        ):
+            parser.error("relation state uses its own memory")
+        if min(args.steps, args.seeds, args.width) < 1:
+            parser.error("positive budgets required")
+        args.output = args.output or Path("experiments/relation_state")
+        return benchmark(args)
     if args.replay_budget is not None:
         if args.replay_budget < 1:
             parser.error("positive replay budget required")

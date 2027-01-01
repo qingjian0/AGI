@@ -1,0 +1,18 @@
+{
+  "43": {
+    "trained": 512,
+    "orthogonal": 512
+  },
+  "128": {
+    "trained": 512,
+    "orthogonal": 512
+  },
+  "512": {
+    "trained": 512,
+    "orthogonal": 512
+  },
+  "2048": {
+    "trained": 512,
+    "orthogonal": 512
+  }
+}
