@@ -1,0 +1,101 @@
+{
+  "80_Particles": {
+    "localized": 341,
+    "actions": 1316,
+    "solved": 53,
+    "resamples": 874,
+    "restarts": 2,
+    "prior_error": 0.18789,
+    "map_error": 0.18437,
+    "episodes": 64,
+    "accuracy": 0.2591
+  },
+  "80_Stratified": {
+    "localized": 430,
+    "actions": 1290,
+    "solved": 56,
+    "resamples": 0,
+    "restarts": 0,
+    "prior_error": 0.18789,
+    "map_error": 0.16835,
+    "episodes": 64,
+    "accuracy": 0.3333
+  },
+  "80_Active": {
+    "localized": 453,
+    "actions": 1282,
+    "solved": 57,
+    "resamples": 0,
+    "restarts": 0,
+    "prior_error": 0.18789,
+    "map_error": 0.17071,
+    "episodes": 64,
+    "accuracy": 0.3534
+  },
+  "32_Particles": {
+    "localized": 509,
+    "actions": 834,
+    "solved": 61,
+    "resamples": 359,
+    "restarts": 0,
+    "prior_error": 0.19019,
+    "map_error": 0.15917,
+    "episodes": 64,
+    "accuracy": 0.6103
+  },
+  "32_Stratified": {
+    "localized": 524,
+    "actions": 816,
+    "solved": 62,
+    "resamples": 0,
+    "restarts": 0,
+    "prior_error": 0.19019,
+    "map_error": 0.15435,
+    "episodes": 64,
+    "accuracy": 0.6422
+  },
+  "32_Active": {
+    "localized": 630,
+    "actions": 867,
+    "solved": 61,
+    "resamples": 0,
+    "restarts": 0,
+    "prior_error": 0.19019,
+    "map_error": 0.15588,
+    "episodes": 64,
+    "accuracy": 0.7266
+  },
+  "3_Particles": {
+    "localized": 471,
+    "actions": 659,
+    "solved": 64,
+    "resamples": 0,
+    "restarts": 0,
+    "prior_error": 0.20312,
+    "map_error": 0.16228,
+    "episodes": 64,
+    "accuracy": 0.7147
+  },
+  "3_Stratified": {
+    "localized": 477,
+    "actions": 662,
+    "solved": 64,
+    "resamples": 0,
+    "restarts": 0,
+    "prior_error": 0.20312,
+    "map_error": 0.16226,
+    "episodes": 64,
+    "accuracy": 0.7205
+  },
+  "3_Active": {
+    "localized": 501,
+    "actions": 671,
+    "solved": 64,
+    "resamples": 0,
+    "restarts": 0,
+    "prior_error": 0.20312,
+    "map_error": 0.16126,
+    "episodes": 64,
+    "accuracy": 0.7466
+  }
+}
