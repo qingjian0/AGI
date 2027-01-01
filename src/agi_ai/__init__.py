@@ -26,7 +26,7 @@ __all__ = [
     "ActionSchema",
     "CognitiveState",
     "Concept",
-    "EvidenceCalibration",
+    "EvidenceCalibration",\n    "DependencyEdge",\n    "PairwiseDependencyModel",\n    "ResolvedEvidenceEpisode",
     "NumericCandidate",
     "NumericEvidence",
     "NumericMapping",
