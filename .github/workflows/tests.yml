@@ -34,6 +34,10 @@ jobs:
         run: python -m experiments.noisy_active_anf
       - name: Run adaptive noisy ANF benchmark
         run: python -m experiments.adaptive_noisy_anf
+      - name: Diagnose ANF import formatting
+        run: |
+          ruff check --fix experiments/active_anf_rank.py experiments/noisy_active_anf.py
+          git diff -- experiments/active_anf_rank.py experiments/noisy_active_anf.py
       - name: Run lint
         run: ruff check src tests experiments
 
