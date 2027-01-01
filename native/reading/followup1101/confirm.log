@@ -1,0 +1,10 @@
+independent48 naive 98 98 0
+independent48 unique 95 95 0
+repeated12x4 naive 1 1 0
+repeated12x4 unique 0 0 0
+mixed20 naive 100 100 0
+mixed20 unique 100 100 0
+mixed40 naive 92 78 14
+mixed40 unique 92 79 13
+mixed60 naive 84 13 71
+mixed60 unique 89 11 78

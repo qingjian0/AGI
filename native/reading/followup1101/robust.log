@@ -1,0 +1,6 @@
+24 0.1 [('ls_exact', 16), ('ls_accept', 0), ('robust_accept', 99), ('robust_exact', 99)]
+24 0.2 [('ls_exact', 1), ('ls_accept', 0), ('robust_accept', 88), ('robust_exact', 88)]
+32 0.1 [('ls_exact', 11), ('ls_accept', 0), ('robust_accept', 100), ('robust_exact', 100)]
+32 0.2 [('ls_exact', 2), ('ls_accept', 0), ('robust_accept', 88), ('robust_exact', 88)]
+48 0.1 [('ls_exact', 20), ('ls_accept', 0), ('robust_accept', 100), ('robust_exact', 100)]
+48 0.2 [('ls_exact', 3), ('ls_accept', 0), ('robust_accept', 95), ('robust_exact', 95)]
