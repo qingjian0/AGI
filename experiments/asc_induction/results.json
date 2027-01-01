@@ -1,0 +1,668 @@
+[
+  {
+    "seed": 13,
+    "reverse": false,
+    "ambiguous": 2,
+    "learned": [
+      {
+        "marks": "=;?",
+        "reverse": false,
+        "aliases": false,
+        "first": false
+      }
+    ],
+    "original": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "asc1": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      }
+    },
+    "separator": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "all_new": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "swapped": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "depth96": {
+      "correct": 64,
+      "wrong": 0,
+      "reject": 0
+    },
+    "ambiguous_depth96": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 64
+    }
+  },
+  {
+    "seed": 13,
+    "reverse": true,
+    "ambiguous": 2,
+    "learned": [
+      {
+        "marks": "=;?",
+        "reverse": true,
+        "aliases": false,
+        "first": false
+      }
+    ],
+    "original": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "separator": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "all_new": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "swapped": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "depth96": {
+      "correct": 64,
+      "wrong": 0,
+      "reject": 0
+    },
+    "ambiguous_depth96": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 64
+    }
+  },
+  {
+    "seed": 29,
+    "reverse": false,
+    "ambiguous": 2,
+    "learned": [
+      {
+        "marks": "=;?",
+        "reverse": false,
+        "aliases": false,
+        "first": false
+      }
+    ],
+    "original": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "asc1": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      }
+    },
+    "separator": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "all_new": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "swapped": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "depth96": {
+      "correct": 64,
+      "wrong": 0,
+      "reject": 0
+    },
+    "ambiguous_depth96": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 64
+    }
+  },
+  {
+    "seed": 29,
+    "reverse": true,
+    "ambiguous": 2,
+    "learned": [
+      {
+        "marks": "=;?",
+        "reverse": true,
+        "aliases": false,
+        "first": false
+      }
+    ],
+    "original": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "separator": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "all_new": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "swapped": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "depth96": {
+      "correct": 64,
+      "wrong": 0,
+      "reject": 0
+    },
+    "ambiguous_depth96": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 64
+    }
+  },
+  {
+    "seed": 47,
+    "reverse": false,
+    "ambiguous": 2,
+    "learned": [
+      {
+        "marks": "=;?",
+        "reverse": false,
+        "aliases": false,
+        "first": false
+      }
+    ],
+    "original": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "asc1": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      }
+    },
+    "separator": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "all_new": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "swapped": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "depth96": {
+      "correct": 64,
+      "wrong": 0,
+      "reject": 0
+    },
+    "ambiguous_depth96": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 64
+    }
+  },
+  {
+    "seed": 47,
+    "reverse": true,
+    "ambiguous": 2,
+    "learned": [
+      {
+        "marks": "=;?",
+        "reverse": true,
+        "aliases": false,
+        "first": false
+      }
+    ],
+    "original": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "separator": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "all_new": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "swapped": {
+      "asc2": {
+        "correct": 64,
+        "wrong": 0,
+        "reject": 0
+      },
+      "pinned": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "fixed": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      },
+      "asc1": {
+        "correct": 0,
+        "wrong": 0,
+        "reject": 64
+      }
+    },
+    "depth96": {
+      "correct": 64,
+      "wrong": 0,
+      "reject": 0
+    },
+    "ambiguous_depth96": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 64
+    }
+  }
+]
