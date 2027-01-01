@@ -1,0 +1,121 @@
+{
+  "training_seed": 241,
+  "evaluation_seed": 65973,
+  "rows": {
+    "gru": {
+      "recall_4": {
+        "correct": 56,
+        "total": 192,
+        "prompt_bytes": 18,
+        "exact_keyed_oracle": 192
+      },
+      "correction_4": {
+        "correct": 54,
+        "total": 192,
+        "prompt_bytes": 26,
+        "exact_keyed_oracle": 192
+      },
+      "recall_8": {
+        "correct": 48,
+        "total": 192,
+        "prompt_bytes": 34,
+        "exact_keyed_oracle": 192
+      },
+      "correction_8": {
+        "correct": 49,
+        "total": 192,
+        "prompt_bytes": 42,
+        "exact_keyed_oracle": 192
+      },
+      "recall_16": {
+        "correct": 31,
+        "total": 192,
+        "prompt_bytes": 66,
+        "exact_keyed_oracle": 192
+      },
+      "correction_16": {
+        "correct": 46,
+        "total": 192,
+        "prompt_bytes": 74,
+        "exact_keyed_oracle": 192
+      }
+    },
+    "delta": {
+      "recall_4": {
+        "correct": 67,
+        "total": 192,
+        "prompt_bytes": 18,
+        "exact_keyed_oracle": 192
+      },
+      "correction_4": {
+        "correct": 50,
+        "total": 192,
+        "prompt_bytes": 26,
+        "exact_keyed_oracle": 192
+      },
+      "recall_8": {
+        "correct": 44,
+        "total": 192,
+        "prompt_bytes": 34,
+        "exact_keyed_oracle": 192
+      },
+      "correction_8": {
+        "correct": 49,
+        "total": 192,
+        "prompt_bytes": 42,
+        "exact_keyed_oracle": 192
+      },
+      "recall_16": {
+        "correct": 25,
+        "total": 192,
+        "prompt_bytes": 66,
+        "exact_keyed_oracle": 192
+      },
+      "correction_16": {
+        "correct": 40,
+        "total": 192,
+        "prompt_bytes": 74,
+        "exact_keyed_oracle": 192
+      }
+    },
+    "relational": {
+      "recall_4": {
+        "correct": 61,
+        "total": 192,
+        "prompt_bytes": 18,
+        "exact_keyed_oracle": 192
+      },
+      "correction_4": {
+        "correct": 49,
+        "total": 192,
+        "prompt_bytes": 26,
+        "exact_keyed_oracle": 192
+      },
+      "recall_8": {
+        "correct": 54,
+        "total": 192,
+        "prompt_bytes": 34,
+        "exact_keyed_oracle": 192
+      },
+      "correction_8": {
+        "correct": 44,
+        "total": 192,
+        "prompt_bytes": 42,
+        "exact_keyed_oracle": 192
+      },
+      "recall_16": {
+        "correct": 30,
+        "total": 192,
+        "prompt_bytes": 66,
+        "exact_keyed_oracle": 192
+      },
+      "correction_16": {
+        "correct": 43,
+        "total": 192,
+        "prompt_bytes": 74,
+        "exact_keyed_oracle": 192
+      }
+    }
+  },
+  "scope": "single seed supplemental synthetic stress; no new training or semantic claim"
+}

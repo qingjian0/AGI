@@ -1,0 +1,12 @@
+{"seed": 251, "mode": "baseline", "code_bpb": 4.10660483298986, "held": {"semantic": 30, "memory": 15, "correction": 13}, "independent": [0, 48], "paired_rank": 1, "binary_pair_exact": 1, "train_seconds": 6.958361153999988}
+{"seed": 251, "mode": "geometry", "code_bpb": 4.11273016708299, "held": {"semantic": 35, "memory": 16, "correction": 13}, "independent": [0, 48], "paired_rank": 1, "binary_pair_exact": 2, "train_seconds": 7.746385048000008}
+{"seed": 251, "mode": "shuffled", "code_bpb": 4.102891039627129, "held": {"semantic": 34, "memory": 13, "correction": 12}, "independent": [0, 48], "paired_rank": 3, "binary_pair_exact": 1, "train_seconds": 11.174418197000023}
+{"seed": 257, "mode": "baseline", "code_bpb": 3.9090153412747863, "held": {"semantic": 31, "memory": 18, "correction": 9}, "independent": [0, 48], "paired_rank": 0, "binary_pair_exact": 1, "train_seconds": 8.798394829000017}
+{"seed": 257, "mode": "geometry", "code_bpb": 3.910906118538372, "held": {"semantic": 29, "memory": 14, "correction": 9}, "independent": [0, 48], "paired_rank": 1, "binary_pair_exact": 0, "train_seconds": 11.852355302999996}
+{"seed": 257, "mode": "shuffled", "code_bpb": 3.914811156608863, "held": {"semantic": 29, "memory": 18, "correction": 10}, "independent": [0, 48], "paired_rank": 1, "binary_pair_exact": 0, "train_seconds": 8.051259115000022}
+{"seed": 263, "mode": "baseline", "code_bpb": 4.164221084820712, "held": {"semantic": 22, "memory": 21, "correction": 21}, "independent": [0, 48], "paired_rank": 0, "binary_pair_exact": 1, "train_seconds": 5.02019341899998}
+{"seed": 263, "mode": "geometry", "code_bpb": 4.166303450757359, "held": {"semantic": 23, "memory": 17, "correction": 21}, "independent": [0, 48], "paired_rank": 0, "binary_pair_exact": 0, "train_seconds": 7.071611028000007}
+{"seed": 263, "mode": "shuffled", "code_bpb": 4.160998129943542, "held": {"semantic": 22, "memory": 20, "correction": 21}, "independent": [0, 48], "paired_rank": 0, "binary_pair_exact": 0, "train_seconds": 6.157766206000019}
+total_optimizer_updates 900
+mean_held_code_bpb {'baseline': 4.0599470863617855, 'geometry': 4.0633132454595735, 'shuffled': 4.059566775393178}
+mean_auxiliary_positive_pairs {'baseline': 0.0, 'geometry': 67913.33333333333, 'shuffled': 73018.66666666667}

@@ -1,0 +1,1230 @@
+{
+  "rows": [
+    {
+      "seed": 263,
+      "ordered": true,
+      "contrastive": true,
+      "updates": 180,
+      "params": 29409,
+      "behavior_target_bytes": 5590,
+      "code_target_bytes": 92160,
+      "train_seconds": 35.68427659699995,
+      "curve": [
+        [
+          30,
+          2.529646635055542,
+          3.2424380779266357
+        ],
+        [
+          60,
+          2.072648763656616,
+          2.558610439300537
+        ],
+        [
+          90,
+          0.930712878704071,
+          2.7327938079833984
+        ],
+        [
+          120,
+          1.4627617597579956,
+          2.9431886672973633
+        ],
+        [
+          150,
+          0.6488986015319824,
+          2.3263039588928223
+        ],
+        [
+          180,
+          0.9703126549720764,
+          2.361345052719116
+        ]
+      ],
+      "seen_families": {
+        "operator.getitem": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 1.7765070888469185,
+          "model": {
+            "exact": 3,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "360a",
+            "340a",
+            "390a",
+            "330a",
+            "370a",
+            "310a",
+            "310a",
+            "340a",
+            "330a",
+            "370a",
+            "370a",
+            "330a",
+            "360a",
+            "330a",
+            "310a",
+            "380a"
+          ],
+          "outputs": [
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a"
+          ]
+        },
+        "operator.indexOf": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 1.481799983089859,
+          "model": {
+            "exact": 4,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 3,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 4,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "320a",
+            "310a",
+            "330a",
+            "310a",
+            "310a",
+            "320a",
+            "330a",
+            "320a",
+            "330a",
+            "320a",
+            "310a",
+            "300a",
+            "300a",
+            "320a",
+            "320a",
+            "300a"
+          ],
+          "outputs": [
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a"
+          ]
+        },
+        "operator.sub": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 2.3384714934221265,
+          "model": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "32340a",
+            "2d32340a",
+            "2d32330a",
+            "32330a",
+            "35370a",
+            "2d35370a",
+            "2d35380a",
+            "35380a",
+            "2d370a",
+            "370a",
+            "340a",
+            "2d340a",
+            "32310a",
+            "2d32310a",
+            "34310a",
+            "2d34310a"
+          ],
+          "outputs": [
+            "2d31380a",
+            "2d31380a",
+            "2d31310a",
+            "2d31310a",
+            "2d31380a",
+            "2d31310a",
+            "2d31310a",
+            "2d31310a",
+            "2d350a",
+            "2d330a",
+            "2d31310a",
+            "2d31310a",
+            "2d31380a",
+            "2d31310a",
+            "2d330a",
+            "2d330a"
+          ]
+        },
+        "operator.mod": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 2.288571383935313,
+          "model": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "330a",
+            "34360a",
+            "31300a",
+            "31360a",
+            "370a",
+            "32380a",
+            "330a",
+            "32370a",
+            "33370a",
+            "31380a",
+            "36350a",
+            "32340a",
+            "32340a",
+            "32330a",
+            "340a",
+            "31350a"
+          ],
+          "outputs": [
+            "31380a",
+            "31380a",
+            "31380a",
+            "31380a",
+            "31380a",
+            "31380a",
+            "31380a",
+            "31380a",
+            "31310a",
+            "31380a",
+            "31380a",
+            "31380a",
+            "31380a",
+            "31380a",
+            "31380a",
+            "31380a"
+          ]
+        },
+        "heapq.nsmallest": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 0.8960027151277691,
+          "model": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "5b312c20325d0a",
+            "5b325d0a",
+            "5b312c20332c20345d0a",
+            "5b335d0a",
+            "5b312c20322c20345d0a",
+            "5b312c20335d0a",
+            "5b312c20322c20335d0a",
+            "5b312c20335d0a",
+            "5b322c20322c20335d0a",
+            "5b322c20335d0a",
+            "5b312c20322c20335d0a",
+            "5b312c20335d0a",
+            "5b322c20342c20355d0a",
+            "5b332c20345d0a",
+            "5b325d0a",
+            "5b312c20322c20355d0a"
+          ],
+          "outputs": [
+            "5b312c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20322c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20322c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20322c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20322c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20322c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20322c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20322c20325d0a"
+          ]
+        },
+        "heapq.nlargest": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 1.1804839525943935,
+          "model": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "5b382c20362c20345d0a",
+            "5b385d0a",
+            "5b372c20362c20345d0a",
+            "5b375d0a",
+            "5b382c20362c20335d0a",
+            "5b382c20365d0a",
+            "5b385d0a",
+            "5b382c20372c20335d0a",
+            "5b395d0a",
+            "5b392c20382c20375d0a",
+            "5b382c20352c20345d0a",
+            "5b385d0a",
+            "5b392c20385d0a",
+            "5b395d0a",
+            "5b385d0a",
+            "5b382c20372c20355d0a"
+          ],
+          "outputs": [
+            "5b312c20322c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20322c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20322c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20322c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20322c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20325d0a",
+            "5b392c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20325d0a",
+            "5b312c20322c20325d0a"
+          ]
+        }
+      },
+      "held_families": {
+        "builtins.divmod": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 4.641062067532788,
+          "model": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "28302c203137290a",
+            "28332c2038290a",
+            "28302c203139290a",
+            "28332c203130290a",
+            "28302c203134290a",
+            "28312c203133290a",
+            "28302c203132290a",
+            "28332c2031290a",
+            "28302c203135290a",
+            "28352c2038290a",
+            "28312c203434290a",
+            "28302c203532290a",
+            "28302c203633290a",
+            "28312c203132290a",
+            "28312c203132290a",
+            "28302c203834290a"
+          ],
+          "outputs": [
+            "5b312c20322c20322c20335d0a",
+            "5b312c20322c20322c20335d0a",
+            "2d330a",
+            "2d330a",
+            "2d330a",
+            "2d330a",
+            "5b312c20322c20322c20330a",
+            "2d330a",
+            "5b312c20322c20322c20330a",
+            "5b312c20322c20322c20330a",
+            "2d330a",
+            "2d330a",
+            "2d330a",
+            "2d330a",
+            "2d330a",
+            "2d330a"
+          ]
+        },
+        "statistics.mode": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 2.178816730955815,
+          "model": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 5,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "370a",
+            "360a",
+            "310a",
+            "360a",
+            "330a",
+            "340a",
+            "370a",
+            "330a",
+            "330a",
+            "340a",
+            "330a",
+            "390a",
+            "350a",
+            "370a",
+            "390a",
+            "340a"
+          ],
+          "outputs": [
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a",
+            "310a"
+          ]
+        },
+        "statistics.multimode": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 2.1395466301299533,
+          "model": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "5b322c20395d0a",
+            "5b392c20325d0a",
+            "5b382c20345d0a",
+            "5b342c20385d0a",
+            "5b342c20355d0a",
+            "5b352c20345d0a",
+            "5b342c20385d0a",
+            "5b382c20345d0a",
+            "5b322c20345d0a",
+            "5b342c20325d0a",
+            "5b392c20375d0a",
+            "5b372c20395d0a",
+            "5b332c20315d0a",
+            "5b312c20335d0a",
+            "5b392c20375d0a",
+            "5b372c20395d0a"
+          ],
+          "outputs": [
+            "2d330a",
+            "2d330a",
+            "31310a",
+            "31310a",
+            "310a",
+            "310a",
+            "2d330a",
+            "2d330a",
+            "2d330a",
+            "2d330a",
+            "310a",
+            "310a",
+            "31310a",
+            "31310a",
+            "2d330a",
+            "2d330a"
+          ]
+        }
+      },
+      "held_code_bpb": 3.7163593438823628,
+      "weight_sha256": "b789db0526f8d35a40003131987d250d5ca1fda7425927bfc6d29fb5853c92a4"
+    },
+    {
+      "seed": 269,
+      "ordered": true,
+      "contrastive": true,
+      "updates": 180,
+      "params": 29409,
+      "behavior_target_bytes": 5701,
+      "code_target_bytes": 92160,
+      "train_seconds": 28.350788722999994,
+      "curve": [
+        [
+          30,
+          2.6601033210754395,
+          3.454810380935669
+        ],
+        [
+          60,
+          1.6406784057617188,
+          2.7834057807922363
+        ],
+        [
+          90,
+          1.408316969871521,
+          3.0142314434051514
+        ],
+        [
+          120,
+          1.1338441371917725,
+          2.795546054840088
+        ],
+        [
+          150,
+          1.0398319959640503,
+          2.043982982635498
+        ],
+        [
+          180,
+          1.0727887153625488,
+          2.266585111618042
+        ]
+      ],
+      "seen_families": {
+        "operator.getitem": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 1.815706406527475,
+          "model": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "360a",
+            "340a",
+            "390a",
+            "330a",
+            "370a",
+            "310a",
+            "310a",
+            "340a",
+            "330a",
+            "370a",
+            "370a",
+            "330a",
+            "360a",
+            "330a",
+            "310a",
+            "380a"
+          ],
+          "outputs": [
+            "360a",
+            "360a",
+            "360a",
+            "360a",
+            "350a",
+            "350a",
+            "360a",
+            "360a",
+            "360a",
+            "360a",
+            "350a",
+            "350a",
+            "350a",
+            "350a",
+            "360a",
+            "360a"
+          ]
+        },
+        "operator.indexOf": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 1.3182364849260628,
+          "model": {
+            "exact": 3,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 3,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 4,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "320a",
+            "310a",
+            "330a",
+            "310a",
+            "310a",
+            "320a",
+            "330a",
+            "320a",
+            "330a",
+            "320a",
+            "310a",
+            "300a",
+            "300a",
+            "320a",
+            "320a",
+            "300a"
+          ],
+          "outputs": [
+            "330a",
+            "330a",
+            "320a",
+            "320a",
+            "330a",
+            "330a",
+            "330a",
+            "330a",
+            "330a",
+            "330a",
+            "330a",
+            "330a",
+            "330a",
+            "330a",
+            "320a",
+            "320a"
+          ]
+        },
+        "operator.sub": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 2.6764486238333944,
+          "model": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "32340a",
+            "2d32340a",
+            "2d32330a",
+            "32330a",
+            "35370a",
+            "2d35370a",
+            "2d35380a",
+            "35380a",
+            "2d370a",
+            "370a",
+            "340a",
+            "2d340a",
+            "32310a",
+            "2d32310a",
+            "34310a",
+            "2d34310a"
+          ],
+          "outputs": [
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a",
+            "2d33360a"
+          ]
+        },
+        "operator.mod": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 2.5238812988813875,
+          "model": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "330a",
+            "34360a",
+            "31300a",
+            "31360a",
+            "370a",
+            "32380a",
+            "330a",
+            "32370a",
+            "33370a",
+            "31380a",
+            "36350a",
+            "32340a",
+            "32340a",
+            "32330a",
+            "340a",
+            "31350a"
+          ],
+          "outputs": [
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a",
+            "33360a"
+          ]
+        },
+        "heapq.nsmallest": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 0.936966674667072,
+          "model": {
+            "exact": 3,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "5b312c20325d0a",
+            "5b325d0a",
+            "5b312c20332c20345d0a",
+            "5b335d0a",
+            "5b312c20322c20345d0a",
+            "5b312c20335d0a",
+            "5b312c20322c20335d0a",
+            "5b312c20335d0a",
+            "5b322c20322c20335d0a",
+            "5b322c20335d0a",
+            "5b312c20322c20335d0a",
+            "5b312c20335d0a",
+            "5b322c20342c20355d0a",
+            "5b332c20345d0a",
+            "5b325d0a",
+            "5b312c20322c20355d0a"
+          ],
+          "outputs": [
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a"
+          ]
+        },
+        "heapq.nlargest": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 1.1881565408904857,
+          "model": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "5b382c20362c20345d0a",
+            "5b385d0a",
+            "5b372c20362c20345d0a",
+            "5b375d0a",
+            "5b382c20362c20335d0a",
+            "5b382c20365d0a",
+            "5b385d0a",
+            "5b382c20372c20335d0a",
+            "5b395d0a",
+            "5b392c20382c20375d0a",
+            "5b382c20352c20345d0a",
+            "5b385d0a",
+            "5b392c20385d0a",
+            "5b395d0a",
+            "5b385d0a",
+            "5b382c20372c20355d0a"
+          ],
+          "outputs": [
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a",
+            "5b392c20355d0a"
+          ]
+        }
+      },
+      "held_families": {
+        "builtins.divmod": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 4.821512714855385,
+          "model": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "28302c203137290a",
+            "28332c2038290a",
+            "28302c203139290a",
+            "28332c203130290a",
+            "28302c203134290a",
+            "28312c203133290a",
+            "28302c203132290a",
+            "28332c2031290a",
+            "28302c203135290a",
+            "28352c2038290a",
+            "28312c203434290a",
+            "28302c203532290a",
+            "28302c203633290a",
+            "28312c203132290a",
+            "28312c203132290a",
+            "28302c203834290a"
+          ],
+          "outputs": [
+            "2d320a",
+            "330a",
+            "33320a",
+            "2d320a",
+            "330a",
+            "330a",
+            "320a",
+            "320a",
+            "330a",
+            "2d320a",
+            "330a",
+            "2d320a",
+            "2d320a",
+            "320a",
+            "330a",
+            "2d320a"
+          ]
+        },
+        "statistics.mode": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 2.0956301845860064,
+          "model": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 5,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "370a",
+            "360a",
+            "310a",
+            "360a",
+            "330a",
+            "340a",
+            "370a",
+            "330a",
+            "330a",
+            "340a",
+            "330a",
+            "390a",
+            "350a",
+            "370a",
+            "390a",
+            "340a"
+          ],
+          "outputs": [
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "320a",
+            "320a",
+            "5b312c20335d0a",
+            "5b312c20330a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "320a",
+            "5b312c20335d0a",
+            "5b312c20335d0a"
+          ]
+        },
+        "statistics.multimode": {
+          "examples": 16,
+          "pairs": 8,
+          "bpb": 1.4211928853958906,
+          "model": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "nearest_demo": {
+            "exact": 1,
+            "paired_exact": 0
+          },
+          "majority_demo": {
+            "exact": 0,
+            "paired_exact": 0
+          },
+          "ended_with_newline": 16,
+          "answers": [
+            "5b322c20395d0a",
+            "5b392c20325d0a",
+            "5b382c20345d0a",
+            "5b342c20385d0a",
+            "5b342c20355d0a",
+            "5b352c20345d0a",
+            "5b342c20385d0a",
+            "5b382c20345d0a",
+            "5b322c20345d0a",
+            "5b342c20325d0a",
+            "5b392c20375d0a",
+            "5b372c20395d0a",
+            "5b332c20315d0a",
+            "5b312c20335d0a",
+            "5b392c20375d0a",
+            "5b372c20395d0a"
+          ],
+          "outputs": [
+            "5b312c20335d0a",
+            "5b392c20355d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b392c20355d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b392c20355d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a",
+            "5b312c20335d0a"
+          ]
+        }
+      },
+      "held_code_bpb": 3.6738300981158005
+    }
+  ],
+  "training_functions": [
+    "operator.getitem",
+    "operator.indexOf",
+    "operator.sub",
+    "operator.mod",
+    "heapq.nsmallest",
+    "heapq.nlargest"
+  ],
+  "held_functions": [
+    "builtins.divmod",
+    "statistics.mode",
+    "statistics.multimode"
+  ],
+  "seen_panel_sha256": "c7e28a485b8e8438512cd836ed271058f72f73e59c41fa5401ec28e72e165855",
+  "held_panel_sha256": "feefc8da96c68472e303ab58ae4a73a8c13291863912e683ebe08dc79b8e6939",
+  "torch": "2.16.0+cpu",
+  "language_sources": {
+    "context": 128,
+    "train_modules": [
+      "collections/__init__",
+      "copy",
+      "enum",
+      "fractions",
+      "heapq",
+      "inspect",
+      "shlex"
+    ],
+    "held_modules": [
+      "dis",
+      "weakref",
+      "dataclasses"
+    ],
+    "sources": {
+      "collections/__init__": {
+        "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+        "bytes": 52378
+      },
+      "copy": {
+        "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+        "bytes": 8412
+      },
+      "enum": {
+        "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+        "bytes": 81540
+      },
+      "fractions": {
+        "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+        "bytes": 38147
+      },
+      "heapq": {
+        "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+        "bytes": 23024
+      },
+      "inspect": {
+        "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+        "bytes": 127125
+      },
+      "shlex": {
+        "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+        "bytes": 13353
+      },
+      "dis": {
+        "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+        "bytes": 30227
+      },
+      "weakref": {
+        "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+        "bytes": 21513
+      },
+      "dataclasses": {
+        "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+        "bytes": 62085
+      }
+    },
+    "train_windows": 343083,
+    "held_windows": {
+      "dis": 25129,
+      "weakref": 11881,
+      "dataclasses": 51321
+    },
+    "overlap_screen_bytes": 32,
+    "semantic_train": [
+      "isalpha",
+      "isdigit",
+      "islower",
+      "isupper",
+      "startswith",
+      "isleap"
+    ],
+    "semantic_held": [
+      "isalnum",
+      "isspace",
+      "endswith",
+      "isabs"
+    ],
+    "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+    "synthetic_tasks": [
+      "memory",
+      "correction"
+    ]
+  },
+  "device": "CPU",
+  "threads": 1,
+  "budget": {
+    "steps": 180,
+    "behavior_batch": 8,
+    "language_batch": 4,
+    "answer_generation_limit": 24
+  },
+  "behavior_sources": {
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "functions": {
+      "operator.getitem": {
+        "module": "operator",
+        "python_source_sha256": "b2af20f67667203c1730e686cc5d0427becc94db4c97f1d3efe3ed2158473f6a",
+        "docstring_sha256": "def77da51e93db1b7a116bff99ca68ea8129e70dfdb3b1532e0f3f9bbfc2ea42"
+      },
+      "operator.indexOf": {
+        "module": "operator",
+        "python_source_sha256": "b2af20f67667203c1730e686cc5d0427becc94db4c97f1d3efe3ed2158473f6a",
+        "docstring_sha256": "89e16b252f5b164d110a4dd182dc53ae9bf55f28782c6c66119604d90f125147"
+      },
+      "operator.sub": {
+        "module": "operator",
+        "python_source_sha256": "b2af20f67667203c1730e686cc5d0427becc94db4c97f1d3efe3ed2158473f6a",
+        "docstring_sha256": "3ab4bbb9a3bbb820fcf18303c1f0345dd0a2642e3dc12d6986f9d4a51d2a83a4"
+      },
+      "operator.mod": {
+        "module": "operator",
+        "python_source_sha256": "b2af20f67667203c1730e686cc5d0427becc94db4c97f1d3efe3ed2158473f6a",
+        "docstring_sha256": "67f7af7d73ff49352e8056a2d2ee7c2973dd576f89be62603e3307a195d7fa79"
+      },
+      "heapq.nsmallest": {
+        "module": "heapq",
+        "python_source_sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+        "docstring_sha256": "61de4c6bbc2cc9466562592d1b7101622d91a328b24b0cfa0bd10b31934af84d"
+      },
+      "heapq.nlargest": {
+        "module": "heapq",
+        "python_source_sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+        "docstring_sha256": "74bee95506c13d80c98d60b5b5fb01abb1a9cd9f1b0743ab1f7e552f98d2b834"
+      },
+      "builtins.divmod": {
+        "module": "builtins",
+        "python_source_sha256": null,
+        "docstring_sha256": "e24fb0e90441e51e59e63f228b123dfe1b15d82c7e0c09867e72f3e66da48f7b"
+      },
+      "statistics.mode": {
+        "module": "statistics",
+        "python_source_sha256": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6",
+        "docstring_sha256": "b7ff0e5a3a310dfd9dbfc04a21cede32f79bd1e72666ab51e5520999c681db3e"
+      },
+      "statistics.multimode": {
+        "module": "statistics",
+        "python_source_sha256": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6",
+        "docstring_sha256": "a2206edc52bbd683863781aac880c669593f875bd144dbadf08b58a012a73501"
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "features": 1056,
+  "train_examples": 3584,
+  "ridge": 0.5,
+  "seen_family": {
+    "bit": {
+      "n": 64,
+      "exact": 40,
+      "swapped_pair_exact": 20,
+      "four_way_exact": 4,
+      "groups": 16
+    },
+    "capital": {
+      "n": 64,
+      "exact": 50,
+      "swapped_pair_exact": 25,
+      "four_way_exact": 9,
+      "groups": 16
+    },
+    "case": {
+      "n": 64,
+      "exact": 56,
+      "swapped_pair_exact": 28,
+      "four_way_exact": 12,
+      "groups": 16
+    },
+    "order": {
+      "n": 64,
+      "exact": 24,
+      "swapped_pair_exact": 12,
+      "four_way_exact": 3,
+      "groups": 16
+    },
+    "product_quotient": {
+      "n": 64,
+      "exact": 50,
+      "swapped_pair_exact": 25,
+      "four_way_exact": 9,
+      "groups": 16
+    },
+    "strip": {
+      "n": 64,
+      "exact": 44,
+      "swapped_pair_exact": 22,
+      "four_way_exact": 6,
+      "groups": 16
+    },
+    "sum_difference": {
+      "n": 64,
+      "exact": 40,
+      "swapped_pair_exact": 20,
+      "four_way_exact": 5,
+      "groups": 16
+    }
+  },
+  "held": {
+    "divisor_multiple": {
+      "n": 64,
+      "exact": 22,
+      "swapped_pair_exact": 11,
+      "four_way_exact": 1,
+      "groups": 16
+    },
+    "path_component": {
+      "n": 64,
+      "exact": 36,
+      "swapped_pair_exact": 18,
+      "four_way_exact": 3,
+      "groups": 16
+    },
+    "rounding": {
+      "n": 64,
+      "exact": 30,
+      "swapped_pair_exact": 15,
+      "four_way_exact": 1,
+      "groups": 16
+    }
+  }
+}

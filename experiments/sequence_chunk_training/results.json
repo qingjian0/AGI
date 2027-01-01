@@ -1,0 +1,1676 @@
+{
+  "initial_checkpoint_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+  "parameters": 29409,
+  "updates": 540,
+  "rows": [
+    {
+      "seed": 271,
+      "mode": "reset",
+      "updates": 60,
+      "initial": {
+        "long_code": [
+          {
+            "module": "dis",
+            "reset_bpb": 4.300596103683582,
+            "full_bpb": 4.285706533702484
+          },
+          {
+            "module": "weakref",
+            "reset_bpb": 3.9241408714528685,
+            "full_bpb": 3.9090349472969845
+          },
+          {
+            "module": "dataclasses",
+            "reset_bpb": 3.8209922128060887,
+            "full_bpb": 3.80011076726893
+          }
+        ],
+        "tasks": {
+          "semantic": {
+            "bpb": 1.668531307147047,
+            "correct_bytes": 28,
+            "target_bytes": 64,
+            "teacher_exact": 28,
+            "n": 64,
+            "greedy_exact": 28
+          },
+          "memory": {
+            "bpb": 2.699987796650944,
+            "correct_bytes": 17,
+            "target_bytes": 64,
+            "teacher_exact": 17,
+            "n": 64,
+            "greedy_exact": 17
+          },
+          "correction": {
+            "bpb": 3.000167863310748,
+            "correct_bytes": 15,
+            "target_bytes": 64,
+            "teacher_exact": 15,
+            "n": 64,
+            "greedy_exact": 15
+          }
+        }
+      },
+      "held_long_code": [
+        {
+          "module": "dis",
+          "reset_bpb": 4.205277127199983,
+          "full_bpb": 4.199981781379917
+        },
+        {
+          "module": "weakref",
+          "reset_bpb": 3.828569768403104,
+          "full_bpb": 3.820330079600267
+        },
+        {
+          "module": "dataclasses",
+          "reset_bpb": 3.731723242014541,
+          "full_bpb": 3.718966600869443
+        }
+      ],
+      "held_tasks": {
+        "semantic": {
+          "bpb": 2.2207815296622453,
+          "correct_bytes": 28,
+          "target_bytes": 64,
+          "teacher_exact": 28,
+          "n": 64,
+          "greedy_exact": 28
+        },
+        "memory": {
+          "bpb": 2.6244069250415674,
+          "correct_bytes": 18,
+          "target_bytes": 64,
+          "teacher_exact": 18,
+          "n": 64,
+          "greedy_exact": 18
+        },
+        "correction": {
+          "bpb": 2.7252147278274537,
+          "correct_bytes": 19,
+          "target_bytes": 64,
+          "teacher_exact": 19,
+          "n": 64,
+          "greedy_exact": 19
+        }
+      },
+      "supervised_target_bytes": {
+        "language": 122880,
+        "semantic": 480,
+        "memory": 480,
+        "correction": 480
+      },
+      "train_seconds": 7.483767881000006,
+      "source_manifest": {
+        "context": 256,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 342187,
+        "held_windows": {
+          "dis": 22002,
+          "weakref": 7321,
+          "dataclasses": 43415
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      },
+      "checkpoint_sha256": "d4c1995e1ba55039ca21330fafb5a2ad33ad7e627bd1ebac1184b528b2fdfeec"
+    },
+    {
+      "seed": 271,
+      "mode": "detached",
+      "updates": 60,
+      "initial": {
+        "long_code": [
+          {
+            "module": "dis",
+            "reset_bpb": 4.300596103683582,
+            "full_bpb": 4.285706533702484
+          },
+          {
+            "module": "weakref",
+            "reset_bpb": 3.9241408714528685,
+            "full_bpb": 3.9090349472969845
+          },
+          {
+            "module": "dataclasses",
+            "reset_bpb": 3.8209922128060887,
+            "full_bpb": 3.80011076726893
+          }
+        ],
+        "tasks": {
+          "semantic": {
+            "bpb": 1.668531307147047,
+            "correct_bytes": 28,
+            "target_bytes": 64,
+            "teacher_exact": 28,
+            "n": 64,
+            "greedy_exact": 28
+          },
+          "memory": {
+            "bpb": 2.699987796650944,
+            "correct_bytes": 17,
+            "target_bytes": 64,
+            "teacher_exact": 17,
+            "n": 64,
+            "greedy_exact": 17
+          },
+          "correction": {
+            "bpb": 3.000167863310748,
+            "correct_bytes": 15,
+            "target_bytes": 64,
+            "teacher_exact": 15,
+            "n": 64,
+            "greedy_exact": 15
+          }
+        }
+      },
+      "held_long_code": [
+        {
+          "module": "dis",
+          "reset_bpb": 4.205119591091792,
+          "full_bpb": 4.194503446019333
+        },
+        {
+          "module": "weakref",
+          "reset_bpb": 3.828333120275517,
+          "full_bpb": 3.8129898600614425
+        },
+        {
+          "module": "dataclasses",
+          "reset_bpb": 3.731009857978762,
+          "full_bpb": 3.7116102149614374
+        }
+      ],
+      "held_tasks": {
+        "semantic": {
+          "bpb": 2.2136745185979905,
+          "correct_bytes": 28,
+          "target_bytes": 64,
+          "teacher_exact": 28,
+          "n": 64,
+          "greedy_exact": 28
+        },
+        "memory": {
+          "bpb": 2.6232847382446876,
+          "correct_bytes": 18,
+          "target_bytes": 64,
+          "teacher_exact": 18,
+          "n": 64,
+          "greedy_exact": 18
+        },
+        "correction": {
+          "bpb": 2.723574529286175,
+          "correct_bytes": 19,
+          "target_bytes": 64,
+          "teacher_exact": 19,
+          "n": 64,
+          "greedy_exact": 19
+        }
+      },
+      "supervised_target_bytes": {
+        "language": 122880,
+        "semantic": 480,
+        "memory": 480,
+        "correction": 480
+      },
+      "train_seconds": 8.55417049799999,
+      "source_manifest": {
+        "context": 256,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 342187,
+        "held_windows": {
+          "dis": 22002,
+          "weakref": 7321,
+          "dataclasses": 43415
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      },
+      "checkpoint_sha256": "2a12b994843b63aebeed3ae2f44f099290d4abdf3d74defbab379aa85ea61d6c"
+    },
+    {
+      "seed": 271,
+      "mode": "full",
+      "updates": 60,
+      "initial": {
+        "long_code": [
+          {
+            "module": "dis",
+            "reset_bpb": 4.300596103683582,
+            "full_bpb": 4.285706533702484
+          },
+          {
+            "module": "weakref",
+            "reset_bpb": 3.9241408714528685,
+            "full_bpb": 3.9090349472969845
+          },
+          {
+            "module": "dataclasses",
+            "reset_bpb": 3.8209922128060887,
+            "full_bpb": 3.80011076726893
+          }
+        ],
+        "tasks": {
+          "semantic": {
+            "bpb": 1.668531307147047,
+            "correct_bytes": 28,
+            "target_bytes": 64,
+            "teacher_exact": 28,
+            "n": 64,
+            "greedy_exact": 28
+          },
+          "memory": {
+            "bpb": 2.699987796650944,
+            "correct_bytes": 17,
+            "target_bytes": 64,
+            "teacher_exact": 17,
+            "n": 64,
+            "greedy_exact": 17
+          },
+          "correction": {
+            "bpb": 3.000167863310748,
+            "correct_bytes": 15,
+            "target_bytes": 64,
+            "teacher_exact": 15,
+            "n": 64,
+            "greedy_exact": 15
+          }
+        }
+      },
+      "held_long_code": [
+        {
+          "module": "dis",
+          "reset_bpb": 4.204340509683384,
+          "full_bpb": 4.193293376087863
+        },
+        {
+          "module": "weakref",
+          "reset_bpb": 3.827830243004394,
+          "full_bpb": 3.8120398278980763
+        },
+        {
+          "module": "dataclasses",
+          "reset_bpb": 3.730644222863028,
+          "full_bpb": 3.710831821483632
+        }
+      ],
+      "held_tasks": {
+        "semantic": {
+          "bpb": 2.211070013333324,
+          "correct_bytes": 28,
+          "target_bytes": 64,
+          "teacher_exact": 28,
+          "n": 64,
+          "greedy_exact": 28
+        },
+        "memory": {
+          "bpb": 2.6231306417895146,
+          "correct_bytes": 18,
+          "target_bytes": 64,
+          "teacher_exact": 18,
+          "n": 64,
+          "greedy_exact": 18
+        },
+        "correction": {
+          "bpb": 2.723482862533265,
+          "correct_bytes": 19,
+          "target_bytes": 64,
+          "teacher_exact": 19,
+          "n": 64,
+          "greedy_exact": 19
+        }
+      },
+      "supervised_target_bytes": {
+        "language": 122880,
+        "semantic": 480,
+        "memory": 480,
+        "correction": 480
+      },
+      "train_seconds": 9.665744100000012,
+      "source_manifest": {
+        "context": 256,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 342187,
+        "held_windows": {
+          "dis": 22002,
+          "weakref": 7321,
+          "dataclasses": 43415
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      },
+      "checkpoint_sha256": "64771a7c328811c20567036863569375573c65ca2853d6e2fd76ee428cab9ce1"
+    },
+    {
+      "seed": 277,
+      "mode": "reset",
+      "updates": 60,
+      "initial": {
+        "long_code": [
+          {
+            "module": "dis",
+            "reset_bpb": 3.9638145172845047,
+            "full_bpb": 3.947260499208356
+          },
+          {
+            "module": "weakref",
+            "reset_bpb": 3.891761353809626,
+            "full_bpb": 3.869305235121167
+          },
+          {
+            "module": "dataclasses",
+            "reset_bpb": 4.171124468426345,
+            "full_bpb": 4.148983765919568
+          }
+        ],
+        "tasks": {
+          "semantic": {
+            "bpb": 1.6288332397789882,
+            "correct_bytes": 26,
+            "target_bytes": 64,
+            "teacher_exact": 26,
+            "n": 64,
+            "greedy_exact": 26
+          },
+          "memory": {
+            "bpb": 2.4325000840763025,
+            "correct_bytes": 25,
+            "target_bytes": 64,
+            "teacher_exact": 25,
+            "n": 64,
+            "greedy_exact": 25
+          },
+          "correction": {
+            "bpb": 2.4614715935100477,
+            "correct_bytes": 26,
+            "target_bytes": 64,
+            "teacher_exact": 26,
+            "n": 64,
+            "greedy_exact": 26
+          }
+        }
+      },
+      "held_long_code": [
+        {
+          "module": "dis",
+          "reset_bpb": 3.874610899900285,
+          "full_bpb": 3.8667825935983116
+        },
+        {
+          "module": "weakref",
+          "reset_bpb": 3.8045554868978284,
+          "full_bpb": 3.790514823281389
+        },
+        {
+          "module": "dataclasses",
+          "reset_bpb": 4.076051083168177,
+          "full_bpb": 4.067070493105423
+        }
+      ],
+      "held_tasks": {
+        "semantic": {
+          "bpb": 1.939094757449719,
+          "correct_bytes": 25,
+          "target_bytes": 64,
+          "teacher_exact": 25,
+          "n": 64,
+          "greedy_exact": 25
+        },
+        "memory": {
+          "bpb": 2.2704038558983424,
+          "correct_bytes": 25,
+          "target_bytes": 64,
+          "teacher_exact": 25,
+          "n": 64,
+          "greedy_exact": 25
+        },
+        "correction": {
+          "bpb": 2.318589955017084,
+          "correct_bytes": 30,
+          "target_bytes": 64,
+          "teacher_exact": 30,
+          "n": 64,
+          "greedy_exact": 30
+        }
+      },
+      "supervised_target_bytes": {
+        "language": 122880,
+        "semantic": 480,
+        "memory": 480,
+        "correction": 480
+      },
+      "train_seconds": 7.483991785000001,
+      "source_manifest": {
+        "context": 256,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 342187,
+        "held_windows": {
+          "dis": 22002,
+          "weakref": 7321,
+          "dataclasses": 43415
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      }
+    },
+    {
+      "seed": 277,
+      "mode": "detached",
+      "updates": 60,
+      "initial": {
+        "long_code": [
+          {
+            "module": "dis",
+            "reset_bpb": 3.9638145172845047,
+            "full_bpb": 3.947260499208356
+          },
+          {
+            "module": "weakref",
+            "reset_bpb": 3.891761353809626,
+            "full_bpb": 3.869305235121167
+          },
+          {
+            "module": "dataclasses",
+            "reset_bpb": 4.171124468426345,
+            "full_bpb": 4.148983765919568
+          }
+        ],
+        "tasks": {
+          "semantic": {
+            "bpb": 1.6288332397789882,
+            "correct_bytes": 26,
+            "target_bytes": 64,
+            "teacher_exact": 26,
+            "n": 64,
+            "greedy_exact": 26
+          },
+          "memory": {
+            "bpb": 2.4325000840763025,
+            "correct_bytes": 25,
+            "target_bytes": 64,
+            "teacher_exact": 25,
+            "n": 64,
+            "greedy_exact": 25
+          },
+          "correction": {
+            "bpb": 2.4614715935100477,
+            "correct_bytes": 26,
+            "target_bytes": 64,
+            "teacher_exact": 26,
+            "n": 64,
+            "greedy_exact": 26
+          }
+        }
+      },
+      "held_long_code": [
+        {
+          "module": "dis",
+          "reset_bpb": 3.8776797583222806,
+          "full_bpb": 3.862307948988163
+        },
+        {
+          "module": "weakref",
+          "reset_bpb": 3.8057490464948165,
+          "full_bpb": 3.785525262614557
+        },
+        {
+          "module": "dataclasses",
+          "reset_bpb": 4.074228067069031,
+          "full_bpb": 4.058426645073058
+        }
+      ],
+      "held_tasks": {
+        "semantic": {
+          "bpb": 1.9354972243589708,
+          "correct_bytes": 25,
+          "target_bytes": 64,
+          "teacher_exact": 25,
+          "n": 64,
+          "greedy_exact": 25
+        },
+        "memory": {
+          "bpb": 2.271217677802225,
+          "correct_bytes": 25,
+          "target_bytes": 64,
+          "teacher_exact": 25,
+          "n": 64,
+          "greedy_exact": 25
+        },
+        "correction": {
+          "bpb": 2.317797458961908,
+          "correct_bytes": 30,
+          "target_bytes": 64,
+          "teacher_exact": 30,
+          "n": 64,
+          "greedy_exact": 30
+        }
+      },
+      "supervised_target_bytes": {
+        "language": 122880,
+        "semantic": 480,
+        "memory": 480,
+        "correction": 480
+      },
+      "train_seconds": 7.019756580999996,
+      "source_manifest": {
+        "context": 256,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 342187,
+        "held_windows": {
+          "dis": 22002,
+          "weakref": 7321,
+          "dataclasses": 43415
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      }
+    },
+    {
+      "seed": 277,
+      "mode": "full",
+      "updates": 60,
+      "initial": {
+        "long_code": [
+          {
+            "module": "dis",
+            "reset_bpb": 3.9638145172845047,
+            "full_bpb": 3.947260499208356
+          },
+          {
+            "module": "weakref",
+            "reset_bpb": 3.891761353809626,
+            "full_bpb": 3.869305235121167
+          },
+          {
+            "module": "dataclasses",
+            "reset_bpb": 4.171124468426345,
+            "full_bpb": 4.148983765919568
+          }
+        ],
+        "tasks": {
+          "semantic": {
+            "bpb": 1.6288332397789882,
+            "correct_bytes": 26,
+            "target_bytes": 64,
+            "teacher_exact": 26,
+            "n": 64,
+            "greedy_exact": 26
+          },
+          "memory": {
+            "bpb": 2.4325000840763025,
+            "correct_bytes": 25,
+            "target_bytes": 64,
+            "teacher_exact": 25,
+            "n": 64,
+            "greedy_exact": 25
+          },
+          "correction": {
+            "bpb": 2.4614715935100477,
+            "correct_bytes": 26,
+            "target_bytes": 64,
+            "teacher_exact": 26,
+            "n": 64,
+            "greedy_exact": 26
+          }
+        }
+      },
+      "held_long_code": [
+        {
+          "module": "dis",
+          "reset_bpb": 3.8770131535675367,
+          "full_bpb": 3.861067954075442
+        },
+        {
+          "module": "weakref",
+          "reset_bpb": 3.805173936510331,
+          "full_bpb": 3.784715224328993
+        },
+        {
+          "module": "dataclasses",
+          "reset_bpb": 4.073444858077002,
+          "full_bpb": 4.056843372789215
+        }
+      ],
+      "held_tasks": {
+        "semantic": {
+          "bpb": 1.9349384527263176,
+          "correct_bytes": 25,
+          "target_bytes": 64,
+          "teacher_exact": 25,
+          "n": 64,
+          "greedy_exact": 25
+        },
+        "memory": {
+          "bpb": 2.2709861891541636,
+          "correct_bytes": 25,
+          "target_bytes": 64,
+          "teacher_exact": 25,
+          "n": 64,
+          "greedy_exact": 25
+        },
+        "correction": {
+          "bpb": 2.317832715405335,
+          "correct_bytes": 30,
+          "target_bytes": 64,
+          "teacher_exact": 30,
+          "n": 64,
+          "greedy_exact": 30
+        }
+      },
+      "supervised_target_bytes": {
+        "language": 122880,
+        "semantic": 480,
+        "memory": 480,
+        "correction": 480
+      },
+      "train_seconds": 8.123417758000016,
+      "source_manifest": {
+        "context": 256,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 342187,
+        "held_windows": {
+          "dis": 22002,
+          "weakref": 7321,
+          "dataclasses": 43415
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      }
+    },
+    {
+      "seed": 281,
+      "mode": "reset",
+      "updates": 60,
+      "initial": {
+        "long_code": [
+          {
+            "module": "dis",
+            "reset_bpb": 3.807425189410125,
+            "full_bpb": 3.793802443635282
+          },
+          {
+            "module": "weakref",
+            "reset_bpb": 4.009442202489011,
+            "full_bpb": 3.9946283048742925
+          },
+          {
+            "module": "dataclasses",
+            "reset_bpb": 3.917581797114263,
+            "full_bpb": 3.892554537795405
+          }
+        ],
+        "tasks": {
+          "semantic": {
+            "bpb": 1.549108618179723,
+            "correct_bytes": 29,
+            "target_bytes": 64,
+            "teacher_exact": 29,
+            "n": 64,
+            "greedy_exact": 29
+          },
+          "memory": {
+            "bpb": 2.7508611246894175,
+            "correct_bytes": 17,
+            "target_bytes": 64,
+            "teacher_exact": 17,
+            "n": 64,
+            "greedy_exact": 17
+          },
+          "correction": {
+            "bpb": 2.805220197095578,
+            "correct_bytes": 16,
+            "target_bytes": 64,
+            "teacher_exact": 16,
+            "n": 64,
+            "greedy_exact": 16
+          }
+        }
+      },
+      "held_long_code": [
+        {
+          "module": "dis",
+          "reset_bpb": 3.7240978752405858,
+          "full_bpb": 3.719168508501556
+        },
+        {
+          "module": "weakref",
+          "reset_bpb": 3.918917758346165,
+          "full_bpb": 3.909483478050435
+        },
+        {
+          "module": "dataclasses",
+          "reset_bpb": 3.799986251829705,
+          "full_bpb": 3.783009156432434
+        }
+      ],
+      "held_tasks": {
+        "semantic": {
+          "bpb": 2.146724596322164,
+          "correct_bytes": 26,
+          "target_bytes": 64,
+          "teacher_exact": 26,
+          "n": 64,
+          "greedy_exact": 26
+        },
+        "memory": {
+          "bpb": 2.46123683719162,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        },
+        "correction": {
+          "bpb": 2.642818183764384,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        }
+      },
+      "supervised_target_bytes": {
+        "language": 122880,
+        "semantic": 480,
+        "memory": 480,
+        "correction": 480
+      },
+      "train_seconds": 10.660142734000033,
+      "source_manifest": {
+        "context": 256,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 342187,
+        "held_windows": {
+          "dis": 22002,
+          "weakref": 7321,
+          "dataclasses": 43415
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      }
+    },
+    {
+      "seed": 281,
+      "mode": "detached",
+      "updates": 60,
+      "initial": {
+        "long_code": [
+          {
+            "module": "dis",
+            "reset_bpb": 3.807425189410125,
+            "full_bpb": 3.793802443635282
+          },
+          {
+            "module": "weakref",
+            "reset_bpb": 4.009442202489011,
+            "full_bpb": 3.9946283048742925
+          },
+          {
+            "module": "dataclasses",
+            "reset_bpb": 3.917581797114263,
+            "full_bpb": 3.892554537795405
+          }
+        ],
+        "tasks": {
+          "semantic": {
+            "bpb": 1.549108618179723,
+            "correct_bytes": 29,
+            "target_bytes": 64,
+            "teacher_exact": 29,
+            "n": 64,
+            "greedy_exact": 29
+          },
+          "memory": {
+            "bpb": 2.7508611246894175,
+            "correct_bytes": 17,
+            "target_bytes": 64,
+            "teacher_exact": 17,
+            "n": 64,
+            "greedy_exact": 17
+          },
+          "correction": {
+            "bpb": 2.805220197095578,
+            "correct_bytes": 16,
+            "target_bytes": 64,
+            "teacher_exact": 16,
+            "n": 64,
+            "greedy_exact": 16
+          }
+        }
+      },
+      "held_long_code": [
+        {
+          "module": "dis",
+          "reset_bpb": 3.7232066611438146,
+          "full_bpb": 3.7136052137114457
+        },
+        {
+          "module": "weakref",
+          "reset_bpb": 3.918125950221593,
+          "full_bpb": 3.9035751860626937
+        },
+        {
+          "module": "dataclasses",
+          "reset_bpb": 3.8112043361801846,
+          "full_bpb": 3.787443557102281
+        }
+      ],
+      "held_tasks": {
+        "semantic": {
+          "bpb": 2.1316453294771636,
+          "correct_bytes": 26,
+          "target_bytes": 64,
+          "teacher_exact": 26,
+          "n": 64,
+          "greedy_exact": 26
+        },
+        "memory": {
+          "bpb": 2.461556380956923,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        },
+        "correction": {
+          "bpb": 2.642218480260825,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        }
+      },
+      "supervised_target_bytes": {
+        "language": 122880,
+        "semantic": 480,
+        "memory": 480,
+        "correction": 480
+      },
+      "train_seconds": 9.917343165999966,
+      "source_manifest": {
+        "context": 256,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 342187,
+        "held_windows": {
+          "dis": 22002,
+          "weakref": 7321,
+          "dataclasses": 43415
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      }
+    },
+    {
+      "seed": 281,
+      "mode": "full",
+      "updates": 60,
+      "initial": {
+        "long_code": [
+          {
+            "module": "dis",
+            "reset_bpb": 3.807425189410125,
+            "full_bpb": 3.793802443635282
+          },
+          {
+            "module": "weakref",
+            "reset_bpb": 4.009442202489011,
+            "full_bpb": 3.9946283048742925
+          },
+          {
+            "module": "dataclasses",
+            "reset_bpb": 3.917581797114263,
+            "full_bpb": 3.892554537795405
+          }
+        ],
+        "tasks": {
+          "semantic": {
+            "bpb": 1.549108618179723,
+            "correct_bytes": 29,
+            "target_bytes": 64,
+            "teacher_exact": 29,
+            "n": 64,
+            "greedy_exact": 29
+          },
+          "memory": {
+            "bpb": 2.7508611246894175,
+            "correct_bytes": 17,
+            "target_bytes": 64,
+            "teacher_exact": 17,
+            "n": 64,
+            "greedy_exact": 17
+          },
+          "correction": {
+            "bpb": 2.805220197095578,
+            "correct_bytes": 16,
+            "target_bytes": 64,
+            "teacher_exact": 16,
+            "n": 64,
+            "greedy_exact": 16
+          }
+        }
+      },
+      "held_long_code": [
+        {
+          "module": "dis",
+          "reset_bpb": 3.7228062855326063,
+          "full_bpb": 3.712334949852173
+        },
+        {
+          "module": "weakref",
+          "reset_bpb": 3.9179457124034887,
+          "full_bpb": 3.903114616523683
+        },
+        {
+          "module": "dataclasses",
+          "reset_bpb": 3.810823910556476,
+          "full_bpb": 3.7868801419380542
+        }
+      ],
+      "held_tasks": {
+        "semantic": {
+          "bpb": 2.130746892109056,
+          "correct_bytes": 26,
+          "target_bytes": 64,
+          "teacher_exact": 26,
+          "n": 64,
+          "greedy_exact": 26
+        },
+        "memory": {
+          "bpb": 2.461903613929015,
+          "correct_bytes": 24,
+          "target_bytes": 64,
+          "teacher_exact": 24,
+          "n": 64,
+          "greedy_exact": 24
+        },
+        "correction": {
+          "bpb": 2.6419286894941214,
+          "correct_bytes": 21,
+          "target_bytes": 64,
+          "teacher_exact": 21,
+          "n": 64,
+          "greedy_exact": 21
+        }
+      },
+      "supervised_target_bytes": {
+        "language": 122880,
+        "semantic": 480,
+        "memory": 480,
+        "correction": 480
+      },
+      "train_seconds": 8.610142976999953,
+      "source_manifest": {
+        "context": 256,
+        "train_modules": [
+          "collections/__init__",
+          "copy",
+          "enum",
+          "fractions",
+          "heapq",
+          "inspect",
+          "shlex"
+        ],
+        "held_modules": [
+          "dis",
+          "weakref",
+          "dataclasses"
+        ],
+        "sources": {
+          "collections/__init__": {
+            "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+            "bytes": 52378
+          },
+          "copy": {
+            "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+            "bytes": 8412
+          },
+          "enum": {
+            "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+            "bytes": 81540
+          },
+          "fractions": {
+            "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+            "bytes": 38147
+          },
+          "heapq": {
+            "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+            "bytes": 23024
+          },
+          "inspect": {
+            "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+            "bytes": 127125
+          },
+          "shlex": {
+            "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+            "bytes": 13353
+          },
+          "dis": {
+            "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+            "bytes": 30227
+          },
+          "weakref": {
+            "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+            "bytes": 21513
+          },
+          "dataclasses": {
+            "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+            "bytes": 62085
+          }
+        },
+        "train_windows": 342187,
+        "held_windows": {
+          "dis": 22002,
+          "weakref": 7321,
+          "dataclasses": 43415
+        },
+        "overlap_screen_bytes": 32,
+        "semantic_train": [
+          "isalpha",
+          "isdigit",
+          "islower",
+          "isupper",
+          "startswith",
+          "isleap"
+        ],
+        "semantic_held": [
+          "isalnum",
+          "isspace",
+          "endswith",
+          "isabs"
+        ],
+        "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+        "synthetic_tasks": [
+          "memory",
+          "correction"
+        ]
+      }
+    }
+  ],
+  "scope": "one inherited checkpoint; three paired fresh sample streams; identical task exposures"
+}

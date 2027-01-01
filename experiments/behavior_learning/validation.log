@@ -1,0 +1,4 @@
+263 True 24.242120347000025 3.7150570912500296 {'builtins.divmod': {'exact': 0, 'paired_exact': 0}, 'statistics.mode': {'exact': 0, 'paired_exact': 0}, 'statistics.multimode': {'exact': 0, 'paired_exact': 0}}
+263 False 19.145204078999996 3.706569059499347 {'builtins.divmod': {'exact': 0, 'paired_exact': 0}, 'statistics.mode': {'exact': 0, 'paired_exact': 0}, 'statistics.multimode': {'exact': 1, 'paired_exact': 0}}
+269 True 19.524112840000015 3.6539502795372667 {'builtins.divmod': {'exact': 0, 'paired_exact': 0}, 'statistics.mode': {'exact': 0, 'paired_exact': 0}, 'statistics.multimode': {'exact': 1, 'paired_exact': 0}}
+269 False 16.744252509999967 3.680974945363245 {'builtins.divmod': {'exact': 0, 'paired_exact': 0}, 'statistics.mode': {'exact': 0, 'paired_exact': 0}, 'statistics.multimode': {'exact': 0, 'paired_exact': 0}}

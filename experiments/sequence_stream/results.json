@@ -1,0 +1,330 @@
+{
+  "training_updates": 0,
+  "scope": "held CPython files, contiguous raw bytes; no new learning",
+  "rows": [
+    {
+      "model": "gru_joint",
+      "checkpoint_sha256": "1fd976d5f26bee115c1089096bbea5778eda90e3764c1d50b08c236b26674175",
+      "module": "dis",
+      "source_sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 32,
+      "targets": 4096,
+      "full_bpb": 4.277201303686715,
+      "stream_bpb": 4.277201303686715,
+      "reset_bpb": 4.312023318937511,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.19307139200000734,
+      "recurrent_state_bytes": 256
+    },
+    {
+      "model": "gru_joint",
+      "checkpoint_sha256": "1fd976d5f26bee115c1089096bbea5778eda90e3764c1d50b08c236b26674175",
+      "module": "dis",
+      "source_sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 128,
+      "targets": 4096,
+      "full_bpb": 4.277201303686715,
+      "stream_bpb": 4.277201303686715,
+      "reset_bpb": 4.287949187469735,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.14132157000000234,
+      "recurrent_state_bytes": 256
+    },
+    {
+      "model": "gru_joint",
+      "checkpoint_sha256": "1fd976d5f26bee115c1089096bbea5778eda90e3764c1d50b08c236b26674175",
+      "module": "dis",
+      "source_sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 512,
+      "targets": 4096,
+      "full_bpb": 4.277201303686715,
+      "stream_bpb": 4.277201303686715,
+      "reset_bpb": 4.280603120520781,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.12291885600001251,
+      "recurrent_state_bytes": 256
+    },
+    {
+      "model": "gru_joint",
+      "checkpoint_sha256": "1fd976d5f26bee115c1089096bbea5778eda90e3764c1d50b08c236b26674175",
+      "module": "weakref",
+      "source_sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 32,
+      "targets": 4096,
+      "full_bpb": 3.483063502125756,
+      "stream_bpb": 3.483063502125756,
+      "reset_bpb": 3.5178507768810783,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.1993565980000085,
+      "recurrent_state_bytes": 256
+    },
+    {
+      "model": "gru_joint",
+      "checkpoint_sha256": "1fd976d5f26bee115c1089096bbea5778eda90e3764c1d50b08c236b26674175",
+      "module": "weakref",
+      "source_sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 128,
+      "targets": 4096,
+      "full_bpb": 3.483063502125756,
+      "stream_bpb": 3.483063502125756,
+      "reset_bpb": 3.4910293945484194,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.1746325430000013,
+      "recurrent_state_bytes": 256
+    },
+    {
+      "model": "gru_joint",
+      "checkpoint_sha256": "1fd976d5f26bee115c1089096bbea5778eda90e3764c1d50b08c236b26674175",
+      "module": "weakref",
+      "source_sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 512,
+      "targets": 4096,
+      "full_bpb": 3.483063502125756,
+      "stream_bpb": 3.483063502125756,
+      "reset_bpb": 3.48665621970228,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.12541198599998893,
+      "recurrent_state_bytes": 256
+    },
+    {
+      "model": "gru_joint",
+      "checkpoint_sha256": "1fd976d5f26bee115c1089096bbea5778eda90e3764c1d50b08c236b26674175",
+      "module": "dataclasses",
+      "source_sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 32,
+      "targets": 4096,
+      "full_bpb": 4.75125428252496,
+      "stream_bpb": 4.75125428252496,
+      "reset_bpb": 4.803316182663546,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.19217589899997733,
+      "recurrent_state_bytes": 256
+    },
+    {
+      "model": "gru_joint",
+      "checkpoint_sha256": "1fd976d5f26bee115c1089096bbea5778eda90e3764c1d50b08c236b26674175",
+      "module": "dataclasses",
+      "source_sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 128,
+      "targets": 4096,
+      "full_bpb": 4.75125428252496,
+      "stream_bpb": 4.75125428252496,
+      "reset_bpb": 4.762446913443112,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.16759526100000244,
+      "recurrent_state_bytes": 256
+    },
+    {
+      "model": "gru_joint",
+      "checkpoint_sha256": "1fd976d5f26bee115c1089096bbea5778eda90e3764c1d50b08c236b26674175",
+      "module": "dataclasses",
+      "source_sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 512,
+      "targets": 4096,
+      "full_bpb": 4.75125428252496,
+      "stream_bpb": 4.75125428252496,
+      "reset_bpb": 4.755977958013558,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.1478689440000096,
+      "recurrent_state_bytes": 256
+    },
+    {
+      "model": "delta_joint",
+      "checkpoint_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+      "module": "dis",
+      "source_sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 32,
+      "targets": 4096,
+      "full_bpb": 4.205277815130587,
+      "stream_bpb": 4.205277815130587,
+      "reset_bpb": 4.26032120650453,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.1859989490000089,
+      "recurrent_state_bytes": 4224
+    },
+    {
+      "model": "delta_joint",
+      "checkpoint_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+      "module": "dis",
+      "source_sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 128,
+      "targets": 4096,
+      "full_bpb": 4.205277815130587,
+      "stream_bpb": 4.205277815130587,
+      "reset_bpb": 4.226907041233696,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.10875606900000889,
+      "recurrent_state_bytes": 4224
+    },
+    {
+      "model": "delta_joint",
+      "checkpoint_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+      "module": "dis",
+      "source_sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 512,
+      "targets": 4096,
+      "full_bpb": 4.205277815130587,
+      "stream_bpb": 4.205277815130587,
+      "reset_bpb": 4.211041297726301,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.0807697639999958,
+      "recurrent_state_bytes": 4224
+    },
+    {
+      "model": "delta_joint",
+      "checkpoint_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+      "module": "weakref",
+      "source_sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 32,
+      "targets": 4096,
+      "full_bpb": 3.4399467636238463,
+      "stream_bpb": 3.4399467636238463,
+      "reset_bpb": 3.457652033564871,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.15074967000001038,
+      "recurrent_state_bytes": 4224
+    },
+    {
+      "model": "delta_joint",
+      "checkpoint_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+      "module": "weakref",
+      "source_sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 128,
+      "targets": 4096,
+      "full_bpb": 3.4399467636238463,
+      "stream_bpb": 3.4399467636238463,
+      "reset_bpb": 3.4288060714662554,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.09498689899999135,
+      "recurrent_state_bytes": 4224
+    },
+    {
+      "model": "delta_joint",
+      "checkpoint_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+      "module": "weakref",
+      "source_sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 512,
+      "targets": 4096,
+      "full_bpb": 3.4399467636238463,
+      "stream_bpb": 3.4399467636238463,
+      "reset_bpb": 3.414705901852617,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.0876210970000102,
+      "recurrent_state_bytes": 4224
+    },
+    {
+      "model": "delta_joint",
+      "checkpoint_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+      "module": "dataclasses",
+      "source_sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 32,
+      "targets": 4096,
+      "full_bpb": 4.950682956708361,
+      "stream_bpb": 4.950682956708361,
+      "reset_bpb": 5.0888668890930076,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.17388574800000356,
+      "recurrent_state_bytes": 4224
+    },
+    {
+      "model": "delta_joint",
+      "checkpoint_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+      "module": "dataclasses",
+      "source_sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 128,
+      "targets": 4096,
+      "full_bpb": 4.950682956708361,
+      "stream_bpb": 4.950682956708361,
+      "reset_bpb": 5.0107585604465505,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.18841747799999098,
+      "recurrent_state_bytes": 4224
+    },
+    {
+      "model": "delta_joint",
+      "checkpoint_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+      "module": "dataclasses",
+      "source_sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+      "byte_span": [
+        2048,
+        6145
+      ],
+      "chunk": 512,
+      "targets": 4096,
+      "full_bpb": 4.950682956708361,
+      "stream_bpb": 4.950682956708361,
+      "reset_bpb": 4.9717439521330204,
+      "max_logit_error": 0.0,
+      "elapsed_seconds": 0.12406439500000488,
+      "recurrent_state_bytes": 4224
+    }
+  ]
+}

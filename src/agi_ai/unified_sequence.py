@@ -88,3 +88,9 @@ class UnifiedSequence(nn.Module):
         out = logits.new_zeros(logits.shape)
         out[rows, cols] = logits[rows, pos[rows, cols]]
         return out
+
+    def advance(self, ids, state=None, mask=None):
+        """Consume another raw-byte chunk without discarding observed history."""
+        from .sequence_stream import advance
+
+        return advance(self, ids, state, mask)
