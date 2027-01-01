@@ -1,6 +1,6 @@
 # E318 — Source stability, dependency learning, and anchored evidence selection
 
-Status: research specification; implementation and results pending. This experiment extends the E317 candidate selector and the optional evidence-calibration component. It does not replace either baseline.
+Status: E318-A/B prototype committed; GitHub Actions validation pending. E318-C/D/E/F and all promotion gates remain pending. This experiment extends the E317 candidate selector and the optional evidence-calibration component. It does not replace either baseline.
 
 ## 1. Research question
 
@@ -141,13 +141,13 @@ E318-A: typed channel/dependency/verification records and deterministic fixtures
 
 E318-B: pairwise dependency estimator and small-channel joint-model comparison.
 
-E318-C: delayed-anchor stream simulator and drift detector.
+E318-C: delayed-anchor stream simulator and drift detector (not implemented).
 
-E318-D: integration adapter for E317 selection without changing its candidate-generation algorithm.
+E318-D: integration adapter for E317 selection without changing its candidate-generation algorithm (not implemented).
 
-E318-E: source-family holdout, silent-inversion controls, calibration plots, and CPU reproduction.
+E318-E: source-family holdout, silent-inversion controls, calibration plots, and CPU reproduction (not implemented).
 
-E318-F: promotion review. Keep the existing selector as default unless the full gates pass.
+E318-F: promotion review. Keep the existing selector as default unless the full gates pass (not implemented).
 
 ## 12. Non-goals
 
