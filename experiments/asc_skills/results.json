@@ -1,0 +1,68 @@
+{
+  "training_successes": 128,
+  "single": {
+    "plans": 3963,
+    "multi": 0,
+    "actions": 3963,
+    "solved": 256,
+    "episodes": 256
+  },
+  "random": {
+    "plans": 3526,
+    "multi": 258,
+    "actions": 3963,
+    "solved": 256,
+    "episodes": 256,
+    "interrupts": 102
+  },
+  "learned": {
+    "plans": 2154,
+    "multi": 985,
+    "interrupts": 484,
+    "actions": 3963,
+    "solved": 256,
+    "episodes": 256
+  },
+  "fixed6": {
+    "plans": 1131,
+    "multi": 1101,
+    "interrupts": 639,
+    "actions": 3963,
+    "solved": 256,
+    "episodes": 256
+  },
+  "full_path": {
+    "plans": 945,
+    "multi": 945,
+    "interrupts": 689,
+    "actions": 3963,
+    "solved": 256,
+    "episodes": 256
+  },
+  "hybrid": {
+    "plans": 929,
+    "multi": 944,
+    "interrupts": 688,
+    "actions": 3963,
+    "solved": 256,
+    "episodes": 256,
+    "direct": 15
+  },
+  "holdout_cache": {
+    "plans": 1004,
+    "multi": 1004,
+    "interrupts": 748,
+    "actions": 4063,
+    "solved": 256,
+    "episodes": 256
+  },
+  "holdout_hybrid": {
+    "plans": 978,
+    "multi": 1005,
+    "interrupts": 749,
+    "actions": 4063,
+    "solved": 256,
+    "episodes": 256,
+    "direct": 27
+  }
+}
