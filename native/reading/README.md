@@ -1,5 +1,7 @@
 # 从第1课开始读
 
+[第301–400课复审](review0301-0400.md) · [证据清单](evidence0301-0400.csv) · [奇偶规律补充实验](followup0301/README.md)
+
 [第201–300课研究复审](review0201-0300.md) · [因果干预实验](causal0201.md) · [证据清单](evidence0201-0300.csv)
 
 [第101–200课研究复审](review0101-0200.md) · [第122课自适应观测实验](followup0101/README.md) · [证据文件清单](evidence0101-0200.csv)
