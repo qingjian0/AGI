@@ -1,0 +1,961 @@
+{
+  "config": {
+    "checkpoint": "experiments/auto_writer/weights/auto.json",
+    "seed_start": 0,
+    "seeds": 3,
+    "steps": 90,
+    "batch": 16,
+    "eval_n": 256,
+    "lr": 0.003,
+    "output": "experiments/long_chain/results.json",
+    "weights_dir": "experiments/long_chain/weights"
+  },
+  "torch": "2.16.0+cpu",
+  "rows": [
+    {
+      "seed": 0,
+      "mode": "frozen",
+      "counts": {},
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1002,
+          "teacher_total": 1024,
+          "stop_correct": 630,
+          "endpoint": 247,
+          "path": 237,
+          "soft_endpoint": 241,
+          "stop_aware": 39,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1637,
+          "teacher_total": 1792,
+          "stop_correct": 1047,
+          "endpoint": 195,
+          "path": 151,
+          "soft_endpoint": 162,
+          "stop_aware": 4,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2450,
+          "teacher_total": 3328,
+          "stop_correct": 1858,
+          "endpoint": 89,
+          "path": 6,
+          "soft_endpoint": 58,
+          "stop_aware": 0,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2801,
+          "teacher_total": 6400,
+          "stop_correct": 3325,
+          "endpoint": 39,
+          "path": 0,
+          "soft_endpoint": 22,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.313570499420166,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 70,
+          "6": 10,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "short",
+      "counts": {
+        "graph_hops": 1440,
+        "replay_examples": 0
+      },
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1005,
+          "teacher_total": 1024,
+          "stop_correct": 761,
+          "endpoint": 248,
+          "path": 239,
+          "soft_endpoint": 245,
+          "stop_aware": 80,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1625,
+          "teacher_total": 1792,
+          "stop_correct": 1274,
+          "endpoint": 187,
+          "path": 144,
+          "soft_endpoint": 167,
+          "stop_aware": 24,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2369,
+          "teacher_total": 3328,
+          "stop_correct": 2334,
+          "endpoint": 78,
+          "path": 3,
+          "soft_endpoint": 61,
+          "stop_aware": 0,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2686,
+          "teacher_total": 6400,
+          "stop_correct": 4373,
+          "endpoint": 36,
+          "path": 0,
+          "soft_endpoint": 22,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.415567636489868,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 155,
+          "6": 26,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "mixed",
+      "counts": {
+        "graph_hops": 1440,
+        "replay_examples": 0
+      },
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1003,
+          "teacher_total": 1024,
+          "stop_correct": 804,
+          "endpoint": 248,
+          "path": 237,
+          "soft_endpoint": 245,
+          "stop_aware": 97,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1648,
+          "teacher_total": 1792,
+          "stop_correct": 1356,
+          "endpoint": 200,
+          "path": 155,
+          "soft_endpoint": 166,
+          "stop_aware": 32,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2468,
+          "teacher_total": 3328,
+          "stop_correct": 2480,
+          "endpoint": 84,
+          "path": 4,
+          "soft_endpoint": 59,
+          "stop_aware": 1,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2833,
+          "teacher_total": 6400,
+          "stop_correct": 4711,
+          "endpoint": 45,
+          "path": 0,
+          "soft_endpoint": 24,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.4007515907287598,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 183,
+          "6": 46,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "rollout",
+      "counts": {
+        "graph_hops": 11520,
+        "replay_examples": 0
+      },
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1005,
+          "teacher_total": 1024,
+          "stop_correct": 820,
+          "endpoint": 248,
+          "path": 239,
+          "soft_endpoint": 247,
+          "stop_aware": 103,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1630,
+          "teacher_total": 1792,
+          "stop_correct": 1379,
+          "endpoint": 196,
+          "path": 144,
+          "soft_endpoint": 168,
+          "stop_aware": 37,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2392,
+          "teacher_total": 3328,
+          "stop_correct": 2535,
+          "endpoint": 90,
+          "path": 3,
+          "soft_endpoint": 59,
+          "stop_aware": 1,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2696,
+          "teacher_total": 6400,
+          "stop_correct": 4822,
+          "endpoint": 39,
+          "path": 0,
+          "soft_endpoint": 24,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.4646520614624023,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 197,
+          "6": 53,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "replay",
+      "counts": {
+        "graph_hops": 11520,
+        "replay_examples": 2880
+      },
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1005,
+          "teacher_total": 1024,
+          "stop_correct": 821,
+          "endpoint": 248,
+          "path": 239,
+          "soft_endpoint": 246,
+          "stop_aware": 104,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1627,
+          "teacher_total": 1792,
+          "stop_correct": 1382,
+          "endpoint": 197,
+          "path": 144,
+          "soft_endpoint": 169,
+          "stop_aware": 38,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2390,
+          "teacher_total": 3328,
+          "stop_correct": 2529,
+          "endpoint": 87,
+          "path": 3,
+          "soft_endpoint": 61,
+          "stop_aware": 1,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2694,
+          "teacher_total": 6400,
+          "stop_correct": 4829,
+          "endpoint": 37,
+          "path": 0,
+          "soft_endpoint": 24,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.1167116165161133,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 200,
+          "6": 51,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "frozen",
+      "counts": {},
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1001,
+          "teacher_total": 1024,
+          "stop_correct": 630,
+          "endpoint": 246,
+          "path": 240,
+          "soft_endpoint": 245,
+          "stop_aware": 49,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1655,
+          "teacher_total": 1792,
+          "stop_correct": 1014,
+          "endpoint": 202,
+          "path": 150,
+          "soft_endpoint": 154,
+          "stop_aware": 2,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2488,
+          "teacher_total": 3328,
+          "stop_correct": 1792,
+          "endpoint": 92,
+          "path": 12,
+          "soft_endpoint": 48,
+          "stop_aware": 0,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2847,
+          "teacher_total": 6400,
+          "stop_correct": 3427,
+          "endpoint": 37,
+          "path": 0,
+          "soft_endpoint": 27,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.4582908153533936,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 69,
+          "6": 9,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "short",
+      "counts": {
+        "graph_hops": 1440,
+        "replay_examples": 0
+      },
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1002,
+          "teacher_total": 1024,
+          "stop_correct": 759,
+          "endpoint": 246,
+          "path": 242,
+          "soft_endpoint": 247,
+          "stop_aware": 89,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1644,
+          "teacher_total": 1792,
+          "stop_correct": 1274,
+          "endpoint": 199,
+          "path": 146,
+          "soft_endpoint": 166,
+          "stop_aware": 18,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2430,
+          "teacher_total": 3328,
+          "stop_correct": 2297,
+          "endpoint": 90,
+          "path": 10,
+          "soft_endpoint": 52,
+          "stop_aware": 0,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2734,
+          "teacher_total": 6400,
+          "stop_correct": 4426,
+          "endpoint": 35,
+          "path": 0,
+          "soft_endpoint": 27,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.5544376373291016,
+        "rule_correct": 1023,
+        "graph_correct": {
+          "3": 151,
+          "6": 32,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "mixed",
+      "counts": {
+        "graph_hops": 1440,
+        "replay_examples": 0
+      },
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1006,
+          "teacher_total": 1024,
+          "stop_correct": 813,
+          "endpoint": 248,
+          "path": 244,
+          "soft_endpoint": 248,
+          "stop_aware": 115,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1667,
+          "teacher_total": 1792,
+          "stop_correct": 1385,
+          "endpoint": 201,
+          "path": 155,
+          "soft_endpoint": 156,
+          "stop_aware": 39,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2501,
+          "teacher_total": 3328,
+          "stop_correct": 2512,
+          "endpoint": 92,
+          "path": 12,
+          "soft_endpoint": 45,
+          "stop_aware": 1,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2893,
+          "teacher_total": 6400,
+          "stop_correct": 4875,
+          "endpoint": 38,
+          "path": 0,
+          "soft_endpoint": 25,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.525022506713867,
+        "rule_correct": 1023,
+        "graph_correct": {
+          "3": 196,
+          "6": 63,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "rollout",
+      "counts": {
+        "graph_hops": 11520,
+        "replay_examples": 0
+      },
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1003,
+          "teacher_total": 1024,
+          "stop_correct": 808,
+          "endpoint": 248,
+          "path": 243,
+          "soft_endpoint": 249,
+          "stop_aware": 109,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1652,
+          "teacher_total": 1792,
+          "stop_correct": 1369,
+          "endpoint": 203,
+          "path": 150,
+          "soft_endpoint": 167,
+          "stop_aware": 32,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2443,
+          "teacher_total": 3328,
+          "stop_correct": 2509,
+          "endpoint": 91,
+          "path": 10,
+          "soft_endpoint": 53,
+          "stop_aware": 0,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2748,
+          "teacher_total": 6400,
+          "stop_correct": 4849,
+          "endpoint": 46,
+          "path": 0,
+          "soft_endpoint": 25,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.68656325340271,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 194,
+          "6": 54,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "replay",
+      "counts": {
+        "graph_hops": 11520,
+        "replay_examples": 2880
+      },
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1003,
+          "teacher_total": 1024,
+          "stop_correct": 814,
+          "endpoint": 248,
+          "path": 243,
+          "soft_endpoint": 249,
+          "stop_aware": 111,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1651,
+          "teacher_total": 1792,
+          "stop_correct": 1376,
+          "endpoint": 201,
+          "path": 148,
+          "soft_endpoint": 166,
+          "stop_aware": 33,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2447,
+          "teacher_total": 3328,
+          "stop_correct": 2525,
+          "endpoint": 92,
+          "path": 10,
+          "soft_endpoint": 53,
+          "stop_aware": 0,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2740,
+          "teacher_total": 6400,
+          "stop_correct": 4886,
+          "endpoint": 43,
+          "path": 0,
+          "soft_endpoint": 25,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.273685932159424,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 197,
+          "6": 58,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "frozen",
+      "counts": {},
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1005,
+          "teacher_total": 1024,
+          "stop_correct": 658,
+          "endpoint": 248,
+          "path": 240,
+          "soft_endpoint": 251,
+          "stop_aware": 44,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1629,
+          "teacher_total": 1792,
+          "stop_correct": 1010,
+          "endpoint": 196,
+          "path": 146,
+          "soft_endpoint": 149,
+          "stop_aware": 3,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2452,
+          "teacher_total": 3328,
+          "stop_correct": 1800,
+          "endpoint": 91,
+          "path": 5,
+          "soft_endpoint": 53,
+          "stop_aware": 0,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2783,
+          "teacher_total": 6400,
+          "stop_correct": 3375,
+          "endpoint": 37,
+          "path": 0,
+          "soft_endpoint": 34,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.366067409515381,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 65,
+          "6": 8,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "short",
+      "counts": {
+        "graph_hops": 1440,
+        "replay_examples": 0
+      },
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1003,
+          "teacher_total": 1024,
+          "stop_correct": 800,
+          "endpoint": 248,
+          "path": 241,
+          "soft_endpoint": 250,
+          "stop_aware": 96,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1611,
+          "teacher_total": 1792,
+          "stop_correct": 1282,
+          "endpoint": 192,
+          "path": 136,
+          "soft_endpoint": 163,
+          "stop_aware": 11,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2391,
+          "teacher_total": 3328,
+          "stop_correct": 2360,
+          "endpoint": 90,
+          "path": 3,
+          "soft_endpoint": 52,
+          "stop_aware": 0,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2647,
+          "teacher_total": 6400,
+          "stop_correct": 4562,
+          "endpoint": 34,
+          "path": 0,
+          "soft_endpoint": 33,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.5943260192871094,
+        "rule_correct": 1022,
+        "graph_correct": {
+          "3": 153,
+          "6": 38,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "mixed",
+      "counts": {
+        "graph_hops": 1440,
+        "replay_examples": 0
+      },
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1005,
+          "teacher_total": 1024,
+          "stop_correct": 817,
+          "endpoint": 249,
+          "path": 242,
+          "soft_endpoint": 251,
+          "stop_aware": 105,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1641,
+          "teacher_total": 1792,
+          "stop_correct": 1318,
+          "endpoint": 203,
+          "path": 153,
+          "soft_endpoint": 151,
+          "stop_aware": 20,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2502,
+          "teacher_total": 3328,
+          "stop_correct": 2439,
+          "endpoint": 90,
+          "path": 5,
+          "soft_endpoint": 50,
+          "stop_aware": 0,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2854,
+          "teacher_total": 6400,
+          "stop_correct": 4725,
+          "endpoint": 34,
+          "path": 0,
+          "soft_endpoint": 36,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.4763176441192627,
+        "rule_correct": 1023,
+        "graph_correct": {
+          "3": 171,
+          "6": 48,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "rollout",
+      "counts": {
+        "graph_hops": 11520,
+        "replay_examples": 0
+      },
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1003,
+          "teacher_total": 1024,
+          "stop_correct": 829,
+          "endpoint": 247,
+          "path": 240,
+          "soft_endpoint": 250,
+          "stop_aware": 109,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1621,
+          "teacher_total": 1792,
+          "stop_correct": 1351,
+          "endpoint": 192,
+          "path": 141,
+          "soft_endpoint": 162,
+          "stop_aware": 14,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2415,
+          "teacher_total": 3328,
+          "stop_correct": 2481,
+          "endpoint": 92,
+          "path": 5,
+          "soft_endpoint": 55,
+          "stop_aware": 1,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2675,
+          "teacher_total": 6400,
+          "stop_correct": 4830,
+          "endpoint": 31,
+          "path": 0,
+          "soft_endpoint": 36,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.618912696838379,
+        "rule_correct": 1023,
+        "graph_correct": {
+          "3": 185,
+          "6": 54,
+          "12": 0
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "replay",
+      "counts": {
+        "graph_hops": 11520,
+        "replay_examples": 2880
+      },
+      "chain": {
+        "3": {
+          "n": 256,
+          "teacher_correct": 1005,
+          "teacher_total": 1024,
+          "stop_correct": 833,
+          "endpoint": 248,
+          "path": 241,
+          "soft_endpoint": 252,
+          "stop_aware": 111,
+          "exact_table": 256
+        },
+        "6": {
+          "n": 256,
+          "teacher_correct": 1621,
+          "teacher_total": 1792,
+          "stop_correct": 1349,
+          "endpoint": 194,
+          "path": 141,
+          "soft_endpoint": 160,
+          "stop_aware": 15,
+          "exact_table": 256
+        },
+        "12": {
+          "n": 256,
+          "teacher_correct": 2412,
+          "teacher_total": 3328,
+          "stop_correct": 2487,
+          "endpoint": 88,
+          "path": 5,
+          "soft_endpoint": 54,
+          "stop_aware": 1,
+          "exact_table": 256
+        },
+        "24": {
+          "n": 256,
+          "teacher_correct": 2687,
+          "teacher_total": 6400,
+          "stop_correct": 4834,
+          "endpoint": 33,
+          "path": 0,
+          "soft_endpoint": 34,
+          "stop_aware": 0,
+          "exact_table": 256
+        }
+      },
+      "other_tasks": {
+        "bpb": 3.2865560054779053,
+        "rule_correct": 1024,
+        "graph_correct": {
+          "3": 182,
+          "6": 53,
+          "12": 0
+        }
+      }
+    }
+  ],
+  "checkpoint_sha256": "38c4061afef5500b2020424687dfd8b05acd29e04b6411d9d587fa81dbfb3cc0",
+  "source_sha256": {
+    "src/agi_ai/core.py": "9d9d04ea946e9a7f06b4f01adbb06d62522f72e012dff39e4ec3317ed7217601",
+    "src/agi_ai/state.py": "d4ba39484e68548cfe0c8c07408550fe0becbd38808398d5ef647b4e62023f44",
+    "src/agi_ai/auto_writer.py": "a88c6baf0becb54e8bf3f6d5668d911457d736942b5f21ee925ee73bc3bdface",
+    "src/agi_ai/writer_core.py": "37511f71f3f282c287db00c604972c0be8d79d86a86b7635ef48e0765627eb5e",
+    "src/agi_ai/capacity.py": "79f74306e1835b77bc2c74c7e4ac13f1672031012c3a14a514db2570f66a9f3b"
+  },
+  "seconds": 27.37280363000002
+}

@@ -1,0 +1,1091 @@
+{
+  "config": {
+    "checkpoint": "experiments/auto_writer/weights/auto.json",
+    "seeds": 5,
+    "n": 128,
+    "output": "experiments/long_chain/pointer.json"
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "length": 3,
+      "temperature": null,
+      "hard_endpoint": 124,
+      "hard_path": 120,
+      "soft_endpoint": 120,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 3,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 3,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 3,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 6,
+      "temperature": null,
+      "hard_endpoint": 102,
+      "hard_path": 84,
+      "soft_endpoint": 70,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 6,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 6,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 6,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 12,
+      "temperature": null,
+      "hard_endpoint": 48,
+      "hard_path": 5,
+      "soft_endpoint": 31,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 12,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 12,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 12,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 24,
+      "temperature": null,
+      "hard_endpoint": 18,
+      "hard_path": 0,
+      "soft_endpoint": 5,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 24,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 24,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 24,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 48,
+      "temperature": null,
+      "hard_endpoint": 11,
+      "hard_path": 0,
+      "soft_endpoint": 5,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 48,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 48,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 48,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 96,
+      "temperature": null,
+      "hard_endpoint": 4,
+      "hard_path": 0,
+      "soft_endpoint": 1,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 96,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 96,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 0,
+      "length": 96,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 3,
+      "temperature": null,
+      "hard_endpoint": 121,
+      "hard_path": 118,
+      "soft_endpoint": 121,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 3,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 3,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 3,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 6,
+      "temperature": null,
+      "hard_endpoint": 103,
+      "hard_path": 78,
+      "soft_endpoint": 71,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 6,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 6,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 6,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 12,
+      "temperature": null,
+      "hard_endpoint": 46,
+      "hard_path": 1,
+      "soft_endpoint": 23,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 12,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 12,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 12,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 24,
+      "temperature": null,
+      "hard_endpoint": 23,
+      "hard_path": 0,
+      "soft_endpoint": 10,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 24,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 24,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 24,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 48,
+      "temperature": null,
+      "hard_endpoint": 7,
+      "hard_path": 0,
+      "soft_endpoint": 2,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 48,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 48,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 48,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 96,
+      "temperature": null,
+      "hard_endpoint": 4,
+      "hard_path": 0,
+      "soft_endpoint": 3,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 96,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 96,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 1,
+      "length": 96,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 3,
+      "temperature": null,
+      "hard_endpoint": 117,
+      "hard_path": 115,
+      "soft_endpoint": 119,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 3,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 3,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 3,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 6,
+      "temperature": null,
+      "hard_endpoint": 94,
+      "hard_path": 75,
+      "soft_endpoint": 85,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 6,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 6,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 6,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 12,
+      "temperature": null,
+      "hard_endpoint": 51,
+      "hard_path": 3,
+      "soft_endpoint": 28,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 12,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 12,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 12,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 24,
+      "temperature": null,
+      "hard_endpoint": 16,
+      "hard_path": 0,
+      "soft_endpoint": 9,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 24,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 24,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 24,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 48,
+      "temperature": null,
+      "hard_endpoint": 7,
+      "hard_path": 0,
+      "soft_endpoint": 10,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 48,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 48,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 48,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 96,
+      "temperature": null,
+      "hard_endpoint": 3,
+      "hard_path": 0,
+      "soft_endpoint": 6,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 96,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 96,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 2,
+      "length": 96,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 3,
+      "temperature": null,
+      "hard_endpoint": 119,
+      "hard_path": 116,
+      "soft_endpoint": 119,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 3,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 3,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 3,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 6,
+      "temperature": null,
+      "hard_endpoint": 96,
+      "hard_path": 73,
+      "soft_endpoint": 80,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 6,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 6,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 6,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 12,
+      "temperature": null,
+      "hard_endpoint": 43,
+      "hard_path": 2,
+      "soft_endpoint": 32,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 12,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 12,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 12,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 24,
+      "temperature": null,
+      "hard_endpoint": 20,
+      "hard_path": 0,
+      "soft_endpoint": 20,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 24,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 24,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 24,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 48,
+      "temperature": null,
+      "hard_endpoint": 9,
+      "hard_path": 0,
+      "soft_endpoint": 5,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 48,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 48,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 48,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 96,
+      "temperature": null,
+      "hard_endpoint": 2,
+      "hard_path": 0,
+      "soft_endpoint": 1,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 96,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 96,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 3,
+      "length": 96,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 3,
+      "temperature": null,
+      "hard_endpoint": 126,
+      "hard_path": 125,
+      "soft_endpoint": 125,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 3,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 3,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 3,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 6,
+      "temperature": null,
+      "hard_endpoint": 109,
+      "hard_path": 80,
+      "soft_endpoint": 78,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 6,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 6,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 6,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 12,
+      "temperature": null,
+      "hard_endpoint": 45,
+      "hard_path": 2,
+      "soft_endpoint": 24,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 12,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 12,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 12,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 24,
+      "temperature": null,
+      "hard_endpoint": 21,
+      "hard_path": 0,
+      "soft_endpoint": 20,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 24,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 24,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 24,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 48,
+      "temperature": null,
+      "hard_endpoint": 7,
+      "hard_path": 0,
+      "soft_endpoint": 3,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 48,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 48,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 48,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 96,
+      "temperature": null,
+      "hard_endpoint": 3,
+      "hard_path": 0,
+      "soft_endpoint": 4,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 96,
+      "temperature": 12,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 96,
+      "temperature": 24,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    },
+    {
+      "seed": 4,
+      "length": 96,
+      "temperature": 48,
+      "hard_endpoint": 128,
+      "hard_path": 128,
+      "soft_endpoint": 128,
+      "n": 128
+    }
+  ],
+  "seconds": 7.378358802999969
+}
