@@ -1,0 +1,802 @@
+[
+  {
+    "lesson": 129,
+    "line": "manual",
+    "path": "native/reading/answer0129.md",
+    "source_text_chars": 582,
+    "source_text_sha256": "8381f4b71d0c7adf3cc05cccf129c439827764ddcde99db97a402b4125ccda22",
+    "public_file_sha256": "b7d3d66ed6497dee58bcfa394be52c5c1456d62dbc6858a243069c551c1bb093",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-27"
+  },
+  {
+    "lesson": 135,
+    "line": "manual",
+    "path": "native/reading/answer0135.md",
+    "source_text_chars": 1428,
+    "source_text_sha256": "53097f09e2aedca252e05201decdf8e2ada7390fadadb41da6732f6a8dfc64ff",
+    "public_file_sha256": "3c99b5218826fefe32dded56ea42fe2ac00b9d45314719d7fcb8bd7355911f93",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-27"
+  },
+  {
+    "lesson": 140,
+    "line": "manual",
+    "path": "native/reading/answer0140.md",
+    "source_text_chars": 884,
+    "source_text_sha256": "cf0258ed2ae32552e9c3b246fad0e547398087700f415babf6eb6ac2316c65aa",
+    "public_file_sha256": "f0227cdecb31606d4e4ea00e43102a67c997900ecd174af9b61d6fd96c801872",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-27"
+  },
+  {
+    "lesson": 145,
+    "line": "manual",
+    "path": "native/reading/answer0145.md",
+    "source_text_chars": 5486,
+    "source_text_sha256": "d484318ef2a533b5377ca4c8d8034a1b4ecb895d09e35af29672c8c1e05742f8",
+    "public_file_sha256": "f939d555e65603ff459e882bea364edc9db96d360400955e9da60533e602acc8",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-27"
+  },
+  {
+    "lesson": 146,
+    "line": "manual",
+    "path": "native/reading/answer0146.md",
+    "source_text_chars": 6371,
+    "source_text_sha256": "d4100eff62c0e33dcd4fa4c6864c579a792012d53bb3f6c90cdb822356a2f4fe",
+    "public_file_sha256": "25a482ba9b19685c312e17bbf0bb3f2958e2afab6d971cab017fb2a1b56689e1",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-27"
+  },
+  {
+    "lesson": 147,
+    "line": "manual",
+    "path": "native/reading/answer0147.md",
+    "source_text_chars": 7401,
+    "source_text_sha256": "72424517ca8e8f452f068464793af08679479f81074e204782dd3756c2e23045",
+    "public_file_sha256": "be64af73166616c5088df0a15f7d3e0921e2bea4fa6c19d4050e606fde4badba",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-27"
+  },
+  {
+    "lesson": 148,
+    "line": "manual",
+    "path": "native/reading/answer0148.md",
+    "source_text_chars": 6402,
+    "source_text_sha256": "6eb6e1f533b989eec4d7bc9f52f8a0ebaaca75e045d94e887179dc9787ec0bff",
+    "public_file_sha256": "f507015ff79101eecf8861d82f62959a3ed94c8f7231269b13e783d80f87ae7d",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-27"
+  },
+  {
+    "lesson": 149,
+    "line": "manual",
+    "path": "native/reading/answer0149.md",
+    "source_text_chars": 5946,
+    "source_text_sha256": "46d19d207227d07d6f4421b79afcb38d7d103f6915f95061adac0c75b9fa0167",
+    "public_file_sha256": "5178fee973a7f8ee57cedd4e4fe1066135654d96fd82d10981f0383fba6634e2",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-27"
+  },
+  {
+    "lesson": 150,
+    "line": "manual",
+    "path": "native/reading/answer0150.md",
+    "source_text_chars": 6859,
+    "source_text_sha256": "b8429fc6f11055026214f7c39ddd028856f9fc25ba7ece5b2a731fb1550e6b65",
+    "public_file_sha256": "4ee28c16a88014ab12ab1c63409c53059b5af5f3adb49df6e76374d9d1656f99",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-27"
+  },
+  {
+    "lesson": 151,
+    "line": "manual",
+    "path": "native/reading/answer0151.md",
+    "source_text_chars": 6477,
+    "source_text_sha256": "4a285f9681ebc21f359d4781ffc435746a20b540a4cd90714eb466ffb4f53d43",
+    "public_file_sha256": "d9ae14dc58b736f9c88ab0c32532291eca059f06d4d5a1a5aea6559200bbcdb2",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-27"
+  },
+  {
+    "lesson": 194,
+    "line": "manual",
+    "path": "native/reading/answer0194.md",
+    "source_text_chars": 3388,
+    "source_text_sha256": "46e23a0de968b60a87ca6c257e6eb33c3533bdb88a031dc6aeadb5bada32c192",
+    "public_file_sha256": "0258b11cc54bff2a2a7b531775d0931ce32901a4be55a4b4fc71017dfce55fbb",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-28"
+  },
+  {
+    "lesson": 196,
+    "line": "manual",
+    "path": "native/reading/answer0196.md",
+    "source_text_chars": 3678,
+    "source_text_sha256": "4b93571ee34d7f26052ea0c9eac1db8ac5e7243a60c8881cb3afbee8592af778",
+    "public_file_sha256": "d6d6caba49d7069ebb882cdf36a791cb5cca70a7db566fa9ed9044471c6eaea0",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-28"
+  },
+  {
+    "lesson": 198,
+    "line": "manual",
+    "path": "native/reading/answer0198.md",
+    "source_text_chars": 3569,
+    "source_text_sha256": "a292cfc9aa8c33fea1c423805515b607bd5e5c0ea3578492f8f86a51bb40948e",
+    "public_file_sha256": "dccf12b8b8ae2bc30c7bf8b6819137f34acc7154b30549ba8e5a45f1e1d9572e",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-29"
+  },
+  {
+    "lesson": 207,
+    "line": "manual",
+    "path": "native/reading/answer0207.md",
+    "source_text_chars": 4491,
+    "source_text_sha256": "b3d383515afe01ca61817b92a45505263a73d71c0f878c09435850aab39d1e10",
+    "public_file_sha256": "e066302efc851ab2224a4cd45d61034e1e6bfb3e9481cc9dd5cd8cdf0fcff040",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-29"
+  },
+  {
+    "lesson": 217,
+    "line": "manual",
+    "path": "native/reading/answer0217.md",
+    "source_text_chars": 3910,
+    "source_text_sha256": "4672f938a1f02b77f69d8867f766925fe9e7e078e2c312fb74f405b418dc1fb5",
+    "public_file_sha256": "058f98cfb8687fbf6f77502c3efda073425b1089965f13201216c8d0c13a1c58",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-30"
+  },
+  {
+    "lesson": 224,
+    "line": "manual",
+    "path": "native/reading/answer0224.md",
+    "source_text_chars": 4138,
+    "source_text_sha256": "9f8e1424d06ecbbfac653fe3543c6b2ee108ced5e0b2290bb33a8cbaad0245b2",
+    "public_file_sha256": "2af97756e6b7475087cabbe0e529f90c4964e636a7ab3b91d040a7fffd05e131",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-30"
+  },
+  {
+    "lesson": 227,
+    "line": "manual",
+    "path": "native/reading/answer0227.md",
+    "source_text_chars": 4832,
+    "source_text_sha256": "c0cb521c27bcf6b655383427a3bd013dd5115b33b16930e98875f1830c391fbb",
+    "public_file_sha256": "13e708d3692222fcb3180637ff1ed736e00bfdefd7b207363194e22f680c692a",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-30"
+  },
+  {
+    "lesson": 230,
+    "line": "manual",
+    "path": "native/reading/answer0230.md",
+    "source_text_chars": 5638,
+    "source_text_sha256": "a747f9af25305a74c76f8402478f718d2a3308e87d5ca7b52b4431abc9a1038f",
+    "public_file_sha256": "7df83a1c2dd0a952ee3583b9af0f0483f623731c9d2e70430aee13803254b9ff",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-30"
+  },
+  {
+    "lesson": 231,
+    "line": "manual",
+    "path": "native/reading/answer0231.md",
+    "source_text_chars": 4911,
+    "source_text_sha256": "25bc12c0303f12f80826b628265bd5fa516668486fee5c4a4f44e12ed345b215",
+    "public_file_sha256": "d6cfd1dc93b9f8b963a68376e8191fb2f362fe8e9073ea43ebd4d43d5e8241a0",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-30"
+  },
+  {
+    "lesson": 235,
+    "line": "manual",
+    "path": "native/reading/answer0235.md",
+    "source_text_chars": 5463,
+    "source_text_sha256": "04e70aa4e555356198e8aa4349e52181dc8a8a15431fd6b23403fd121471f4a8",
+    "public_file_sha256": "f3044d477ed677cef455e245d451538e59479b752b1221f31c3d0ed4e6bdb6da",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-30"
+  },
+  {
+    "lesson": "425-472",
+    "line": "manual",
+    "path": "native/reading/joint425-472-recovered.md",
+    "source_text_chars": 1616,
+    "source_text_sha256": "bb452e19f7768b7c2501ab80425c3230d6f8ceb15764345caa007760ee390b71",
+    "public_file_sha256": "8aacb6bf506c97848fe26756acff2a10bd517d050ba80d4f19e68113895c0afb",
+    "scope": "手动研究联合原答；共享区间不等于逐课独立执行",
+    "date": "2026-12-30"
+  },
+  {
+    "lesson": 106,
+    "line": "manual",
+    "path": "native/reading/answer0106.md",
+    "source_text_chars": 3581,
+    "source_text_sha256": "2dd861f679dc5e12dbfc4314eebc705f90612c029652c3a59b9e9b31ee7565ee",
+    "public_file_sha256": "35777328adfbeb492dbebd65974e96ab5850910a991e5ebdd83cf4f9125ed2fb",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-26"
+  },
+  {
+    "lesson": 108,
+    "line": "manual",
+    "path": "native/reading/answer0108.md",
+    "source_text_chars": 2941,
+    "source_text_sha256": "f6544d6f8af6ae81d0e769b43ed8f4b8738281a416ee2726da8884b51afea8ba",
+    "public_file_sha256": "98b30b6849c0ee4a4453b90c56579a18a16e25aaceccc991fe443e7547005976",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-26"
+  },
+  {
+    "lesson": 110,
+    "line": "manual",
+    "path": "native/reading/answer0110.md",
+    "source_text_chars": 2673,
+    "source_text_sha256": "45dc80b7ff4d2f188cf29e9bf1bb1d50ab1e0115e8dde6261fca12abc19d2f88",
+    "public_file_sha256": "757965f8092cf7e03a8565e69c423de4c454a3095f624547b0559893457a25ea",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-26"
+  },
+  {
+    "lesson": 112,
+    "line": "manual",
+    "path": "native/reading/answer0112.md",
+    "source_text_chars": 3682,
+    "source_text_sha256": "3ef35cce4f6126abf14b342fabdcaa1cd42748cdfd9b279b7d1404fb4db6179f",
+    "public_file_sha256": "b0f3daebc01a85fa81b9103de4df082d8b2ef8abc706e609386126c0b27ace91",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-26"
+  },
+  {
+    "lesson": 114,
+    "line": "manual",
+    "path": "native/reading/answer0114.md",
+    "source_text_chars": 3168,
+    "source_text_sha256": "cafa4e41229186c7537be4b5a665a3f8cd6bebf3b4295900d16fb0eefb4c2c0a",
+    "public_file_sha256": "4f6595ff4b96be599023fca5d1c4db31444d0320f69ab9d3749f0071eb3538a7",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-26"
+  },
+  {
+    "lesson": 116,
+    "line": "manual",
+    "path": "native/reading/answer0116.md",
+    "source_text_chars": 3553,
+    "source_text_sha256": "47b9f3f29cdbe9ad4015d9aa4e75665801f5012fcf374e50adedcf72425c0ea9",
+    "public_file_sha256": "c69127661059ac2be88d0c74a4cd55caf4caeb55a2bab1a6b5ee86d01e902021",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-26"
+  },
+  {
+    "lesson": 118,
+    "line": "manual",
+    "path": "native/reading/answer0118.md",
+    "source_text_chars": 3430,
+    "source_text_sha256": "aab7b22369ceb9244ec8e04e9b5350c88015ace0b974fdb8698d4f6c72f279a9",
+    "public_file_sha256": "06e7f712b0936d0f4e7c37799aa20b83c52558d145bca7ff8ed4f439b68b91c2",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-26"
+  },
+  {
+    "lesson": 124,
+    "line": "manual",
+    "path": "native/reading/answer0124.md",
+    "source_text_chars": 1553,
+    "source_text_sha256": "6b6c7519f5890b79f1809b0ce729c1c3d2a7d189b2886c2d327bf976b6f89b1f",
+    "public_file_sha256": "8f6922c89eb9a044a6d07d4a76a728b88f2babaf51957519eb9d66bbdb1dd379",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-27"
+  },
+  {
+    "lesson": 33,
+    "line": "manual",
+    "path": "native/reading/answer0033_recovered.md",
+    "source_text_chars": 11452,
+    "source_text_sha256": "dca0a6f703c1a97d384b0de50533b41a00d2c1bd064a0a1ab142c62402bc65e8",
+    "public_file_sha256": "0076e7583c53e86a7d859e1f9da5e4c93a48f8f9d2cc4ce62667ecc560af0a58",
+    "scope": "历史原答；引自可见消息；原先断口的消息已连续分页恢复，旧片段保留",
+    "date": "2026-12-25"
+  },
+  {
+    "lesson": 34,
+    "line": "manual",
+    "path": "native/reading/answer0034.md",
+    "source_text_chars": 10804,
+    "source_text_sha256": "cc3212d541ebf625bc64c14fba48d474debc3ed7675810308342ed31d2fd74df",
+    "public_file_sha256": "174e528b8b8ccd11fa8ddc8fea97d43f313b01707c7ff1103e16d4a0f03d0767",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-25"
+  },
+  {
+    "lesson": 35,
+    "line": "manual",
+    "path": "native/reading/answer0035.md",
+    "source_text_chars": 8776,
+    "source_text_sha256": "a5d3f9da4e7fc49c14738f3ce79dbfdb360e6e4a5f4264f8ff96b474605b2928",
+    "public_file_sha256": "2fd4fb159642a7c7d6b4c8816599541ce19877fabd4201a37c744ab5a0e4cec8",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-25"
+  },
+  {
+    "lesson": "35-cont",
+    "line": "manual",
+    "path": "native/reading/answer0035-cont.md",
+    "source_text_chars": 6124,
+    "source_text_sha256": "0e2d336b1e36d2fbc912e40edb7b8b0177182c31c3e3171175b2adf440bc766b",
+    "public_file_sha256": "590e60aaf8b6c6e2f0857acb3d35151dda022dbf8c3cf0fa9ce810618ad6bf2a",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-25"
+  },
+  {
+    "lesson": 36,
+    "line": "manual",
+    "path": "native/reading/answer0036.md",
+    "source_text_chars": 10725,
+    "source_text_sha256": "a0aa4dd77c83f8619bda7abccfb108dca16b2556d8469e40077ecbbb3976620d",
+    "public_file_sha256": "f90397b33396940d18be220fdf39924f08cf01b059a56c333a21434601a254bd",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-25"
+  },
+  {
+    "lesson": 37,
+    "line": "manual",
+    "path": "native/reading/answer0037.md",
+    "source_text_chars": 8443,
+    "source_text_sha256": "ee43e01759d73dda6df203b513b23b6679e397b8c4d1960d24c1c4b9afc68b08",
+    "public_file_sha256": "4f811cbc083f9a49f379e99eb95ef38883ca979acee85420c2321e48cf8426d1",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-25"
+  },
+  {
+    "lesson": 38,
+    "line": "manual",
+    "path": "native/reading/answer0038.md",
+    "source_text_chars": 8936,
+    "source_text_sha256": "7eb8c2694d70d7b3e3f7f5b4921360fe669d807fc336caeeadebd63f1963f4aa",
+    "public_file_sha256": "e3dd71ad4fb0a2bef5ff49b420bde0f1f9c146cb113bb405263636dab68a6ef9",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-25"
+  },
+  {
+    "lesson": 39,
+    "line": "manual",
+    "path": "native/reading/answer0039.md",
+    "source_text_chars": 9392,
+    "source_text_sha256": "fd7e4da15f564dc569f7edf49731d5923c75ad4f26a9c714135c5f9619dc85f8",
+    "public_file_sha256": "1e13691bdb7399c9e01be5a10caa549ea04743bffada0fb121533a2a1aaaee75",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-25"
+  },
+  {
+    "lesson": 120,
+    "line": "manual",
+    "path": "native/reading/answer0120.md",
+    "source_text_chars": 1762,
+    "source_text_sha256": "a569046ae79b12f02c65899a7d915fed3c74d7b1c45807ca7d3c0c2746be09e1",
+    "public_file_sha256": "71882ef38d6e748413a73dac93da893b62dabaa149a8051e7038097f52b5aa60",
+    "scope": "历史原答；引自可见消息；本条由第二节起，前段尚待定位",
+    "date": "2026-12-27"
+  },
+  {
+    "lesson": 962,
+    "line": "manual",
+    "path": "native/reading/answer0962.md",
+    "source_text_chars": 1032,
+    "source_text_sha256": "e213eac9574c18a7609be3794952825a8cbd3c0ba8dd5f3a4b96c5bccecf890d",
+    "public_file_sha256": "869ec15ae20c4cf484273a5d43d10987d4bb700f0a5af2fecd5f34f374c4c71c",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 963,
+    "line": "manual",
+    "path": "native/reading/answer0963.md",
+    "source_text_chars": 641,
+    "source_text_sha256": "c52d36360f4ba6aa52418d9427633966202ceab36a33e5761405211453c9366d",
+    "public_file_sha256": "29bf3ea618f90081e7f6b24f9a2e54e870a0f3376a97d9202d5d36adde9e291b",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 964,
+    "line": "manual",
+    "path": "native/reading/answer0964.md",
+    "source_text_chars": 700,
+    "source_text_sha256": "ffc6137ad6469023cef39e7039cc4a40be95d5e0e32e4f31d24f6c4a497538e7",
+    "public_file_sha256": "1c7a5952bc9b4fb49307f69b014cf2f60de2c0cd1379d8cf3825b230c28167f4",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 967,
+    "line": "manual",
+    "path": "native/reading/answer0967.md",
+    "source_text_chars": 1834,
+    "source_text_sha256": "dabb6d86029ff93e08d4ba6b73dac653277356d1cdaf4b198307b1e100008d33",
+    "public_file_sha256": "446ad31c1762648f0716e794c3da3bfe0dc04f4de6d6e15b82c8c00d157fb054",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 968,
+    "line": "manual",
+    "path": "native/reading/answer0968.md",
+    "source_text_chars": 1063,
+    "source_text_sha256": "d04fa60610ff3b2ee8813f6c5222d2489b75511d1faaf94b9db9bb62eaff4e66",
+    "public_file_sha256": "05b4e650dc96d12797de9ea0b53f50f6364ca8a8f443d108927a49715e2c9382",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 969,
+    "line": "manual",
+    "path": "native/reading/answer0969.md",
+    "source_text_chars": 1211,
+    "source_text_sha256": "9835b81ff86b23b48dbb428bacc1610dbc80872e4ab04f352da1ba31b66af34f",
+    "public_file_sha256": "9e93487672d972df725f8f881e758236bfe7d1187036a6bbeb65c40be7af4106",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 970,
+    "line": "manual",
+    "path": "native/reading/answer0970.md",
+    "source_text_chars": 1139,
+    "source_text_sha256": "e57f36a89ecf37b4bb10378bc8ea2512abccdaa9fdefe5b4e0f868ea9ac6282a",
+    "public_file_sha256": "5f1c5be8326e509c28275da238c981c5d63bc743a8203125cd8c0dad0dd3224e",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 971,
+    "line": "manual",
+    "path": "native/reading/answer0971.md",
+    "source_text_chars": 901,
+    "source_text_sha256": "48e2633b2505be5f5d7c71d5666dfb64a57e11a9ed145d9e700e9fb24a77edf4",
+    "public_file_sha256": "c05d9282d8ab20fad76a3e7017675b0a28ae827aa96084885dfbb8083248ac13",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 972,
+    "line": "manual",
+    "path": "native/reading/answer0972.md",
+    "source_text_chars": 1213,
+    "source_text_sha256": "218075b62eba90abb59e77737d05abac9141b4f655b22f1ecc3544e0769bdaa7",
+    "public_file_sha256": "86879331899097a79084f03a2739d9dde708c3316b2ceeb917b69e289fc5831d",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 973,
+    "line": "manual",
+    "path": "native/reading/answer0973.md",
+    "source_text_chars": 934,
+    "source_text_sha256": "a22c22fbfed0d9cdcf49d99c7a9c22e465384ddead7b5f000c7d2cce7868718e",
+    "public_file_sha256": "729f053e5fb26f0d52f52f5e556528743717d9d69b0b64ebfe071fccee327fb8",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 974,
+    "line": "manual",
+    "path": "native/reading/answer0974.md",
+    "source_text_chars": 1077,
+    "source_text_sha256": "8a022db5560105245bab004f4b1234ab58d3cd4cf25f1609a7db3fa1983a77e4",
+    "public_file_sha256": "156cb925954c84df10afdc0c2cc1b044e74256ada57a765fb9c6ca25cdb4af1e",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 977,
+    "line": "manual",
+    "path": "native/reading/answer0977.md",
+    "source_text_chars": 1243,
+    "source_text_sha256": "663bdb70414884a074106dc6e7c2c13a83dc52aecad7ae3be4c50f2da766906a",
+    "public_file_sha256": "8c0dc07dfbf28710437b2cb673da0b2a1ad8dd1322c7de0f131af63f3ca3cb20",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 978,
+    "line": "manual",
+    "path": "native/reading/answer0978.md",
+    "source_text_chars": 1149,
+    "source_text_sha256": "8f2ff1e5363114ecf32b9f78105db461d24e36e47e10064be1bedccc52281f4b",
+    "public_file_sha256": "58bffcc291be12745dc827ba0dde95c4ea8a191d0865fc6203dde0198dda0205",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 979,
+    "line": "manual",
+    "path": "native/reading/answer0979.md",
+    "source_text_chars": 1821,
+    "source_text_sha256": "9a8711554d7f090854ae18ec54e83fcfc5bd75c27aa85a5ceb7bdd0a972fd727",
+    "public_file_sha256": "58bd0af2686da679ee23946fd418d522e91010d00b5cff0288107a8df9ab0bee",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "253-260",
+    "line": "manual",
+    "path": "native/reading/joint253-260-recovered.md",
+    "source_text_chars": 4614,
+    "source_text_sha256": "100d0e041e0e9b9b76a26992bc0bb2b9d68efbfcb6e9fee70b528d65f9d32529",
+    "public_file_sha256": "7b23eea2f81f5ae13161a3784a2cb47177dca108f24dbaf1bc4800079b35df09",
+    "scope": "手动研究联合原答；共享区间不等于逐课独立执行",
+    "date": "2026-12-30"
+  },
+  {
+    "lesson": 965,
+    "line": "manual",
+    "path": "native/reading/answer0965.md",
+    "source_text_chars": 484,
+    "source_text_sha256": "4ce1f755b12fde2430842df040eae7d8b00886af69f83576c504d1972855fedd",
+    "public_file_sha256": "42189311361fb1fd66ba29aa116a864f821971acb113d11d7d818cf6dc23ab7d",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 966,
+    "line": "manual",
+    "path": "native/reading/answer0966.md",
+    "source_text_chars": 381,
+    "source_text_sha256": "63e6704a9bf01f4cec9dd26e7ece3b5f36f5617c16a3a94967253ade00eb743b",
+    "public_file_sha256": "287faad98f42d93dfdb6ad3c68ec466abc7d37c009942316ff0aabf672afee3b",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "871-900",
+    "line": "manual",
+    "path": "native/reading/joint871-900-recovered.md",
+    "source_text_chars": 5668,
+    "source_text_sha256": "027a01d5283d5400d65000223982189b95df7e68dda42336e7ed1b482ae49c34",
+    "public_file_sha256": "3cfdae00b04762f76d162728ec2f4c3aff07ebd647dce6413ea0b712e1f3a890",
+    "scope": "手动研究联合原答；共享区间不等于逐课独立执行",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "841-870",
+    "line": "manual",
+    "path": "native/reading/joint841-870-recovered.md",
+    "source_text_chars": 4870,
+    "source_text_sha256": "11300d834341da810f120b9df7e31e16195f27f966fa9a48ec156452f5eb676b",
+    "public_file_sha256": "4f574c1e3449091a81ec22223f566bddea8c7f14d2a4f067e8c3f2a15e6c2cce",
+    "scope": "手动研究联合原答；共享区间不等于逐课独立执行",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 960,
+    "line": "manual",
+    "path": "native/reading/answer0960.md",
+    "source_text_chars": 4573,
+    "source_text_sha256": "c72cb78565593f85e701a85dee19dfd9da60874e14b4ab178215abc9449ae9c8",
+    "public_file_sha256": "27d5c738bb59fcadc3c611ed68e08864042a41900d44edba1abd84a895d82454",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": 959,
+    "line": "manual",
+    "path": "native/reading/answer0959.md",
+    "source_text_chars": 3733,
+    "source_text_sha256": "fb34bd38d6fbca3e687ede68fbf2936d06ad2f3c429a6af6fbff6aa32d88cc66",
+    "public_file_sha256": "20fbb5cf647cd07c185801ace4ec0d1f9b4d6d664b4afe9018eaf62c1a6bb0a3",
+    "scope": "历史原答；引自可见消息",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "901-930",
+    "line": "manual",
+    "path": "native/reading/joint901-930-recovered.md",
+    "source_text_chars": 5074,
+    "source_text_sha256": "603e931356bc5ef2b985e9de7ccc252f1e1befbde0fcc1b26940d2485d6e1fff",
+    "public_file_sha256": "3d966269c415052f2379432447ae633ffca26d27d20696a90267956a502608af",
+    "scope": "手动研究联合原答；共享区间不等于逐课独立执行",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "338-349",
+    "line": "auto",
+    "path": "native/reading/joint338-349-auto.md",
+    "source_text_chars": 397,
+    "source_text_sha256": "c2895d3bdbf8bc989c978a834803ff5efbb5a5f12603a9fd359c255f1da1b432",
+    "public_file_sha256": "7b1d3a692019cee38406aba905f4f4c4362522a3ccdd993664567b64f7e405cb",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-30"
+  },
+  {
+    "lesson": "350-360",
+    "line": "auto",
+    "path": "native/reading/joint350-360-auto.md",
+    "source_text_chars": 314,
+    "source_text_sha256": "9e41520b701ef2c2a8ab3f63bae26194d78c8d61fd94ad775e386538111a49da",
+    "public_file_sha256": "213e0091bc9763ba659d78b162753ea2bcf8f3a41fb55774c9103d46d276d81e",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-30"
+  },
+  {
+    "lesson": "1039-1058",
+    "line": "auto",
+    "path": "native/reading/joint1039-1058-auto.md",
+    "source_text_chars": 745,
+    "source_text_sha256": "41f9f3a9aa2aea959b512eaf81507ca77242466fd0d00444e132e3c81633516e",
+    "public_file_sha256": "50be4483084bdc264d54b8bd74b490ccfe299425edb212a0220284fd342b2c43",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "1079-1098",
+    "line": "auto",
+    "path": "native/reading/joint1079-1098-auto.md",
+    "source_text_chars": 627,
+    "source_text_sha256": "f4f7949e6c0836d6c3c0a7f1ba2efddad3ce535ccdc055a74d88e18229158543",
+    "public_file_sha256": "9891217dbb706cf53e8d59c1d61bc5240778c75167a9502db7cc4a81ac454ae3",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "1119-1138",
+    "line": "auto",
+    "path": "native/reading/joint1119-1138-auto.md",
+    "source_text_chars": 530,
+    "source_text_sha256": "79aa63e1ca8ad8e806c3fa274341e11417095d1abe8e9ce48d154e73e838ded9",
+    "public_file_sha256": "682012dd0d30d40c205503ad5cd25e1a8ca39c3fdc0d3ea1ffa45bfb6f7cfe99",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "871-885",
+    "line": "auto",
+    "path": "native/reading/joint871-885-auto.md",
+    "source_text_chars": 444,
+    "source_text_sha256": "ea9230711c2b21eeb32e0e7225eb821595acdf588065040177d04d0aea3de066",
+    "public_file_sha256": "eecb32898d1679c18cbf0fbd3463b315f644a246496b0b4ba0e9659cf09d1371",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "1173-1192",
+    "line": "auto",
+    "path": "native/reading/joint1173-1192-auto.md",
+    "source_text_chars": 807,
+    "source_text_sha256": "18f35d2534a3f769a44b7ebf473ed0f8f69bc90d87458f59a64d5e402b587ca0",
+    "public_file_sha256": "fcf80f43c1b27cd295620514e723d2bdfa5323cb820a377ff9a2e0d08e4deed3",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2027-01-01"
+  },
+  {
+    "lesson": "1099-1118",
+    "line": "auto",
+    "path": "native/reading/joint1099-1118-auto.md",
+    "source_text_chars": 664,
+    "source_text_sha256": "678b6c1b3158d41b5b9341fcc1c03696acaed0f5cdef69fc52a970d4bc26ef35",
+    "public_file_sha256": "d68cc68726180cd6da0996cab9c9e13a9154ed8ece9d04c2db0a21cc6e5d8987",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "857-870",
+    "line": "auto",
+    "path": "native/reading/joint857-870-auto.md",
+    "source_text_chars": 374,
+    "source_text_sha256": "8ec8aaa21e242ea7427934e4a3a5909ca40951473162bba68522f00926692973",
+    "public_file_sha256": "4119327ad45f9f9d6258452e547822ebc1fb8d8923ef17c4a8153cce4d765a1c",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-30"
+  },
+  {
+    "lesson": "931-946",
+    "line": "auto",
+    "path": "native/reading/joint931-946-auto.md",
+    "source_text_chars": 450,
+    "source_text_sha256": "ff14721e37dc8dccda90cdc3f740b659df81a2785c9adbe6cff763262bb5374c",
+    "public_file_sha256": "011418cb6c225579ced0dda5bfbc06c199cb616f198faf0ed2d0b8f4157552b2",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "947-964",
+    "line": "auto",
+    "path": "native/reading/joint947-964-auto.md",
+    "source_text_chars": 387,
+    "source_text_sha256": "9416d629ad229a7f33dfc72e60db482ce7047a07ed434116e1f9e09daad20f6c",
+    "public_file_sha256": "aa28e0106e0784f1afef9da64b1535dc7aff3df9b63fc8e4643e0a98386f2c01",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "1159-1172",
+    "line": "auto",
+    "path": "native/reading/joint1159-1172-auto.md",
+    "source_text_chars": 681,
+    "source_text_sha256": "167f26370a15a96d837bd3e9772f1cbda64d639af687024fc532d65d66fc44c6",
+    "public_file_sha256": "e206edcf41bf27766966d044c7a453120abaa084135aa723c2500e0729762cdf",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "1059-1078",
+    "line": "auto",
+    "path": "native/reading/joint1059-1078-auto.md",
+    "source_text_chars": 806,
+    "source_text_sha256": "de9e68bf05bd6edb3c4bf297fde3435292c3f28786f47202a6484acf3203f026",
+    "public_file_sha256": "6c1d06560d0b0c90edfb857d0fcc5b63b7646c7ae330bc596ff4ee187710352a",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "1139-1158",
+    "line": "auto",
+    "path": "native/reading/joint1139-1158-auto.md",
+    "source_text_chars": 514,
+    "source_text_sha256": "eaf0fc30bbf32ef4d5f9e740191efea7709e913491819083f6f128ef90f9227a",
+    "public_file_sha256": "9accecf2298b052981f76bbabba892aaa4cfce59753661b3dab881eef92edb21",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "983-1000",
+    "line": "auto",
+    "path": "native/reading/joint983-1000-auto.md",
+    "source_text_chars": 586,
+    "source_text_sha256": "274785bdee65a20ebd34d63afcf1057d57170fb0edc40340d57df55c02f11734",
+    "public_file_sha256": "e588a2cb7126a573c587c8bc21bf1b26fae3c21e1deff6b5d06878b97384fc76",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "361-372",
+    "line": "auto",
+    "path": "native/reading/joint361-372-auto.md",
+    "source_text_chars": 367,
+    "source_text_sha256": "90b3211c3870cb03830019cd53cf197d7d4ba4cc4fdf9b4c18995522379f1331",
+    "public_file_sha256": "feba1368ab1e81660e39f959792717453d299fd3f202cb377c5ef87267199495",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-30"
+  },
+  {
+    "lesson": "1001-1018",
+    "line": "auto",
+    "path": "native/reading/joint1001-1018-auto.md",
+    "source_text_chars": 665,
+    "source_text_sha256": "86de9f5c15a3b7597f3f08e31d391d73d1e14cd941c3efb1443131a2e747d138",
+    "public_file_sha256": "bfabea9f22ea059f496c6d3771b78b781a3aa7f120d4f942b8f7adf035d680c8",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "1193-1212",
+    "line": "auto",
+    "path": "native/reading/joint1193-1212-auto.md",
+    "source_text_chars": 908,
+    "source_text_sha256": "225362e155775e37e8d5ded93da1947f3029a705eef7c4c7e80d2411c8e44f07",
+    "public_file_sha256": "d19941d561bd2e9009d54653da8b87376f39339557c0cf24bb59519705e4b072",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2027-01-01"
+  },
+  {
+    "lesson": "1019-1038",
+    "line": "auto",
+    "path": "native/reading/joint1019-1038-auto.md",
+    "source_text_chars": 714,
+    "source_text_sha256": "4ef51dcbe76526b2bb8262c6ad178058277496924368951a3960954006695829",
+    "public_file_sha256": "0118691063bfdaa27767f88d40773a60e9f4fe66b727d89de6889020742dd1a3",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  },
+  {
+    "lesson": "965-982",
+    "line": "auto",
+    "path": "native/reading/joint965-982-auto.md",
+    "source_text_chars": 326,
+    "source_text_sha256": "32da5ccf1152d853cee2b6d529e8b0b41324c0193fba905f63f019d14b4f46a8",
+    "public_file_sha256": "a9a91c63461f325a9afe703c10c99ecd66bb662d15a4498e47320cb40de9bf7c",
+    "scope": "自动研发联合交付原答；与手动研究同号不等同",
+    "date": "2026-12-31"
+  }
+]
