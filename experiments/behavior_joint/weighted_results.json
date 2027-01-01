@@ -1,0 +1,29 @@
+[
+  {
+    "seed": 51,
+    "byte_weight": 0.05,
+    "held_bpb": 3.6157188103478144,
+    "correct": 512,
+    "n": 1024,
+    "both": 0,
+    "pairs": 512
+  },
+  {
+    "seed": 71,
+    "byte_weight": 0.05,
+    "held_bpb": 3.565404565660549,
+    "correct": 512,
+    "n": 1024,
+    "both": 0,
+    "pairs": 512
+  },
+  {
+    "seed": 89,
+    "byte_weight": 0.05,
+    "held_bpb": 3.539142395666087,
+    "correct": 512,
+    "n": 1024,
+    "both": 0,
+    "pairs": 512
+  }
+]
