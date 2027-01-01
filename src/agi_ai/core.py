@@ -7,6 +7,7 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 
+from agi_ai.doubling_discovery import discover_by_doubling
 from agi_ai.mapping_discovery import discover_mapping
 from agi_ai.numeric_execution import execute_with_evidence
 from agi_ai.state import RelationState
@@ -19,9 +20,13 @@ class Core(RelationState):
         self.decoder = nn.Sequential(nn.Linear(3 * width, 64), nn.GELU(), nn.Linear(64, 256))
         self.rule = nn.Sequential(nn.Linear(16, 64), nn.GELU(), nn.Linear(64, 2))
 
-    def discover_numeric(self, symbols, observe, calibration, *, budget=4096, alpha=0.008):
-        """Discover a numeric mapping from fresh addition observations."""
-        return discover_mapping(symbols, observe, calibration, budget=budget, alpha=alpha)
+    def discover_numeric(self, symbols, observe, calibration, *, budget=4096, alpha=0.008,
+                         strategy="cycle"):
+        """Conditional arithmetic coordinate discovery; doubling is opt-in."""
+        strategies = {"cycle": discover_mapping, "doubling": discover_by_doubling}
+        if strategy not in strategies:
+            raise ValueError("unknown discovery strategy")
+        return strategies[strategy](symbols, observe, calibration, budget=budget, alpha=alpha)
 
     def execute_numeric(self, op, left, right, candidates, queries, observe, calibration,
                         *, budget=4096, alpha=0.008, verification_queries=(), certify_singleton=False):

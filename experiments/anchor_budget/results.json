@@ -1,0 +1,4322 @@
+[
+  {
+    "seed": 13,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.70703125,
+    "anchors": 0.0,
+    "brier": 0.20720006388819198,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8978125,
+    "anchors": 18.0,
+    "brier": 0.0803742877698109,
+    "0.8": {
+      "accepted": 15876,
+      "wrong": 931,
+      "wrong_worlds": 335,
+      "all_accepted": 101
+    },
+    "0.9": {
+      "accepted": 10880,
+      "wrong": 254,
+      "wrong_worlds": 74,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10247,
+      "wrong": 219,
+      "wrong_worlds": 68,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2375,
+      "wrong": 20,
+      "wrong_worlds": 10,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.929375,
+    "anchors": 18.0,
+    "brier": 0.06139583487833789,
+    "0.8": {
+      "accepted": 18756,
+      "wrong": 1238,
+      "wrong_worlds": 364,
+      "all_accepted": 328
+    },
+    "0.9": {
+      "accepted": 12851,
+      "wrong": 364,
+      "wrong_worlds": 108,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10525,
+      "wrong": 233,
+      "wrong_worlds": 72,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 1075,
+      "wrong": 10,
+      "wrong_worlds": 4,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.9371875,
+    "anchors": 14.8275,
+    "brier": 0.05581291587304717,
+    "0.8": {
+      "accepted": 18900,
+      "wrong": 1110,
+      "wrong_worlds": 296,
+      "all_accepted": 312
+    },
+    "0.9": {
+      "accepted": 16265,
+      "wrong": 673,
+      "wrong_worlds": 166,
+      "all_accepted": 10
+    },
+    "0.95": {
+      "accepted": 8655,
+      "wrong": 283,
+      "wrong_worlds": 82,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.70703125,
+    "anchors": 0.0,
+    "brier": 0.20720006388819198,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8539583333333334,
+    "anchors": 9.0,
+    "brier": 0.11416666894010248,
+    "0.8": {
+      "accepted": 13092,
+      "wrong": 1092,
+      "wrong_worlds": 322,
+      "all_accepted": 18
+    },
+    "0.9": {
+      "accepted": 9003,
+      "wrong": 449,
+      "wrong_worlds": 108,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1362,
+      "wrong": 33,
+      "wrong_worlds": 12,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8611458333333334,
+    "anchors": 9.0,
+    "brier": 0.10824145400435521,
+    "0.8": {
+      "accepted": 14442,
+      "wrong": 1203,
+      "wrong_worlds": 312,
+      "all_accepted": 48
+    },
+    "0.9": {
+      "accepted": 10606,
+      "wrong": 598,
+      "wrong_worlds": 129,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1978,
+      "wrong": 93,
+      "wrong_worlds": 23,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8615625,
+    "anchors": 8.9625,
+    "brier": 0.10782196683589028,
+    "0.8": {
+      "accepted": 14460,
+      "wrong": 1195,
+      "wrong_worlds": 311,
+      "all_accepted": 51
+    },
+    "0.9": {
+      "accepted": 10695,
+      "wrong": 600,
+      "wrong_worlds": 130,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1910,
+      "wrong": 92,
+      "wrong_worlds": 22,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6457291666666667,
+    "anchors": 0.0,
+    "brier": 0.23163723724146115,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7774479166666667,
+    "anchors": 18.0,
+    "brier": 0.18301441119608397,
+    "0.8": {
+      "accepted": 15876,
+      "wrong": 3014,
+      "wrong_worlds": 400,
+      "all_accepted": 101
+    },
+    "0.9": {
+      "accepted": 10880,
+      "wrong": 1797,
+      "wrong_worlds": 392,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10247,
+      "wrong": 1694,
+      "wrong_worlds": 392,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2375,
+      "wrong": 355,
+      "wrong_worlds": 238,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.80015625,
+    "anchors": 18.0,
+    "brier": 0.17561442663628715,
+    "0.8": {
+      "accepted": 18702,
+      "wrong": 3676,
+      "wrong_worlds": 400,
+      "all_accepted": 319
+    },
+    "0.9": {
+      "accepted": 12816,
+      "wrong": 2182,
+      "wrong_worlds": 398,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10525,
+      "wrong": 1735,
+      "wrong_worlds": 391,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 1080,
+      "wrong": 173,
+      "wrong_worlds": 106,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8058854166666667,
+    "anchors": 14.82,
+    "brier": 0.17273605173888668,
+    "0.8": {
+      "accepted": 18933,
+      "wrong": 3631,
+      "wrong_worlds": 400,
+      "all_accepted": 319
+    },
+    "0.9": {
+      "accepted": 16287,
+      "wrong": 2925,
+      "wrong_worlds": 400,
+      "all_accepted": 9
+    },
+    "0.95": {
+      "accepted": 8646,
+      "wrong": 1475,
+      "wrong_worlds": 379,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6457291666666667,
+    "anchors": 0.0,
+    "brier": 0.23163723724146115,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.74890625,
+    "anchors": 9.0,
+    "brier": 0.19520581521782057,
+    "0.8": {
+      "accepted": 13092,
+      "wrong": 2725,
+      "wrong_worlds": 399,
+      "all_accepted": 18
+    },
+    "0.9": {
+      "accepted": 9003,
+      "wrong": 1659,
+      "wrong_worlds": 386,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1362,
+      "wrong": 227,
+      "wrong_worlds": 165,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7524479166666667,
+    "anchors": 9.0,
+    "brier": 0.19465615676701756,
+    "0.8": {
+      "accepted": 14448,
+      "wrong": 3043,
+      "wrong_worlds": 395,
+      "all_accepted": 47
+    },
+    "0.9": {
+      "accepted": 10611,
+      "wrong": 2029,
+      "wrong_worlds": 391,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1983,
+      "wrong": 394,
+      "wrong_worlds": 213,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7527604166666667,
+    "anchors": 8.9625,
+    "brier": 0.19440882228351616,
+    "0.8": {
+      "accepted": 14472,
+      "wrong": 3041,
+      "wrong_worlds": 395,
+      "all_accepted": 51
+    },
+    "0.9": {
+      "accepted": 10713,
+      "wrong": 2044,
+      "wrong_worlds": 391,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1920,
+      "wrong": 382,
+      "wrong_worlds": 205,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.70703125,
+    "anchors": 0.0,
+    "brier": 0.20720006388819198,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7829166666666667,
+    "anchors": 18.0,
+    "brier": 0.18039487203652813,
+    "0.8": {
+      "accepted": 15792,
+      "wrong": 3021,
+      "wrong_worlds": 377,
+      "all_accepted": 95
+    },
+    "0.9": {
+      "accepted": 10835,
+      "wrong": 1819,
+      "wrong_worlds": 287,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10247,
+      "wrong": 1753,
+      "wrong_worlds": 286,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2375,
+      "wrong": 414,
+      "wrong_worlds": 101,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7908333333333334,
+    "anchors": 18.0,
+    "brier": 0.1823743393743369,
+    "0.8": {
+      "accepted": 18624,
+      "wrong": 3834,
+      "wrong_worlds": 394,
+      "all_accepted": 307
+    },
+    "0.9": {
+      "accepted": 12757,
+      "wrong": 2318,
+      "wrong_worlds": 322,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10440,
+      "wrong": 2021,
+      "wrong_worlds": 298,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 1147,
+      "wrong": 332,
+      "wrong_worlds": 66,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7958333333333333,
+    "anchors": 14.89,
+    "brier": 0.18145877047052944,
+    "0.8": {
+      "accepted": 18908,
+      "wrong": 3808,
+      "wrong_worlds": 376,
+      "all_accepted": 316
+    },
+    "0.9": {
+      "accepted": 16174,
+      "wrong": 3166,
+      "wrong_worlds": 339,
+      "all_accepted": 10
+    },
+    "0.95": {
+      "accepted": 8597,
+      "wrong": 1871,
+      "wrong_worlds": 284,
+      "all_accepted": 1
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.70703125,
+    "anchors": 0.0,
+    "brier": 0.20720006388819198,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7434375,
+    "anchors": 9.0,
+    "brier": 0.1851418812483801,
+    "0.8": {
+      "accepted": 12276,
+      "wrong": 1881,
+      "wrong_worlds": 334,
+      "all_accepted": 12
+    },
+    "0.9": {
+      "accepted": 8428,
+      "wrong": 1055,
+      "wrong_worlds": 204,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1362,
+      "wrong": 242,
+      "wrong_worlds": 61,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7521875,
+    "anchors": 9.0,
+    "brier": 0.18907286372559787,
+    "0.8": {
+      "accepted": 13740,
+      "wrong": 2530,
+      "wrong_worlds": 356,
+      "all_accepted": 33
+    },
+    "0.9": {
+      "accepted": 10202,
+      "wrong": 1706,
+      "wrong_worlds": 270,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2277,
+      "wrong": 734,
+      "wrong_worlds": 139,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 13,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7525,
+    "anchors": 8.9725,
+    "brier": 0.18886073625037325,
+    "0.8": {
+      "accepted": 13740,
+      "wrong": 2524,
+      "wrong_worlds": 356,
+      "all_accepted": 33
+    },
+    "0.9": {
+      "accepted": 10258,
+      "wrong": 1712,
+      "wrong_worlds": 270,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2216,
+      "wrong": 733,
+      "wrong_worlds": 138,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6922916666666666,
+    "anchors": 0.0,
+    "brier": 0.2130717976315825,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8968229166666667,
+    "anchors": 18.0,
+    "brier": 0.08015464710382156,
+    "0.8": {
+      "accepted": 15744,
+      "wrong": 899,
+      "wrong_worlds": 330,
+      "all_accepted": 76
+    },
+    "0.9": {
+      "accepted": 10678,
+      "wrong": 222,
+      "wrong_worlds": 76,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 9926,
+      "wrong": 163,
+      "wrong_worlds": 59,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2186,
+      "wrong": 13,
+      "wrong_worlds": 8,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.9256770833333333,
+    "anchors": 18.0,
+    "brier": 0.06340382998390937,
+    "0.8": {
+      "accepted": 18714,
+      "wrong": 1234,
+      "wrong_worlds": 355,
+      "all_accepted": 321
+    },
+    "0.9": {
+      "accepted": 12688,
+      "wrong": 375,
+      "wrong_worlds": 111,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10248,
+      "wrong": 205,
+      "wrong_worlds": 73,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 919,
+      "wrong": 7,
+      "wrong_worlds": 4,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.9351041666666666,
+    "anchors": 14.8125,
+    "brier": 0.05738553128912012,
+    "0.8": {
+      "accepted": 18890,
+      "wrong": 1130,
+      "wrong_worlds": 295,
+      "all_accepted": 312
+    },
+    "0.9": {
+      "accepted": 16126,
+      "wrong": 703,
+      "wrong_worlds": 177,
+      "all_accepted": 7
+    },
+    "0.95": {
+      "accepted": 8223,
+      "wrong": 197,
+      "wrong_worlds": 67,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6922916666666666,
+    "anchors": 0.0,
+    "brier": 0.2130717976315825,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8569270833333333,
+    "anchors": 9.0,
+    "brier": 0.11399351158776165,
+    "0.8": {
+      "accepted": 12690,
+      "wrong": 1060,
+      "wrong_worlds": 317,
+      "all_accepted": 12
+    },
+    "0.9": {
+      "accepted": 8588,
+      "wrong": 432,
+      "wrong_worlds": 111,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1229,
+      "wrong": 16,
+      "wrong_worlds": 7,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8609895833333333,
+    "anchors": 9.0,
+    "brier": 0.10757444980995871,
+    "0.8": {
+      "accepted": 14154,
+      "wrong": 1143,
+      "wrong_worlds": 315,
+      "all_accepted": 44
+    },
+    "0.9": {
+      "accepted": 10297,
+      "wrong": 536,
+      "wrong_worlds": 128,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1924,
+      "wrong": 82,
+      "wrong_worlds": 21,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8611979166666667,
+    "anchors": 8.9775,
+    "brier": 0.10746099163713133,
+    "0.8": {
+      "accepted": 14168,
+      "wrong": 1144,
+      "wrong_worlds": 314,
+      "all_accepted": 43
+    },
+    "0.9": {
+      "accepted": 10360,
+      "wrong": 541,
+      "wrong_worlds": 129,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1889,
+      "wrong": 82,
+      "wrong_worlds": 21,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6361458333333333,
+    "anchors": 0.0,
+    "brier": 0.23541719460117075,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7788541666666666,
+    "anchors": 18.0,
+    "brier": 0.18176696042538804,
+    "0.8": {
+      "accepted": 15744,
+      "wrong": 2998,
+      "wrong_worlds": 400,
+      "all_accepted": 76
+    },
+    "0.9": {
+      "accepted": 10678,
+      "wrong": 1743,
+      "wrong_worlds": 396,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 9926,
+      "wrong": 1598,
+      "wrong_worlds": 396,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2186,
+      "wrong": 352,
+      "wrong_worlds": 222,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.79875,
+    "anchors": 18.0,
+    "brier": 0.17478467437402248,
+    "0.8": {
+      "accepted": 18732,
+      "wrong": 3649,
+      "wrong_worlds": 400,
+      "all_accepted": 324
+    },
+    "0.9": {
+      "accepted": 12701,
+      "wrong": 2128,
+      "wrong_worlds": 398,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10246,
+      "wrong": 1619,
+      "wrong_worlds": 390,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 915,
+      "wrong": 135,
+      "wrong_worlds": 89,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8055729166666666,
+    "anchors": 14.815,
+    "brier": 0.1722600767759293,
+    "0.8": {
+      "accepted": 18899,
+      "wrong": 3609,
+      "wrong_worlds": 400,
+      "all_accepted": 306
+    },
+    "0.9": {
+      "accepted": 16165,
+      "wrong": 2914,
+      "wrong_worlds": 400,
+      "all_accepted": 5
+    },
+    "0.95": {
+      "accepted": 8256,
+      "wrong": 1339,
+      "wrong_worlds": 380,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6361458333333333,
+    "anchors": 0.0,
+    "brier": 0.23541719460117075,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7507291666666667,
+    "anchors": 9.0,
+    "brier": 0.1935880442470003,
+    "0.8": {
+      "accepted": 12690,
+      "wrong": 2615,
+      "wrong_worlds": 399,
+      "all_accepted": 12
+    },
+    "0.9": {
+      "accepted": 8588,
+      "wrong": 1561,
+      "wrong_worlds": 388,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1229,
+      "wrong": 174,
+      "wrong_worlds": 133,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7564583333333333,
+    "anchors": 9.0,
+    "brier": 0.18973810919961148,
+    "0.8": {
+      "accepted": 14124,
+      "wrong": 2856,
+      "wrong_worlds": 400,
+      "all_accepted": 44
+    },
+    "0.9": {
+      "accepted": 10279,
+      "wrong": 1868,
+      "wrong_worlds": 397,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1911,
+      "wrong": 335,
+      "wrong_worlds": 182,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7565625,
+    "anchors": 8.9775,
+    "brier": 0.18975173431543088,
+    "0.8": {
+      "accepted": 14141,
+      "wrong": 2860,
+      "wrong_worlds": 400,
+      "all_accepted": 46
+    },
+    "0.9": {
+      "accepted": 10337,
+      "wrong": 1881,
+      "wrong_worlds": 397,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1876,
+      "wrong": 330,
+      "wrong_worlds": 178,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6922916666666666,
+    "anchors": 0.0,
+    "brier": 0.2130717976315825,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7758854166666667,
+    "anchors": 18.0,
+    "brier": 0.18376581068910558,
+    "0.8": {
+      "accepted": 15582,
+      "wrong": 3026,
+      "wrong_worlds": 374,
+      "all_accepted": 74
+    },
+    "0.9": {
+      "accepted": 10569,
+      "wrong": 1810,
+      "wrong_worlds": 290,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 9926,
+      "wrong": 1722,
+      "wrong_worlds": 285,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2186,
+      "wrong": 343,
+      "wrong_worlds": 89,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.79078125,
+    "anchors": 18.0,
+    "brier": 0.18209991884113738,
+    "0.8": {
+      "accepted": 18678,
+      "wrong": 3811,
+      "wrong_worlds": 388,
+      "all_accepted": 313
+    },
+    "0.9": {
+      "accepted": 12665,
+      "wrong": 2314,
+      "wrong_worlds": 321,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10180,
+      "wrong": 2007,
+      "wrong_worlds": 300,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 1051,
+      "wrong": 341,
+      "wrong_worlds": 64,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7972916666666666,
+    "anchors": 14.905,
+    "brier": 0.18106362779525143,
+    "0.8": {
+      "accepted": 18889,
+      "wrong": 3786,
+      "wrong_worlds": 374,
+      "all_accepted": 311
+    },
+    "0.9": {
+      "accepted": 15996,
+      "wrong": 3155,
+      "wrong_worlds": 343,
+      "all_accepted": 7
+    },
+    "0.95": {
+      "accepted": 8283,
+      "wrong": 1854,
+      "wrong_worlds": 289,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6922916666666666,
+    "anchors": 0.0,
+    "brier": 0.2130717976315825,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.74953125,
+    "anchors": 9.0,
+    "brier": 0.18199978652369533,
+    "0.8": {
+      "accepted": 11844,
+      "wrong": 1781,
+      "wrong_worlds": 330,
+      "all_accepted": 11
+    },
+    "0.9": {
+      "accepted": 7996,
+      "wrong": 970,
+      "wrong_worlds": 204,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1229,
+      "wrong": 174,
+      "wrong_worlds": 48,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7574479166666667,
+    "anchors": 9.0,
+    "brier": 0.18548506287842617,
+    "0.8": {
+      "accepted": 13476,
+      "wrong": 2426,
+      "wrong_worlds": 347,
+      "all_accepted": 38
+    },
+    "0.9": {
+      "accepted": 9906,
+      "wrong": 1637,
+      "wrong_worlds": 272,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2260,
+      "wrong": 739,
+      "wrong_worlds": 142,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 29,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7576041666666666,
+    "anchors": 8.9825,
+    "brier": 0.1852919307273962,
+    "0.8": {
+      "accepted": 13479,
+      "wrong": 2420,
+      "wrong_worlds": 347,
+      "all_accepted": 36
+    },
+    "0.9": {
+      "accepted": 9947,
+      "wrong": 1642,
+      "wrong_worlds": 272,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2226,
+      "wrong": 738,
+      "wrong_worlds": 141,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7144791666666667,
+    "anchors": 0.0,
+    "brier": 0.20422422217514663,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.9030208333333334,
+    "anchors": 18.0,
+    "brier": 0.07591166710839099,
+    "0.8": {
+      "accepted": 15672,
+      "wrong": 805,
+      "wrong_worlds": 313,
+      "all_accepted": 83
+    },
+    "0.9": {
+      "accepted": 10746,
+      "wrong": 156,
+      "wrong_worlds": 55,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10073,
+      "wrong": 133,
+      "wrong_worlds": 47,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2273,
+      "wrong": 10,
+      "wrong_worlds": 10,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.9355208333333334,
+    "anchors": 18.0,
+    "brier": 0.05526065797419129,
+    "0.8": {
+      "accepted": 18732,
+      "wrong": 1071,
+      "wrong_worlds": 345,
+      "all_accepted": 324
+    },
+    "0.9": {
+      "accepted": 12857,
+      "wrong": 261,
+      "wrong_worlds": 84,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10457,
+      "wrong": 165,
+      "wrong_worlds": 54,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 1037,
+      "wrong": 15,
+      "wrong_worlds": 6,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.9431770833333334,
+    "anchors": 14.95,
+    "brier": 0.04994224539282954,
+    "0.8": {
+      "accepted": 18817,
+      "wrong": 954,
+      "wrong_worlds": 277,
+      "all_accepted": 288
+    },
+    "0.9": {
+      "accepted": 16141,
+      "wrong": 562,
+      "wrong_worlds": 148,
+      "all_accepted": 9
+    },
+    "0.95": {
+      "accepted": 8604,
+      "wrong": 198,
+      "wrong_worlds": 58,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7144791666666667,
+    "anchors": 0.0,
+    "brier": 0.20422422217514663,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.85875,
+    "anchors": 9.0,
+    "brier": 0.11068255352460864,
+    "0.8": {
+      "accepted": 12972,
+      "wrong": 993,
+      "wrong_worlds": 304,
+      "all_accepted": 20
+    },
+    "0.9": {
+      "accepted": 8931,
+      "wrong": 382,
+      "wrong_worlds": 89,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1330,
+      "wrong": 42,
+      "wrong_worlds": 16,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.865,
+    "anchors": 9.0,
+    "brier": 0.10427696344884135,
+    "0.8": {
+      "accepted": 14286,
+      "wrong": 1061,
+      "wrong_worlds": 288,
+      "all_accepted": 48
+    },
+    "0.9": {
+      "accepted": 10554,
+      "wrong": 486,
+      "wrong_worlds": 104,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2006,
+      "wrong": 86,
+      "wrong_worlds": 22,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8654166666666666,
+    "anchors": 8.9625,
+    "brier": 0.10407689925722788,
+    "0.8": {
+      "accepted": 14296,
+      "wrong": 1059,
+      "wrong_worlds": 285,
+      "all_accepted": 48
+    },
+    "0.9": {
+      "accepted": 10643,
+      "wrong": 497,
+      "wrong_worlds": 107,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1935,
+      "wrong": 86,
+      "wrong_worlds": 22,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6494791666666667,
+    "anchors": 0.0,
+    "brier": 0.23013790809509524,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7833854166666666,
+    "anchors": 18.0,
+    "brier": 0.17851480701414071,
+    "0.8": {
+      "accepted": 15672,
+      "wrong": 2903,
+      "wrong_worlds": 400,
+      "all_accepted": 83
+    },
+    "0.9": {
+      "accepted": 10746,
+      "wrong": 1703,
+      "wrong_worlds": 390,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10073,
+      "wrong": 1563,
+      "wrong_worlds": 386,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2273,
+      "wrong": 339,
+      "wrong_worlds": 217,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8071354166666667,
+    "anchors": 18.0,
+    "brier": 0.16914587662540592,
+    "0.8": {
+      "accepted": 18738,
+      "wrong": 3536,
+      "wrong_worlds": 400,
+      "all_accepted": 325
+    },
+    "0.9": {
+      "accepted": 12866,
+      "wrong": 2088,
+      "wrong_worlds": 395,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10483,
+      "wrong": 1646,
+      "wrong_worlds": 387,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 1037,
+      "wrong": 156,
+      "wrong_worlds": 98,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8115104166666667,
+    "anchors": 14.93,
+    "brier": 0.16701783043537266,
+    "0.8": {
+      "accepted": 18872,
+      "wrong": 3491,
+      "wrong_worlds": 399,
+      "all_accepted": 291
+    },
+    "0.9": {
+      "accepted": 16224,
+      "wrong": 2811,
+      "wrong_worlds": 396,
+      "all_accepted": 7
+    },
+    "0.95": {
+      "accepted": 8643,
+      "wrong": 1380,
+      "wrong_worlds": 378,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6494791666666667,
+    "anchors": 0.0,
+    "brier": 0.23013790809509524,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.75078125,
+    "anchors": 9.0,
+    "brier": 0.19323548336715105,
+    "0.8": {
+      "accepted": 12972,
+      "wrong": 2631,
+      "wrong_worlds": 397,
+      "all_accepted": 20
+    },
+    "0.9": {
+      "accepted": 8931,
+      "wrong": 1609,
+      "wrong_worlds": 385,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1330,
+      "wrong": 221,
+      "wrong_worlds": 158,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7561979166666667,
+    "anchors": 9.0,
+    "brier": 0.19008613401571675,
+    "0.8": {
+      "accepted": 14274,
+      "wrong": 2870,
+      "wrong_worlds": 398,
+      "all_accepted": 48
+    },
+    "0.9": {
+      "accepted": 10548,
+      "wrong": 1896,
+      "wrong_worlds": 394,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2006,
+      "wrong": 333,
+      "wrong_worlds": 198,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.75640625,
+    "anchors": 8.9625,
+    "brier": 0.1901598036758588,
+    "0.8": {
+      "accepted": 14282,
+      "wrong": 2873,
+      "wrong_worlds": 398,
+      "all_accepted": 46
+    },
+    "0.9": {
+      "accepted": 10641,
+      "wrong": 1924,
+      "wrong_worlds": 394,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1935,
+      "wrong": 325,
+      "wrong_worlds": 190,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7144791666666667,
+    "anchors": 0.0,
+    "brier": 0.20422422217514663,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.786875,
+    "anchors": 18.0,
+    "brier": 0.17770380656709145,
+    "0.8": {
+      "accepted": 15618,
+      "wrong": 2944,
+      "wrong_worlds": 360,
+      "all_accepted": 78
+    },
+    "0.9": {
+      "accepted": 10720,
+      "wrong": 1792,
+      "wrong_worlds": 275,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10073,
+      "wrong": 1739,
+      "wrong_worlds": 269,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2273,
+      "wrong": 376,
+      "wrong_worlds": 88,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8020833333333334,
+    "anchors": 18.0,
+    "brier": 0.17292523631637313,
+    "0.8": {
+      "accepted": 18654,
+      "wrong": 3594,
+      "wrong_worlds": 377,
+      "all_accepted": 310
+    },
+    "0.9": {
+      "accepted": 12814,
+      "wrong": 2190,
+      "wrong_worlds": 301,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10575,
+      "wrong": 1952,
+      "wrong_worlds": 283,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 1127,
+      "wrong": 392,
+      "wrong_worlds": 71,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8096875,
+    "anchors": 14.8775,
+    "brier": 0.1693563554543557,
+    "0.8": {
+      "accepted": 18789,
+      "wrong": 3510,
+      "wrong_worlds": 353,
+      "all_accepted": 278
+    },
+    "0.9": {
+      "accepted": 16135,
+      "wrong": 2945,
+      "wrong_worlds": 319,
+      "all_accepted": 9
+    },
+    "0.95": {
+      "accepted": 8581,
+      "wrong": 1776,
+      "wrong_worlds": 260,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7144791666666667,
+    "anchors": 0.0,
+    "brier": 0.20422422217514663,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7530208333333334,
+    "anchors": 9.0,
+    "brier": 0.17892314445987917,
+    "0.8": {
+      "accepted": 12258,
+      "wrong": 1769,
+      "wrong_worlds": 327,
+      "all_accepted": 11
+    },
+    "0.9": {
+      "accepted": 8404,
+      "wrong": 981,
+      "wrong_worlds": 193,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1330,
+      "wrong": 219,
+      "wrong_worlds": 59,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7603125,
+    "anchors": 9.0,
+    "brier": 0.18529140921348977,
+    "0.8": {
+      "accepted": 13746,
+      "wrong": 2513,
+      "wrong_worlds": 340,
+      "all_accepted": 44
+    },
+    "0.9": {
+      "accepted": 10231,
+      "wrong": 1707,
+      "wrong_worlds": 263,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2330,
+      "wrong": 816,
+      "wrong_worlds": 147,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 47,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7605208333333333,
+    "anchors": 8.98,
+    "brier": 0.18515956300337508,
+    "0.8": {
+      "accepted": 13745,
+      "wrong": 2508,
+      "wrong_worlds": 340,
+      "all_accepted": 43
+    },
+    "0.9": {
+      "accepted": 10270,
+      "wrong": 1714,
+      "wrong_worlds": 265,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2286,
+      "wrong": 816,
+      "wrong_worlds": 147,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7072395833333334,
+    "anchors": 0.0,
+    "brier": 0.20711469984021694,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8966666666666666,
+    "anchors": 18.0,
+    "brier": 0.07908228251241972,
+    "0.8": {
+      "accepted": 15414,
+      "wrong": 776,
+      "wrong_worlds": 319,
+      "all_accepted": 66
+    },
+    "0.9": {
+      "accepted": 10710,
+      "wrong": 191,
+      "wrong_worlds": 58,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 9941,
+      "wrong": 164,
+      "wrong_worlds": 50,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2254,
+      "wrong": 24,
+      "wrong_worlds": 8,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.9358333333333333,
+    "anchors": 18.0,
+    "brier": 0.05632496393089094,
+    "0.8": {
+      "accepted": 18822,
+      "wrong": 1123,
+      "wrong_worlds": 352,
+      "all_accepted": 340
+    },
+    "0.9": {
+      "accepted": 13109,
+      "wrong": 338,
+      "wrong_worlds": 97,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10482,
+      "wrong": 224,
+      "wrong_worlds": 67,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 899,
+      "wrong": 17,
+      "wrong_worlds": 5,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.9392708333333334,
+    "anchors": 15.11,
+    "brier": 0.05413968933397269,
+    "0.8": {
+      "accepted": 18914,
+      "wrong": 1080,
+      "wrong_worlds": 299,
+      "all_accepted": 314
+    },
+    "0.9": {
+      "accepted": 16264,
+      "wrong": 669,
+      "wrong_worlds": 169,
+      "all_accepted": 19
+    },
+    "0.95": {
+      "accepted": 8699,
+      "wrong": 245,
+      "wrong_worlds": 74,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7072395833333334,
+    "anchors": 0.0,
+    "brier": 0.20711469984021694,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8607291666666667,
+    "anchors": 9.0,
+    "brier": 0.11085409037811018,
+    "0.8": {
+      "accepted": 12972,
+      "wrong": 1028,
+      "wrong_worlds": 313,
+      "all_accepted": 26
+    },
+    "0.9": {
+      "accepted": 9025,
+      "wrong": 433,
+      "wrong_worlds": 108,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1318,
+      "wrong": 18,
+      "wrong_worlds": 7,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8678125,
+    "anchors": 9.0,
+    "brier": 0.10421144258937377,
+    "0.8": {
+      "accepted": 14124,
+      "wrong": 1084,
+      "wrong_worlds": 294,
+      "all_accepted": 50
+    },
+    "0.9": {
+      "accepted": 10578,
+      "wrong": 538,
+      "wrong_worlds": 124,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2006,
+      "wrong": 97,
+      "wrong_worlds": 23,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.86828125,
+    "anchors": 8.95,
+    "brier": 0.10372473198527085,
+    "0.8": {
+      "accepted": 14151,
+      "wrong": 1075,
+      "wrong_worlds": 291,
+      "all_accepted": 52
+    },
+    "0.9": {
+      "accepted": 10707,
+      "wrong": 546,
+      "wrong_worlds": 127,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1921,
+      "wrong": 91,
+      "wrong_worlds": 22,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.64375,
+    "anchors": 0.0,
+    "brier": 0.23241240532799087,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7785416666666667,
+    "anchors": 18.0,
+    "brier": 0.18175393775744808,
+    "0.8": {
+      "accepted": 15414,
+      "wrong": 2879,
+      "wrong_worlds": 399,
+      "all_accepted": 66
+    },
+    "0.9": {
+      "accepted": 10710,
+      "wrong": 1772,
+      "wrong_worlds": 396,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 9941,
+      "wrong": 1637,
+      "wrong_worlds": 389,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2254,
+      "wrong": 358,
+      "wrong_worlds": 214,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8047916666666667,
+    "anchors": 18.0,
+    "brier": 0.17210741672344615,
+    "0.8": {
+      "accepted": 18810,
+      "wrong": 3610,
+      "wrong_worlds": 400,
+      "all_accepted": 338
+    },
+    "0.9": {
+      "accepted": 13102,
+      "wrong": 2208,
+      "wrong_worlds": 399,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10483,
+      "wrong": 1755,
+      "wrong_worlds": 388,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 889,
+      "wrong": 148,
+      "wrong_worlds": 79,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.80734375,
+    "anchors": 15.1175,
+    "brier": 0.17144188994334353,
+    "0.8": {
+      "accepted": 18895,
+      "wrong": 3591,
+      "wrong_worlds": 400,
+      "all_accepted": 311
+    },
+    "0.9": {
+      "accepted": 16231,
+      "wrong": 2887,
+      "wrong_worlds": 400,
+      "all_accepted": 17
+    },
+    "0.95": {
+      "accepted": 8682,
+      "wrong": 1466,
+      "wrong_worlds": 373,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.64375,
+    "anchors": 0.0,
+    "brier": 0.23241240532799087,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7508333333333334,
+    "anchors": 9.0,
+    "brier": 0.1948568222362875,
+    "0.8": {
+      "accepted": 12972,
+      "wrong": 2688,
+      "wrong_worlds": 399,
+      "all_accepted": 26
+    },
+    "0.9": {
+      "accepted": 9025,
+      "wrong": 1687,
+      "wrong_worlds": 388,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1318,
+      "wrong": 220,
+      "wrong_worlds": 151,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7595833333333334,
+    "anchors": 9.0,
+    "brier": 0.19077824764303883,
+    "0.8": {
+      "accepted": 14100,
+      "wrong": 2906,
+      "wrong_worlds": 398,
+      "all_accepted": 50
+    },
+    "0.9": {
+      "accepted": 10563,
+      "wrong": 2016,
+      "wrong_worlds": 393,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2001,
+      "wrong": 377,
+      "wrong_worlds": 188,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7596354166666667,
+    "anchors": 8.95,
+    "brier": 0.19058725342029395,
+    "0.8": {
+      "accepted": 14126,
+      "wrong": 2905,
+      "wrong_worlds": 398,
+      "all_accepted": 51
+    },
+    "0.9": {
+      "accepted": 10697,
+      "wrong": 2034,
+      "wrong_worlds": 393,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1916,
+      "wrong": 362,
+      "wrong_worlds": 179,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7072395833333334,
+    "anchors": 0.0,
+    "brier": 0.20711469984021694,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7879166666666667,
+    "anchors": 18.0,
+    "brier": 0.1732266533238527,
+    "0.8": {
+      "accepted": 15342,
+      "wrong": 2742,
+      "wrong_worlds": 356,
+      "all_accepted": 62
+    },
+    "0.9": {
+      "accepted": 10658,
+      "wrong": 1649,
+      "wrong_worlds": 260,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 9941,
+      "wrong": 1590,
+      "wrong_worlds": 253,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2254,
+      "wrong": 367,
+      "wrong_worlds": 82,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8082291666666667,
+    "anchors": 18.0,
+    "brier": 0.16789704996309354,
+    "0.8": {
+      "accepted": 18732,
+      "wrong": 3519,
+      "wrong_worlds": 381,
+      "all_accepted": 330
+    },
+    "0.9": {
+      "accepted": 13054,
+      "wrong": 2141,
+      "wrong_worlds": 311,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10487,
+      "wrong": 1881,
+      "wrong_worlds": 284,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 939,
+      "wrong": 284,
+      "wrong_worlds": 52,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8115104166666667,
+    "anchors": 15.1275,
+    "brier": 0.16784308667259565,
+    "0.8": {
+      "accepted": 18807,
+      "wrong": 3492,
+      "wrong_worlds": 367,
+      "all_accepted": 299
+    },
+    "0.9": {
+      "accepted": 16179,
+      "wrong": 2895,
+      "wrong_worlds": 326,
+      "all_accepted": 14
+    },
+    "0.95": {
+      "accepted": 8723,
+      "wrong": 1719,
+      "wrong_worlds": 270,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7072395833333334,
+    "anchors": 0.0,
+    "brier": 0.20711469984021694,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7551041666666667,
+    "anchors": 9.0,
+    "brier": 0.17994779703406516,
+    "0.8": {
+      "accepted": 12372,
+      "wrong": 1883,
+      "wrong_worlds": 334,
+      "all_accepted": 13
+    },
+    "0.9": {
+      "accepted": 8613,
+      "wrong": 1081,
+      "wrong_worlds": 206,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1318,
+      "wrong": 229,
+      "wrong_worlds": 56,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7690625,
+    "anchors": 9.0,
+    "brier": 0.17920754391299493,
+    "0.8": {
+      "accepted": 13674,
+      "wrong": 2410,
+      "wrong_worlds": 331,
+      "all_accepted": 37
+    },
+    "0.9": {
+      "accepted": 10317,
+      "wrong": 1641,
+      "wrong_worlds": 260,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2189,
+      "wrong": 704,
+      "wrong_worlds": 130,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 71,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.76921875,
+    "anchors": 8.98,
+    "brier": 0.17899295281175986,
+    "0.8": {
+      "accepted": 13690,
+      "wrong": 2407,
+      "wrong_worlds": 331,
+      "all_accepted": 38
+    },
+    "0.9": {
+      "accepted": 10373,
+      "wrong": 1645,
+      "wrong_worlds": 261,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2160,
+      "wrong": 698,
+      "wrong_worlds": 129,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6959375,
+    "anchors": 0.0,
+    "brier": 0.21162056165383528,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8965104166666666,
+    "anchors": 18.0,
+    "brier": 0.07956614170912049,
+    "0.8": {
+      "accepted": 15768,
+      "wrong": 876,
+      "wrong_worlds": 325,
+      "all_accepted": 74
+    },
+    "0.9": {
+      "accepted": 10731,
+      "wrong": 204,
+      "wrong_worlds": 64,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10079,
+      "wrong": 175,
+      "wrong_worlds": 55,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2184,
+      "wrong": 8,
+      "wrong_worlds": 5,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.9303645833333334,
+    "anchors": 18.0,
+    "brier": 0.059960052532354535,
+    "0.8": {
+      "accepted": 18774,
+      "wrong": 1198,
+      "wrong_worlds": 351,
+      "all_accepted": 330
+    },
+    "0.9": {
+      "accepted": 12817,
+      "wrong": 328,
+      "wrong_worlds": 95,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10488,
+      "wrong": 212,
+      "wrong_worlds": 58,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 1088,
+      "wrong": 9,
+      "wrong_worlds": 4,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "stationary",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.9373958333333333,
+    "anchors": 14.785,
+    "brier": 0.05526244325012838,
+    "0.8": {
+      "accepted": 18912,
+      "wrong": 1108,
+      "wrong_worlds": 284,
+      "all_accepted": 303
+    },
+    "0.9": {
+      "accepted": 16261,
+      "wrong": 685,
+      "wrong_worlds": 164,
+      "all_accepted": 8
+    },
+    "0.95": {
+      "accepted": 8386,
+      "wrong": 204,
+      "wrong_worlds": 59,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6959375,
+    "anchors": 0.0,
+    "brier": 0.21162056165383528,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.86046875,
+    "anchors": 9.0,
+    "brier": 0.11134219721592915,
+    "0.8": {
+      "accepted": 12912,
+      "wrong": 1085,
+      "wrong_worlds": 314,
+      "all_accepted": 17
+    },
+    "0.9": {
+      "accepted": 8785,
+      "wrong": 426,
+      "wrong_worlds": 105,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1267,
+      "wrong": 13,
+      "wrong_worlds": 4,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8674479166666667,
+    "anchors": 9.0,
+    "brier": 0.10547896808521445,
+    "0.8": {
+      "accepted": 14220,
+      "wrong": 1170,
+      "wrong_worlds": 310,
+      "all_accepted": 58
+    },
+    "0.9": {
+      "accepted": 10442,
+      "wrong": 565,
+      "wrong_worlds": 127,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2081,
+      "wrong": 89,
+      "wrong_worlds": 20,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "stationary",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8677083333333333,
+    "anchors": 8.9575,
+    "brier": 0.10552265258543786,
+    "0.8": {
+      "accepted": 14230,
+      "wrong": 1176,
+      "wrong_worlds": 310,
+      "all_accepted": 58
+    },
+    "0.9": {
+      "accepted": 10548,
+      "wrong": 587,
+      "wrong_worlds": 129,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1995,
+      "wrong": 83,
+      "wrong_worlds": 19,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.63390625,
+    "anchors": 0.0,
+    "brier": 0.23633792876881227,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.77390625,
+    "anchors": 18.0,
+    "brier": 0.18454537608721372,
+    "0.8": {
+      "accepted": 15768,
+      "wrong": 3016,
+      "wrong_worlds": 400,
+      "all_accepted": 74
+    },
+    "0.9": {
+      "accepted": 10731,
+      "wrong": 1796,
+      "wrong_worlds": 395,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10079,
+      "wrong": 1666,
+      "wrong_worlds": 395,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2184,
+      "wrong": 319,
+      "wrong_worlds": 216,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7991145833333333,
+    "anchors": 18.0,
+    "brier": 0.17635395701143292,
+    "0.8": {
+      "accepted": 18756,
+      "wrong": 3710,
+      "wrong_worlds": 400,
+      "all_accepted": 327
+    },
+    "0.9": {
+      "accepted": 12807,
+      "wrong": 2190,
+      "wrong_worlds": 399,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10471,
+      "wrong": 1731,
+      "wrong_worlds": 392,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 1088,
+      "wrong": 182,
+      "wrong_worlds": 104,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "local_drift",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8035416666666667,
+    "anchors": 14.815,
+    "brier": 0.1738162307179556,
+    "0.8": {
+      "accepted": 18920,
+      "wrong": 3657,
+      "wrong_worlds": 400,
+      "all_accepted": 310
+    },
+    "0.9": {
+      "accepted": 16226,
+      "wrong": 2936,
+      "wrong_worlds": 400,
+      "all_accepted": 7
+    },
+    "0.95": {
+      "accepted": 8419,
+      "wrong": 1421,
+      "wrong_worlds": 374,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.63390625,
+    "anchors": 0.0,
+    "brier": 0.23633792876881227,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7497395833333333,
+    "anchors": 9.0,
+    "brier": 0.1955918793623285,
+    "0.8": {
+      "accepted": 12912,
+      "wrong": 2738,
+      "wrong_worlds": 399,
+      "all_accepted": 17
+    },
+    "0.9": {
+      "accepted": 8785,
+      "wrong": 1655,
+      "wrong_worlds": 385,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1267,
+      "wrong": 201,
+      "wrong_worlds": 145,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.75328125,
+    "anchors": 9.0,
+    "brier": 0.19437757008230236,
+    "0.8": {
+      "accepted": 14208,
+      "wrong": 3008,
+      "wrong_worlds": 399,
+      "all_accepted": 59
+    },
+    "0.9": {
+      "accepted": 10433,
+      "wrong": 2000,
+      "wrong_worlds": 396,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2073,
+      "wrong": 376,
+      "wrong_worlds": 202,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "local_drift",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7535416666666667,
+    "anchors": 8.9575,
+    "brier": 0.19439524787269363,
+    "0.8": {
+      "accepted": 14212,
+      "wrong": 3009,
+      "wrong_worlds": 399,
+      "all_accepted": 58
+    },
+    "0.9": {
+      "accepted": 10538,
+      "wrong": 2029,
+      "wrong_worlds": 396,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1982,
+      "wrong": 360,
+      "wrong_worlds": 193,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6959375,
+    "anchors": 0.0,
+    "brier": 0.21162056165383528,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7836979166666667,
+    "anchors": 18.0,
+    "brier": 0.1769543310944566,
+    "0.8": {
+      "accepted": 15750,
+      "wrong": 2927,
+      "wrong_worlds": 373,
+      "all_accepted": 73
+    },
+    "0.9": {
+      "accepted": 10741,
+      "wrong": 1714,
+      "wrong_worlds": 278,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10079,
+      "wrong": 1596,
+      "wrong_worlds": 264,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 2184,
+      "wrong": 355,
+      "wrong_worlds": 88,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.80203125,
+    "anchors": 18.0,
+    "brier": 0.17261412977695603,
+    "0.8": {
+      "accepted": 18720,
+      "wrong": 3641,
+      "wrong_worlds": 384,
+      "all_accepted": 320
+    },
+    "0.9": {
+      "accepted": 12779,
+      "wrong": 2132,
+      "wrong_worlds": 312,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 10506,
+      "wrong": 1857,
+      "wrong_worlds": 285,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 1141,
+      "wrong": 330,
+      "wrong_worlds": 63,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "anchor_common",
+    "cost": 4,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.8073958333333333,
+    "anchors": 14.8,
+    "brier": 0.17148070626463574,
+    "0.8": {
+      "accepted": 18863,
+      "wrong": 3577,
+      "wrong_worlds": 368,
+      "all_accepted": 301
+    },
+    "0.9": {
+      "accepted": 16187,
+      "wrong": 2982,
+      "wrong_worlds": 327,
+      "all_accepted": 11
+    },
+    "0.95": {
+      "accepted": 8478,
+      "wrong": 1747,
+      "wrong_worlds": 271,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "repeat",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.6959375,
+    "anchors": 0.0,
+    "brier": 0.21162056165383528,
+    "0.8": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.9": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "uniform",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7550520833333333,
+    "anchors": 9.0,
+    "brier": 0.18026556128887933,
+    "0.8": {
+      "accepted": 12270,
+      "wrong": 1934,
+      "wrong_worlds": 334,
+      "all_accepted": 13
+    },
+    "0.9": {
+      "accepted": 8344,
+      "wrong": 1055,
+      "wrong_worlds": 203,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 1267,
+      "wrong": 240,
+      "wrong_worlds": 61,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "adaptive_anchor",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7652604166666667,
+    "anchors": 9.0,
+    "brier": 0.18109157056637087,
+    "0.8": {
+      "accepted": 13740,
+      "wrong": 2446,
+      "wrong_worlds": 348,
+      "all_accepted": 44
+    },
+    "0.9": {
+      "accepted": 10160,
+      "wrong": 1632,
+      "wrong_worlds": 253,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2239,
+      "wrong": 637,
+      "wrong_worlds": 123,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  },
+  {
+    "seed": 101,
+    "regime": "anchor_common",
+    "cost": 8,
+    "arm": "mixed",
+    "worlds": 400,
+    "budget": 216,
+    "decisions": 19200,
+    "accuracy": 0.7654166666666666,
+    "anchors": 8.9725,
+    "brier": 0.18110352869022972,
+    "0.8": {
+      "accepted": 13745,
+      "wrong": 2448,
+      "wrong_worlds": 348,
+      "all_accepted": 44
+    },
+    "0.9": {
+      "accepted": 10232,
+      "wrong": 1646,
+      "wrong_worlds": 254,
+      "all_accepted": 0
+    },
+    "0.95": {
+      "accepted": 2183,
+      "wrong": 637,
+      "wrong_worlds": 123,
+      "all_accepted": 0
+    },
+    "0.99": {
+      "accepted": 0,
+      "wrong": 0,
+      "wrong_worlds": 0,
+      "all_accepted": 0
+    }
+  }
+]

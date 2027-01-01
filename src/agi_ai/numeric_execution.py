@@ -36,33 +36,59 @@ def execute_with_evidence(
 
     Candidate generation and independent calibration are supplied by the caller.
     The budget counts response calls and excludes calibration.
+    If verification or certification is requested, the final singleton must
+    pass the requested check even when it was reached by active selection.
+    Selection and checking share budget and split alpha when both are needed.
+    Verification responses must be fresh; the caller must justify their
+    independence and representativeness.
     """
+    if budget < 1 or not 0 < alpha < 1:
+        raise ValueError("invalid execution budget")
     if op not in ("+", "-") or not left or len(left) != len(right):
         raise ValueError("operation requires equal, nonempty digit strings")
     if candidates:
         symbols = candidates[0].mapping.symbols
         if any(symbol not in symbols for symbol in left + right):
             raise ValueError("input contains a symbol outside the candidate alphabet")
-        if any(q.left not in symbols or q.right not in symbols for q in queries):
+        if any(q.left not in symbols or q.right not in symbols for q in (*queries, *verification_queries)):
             raise ValueError("probe contains a symbol outside the candidate alphabet")
-    if len({c.mapping for c in candidates}) == 1 and certify_singleton:
-        mapping = candidates[0].mapping
-        certificate = certify_successor(mapping, observe, calibration, budget=budget, alpha=alpha)
-        selected = mapping if certificate.accepted else None
-        selection = ActiveSelection(selected, (), 0, certificate.reason)
-        output = None if selected is None else selected.execute(op, left, right)
-        return NumericExecution(output, selection, certificate=certificate)
-    if len({c.mapping for c in candidates}) == 1 and verification_queries:
-        mapping = candidates[0].mapping
+    check_requested = certify_singleton or bool(verification_queries)
+    if len({c.mapping for c in candidates}) == 1 and check_requested:
+        selection = ActiveSelection(candidates[0].mapping, (), 0, "candidate")
+        check_alpha = alpha
+    else:
+        check_alpha = alpha / 2 if check_requested else alpha
+        selection = select_active_mapping(
+            candidates, queries, observe, calibration, budget=budget, alpha=check_alpha
+        )
+    mapping = selection.mapping
+    if mapping is None:
+        return NumericExecution(None, selection)
+    if check_requested:
+        remaining = budget - selection.observations
+        if remaining < 1:
+            return NumericExecution(None, ActiveSelection(
+                None, selection.probes, selection.observations, "budget_exhausted"
+            ))
+        if certify_singleton:
+            certificate = certify_successor(mapping, observe, calibration,
+                                            budget=remaining, alpha=check_alpha)
+            selected = mapping if certificate.accepted else None
+            checked = ActiveSelection(selected, selection.probes, selection.observations,
+                                      certificate.reason)
+            return NumericExecution(
+                None if selected is None else selected.execute(op, left, right),
+                checked, certificate=certificate,
+            )
         verification = verify_mapping(
-            mapping, verification_queries, observe, calibration, budget=budget, alpha=alpha
+            mapping, verification_queries, observe, calibration,
+            budget=remaining, alpha=check_alpha,
         )
         selected = mapping if verification.accepted else None
-        selection = ActiveSelection(selected, (), 0, verification.reason)
-        output = None if selected is None else selected.execute(op, left, right)
-        return NumericExecution(output, selection, verification)
-    selection = select_active_mapping(
-        candidates, queries, observe, calibration, budget=budget, alpha=alpha
-    )
-    output = None if selection.mapping is None else selection.mapping.execute(op, left, right)
-    return NumericExecution(output, selection)
+        checked = ActiveSelection(selected, selection.probes, selection.observations,
+                                  verification.reason)
+        return NumericExecution(
+            None if selected is None else selected.execute(op, left, right),
+            checked, verification,
+        )
+    return NumericExecution(mapping.execute(op, left, right), selection)
