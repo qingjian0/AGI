@@ -79,6 +79,11 @@ class CognitiveSnapshot:
             raise TypeError("graph must be a CognitiveState")
         if not isinstance(self.world, WorldState):
             raise TypeError("world must be a WorldState")
+        graph = CognitiveState(
+            concepts=tuple(self.graph.concepts),
+            relations=tuple(self.graph.relations),
+        )
+        object.__setattr__(self, "graph", graph)
         evidence = tuple(self.evidence)
         if any(not isinstance(item, EvidenceObservation) for item in evidence):
             raise TypeError("evidence must contain EvidenceObservation values")

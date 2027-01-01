@@ -118,3 +118,20 @@ def test_snapshot_action_transition_updates_only_world_component():
     )
     assert next_state.graph is state.graph
     assert next_state.evidence is state.evidence
+
+
+def test_snapshot_freezes_graph_collections():
+    concepts = [Concept("alice", "Alice"), Concept("paris", "Paris")]
+    relations = [Relation("alice", "lives_in", "paris", 0.8)]
+    original_graph = CognitiveState(concepts=concepts, relations=relations)
+    snapshot = CognitiveSnapshot(graph=original_graph)
+
+    concepts.append(Concept("oslo", "Oslo"))
+    relations.clear()
+
+    assert tuple(item.concept_id for item in snapshot.concepts) == (
+        "alice", "paris"
+    )
+    assert snapshot.relations == (
+        Relation("alice", "lives_in", "paris", 0.8),
+    )
