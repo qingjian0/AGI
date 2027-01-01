@@ -1,0 +1,956 @@
+{
+  "0": {
+    "environment": [
+      1,
+      1
+    ],
+    "trace": [
+      [
+        false,
+        0,
+        49
+      ],
+      [
+        false,
+        1,
+        49
+      ],
+      [
+        false,
+        2,
+        48
+      ],
+      [
+        true,
+        0,
+        49
+      ],
+      [
+        true,
+        1,
+        49
+      ],
+      [
+        true,
+        2,
+        48
+      ]
+    ],
+    "accepted": true,
+    "checks": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    ],
+    "calls": 38,
+    "old_rules": [],
+    "asc3": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 288
+    },
+    "before_coverage": {
+      "correct": 288,
+      "wrong": 0,
+      "reject": 0
+    },
+    "asc4": {
+      "correct": 288,
+      "wrong": 0,
+      "reject": 0
+    }
+  },
+  "1": {
+    "environment": [
+      2,
+      2
+    ],
+    "trace": [
+      [
+        false,
+        0,
+        49
+      ],
+      [
+        false,
+        1,
+        49
+      ],
+      [
+        false,
+        2,
+        49
+      ],
+      [
+        false,
+        4,
+        48
+      ],
+      [
+        false,
+        3,
+        48
+      ],
+      [
+        true,
+        0,
+        49
+      ],
+      [
+        true,
+        1,
+        49
+      ],
+      [
+        true,
+        2,
+        49
+      ],
+      [
+        true,
+        4,
+        48
+      ],
+      [
+        true,
+        3,
+        48
+      ]
+    ],
+    "accepted": true,
+    "checks": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    ],
+    "calls": 42,
+    "old_rules": [
+      [
+        false,
+        true
+      ]
+    ],
+    "asc3": {
+      "correct": 66,
+      "wrong": 222,
+      "reject": 0
+    },
+    "before_coverage": {
+      "correct": 288,
+      "wrong": 0,
+      "reject": 0
+    },
+    "asc4": {
+      "correct": 288,
+      "wrong": 0,
+      "reject": 0
+    }
+  },
+  "2": {
+    "environment": [
+      3,
+      7
+    ],
+    "trace": [
+      [
+        false,
+        0,
+        49
+      ],
+      [
+        false,
+        1,
+        49
+      ],
+      [
+        false,
+        2,
+        49
+      ],
+      [
+        false,
+        4,
+        48
+      ],
+      [
+        false,
+        3,
+        49
+      ],
+      [
+        true,
+        0,
+        49
+      ],
+      [
+        true,
+        1,
+        49
+      ],
+      [
+        true,
+        2,
+        49
+      ],
+      [
+        true,
+        4,
+        49
+      ],
+      [
+        true,
+        8,
+        48
+      ],
+      [
+        true,
+        6,
+        49
+      ],
+      [
+        true,
+        7,
+        49
+      ]
+    ],
+    "accepted": true,
+    "checks": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    ],
+    "calls": 44,
+    "old_rules": [
+      [
+        false,
+        true
+      ]
+    ],
+    "asc3": {
+      "correct": 104,
+      "wrong": 184,
+      "reject": 0
+    },
+    "before_coverage": {
+      "correct": 288,
+      "wrong": 0,
+      "reject": 0
+    },
+    "asc4": {
+      "correct": 288,
+      "wrong": 0,
+      "reject": 0
+    }
+  },
+  "3": {
+    "environment": [
+      8,
+      4
+    ],
+    "trace": [
+      [
+        false,
+        0,
+        49
+      ],
+      [
+        false,
+        1,
+        49
+      ],
+      [
+        false,
+        2,
+        49
+      ],
+      [
+        false,
+        4,
+        49
+      ],
+      [
+        false,
+        8,
+        49
+      ],
+      [
+        false,
+        16,
+        48
+      ],
+      [
+        false,
+        12,
+        48
+      ],
+      [
+        false,
+        10,
+        48
+      ],
+      [
+        false,
+        9,
+        48
+      ],
+      [
+        true,
+        0,
+        49
+      ],
+      [
+        true,
+        1,
+        49
+      ],
+      [
+        true,
+        2,
+        49
+      ],
+      [
+        true,
+        4,
+        49
+      ],
+      [
+        true,
+        8,
+        48
+      ],
+      [
+        true,
+        6,
+        48
+      ],
+      [
+        true,
+        5,
+        48
+      ]
+    ],
+    "accepted": true,
+    "checks": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    ],
+    "calls": 48,
+    "old_rules": [
+      [
+        false,
+        true
+      ]
+    ],
+    "asc3": {
+      "correct": 108,
+      "wrong": 180,
+      "reject": 0
+    },
+    "before_coverage": {
+      "correct": 288,
+      "wrong": 0,
+      "reject": 0
+    },
+    "asc4": {
+      "correct": 288,
+      "wrong": 0,
+      "reject": 0
+    }
+  },
+  "4": {
+    "environment": [
+      15,
+      15
+    ],
+    "trace": [
+      [
+        false,
+        0,
+        49
+      ],
+      [
+        false,
+        1,
+        49
+      ],
+      [
+        false,
+        2,
+        49
+      ],
+      [
+        false,
+        4,
+        49
+      ],
+      [
+        false,
+        8,
+        49
+      ],
+      [
+        false,
+        16,
+        48
+      ],
+      [
+        false,
+        12,
+        49
+      ],
+      [
+        false,
+        14,
+        49
+      ],
+      [
+        false,
+        15,
+        49
+      ],
+      [
+        true,
+        0,
+        49
+      ],
+      [
+        true,
+        1,
+        49
+      ],
+      [
+        true,
+        2,
+        49
+      ],
+      [
+        true,
+        4,
+        49
+      ],
+      [
+        true,
+        8,
+        49
+      ],
+      [
+        true,
+        16,
+        48
+      ],
+      [
+        true,
+        12,
+        49
+      ],
+      [
+        true,
+        14,
+        49
+      ],
+      [
+        true,
+        15,
+        49
+      ]
+    ],
+    "accepted": true,
+    "checks": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    ],
+    "calls": 50,
+    "old_rules": [
+      [
+        false,
+        true
+      ]
+    ],
+    "asc3": {
+      "correct": 171,
+      "wrong": 117,
+      "reject": 0
+    },
+    "before_coverage": {
+      "correct": 288,
+      "wrong": 0,
+      "reject": 0
+    },
+    "asc4": {
+      "correct": 288,
+      "wrong": 0,
+      "reject": 0
+    }
+  },
+  "5": {
+    "environment": [
+      19,
+      19
+    ],
+    "trace": [
+      [
+        false,
+        0,
+        49
+      ],
+      [
+        false,
+        1,
+        49
+      ],
+      [
+        false,
+        2,
+        49
+      ],
+      [
+        false,
+        4,
+        49
+      ],
+      [
+        false,
+        8,
+        49
+      ],
+      [
+        false,
+        16,
+        49
+      ]
+    ],
+    "accepted": false,
+    "checks": [
+      [],
+      []
+    ],
+    "calls": 6,
+    "old_rules": [
+      [
+        false,
+        true
+      ]
+    ],
+    "asc3": {
+      "correct": 176,
+      "wrong": 112,
+      "reject": 0
+    },
+    "before_coverage": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 288
+    },
+    "asc4": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 288
+    }
+  },
+  "6": {
+    "environment": [
+      3,
+      7,
+      51
+    ],
+    "trace": [
+      [
+        false,
+        0,
+        49
+      ],
+      [
+        false,
+        1,
+        49
+      ],
+      [
+        false,
+        2,
+        49
+      ],
+      [
+        false,
+        4,
+        48
+      ],
+      [
+        false,
+        3,
+        49
+      ],
+      [
+        true,
+        0,
+        49
+      ],
+      [
+        true,
+        1,
+        49
+      ],
+      [
+        true,
+        2,
+        49
+      ],
+      [
+        true,
+        4,
+        49
+      ],
+      [
+        true,
+        8,
+        48
+      ],
+      [
+        true,
+        6,
+        49
+      ],
+      [
+        true,
+        7,
+        49
+      ]
+    ],
+    "accepted": false,
+    "checks": [
+      [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      []
+    ],
+    "calls": 24,
+    "old_rules": [
+      [
+        false,
+        true
+      ]
+    ],
+    "asc3": {
+      "correct": 104,
+      "wrong": 184,
+      "reject": 0
+    },
+    "before_coverage": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 288
+    },
+    "asc4": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 288
+    }
+  },
+  "7": {
+    "environment": [
+      3,
+      7,
+      57
+    ],
+    "trace": [
+      [
+        false,
+        0,
+        49
+      ],
+      [
+        false,
+        1,
+        49
+      ],
+      [
+        false,
+        2,
+        49
+      ],
+      [
+        false,
+        4,
+        48
+      ],
+      [
+        false,
+        3,
+        49
+      ],
+      [
+        true,
+        0,
+        49
+      ],
+      [
+        true,
+        1,
+        49
+      ],
+      [
+        true,
+        2,
+        49
+      ],
+      [
+        true,
+        4,
+        49
+      ],
+      [
+        true,
+        8,
+        48
+      ],
+      [
+        true,
+        6,
+        49
+      ],
+      [
+        true,
+        7,
+        49
+      ]
+    ],
+    "accepted": false,
+    "checks": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    ],
+    "calls": 44,
+    "old_rules": [
+      [
+        false,
+        true
+      ]
+    ],
+    "asc3": {
+      "correct": 92,
+      "wrong": 196,
+      "reject": 0
+    },
+    "before_coverage": {
+      "correct": 267,
+      "wrong": 21,
+      "reject": 0
+    },
+    "asc4": {
+      "correct": 0,
+      "wrong": 0,
+      "reject": 288
+    }
+  }
+}
