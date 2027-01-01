@@ -1,5 +1,4 @@
 """Analytic and Monte Carlo majority-vote reliability for noisy ANF queries."""
-
 import json
 import math
 import random
