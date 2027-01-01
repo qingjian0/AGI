@@ -39,3 +39,28 @@ def test_fresh_calibration():
     x[:, :, 3] = torch.tensor([0.25, 0.75, 0.75])
     assert model.calibrated_votes(x, torch.tensor([[0, 1, 1]])).argmax(1).item() == 1
     assert x[0, 0, 3] == 0.25
+
+
+def test_suffix_memory_is_frozen_and_backs_off():
+    from agi_ai.unified import SuffixMemory
+
+    store = SuffixMemory([b"abcdefghx", b"abcdefghx", b"abcdefgiy"])
+    size = len(store.counts)
+    p = store.read(torch.tensor([list(b"abcdefgh"), list(b"zzzzzzzz")]))
+    assert len(store.counts) == size
+    assert torch.allclose(p.sum(1), torch.ones(2))
+    assert p[0, 120] > p[1, 120]
+    assert abs(p[1, 120].item() - 2 / 3) < 1e-6
+
+
+def test_hybrid_can_reach_unseen_bytes():
+    from agi_ai.unified import HybridModel
+
+    model = HybridModel()
+    x = torch.zeros(2, 64, 5)
+    v = torch.zeros(2, 64, dtype=torch.long)
+    p = model(x, v, 256)
+    assert (p > 0).all()
+    assert torch.allclose(p.sum(1), torch.ones(2))
+    (-p[:, 42].log().mean()).backward()
+    assert model.context[0].weight.grad.abs().sum() > 0

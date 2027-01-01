@@ -8,7 +8,7 @@ from time import perf_counter
 import torch
 
 from agi_ai.evidence_calibration import EvidenceCalibration
-from agi_ai.unified import UnifiedModel
+from agi_ai.unified import HybridModel, SuffixMemory, UnifiedModel
 
 
 def memory(n):
@@ -56,10 +56,10 @@ def evidence(n, shift=False):
     return x, v, 2, y, calibration
 
 
-def code(files):
+def code(files, root=Path("src/agi_ai")):
     rows = []
     for file in files:
-        data = torch.tensor(list(Path("src/agi_ai", file + ".py").read_bytes()))
+        data = torch.tensor(list((root / (file + ".py")).read_bytes()))
         windows = data.unfold(0, 69, 1)
         contexts = windows.unfold(1, 5, 1)
         x = torch.zeros(len(windows), 64, 5)
@@ -105,10 +105,18 @@ def rollout(model):
     return torch.tensor(scores).mean(0).tolist()
 
 
-def run(seed, steps, width, device, train, test, output):
+def run(seed, steps, width, device, train, test, output, hybrid=False, banks=None):
     torch.manual_seed(seed)
-    model = UnifiedModel(width).to(device)
+    factory = HybridModel if hybrid else UnifiedModel
+    if hybrid:
+        UnifiedModel(width)
+        paired_rng = torch.get_rng_state()
+        torch.manual_seed(seed)
+    model = factory(width).to(device)
+    if hybrid:
+        torch.set_rng_state(paired_rng)
     optimizer = torch.optim.Adam(model.parameters(), lr=0.025)
+
     start = perf_counter()
     for _ in range(steps):
         losses = []
@@ -139,6 +147,34 @@ def run(seed, steps, width, device, train, test, output):
                 metrics["fixed" if fixed else "trained"] = (guess == y).float().mean().item()
             metrics["wrong_confident"] = ((guess != y) & (conf >= 0.9)).float().mean().item()
             metrics["coverage90"] = (conf >= 0.9).float().mean().item()
+            if name == "code" and banks:
+                result["long_memory"] = {}
+                for label, (dataset, prior) in banks.items():
+                    xx, vv, _, yy = dataset
+                    local, gen, _ = model.components(xx, vv)
+                    result["long_memory"][label] = {"n": len(yy)}
+                    for method, dist in (
+                        ("suffix", prior),
+                        ("local", local),
+                        ("equal", (local + gen) / 2),
+                        ("fusion", model.fuse(prior, local, gen)),
+                    ):
+                        result["long_memory"][label][method] = int((dist.argmax(1) == yy).sum())
+            if name == "code" and hybrid:
+                result["code_breakdown"] = breakdown(model, data)
+                result["transfer_tests"] = breakdown(
+                    model,
+                    code(
+                        [
+                            "test_cognition",
+                            "test_composition",
+                            "test_world_model",
+                            "test_numeric_cognition",
+                            "test_evidence_calibration",
+                        ],
+                        Path("tests"),
+                    ),
+                )
             if name in ("normal", "shift"):
                 cal = EvidenceCalibration.fit(tuple("abcde"), tuple(map(tuple, data[4].tolist())))
                 probs = torch.tensor([cal.posterior(tuple(row)) for row in data[1].bool().tolist()])
@@ -172,9 +208,25 @@ def run(seed, steps, width, device, train, test, output):
     if seed == 0:
         path = output / "weights.json"
         path.write_text(json.dumps({k: v.tolist() for k, v in model.state_dict().items()}))
-        copy = UnifiedModel(width)
+        copy = factory(width)
         copy.load_state_dict({k: torch.tensor(v) for k, v in json.loads(path.read_text()).items()})
         assert torch.equal(predict(copy, test)[0], predict(model, test)[0])
+    return result
+
+
+def breakdown(model, data):
+    x, v, _, y = data
+    local, generated, gate = model.components(x, v)
+    hit = (v == y[:, None]).any(1)
+    result = {"n": len(y), "copyable": int(hit.sum())}
+    for label, p in [
+        ("local", local),
+        ("generated", generated),
+        ("equal", (local + generated) / 2),
+        ("hybrid", torch.lerp(local, generated, gate)),
+    ]:
+        right = p.argmax(1) == y
+        result[label] = [int(right.sum()), int(right[~hit].sum())]
     return result
 
 
@@ -184,16 +236,36 @@ def main():
     parser.add_argument("--steps", type=int, default=160)
     parser.add_argument("--seeds", type=int, default=10)
     parser.add_argument("--width", type=int, default=16)
-    parser.add_argument("--output", type=Path, default=Path("experiments/unified"))
+    parser.add_argument("--output", type=Path, default=None)
+    parser.add_argument("--hybrid", action="store_true")
     args = parser.parse_args()
+    if args.output is None:
+        args.output = Path("experiments/hybrid" if args.hybrid else "experiments/unified")
     if min(args.steps, args.width, args.seeds) < 1:
         parser.error("positive budgets required")
     torch.set_num_threads(1)
     args.output.mkdir(exist_ok=True, parents=True)
     train = code(["cognition", "composition", "world_model", "numeric_cognition"])
     test = code(["evidence_calibration"])
+    banks = {}
+    if args.hybrid:
+        store = SuffixMemory(
+            bytes(row) for row in torch.cat((train[1][:, -8:], train[3][:, None]), 1).tolist()
+        )
+        transfer = code(
+            [
+                "test_cognition",
+                "test_composition",
+                "test_world_model",
+                "test_numeric_cognition",
+                "test_evidence_calibration",
+            ],
+            Path("tests"),
+        )
+        for label, data in (("code", test), ("tests", transfer), ("init", code(["__init__"]))):
+            banks[label] = (data, store.read(data[1]))
     runs = [
-        run(i, args.steps, args.width, args.device, train, test, args.output)
+        run(i, args.steps, args.width, args.device, train, test, args.output, args.hybrid, banks)
         for i in range(args.seeds)
     ]
     report = {
