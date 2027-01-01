@@ -1,0 +1,106 @@
+{
+  "stable": {
+    "cold": {
+      "hits": 0,
+      "episodes": 768,
+      "actions": 14733,
+      "revisits": 1665,
+      "solved": 768,
+      "corrections": 0,
+      "invalidations": 0,
+      "binding_resets": 0
+    },
+    "fixed": {
+      "hits": 234,
+      "episodes": 768,
+      "actions": 14069,
+      "revisits": 1488,
+      "solved": 768,
+      "corrections": 0,
+      "invalidations": 0,
+      "binding_resets": 0
+    },
+    "lru": {
+      "hits": 417,
+      "episodes": 768,
+      "actions": 13644,
+      "revisits": 1397,
+      "solved": 768,
+      "corrections": 0,
+      "invalidations": 0,
+      "binding_resets": 0
+    },
+    "decay": {
+      "hits": 398,
+      "episodes": 768,
+      "actions": 13785,
+      "revisits": 1441,
+      "solved": 768,
+      "corrections": 0,
+      "invalidations": 0,
+      "binding_resets": 0
+    },
+    "all": {
+      "hits": 672,
+      "episodes": 768,
+      "actions": 12882,
+      "revisits": 1191,
+      "solved": 768,
+      "corrections": 0,
+      "invalidations": 0,
+      "binding_resets": 0
+    }
+  },
+  "shift": {
+    "cold": {
+      "hits": 0,
+      "episodes": 768,
+      "actions": 15617,
+      "revisits": 2779,
+      "solved": 768,
+      "corrections": 0,
+      "invalidations": 0,
+      "binding_resets": 729
+    },
+    "fixed": {
+      "hits": 234,
+      "episodes": 768,
+      "actions": 15339,
+      "revisits": 2699,
+      "solved": 768,
+      "corrections": 318,
+      "invalidations": 5,
+      "binding_resets": 725
+    },
+    "lru": {
+      "hits": 417,
+      "episodes": 768,
+      "actions": 15168,
+      "revisits": 2657,
+      "solved": 768,
+      "corrections": 656,
+      "invalidations": 14,
+      "binding_resets": 725
+    },
+    "decay": {
+      "hits": 398,
+      "episodes": 768,
+      "actions": 15265,
+      "revisits": 2684,
+      "solved": 768,
+      "corrections": 439,
+      "invalidations": 8,
+      "binding_resets": 726
+    },
+    "all": {
+      "hits": 672,
+      "episodes": 768,
+      "actions": 14862,
+      "revisits": 2568,
+      "solved": 768,
+      "corrections": 927,
+      "invalidations": 24,
+      "binding_resets": 721
+    }
+  }
+}
