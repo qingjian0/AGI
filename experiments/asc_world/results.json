@@ -1,0 +1,92 @@
+{
+  "stable": {
+    "frozen": {
+      "success": 256,
+      "actions": 3198,
+      "errors": 0,
+      "resets": 0,
+      "optimal": 256
+    },
+    "adaptive": {
+      "success": 256,
+      "actions": 3198,
+      "errors": 0,
+      "resets": 0,
+      "optimal": 256
+    },
+    "cold": {
+      "success": 256,
+      "actions": 4059,
+      "errors": 615,
+      "resets": 0,
+      "optimal": 0
+    },
+    "random": {
+      "success": 208,
+      "actions": 4430,
+      "errors": 521,
+      "resets": 0,
+      "optimal": 0
+    }
+  },
+  "changed": {
+    "frozen": {
+      "success": 4,
+      "actions": 5214,
+      "errors": 4730,
+      "resets": 0,
+      "optimal": 4
+    },
+    "adaptive": {
+      "success": 256,
+      "actions": 4057,
+      "errors": 667,
+      "resets": 252,
+      "optimal": 4
+    },
+    "cold": {
+      "success": 256,
+      "actions": 4006,
+      "errors": 592,
+      "resets": 0,
+      "optimal": 0
+    },
+    "random": {
+      "success": 213,
+      "actions": 4433,
+      "errors": 534,
+      "resets": 0,
+      "optimal": 0
+    }
+  },
+  "midway": {
+    "frozen": {
+      "success": 7,
+      "actions": 5190,
+      "errors": 3380,
+      "resets": 0,
+      "optimal": 7
+    },
+    "adaptive": {
+      "success": 256,
+      "actions": 4042,
+      "errors": 557,
+      "resets": 249,
+      "optimal": 7
+    },
+    "cold": {
+      "success": 229,
+      "actions": 4814,
+      "errors": 1170,
+      "resets": 248,
+      "optimal": 0
+    },
+    "random": {
+      "success": 134,
+      "actions": 5026,
+      "errors": 1012,
+      "resets": 240,
+      "optimal": 0
+    }
+  }
+}
