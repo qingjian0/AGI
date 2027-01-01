@@ -261,7 +261,11 @@ def main():
     parser.add_argument("--output", type=Path, default=None)
     parser.add_argument("--hybrid", action="store_true")
     parser.add_argument("--routing", action="store_true")
+    parser.add_argument("--compact", action="store_true")
     args = parser.parse_args()
+    if args.compact:
+        args.hybrid = True
+        args.output = args.output or Path("experiments/compact_run")
     if args.routing:
         args.hybrid = True
         args.output = args.output or Path("experiments/routing")
@@ -275,7 +279,10 @@ def main():
     test = code(["evidence_calibration"])
     banks = {}
     if args.hybrid:
-        store = SuffixMemory(
+        from agi_ai.compact import CompactMemory
+
+        factory = CompactMemory if args.compact else SuffixMemory
+        store = factory(
             bytes(row) for row in torch.cat((train[1][:, -8:], train[3][:, None]), 1).tolist()
         )
         transfer = code(
