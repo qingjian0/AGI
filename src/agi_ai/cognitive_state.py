@@ -6,8 +6,10 @@ independence or collapse conflicting observations into a probability.
 """
 from __future__ import annotations
 
+import json
 from dataclasses import dataclass, field
 from math import isfinite
+from typing import ClassVar
 
 from agi_ai.cognition import CognitiveState, Concept, Relation
 from agi_ai.world_model import ActionSchema, WorldState
@@ -69,6 +71,8 @@ class CognitiveSnapshot:
     common serializable boundary for later memory, planning, calibration, and
     learning adapters without imposing a single model or inference rule.
     """
+
+    SCHEMA_VERSION: ClassVar[int] = 1
 
     graph: CognitiveState = field(default_factory=CognitiveState)
     world: WorldState = field(default_factory=WorldState)
@@ -156,6 +160,121 @@ class CognitiveSnapshot:
             world=action.apply(self.world),
             evidence=self.evidence,
         )
+
+    def to_dict(self) -> dict[str, object]:
+        """Return a JSON-safe, versioned representation with stable field order."""
+        return {
+            "schema_version": self.SCHEMA_VERSION,
+            "graph": {
+                "concepts": [
+                    {
+                        "concept_id": concept.concept_id,
+                        "label": concept.label,
+                        "features": list(concept.features),
+                    }
+                    for concept in self.graph.concepts
+                ],
+                "relations": [
+                    {
+                        "source_id": relation.source_id,
+                        "relation_type": relation.relation_type,
+                        "target_id": relation.target_id,
+                        "confidence": relation.confidence,
+                    }
+                    for relation in self.graph.relations
+                ],
+            },
+            "world": {"facts": sorted(self.world.facts)},
+            "evidence": [
+                {
+                    "evidence_id": item.evidence_id,
+                    "claim": {
+                        "subject_id": item.claim.subject_id,
+                        "relation_type": item.claim.relation_type,
+                        "object_id": item.claim.object_id,
+                    },
+                    "source_id": item.source_id,
+                    "supports": item.supports,
+                    "confidence": item.confidence,
+                    "observed_at": item.observed_at,
+                    "source_version": item.source_version,
+                    "verification_id": item.verification_id,
+                }
+                for item in self.evidence
+            ],
+        }
+
+    def to_json(self) -> str:
+        """Serialize canonically for storage, hashing, and reproducible replay."""
+        return json.dumps(self.to_dict(), sort_keys=True, separators=(",", ":"))
+
+    @classmethod
+    def from_dict(cls, payload: object) -> CognitiveSnapshot:
+        """Build a validated snapshot from schema-versioned JSON-compatible data."""
+        if not isinstance(payload, dict):
+            raise TypeError("snapshot payload must be a dictionary")
+        if payload.get("schema_version") != cls.SCHEMA_VERSION:
+            raise ValueError("unsupported cognitive snapshot schema version")
+
+        try:
+            graph_payload = payload["graph"]
+            world_payload = payload["world"]
+            if not isinstance(graph_payload, dict) or not isinstance(world_payload, dict):
+                raise TypeError("graph and world payloads must be dictionaries")
+            concepts = tuple(
+                Concept(
+                    concept_id=row["concept_id"],
+                    label=row["label"],
+                    features=tuple(row.get("features", ())),
+                )
+                for row in graph_payload["concepts"]
+            )
+            relations = tuple(
+                Relation(
+                    source_id=row["source_id"],
+                    relation_type=row["relation_type"],
+                    target_id=row["target_id"],
+                    confidence=row.get("confidence", 1.0),
+                )
+                for row in graph_payload["relations"]
+            )
+            evidence = tuple(
+                EvidenceObservation(
+                    evidence_id=row["evidence_id"],
+                    claim=ClaimKey(
+                        subject_id=row["claim"]["subject_id"],
+                        relation_type=row["claim"]["relation_type"],
+                        object_id=row["claim"]["object_id"],
+                    ),
+                    source_id=row["source_id"],
+                    supports=row["supports"],
+                    confidence=row.get("confidence", 1.0),
+                    observed_at=row.get("observed_at", 0),
+                    source_version=row.get("source_version"),
+                    verification_id=row.get("verification_id"),
+                )
+                for row in payload["evidence"]
+            )
+            return cls(
+                graph=CognitiveState(concepts=concepts, relations=relations),
+                world=WorldState(frozenset(world_payload["facts"])),
+                evidence=evidence,
+            )
+        except (KeyError, TypeError) as error:
+            raise ValueError("invalid cognitive snapshot payload") from error
+
+    @classmethod
+    def from_json(cls, value: str) -> CognitiveSnapshot:
+        """Parse and validate a versioned snapshot JSON document."""
+        if not isinstance(value, str):
+            raise TypeError("snapshot JSON must be a string")
+        try:
+            payload = json.loads(value)
+        except json.JSONDecodeError as error:
+            raise ValueError("invalid cognitive snapshot JSON") from error
+        return cls.from_dict(payload)
+
+
 
 
 __all__ = [

@@ -135,3 +135,22 @@ def test_snapshot_freezes_graph_collections():
     assert snapshot.relations == (
         Relation("alice", "lives_in", "paris", 0.8),
     )
+
+
+def test_snapshot_json_roundtrip_is_canonical():
+    state = sample_snapshot()
+    encoded = state.to_json()
+    restored = CognitiveSnapshot.from_json(encoded)
+
+    assert restored == state
+    assert restored.to_json() == encoded
+    assert restored.to_dict()["schema_version"] == CognitiveSnapshot.SCHEMA_VERSION
+
+
+def test_snapshot_parser_rejects_unknown_schema_and_invalid_json():
+    with pytest.raises(ValueError, match="schema version"):
+        CognitiveSnapshot.from_dict({"schema_version": 999})
+    with pytest.raises(ValueError, match="invalid cognitive snapshot JSON"):
+        CognitiveSnapshot.from_json("{not-json")
+    with pytest.raises(TypeError, match="must be a string"):
+        CognitiveSnapshot.from_json(object())

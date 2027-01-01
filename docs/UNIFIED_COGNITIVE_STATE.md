@@ -16,7 +16,7 @@ not average evidence, infer source independence, or convert an observation's
 confidence into a calibrated truth probability. Those are separate learning
 and calibration operations. Existing modules continue to work independently;
 this contract is a stable integration boundary, not a completed unified AGI
-model and not a learned memory or world model.
+model and not a learned memory or world model. Schema version 1 provides canonical JSON serialization and validated round-trip reconstruction; graph collections and evidence records are defensively frozen at the boundary.
 
 Run the focused contract tests with:
 
