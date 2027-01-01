@@ -1,0 +1,29 @@
+{
+  "distance": [
+    "add",
+    "copy",
+    [
+      "gap",
+      "old",
+      "new"
+    ]
+  ],
+  "upper": [
+    "add",
+    "copy",
+    [
+      "max",
+      "old",
+      "new"
+    ]
+  ],
+  "lower": [
+    "add",
+    2,
+    [
+      "min",
+      "old",
+      "new"
+    ]
+  ]
+}

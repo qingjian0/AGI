@@ -1,0 +1,61 @@
+{
+  "programs": 651,
+  "test": 60,
+  "train": 120,
+  "distance": {
+    "probes": 24,
+    "remaining": 1,
+    "random_unique": 3,
+    "asc6": {
+      "correct": 4,
+      "solved": 240,
+      "tasks": 360,
+      "actions": 471
+    },
+    "asc7": {
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 576
+    }
+  },
+  "upper": {
+    "probes": 24,
+    "remaining": 1,
+    "random_unique": 3,
+    "asc6": {
+      "correct": 13,
+      "solved": 294,
+      "tasks": 360,
+      "actions": 450
+    },
+    "asc7": {
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 498
+    }
+  },
+  "lower": {
+    "probes": 24,
+    "remaining": 1,
+    "random_unique": 13,
+    "asc6": {
+      "correct": 10,
+      "solved": 289,
+      "tasks": 360,
+      "actions": 519
+    },
+    "asc7": {
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 582
+    }
+  },
+  "outside": {
+    "probes": 12,
+    "remaining": 0,
+    "random_unique": 0
+  }
+}
