@@ -172,3 +172,130 @@ class PairwiseDependencyModel:
             if edge.left == a and edge.right == b:
                 return edge.correlation
         return 0.0
+
+
+
+@dataclass(frozen=True, slots=True)
+class AnchorOutcome:
+    """Agreement with a delayed, independently grounded anchor observation."""
+
+    episode_id: str
+    issued_tick: int
+    verified_tick: int
+    agreement: bool
+    anchor_id: str
+    independently_grounded: bool
+
+    def __post_init__(self) -> None:
+        if not self.episode_id.strip() or not self.anchor_id.strip():
+            raise ValueError("episode_id and anchor_id must not be empty")
+        if self.issued_tick < 0 or self.verified_tick < self.issued_tick:
+            raise ValueError("verification cannot precede the issued tick")
+        if type(self.agreement) is not bool or type(self.independently_grounded) is not bool:
+            raise ValueError("agreement and grounding flags must be Boolean")
+        if not self.independently_grounded:
+            raise ValueError("anchor outcome must be independently grounded")
+
+
+@dataclass(frozen=True, slots=True)
+class DriftDecision:
+    """One fixed-block exact-binomial drift decision."""
+
+    tick: int
+    sample_size: int
+    agreements: int
+    p_value: float
+    detected: bool
+    baseline_agreement: float
+    direction: str
+
+
+class DelayedAnchorDriftMonitor:
+    """One-shot fixed-block drift detector using only verified anchor outcomes.
+
+    The monitor does not inspect an outcome before its verified_tick. It uses
+    an exact binomial tail under a frozen baseline agreement probability.
+    Anchor independence and baseline stationarity are external assumptions.
+    """
+
+    def __init__(
+        self,
+        baseline_agreement: float,
+        *,
+        sample_size: int = 21,
+        false_alarm_alpha: float = 0.01,
+        direction: str = "lower",
+    ) -> None:
+        if not isfinite(baseline_agreement) or not 0.0 < baseline_agreement < 1.0:
+            raise ValueError("baseline_agreement must be finite and in (0, 1)")
+        if sample_size < 1:
+            raise ValueError("sample_size must be positive")
+        if not isfinite(false_alarm_alpha) or not 0.0 < false_alarm_alpha < 1.0:
+            raise ValueError("false_alarm_alpha must be finite and in (0, 1)")
+        if direction not in ("lower", "upper"):
+            raise ValueError("direction must be 'lower' or 'upper'")
+        self.baseline_agreement = baseline_agreement
+        self.sample_size = sample_size
+        self.false_alarm_alpha = false_alarm_alpha
+        self.direction = direction
+        self._pending: list[AnchorOutcome] = []
+        self._seen: set[str] = set()
+        self._verified: list[AnchorOutcome] = []
+        self._last_tick = -1
+        self._decision: DriftDecision | None = None
+
+    @property
+    def pending_count(self) -> int:
+        return len(self._pending)
+
+    @property
+    def verified_count(self) -> int:
+        return len(self._verified)
+
+    def submit(self, outcome: AnchorOutcome) -> None:
+        """Queue an outcome; its label is unavailable until advance reaches its tick."""
+        if outcome.episode_id in self._seen:
+            raise ValueError("duplicate anchor episode")
+        self._seen.add(outcome.episode_id)
+        self._pending.append(outcome)
+
+    def advance(self, tick: int) -> DriftDecision | None:
+        """Reveal due anchor labels and decide once the first full block is ready."""
+        if tick < self._last_tick:
+            raise ValueError("monitor ticks must be monotonic")
+        self._last_tick = tick
+        if self._decision is not None:
+            return self._decision
+        due = sorted(
+            (item for item in self._pending if item.verified_tick <= tick),
+            key=lambda item: (item.verified_tick, item.issued_tick, item.episode_id),
+        )
+        due_ids = {item.episode_id for item in due}
+        self._pending = [item for item in self._pending if item.episode_id not in due_ids]
+        self._verified.extend(due)
+        if len(self._verified) < self.sample_size:
+            return None
+        block = self._verified[:self.sample_size]
+        agreements = sum(item.agreement for item in block)
+        n = self.sample_size
+        p = self.baseline_agreement
+        if self.direction == "lower":
+            p_value = sum(
+                comb(n, k) * p**k * (1.0 - p) ** (n - k)
+                for k in range(agreements + 1)
+            )
+        else:
+            p_value = sum(
+                comb(n, k) * p**k * (1.0 - p) ** (n - k)
+                for k in range(agreements, n + 1)
+            )
+        self._decision = DriftDecision(
+            tick=tick,
+            sample_size=n,
+            agreements=agreements,
+            p_value=min(1.0, p_value),
+            detected=p_value <= self.false_alarm_alpha,
+            baseline_agreement=p,
+            direction=self.direction,
+        )
+        return self._decision
