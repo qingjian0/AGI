@@ -1,0 +1,60 @@
+{
+  "(3, 7)": {
+    "literal": 3,
+    "copy": 7,
+    "overrides": []
+  },
+  "(3, 7, 51)": {
+    "literal": 3,
+    "copy": 7,
+    "overrides": [
+      [
+        51,
+        false,
+        0
+      ],
+      [
+        51,
+        true,
+        0
+      ]
+    ]
+  },
+  "(3, 7, 57)": {
+    "literal": 3,
+    "copy": 7,
+    "overrides": [
+      [
+        57,
+        false,
+        0
+      ],
+      [
+        57,
+        true,
+        0
+      ]
+    ]
+  },
+  "(8, 4, 53)": {
+    "literal": 8,
+    "copy": 4,
+    "overrides": [
+      [
+        53,
+        false,
+        0
+      ],
+      [
+        53,
+        true,
+        0
+      ]
+    ]
+  },
+  "context": {
+    "literal": 3,
+    "copy": 7,
+    "overrides": []
+  }
+}

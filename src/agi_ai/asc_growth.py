@@ -21,6 +21,9 @@ class Propagation:
         if any(type(n) is not int or n < 0 for n in (self.literal, self.copy)):
             raise ValueError("expected nonnegative propagation depths")
 
+    def radius(self, value, copy):
+        return self.copy if copy else self.literal
+
     def execute(self, probe):
         """Copy current values, replacing previous inbound links on every write."""
         values, children, parent = {}, {}, {}
@@ -28,7 +31,8 @@ class Propagation:
             if dst in parent:
                 children[parent.pop(dst)].remove(dst)
             if src.isdigit() and len(src) == 1:
-                value, limit = src[0], self.literal
+                value = src[0]
+                limit = self.radius(value, False)
             else:
                 if src not in values:
                     return None
@@ -37,7 +41,8 @@ class Propagation:
                     node = parent[node]
                 if node == dst:
                     return None
-                value, limit = values[src], self.copy
+                value = values[src]
+                limit = self.radius(value, True)
                 parent[dst] = src
                 children.setdefault(src, set()).add(dst)
             values[dst] = value
