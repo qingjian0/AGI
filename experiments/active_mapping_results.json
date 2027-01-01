@@ -1,0 +1,50 @@
+[
+  {
+    "noise": 0,
+    "trials": 100,
+    "selected": 100,
+    "correct": 100,
+    "mean_response_calls": 19.36,
+    "mean_calibration_calls": 256.0
+  },
+  {
+    "noise": 0.05,
+    "trials": 100,
+    "selected": 100,
+    "correct": 100,
+    "mean_response_calls": 26.18,
+    "mean_calibration_calls": 256.0
+  },
+  {
+    "noise": 0.1,
+    "trials": 100,
+    "selected": 100,
+    "correct": 100,
+    "mean_response_calls": 37.26,
+    "mean_calibration_calls": 256.0
+  },
+  {
+    "noise": 0.2,
+    "trials": 100,
+    "selected": 100,
+    "correct": 100,
+    "mean_response_calls": 88.6,
+    "mean_calibration_calls": 471.04
+  },
+  {
+    "noise": 0.3,
+    "trials": 100,
+    "selected": 100,
+    "correct": 100,
+    "mean_response_calls": 132.94,
+    "mean_calibration_calls": 3993.6
+  },
+  {
+    "noise": 0.45,
+    "trials": 100,
+    "selected": 0,
+    "correct": 0,
+    "mean_response_calls": 0.0,
+    "mean_calibration_calls": 16384.0
+  }
+]
