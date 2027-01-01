@@ -1,0 +1,1971 @@
+{
+  "probe_2000": {
+    "independent_1_mixed": [
+      0.0815,
+      0.874,
+      0.0445
+    ],
+    "independent_1_random": [
+      0.3655,
+      0.0785,
+      0.556
+    ],
+    "independent_1_disagree": [
+      0.808,
+      0.192,
+      0.0
+    ],
+    "independent_3_mixed": [
+      0.0815,
+      0.874,
+      0.0445
+    ],
+    "independent_3_random": [
+      0.641,
+      0.1025,
+      0.2565
+    ],
+    "independent_3_disagree": [
+      0.8935,
+      0.1065,
+      0.0
+    ],
+    "independent_5_mixed": [
+      0.0815,
+      0.874,
+      0.0445
+    ],
+    "independent_5_random": [
+      0.737,
+      0.088,
+      0.175
+    ],
+    "independent_5_disagree": [
+      0.9395,
+      0.0605,
+      0.0
+    ],
+    "independent_9_mixed": [
+      0.0815,
+      0.874,
+      0.0445
+    ],
+    "independent_9_random": [
+      0.8545,
+      0.0605,
+      0.085
+    ],
+    "independent_9_disagree": [
+      0.9805,
+      0.0195,
+      0.0
+    ],
+    "shared_1_mixed": [
+      0.0815,
+      0.874,
+      0.0445
+    ],
+    "shared_1_random": [
+      0.3655,
+      0.0785,
+      0.556
+    ],
+    "shared_1_disagree": [
+      0.808,
+      0.192,
+      0.0
+    ],
+    "shared_3_mixed": [
+      0.0815,
+      0.874,
+      0.0445
+    ],
+    "shared_3_random": [
+      0.677,
+      0.159,
+      0.164
+    ],
+    "shared_3_disagree": [
+      0.808,
+      0.192,
+      0.0
+    ],
+    "shared_5_mixed": [
+      0.0815,
+      0.874,
+      0.0445
+    ],
+    "shared_5_random": [
+      0.762,
+      0.1815,
+      0.0565
+    ],
+    "shared_5_disagree": [
+      0.808,
+      0.192,
+      0.0
+    ],
+    "shared_9_mixed": [
+      0.0815,
+      0.874,
+      0.0445
+    ],
+    "shared_9_random": [
+      0.8015,
+      0.192,
+      0.0065
+    ],
+    "shared_9_disagree": [
+      0.808,
+      0.192,
+      0.0
+    ]
+  },
+  "fit_32": [
+    {
+      "method": "learn48_48",
+      "scenario": "independent",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 8,
+      "alternate_present": 24,
+      "both_present": 7,
+      "correct": 2,
+      "wrong": 23,
+      "reject": 7,
+      "raw_pair8": 2,
+      "raw_pair64": 2
+    },
+    {
+      "method": "learn48_48",
+      "scenario": "independent",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 8,
+      "alternate_present": 24,
+      "both_present": 7,
+      "correct": 8,
+      "wrong": 1,
+      "reject": 23,
+      "raw_pair8": 8,
+      "raw_pair64": 8
+    },
+    {
+      "method": "learn48_48",
+      "scenario": "independent",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 8,
+      "alternate_present": 24,
+      "both_present": 7,
+      "correct": 7,
+      "wrong": 1,
+      "reject": 24,
+      "raw_pair8": 7,
+      "raw_pair64": 7
+    },
+    {
+      "method": "learn48_48",
+      "scenario": "shared_known",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 8,
+      "alternate_present": 24,
+      "both_present": 7,
+      "correct": 2,
+      "wrong": 23,
+      "reject": 7,
+      "raw_pair8": 2,
+      "raw_pair64": 2
+    },
+    {
+      "method": "learn48_48",
+      "scenario": "shared_known",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 8,
+      "alternate_present": 24,
+      "both_present": 7,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "learn48_48",
+      "scenario": "shared_known",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 8,
+      "alternate_present": 24,
+      "both_present": 7,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "learn48_48",
+      "scenario": "shared_mislabeled",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 8,
+      "alternate_present": 24,
+      "both_present": 7,
+      "correct": 2,
+      "wrong": 23,
+      "reject": 7,
+      "raw_pair8": 2,
+      "raw_pair64": 2
+    },
+    {
+      "method": "learn48_48",
+      "scenario": "shared_mislabeled",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 8,
+      "alternate_present": 24,
+      "both_present": 7,
+      "correct": 6,
+      "wrong": 3,
+      "reject": 23,
+      "raw_pair8": 6,
+      "raw_pair64": 6
+    },
+    {
+      "method": "learn48_48",
+      "scenario": "shared_mislabeled",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 8,
+      "alternate_present": 24,
+      "both_present": 7,
+      "correct": 6,
+      "wrong": 3,
+      "reject": 23,
+      "raw_pair8": 6,
+      "raw_pair64": 6
+    },
+    {
+      "method": "learn48_192",
+      "scenario": "independent",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 23,
+      "alternate_present": 31,
+      "both_present": 22,
+      "correct": 3,
+      "wrong": 29,
+      "reject": 0,
+      "raw_pair8": 3,
+      "raw_pair64": 3
+    },
+    {
+      "method": "learn48_192",
+      "scenario": "independent",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 23,
+      "alternate_present": 31,
+      "both_present": 22,
+      "correct": 19,
+      "wrong": 3,
+      "reject": 10,
+      "raw_pair8": 19,
+      "raw_pair64": 19
+    },
+    {
+      "method": "learn48_192",
+      "scenario": "independent",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 23,
+      "alternate_present": 31,
+      "both_present": 22,
+      "correct": 17,
+      "wrong": 0,
+      "reject": 15,
+      "raw_pair8": 17,
+      "raw_pair64": 17
+    },
+    {
+      "method": "learn48_192",
+      "scenario": "shared_known",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 23,
+      "alternate_present": 31,
+      "both_present": 22,
+      "correct": 3,
+      "wrong": 29,
+      "reject": 0,
+      "raw_pair8": 3,
+      "raw_pair64": 3
+    },
+    {
+      "method": "learn48_192",
+      "scenario": "shared_known",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 23,
+      "alternate_present": 31,
+      "both_present": 22,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "learn48_192",
+      "scenario": "shared_known",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 23,
+      "alternate_present": 31,
+      "both_present": 22,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "learn48_192",
+      "scenario": "shared_mislabeled",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 23,
+      "alternate_present": 31,
+      "both_present": 22,
+      "correct": 3,
+      "wrong": 29,
+      "reject": 0,
+      "raw_pair8": 3,
+      "raw_pair64": 3
+    },
+    {
+      "method": "learn48_192",
+      "scenario": "shared_mislabeled",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 23,
+      "alternate_present": 31,
+      "both_present": 22,
+      "correct": 18,
+      "wrong": 4,
+      "reject": 10,
+      "raw_pair8": 18,
+      "raw_pair64": 18
+    },
+    {
+      "method": "learn48_192",
+      "scenario": "shared_mislabeled",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 23,
+      "alternate_present": 31,
+      "both_present": 22,
+      "correct": 18,
+      "wrong": 4,
+      "reject": 10,
+      "raw_pair8": 18,
+      "raw_pair64": 18
+    },
+    {
+      "method": "learn96_192",
+      "scenario": "independent",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 26,
+      "alternate_present": 31,
+      "both_present": 25,
+      "correct": 3,
+      "wrong": 29,
+      "reject": 0,
+      "raw_pair8": 3,
+      "raw_pair64": 3
+    },
+    {
+      "method": "learn96_192",
+      "scenario": "independent",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 26,
+      "alternate_present": 31,
+      "both_present": 25,
+      "correct": 23,
+      "wrong": 2,
+      "reject": 7,
+      "raw_pair8": 23,
+      "raw_pair64": 23
+    },
+    {
+      "method": "learn96_192",
+      "scenario": "independent",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 26,
+      "alternate_present": 31,
+      "both_present": 25,
+      "correct": 19,
+      "wrong": 0,
+      "reject": 13,
+      "raw_pair8": 19,
+      "raw_pair64": 19
+    },
+    {
+      "method": "learn96_192",
+      "scenario": "shared_known",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 26,
+      "alternate_present": 31,
+      "both_present": 25,
+      "correct": 3,
+      "wrong": 29,
+      "reject": 0,
+      "raw_pair8": 3,
+      "raw_pair64": 3
+    },
+    {
+      "method": "learn96_192",
+      "scenario": "shared_known",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 26,
+      "alternate_present": 31,
+      "both_present": 25,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "learn96_192",
+      "scenario": "shared_known",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 26,
+      "alternate_present": 31,
+      "both_present": 25,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "learn96_192",
+      "scenario": "shared_mislabeled",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 26,
+      "alternate_present": 31,
+      "both_present": 25,
+      "correct": 3,
+      "wrong": 29,
+      "reject": 0,
+      "raw_pair8": 3,
+      "raw_pair64": 3
+    },
+    {
+      "method": "learn96_192",
+      "scenario": "shared_mislabeled",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 26,
+      "alternate_present": 31,
+      "both_present": 25,
+      "correct": 18,
+      "wrong": 7,
+      "reject": 7,
+      "raw_pair8": 18,
+      "raw_pair64": 18
+    },
+    {
+      "method": "learn96_192",
+      "scenario": "shared_mislabeled",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 26,
+      "alternate_present": 31,
+      "both_present": 25,
+      "correct": 18,
+      "wrong": 7,
+      "reject": 7,
+      "raw_pair8": 18,
+      "raw_pair64": 18
+    },
+    {
+      "method": "residual48_192",
+      "scenario": "independent",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 25,
+      "alternate_present": 31,
+      "both_present": 24,
+      "correct": 3,
+      "wrong": 29,
+      "reject": 0,
+      "raw_pair8": 3,
+      "raw_pair64": 3
+    },
+    {
+      "method": "residual48_192",
+      "scenario": "independent",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 25,
+      "alternate_present": 31,
+      "both_present": 24,
+      "correct": 22,
+      "wrong": 2,
+      "reject": 8,
+      "raw_pair8": 22,
+      "raw_pair64": 22
+    },
+    {
+      "method": "residual48_192",
+      "scenario": "independent",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 25,
+      "alternate_present": 31,
+      "both_present": 24,
+      "correct": 19,
+      "wrong": 0,
+      "reject": 13,
+      "raw_pair8": 19,
+      "raw_pair64": 19
+    },
+    {
+      "method": "residual48_192",
+      "scenario": "shared_known",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 25,
+      "alternate_present": 31,
+      "both_present": 24,
+      "correct": 3,
+      "wrong": 29,
+      "reject": 0,
+      "raw_pair8": 3,
+      "raw_pair64": 3
+    },
+    {
+      "method": "residual48_192",
+      "scenario": "shared_known",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 25,
+      "alternate_present": 31,
+      "both_present": 24,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "residual48_192",
+      "scenario": "shared_known",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 25,
+      "alternate_present": 31,
+      "both_present": 24,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "residual48_192",
+      "scenario": "shared_mislabeled",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 25,
+      "alternate_present": 31,
+      "both_present": 24,
+      "correct": 3,
+      "wrong": 29,
+      "reject": 0,
+      "raw_pair8": 3,
+      "raw_pair64": 3
+    },
+    {
+      "method": "residual48_192",
+      "scenario": "shared_mislabeled",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 25,
+      "alternate_present": 31,
+      "both_present": 24,
+      "correct": 19,
+      "wrong": 5,
+      "reject": 8,
+      "raw_pair8": 19,
+      "raw_pair64": 19
+    },
+    {
+      "method": "residual48_192",
+      "scenario": "shared_mislabeled",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 25,
+      "alternate_present": 31,
+      "both_present": 24,
+      "correct": 19,
+      "wrong": 5,
+      "reject": 8,
+      "raw_pair8": 19,
+      "raw_pair64": 19
+    },
+    {
+      "method": "residual96_192",
+      "scenario": "independent",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 29,
+      "alternate_present": 32,
+      "both_present": 29,
+      "correct": 2,
+      "wrong": 30,
+      "reject": 0,
+      "raw_pair8": 2,
+      "raw_pair64": 2
+    },
+    {
+      "method": "residual96_192",
+      "scenario": "independent",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 29,
+      "alternate_present": 32,
+      "both_present": 29,
+      "correct": 27,
+      "wrong": 2,
+      "reject": 3,
+      "raw_pair8": 27,
+      "raw_pair64": 27
+    },
+    {
+      "method": "residual96_192",
+      "scenario": "independent",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 29,
+      "alternate_present": 32,
+      "both_present": 29,
+      "correct": 22,
+      "wrong": 0,
+      "reject": 10,
+      "raw_pair8": 22,
+      "raw_pair64": 22
+    },
+    {
+      "method": "residual96_192",
+      "scenario": "shared_known",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 29,
+      "alternate_present": 32,
+      "both_present": 29,
+      "correct": 2,
+      "wrong": 30,
+      "reject": 0,
+      "raw_pair8": 2,
+      "raw_pair64": 2
+    },
+    {
+      "method": "residual96_192",
+      "scenario": "shared_known",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 29,
+      "alternate_present": 32,
+      "both_present": 29,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "residual96_192",
+      "scenario": "shared_known",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 29,
+      "alternate_present": 32,
+      "both_present": 29,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "residual96_192",
+      "scenario": "shared_mislabeled",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 29,
+      "alternate_present": 32,
+      "both_present": 29,
+      "correct": 2,
+      "wrong": 30,
+      "reject": 0,
+      "raw_pair8": 2,
+      "raw_pair64": 2
+    },
+    {
+      "method": "residual96_192",
+      "scenario": "shared_mislabeled",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 29,
+      "alternate_present": 32,
+      "both_present": 29,
+      "correct": 22,
+      "wrong": 7,
+      "reject": 3,
+      "raw_pair8": 22,
+      "raw_pair64": 22
+    },
+    {
+      "method": "residual96_192",
+      "scenario": "shared_mislabeled",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 29,
+      "alternate_present": 32,
+      "both_present": 29,
+      "correct": 22,
+      "wrong": 7,
+      "reject": 3,
+      "raw_pair8": 22,
+      "raw_pair64": 22
+    },
+    {
+      "method": "oracle",
+      "scenario": "independent",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 32,
+      "alternate_present": 32,
+      "both_present": 32,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "oracle",
+      "scenario": "independent",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 32,
+      "alternate_present": 32,
+      "both_present": 32,
+      "correct": 29,
+      "wrong": 3,
+      "reject": 0,
+      "raw_pair8": 29,
+      "raw_pair64": 29
+    },
+    {
+      "method": "oracle",
+      "scenario": "independent",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 32,
+      "alternate_present": 32,
+      "both_present": 32,
+      "correct": 24,
+      "wrong": 0,
+      "reject": 8,
+      "raw_pair8": 24,
+      "raw_pair64": 24
+    },
+    {
+      "method": "oracle",
+      "scenario": "shared_known",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 32,
+      "alternate_present": 32,
+      "both_present": 32,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "oracle",
+      "scenario": "shared_known",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 32,
+      "alternate_present": 32,
+      "both_present": 32,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "oracle",
+      "scenario": "shared_known",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 32,
+      "alternate_present": 32,
+      "both_present": 32,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "oracle",
+      "scenario": "shared_mislabeled",
+      "strategy": "historical_top",
+      "worlds": 32,
+      "target_present": 32,
+      "alternate_present": 32,
+      "both_present": 32,
+      "correct": 0,
+      "wrong": 0,
+      "reject": 32,
+      "raw_pair8": 0,
+      "raw_pair64": 0
+    },
+    {
+      "method": "oracle",
+      "scenario": "shared_mislabeled",
+      "strategy": "grouped",
+      "worlds": 32,
+      "target_present": 32,
+      "alternate_present": 32,
+      "both_present": 32,
+      "correct": 25,
+      "wrong": 7,
+      "reject": 0,
+      "raw_pair8": 25,
+      "raw_pair64": 25
+    },
+    {
+      "method": "oracle",
+      "scenario": "shared_mislabeled",
+      "strategy": "strict_margin",
+      "worlds": 32,
+      "target_present": 32,
+      "alternate_present": 32,
+      "both_present": 32,
+      "correct": 25,
+      "wrong": 7,
+      "reject": 0,
+      "raw_pair8": 25,
+      "raw_pair64": 25
+    }
+  ],
+  "calibration": [
+    {
+      "calibration": "cloned",
+      "calibration_episodes": 500,
+      "counts": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        64,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        55,
+        68,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        262
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 3232,
+          "wrong": 768
+        },
+        "independent@0.9": {
+          "correct": 3098,
+          "reject": 614,
+          "wrong": 288
+        },
+        "joint@0.51": {
+          "correct": 3578,
+          "wrong": 422
+        },
+        "joint@0.9": {
+          "correct": 2067,
+          "reject": 1898,
+          "wrong": 35
+        }
+      },
+      "scenario": "cloned",
+      "seed": 271,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "cloned",
+      "calibration_episodes": 500,
+      "counts": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        64,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        55,
+        68,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        262
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 3179,
+          "wrong": 821
+        },
+        "independent@0.9": {
+          "correct": 3179,
+          "wrong": 821
+        },
+        "joint@0.51": {
+          "correct": 3179,
+          "wrong": 821
+        },
+        "joint@0.9": {
+          "correct": 3179,
+          "wrong": 821
+        }
+      },
+      "scenario": "common_shift",
+      "seed": 271,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "cloned",
+      "calibration_episodes": 500,
+      "counts": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        64,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        55,
+        68,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        262
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 779,
+          "wrong": 3221
+        },
+        "independent@0.9": {
+          "correct": 750,
+          "reject": 2085,
+          "wrong": 1165
+        },
+        "joint@0.51": {
+          "correct": 2806,
+          "wrong": 1194
+        },
+        "joint@0.9": {
+          "correct": 509,
+          "reject": 3364,
+          "wrong": 127
+        }
+      },
+      "scenario": "reversed_shift",
+      "seed": 271,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "independent",
+      "calibration_episodes": 500,
+      "counts": [
+        0,
+        1,
+        0,
+        3,
+        1,
+        4,
+        3,
+        15,
+        1,
+        3,
+        4,
+        6,
+        5,
+        18,
+        11,
+        37,
+        0,
+        0,
+        5,
+        14,
+        1,
+        11,
+        3,
+        38,
+        1,
+        14,
+        14,
+        38,
+        7,
+        32,
+        52,
+        158
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 3770,
+          "wrong": 230
+        },
+        "independent@0.9": {
+          "correct": 2948,
+          "reject": 1028,
+          "wrong": 24
+        },
+        "joint@0.51": {
+          "correct": 3694,
+          "reject": 105,
+          "wrong": 201
+        },
+        "joint@0.9": {
+          "correct": 3130,
+          "reject": 808,
+          "wrong": 62
+        }
+      },
+      "scenario": "independent",
+      "seed": 271,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "independent",
+      "calibration_episodes": 500,
+      "counts": [
+        0,
+        1,
+        0,
+        3,
+        1,
+        4,
+        3,
+        15,
+        1,
+        3,
+        4,
+        6,
+        5,
+        18,
+        11,
+        37,
+        0,
+        0,
+        5,
+        14,
+        1,
+        11,
+        3,
+        38,
+        1,
+        14,
+        14,
+        38,
+        7,
+        32,
+        52,
+        158
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 3190,
+          "wrong": 810
+        },
+        "independent@0.9": {
+          "correct": 3190,
+          "wrong": 810
+        },
+        "joint@0.51": {
+          "correct": 3190,
+          "wrong": 810
+        },
+        "joint@0.9": {
+          "correct": 3190,
+          "wrong": 810
+        }
+      },
+      "scenario": "common_shift",
+      "seed": 271,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "independent",
+      "calibration_episodes": 500,
+      "counts": [
+        0,
+        1,
+        0,
+        3,
+        1,
+        4,
+        3,
+        15,
+        1,
+        3,
+        4,
+        6,
+        5,
+        18,
+        11,
+        37,
+        0,
+        0,
+        5,
+        14,
+        1,
+        11,
+        3,
+        38,
+        1,
+        14,
+        14,
+        38,
+        7,
+        32,
+        52,
+        158
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 825,
+          "wrong": 3175
+        },
+        "independent@0.9": {
+          "correct": 793,
+          "reject": 2072,
+          "wrong": 1135
+        },
+        "joint@0.51": {
+          "correct": 825,
+          "wrong": 3175
+        },
+        "joint@0.9": {
+          "correct": 825,
+          "wrong": 3175
+        }
+      },
+      "scenario": "reversed_shift",
+      "seed": 271,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "cloned",
+      "calibration_episodes": 500,
+      "counts": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        57,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        61,
+        60,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        268
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 3207,
+          "wrong": 793
+        },
+        "independent@0.9": {
+          "correct": 3073,
+          "reject": 658,
+          "wrong": 269
+        },
+        "joint@0.51": {
+          "correct": 3597,
+          "wrong": 403
+        },
+        "joint@0.9": {
+          "correct": 1989,
+          "reject": 1991,
+          "wrong": 20
+        }
+      },
+      "scenario": "cloned",
+      "seed": 349,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "cloned",
+      "calibration_episodes": 500,
+      "counts": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        57,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        61,
+        60,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        268
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 3209,
+          "wrong": 791
+        },
+        "independent@0.9": {
+          "correct": 3209,
+          "wrong": 791
+        },
+        "joint@0.51": {
+          "correct": 3209,
+          "wrong": 791
+        },
+        "joint@0.9": {
+          "correct": 3209,
+          "wrong": 791
+        }
+      },
+      "scenario": "common_shift",
+      "seed": 349,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "cloned",
+      "calibration_episodes": 500,
+      "counts": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        57,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        61,
+        60,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        268
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 819,
+          "wrong": 3181
+        },
+        "independent@0.9": {
+          "correct": 793,
+          "reject": 2062,
+          "wrong": 1145
+        },
+        "joint@0.51": {
+          "correct": 2829,
+          "wrong": 1171
+        },
+        "joint@0.9": {
+          "correct": 532,
+          "reject": 3339,
+          "wrong": 129
+        }
+      },
+      "scenario": "reversed_shift",
+      "seed": 349,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "independent",
+      "calibration_episodes": 500,
+      "counts": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        3,
+        3,
+        9,
+        0,
+        0,
+        0,
+        10,
+        1,
+        10,
+        12,
+        34,
+        2,
+        3,
+        1,
+        11,
+        2,
+        13,
+        11,
+        39,
+        1,
+        16,
+        12,
+        41,
+        13,
+        40,
+        40,
+        171
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 3784,
+          "wrong": 216
+        },
+        "independent@0.9": {
+          "correct": 2981,
+          "reject": 984,
+          "wrong": 35
+        },
+        "joint@0.51": {
+          "correct": 3784,
+          "wrong": 216
+        },
+        "joint@0.9": {
+          "correct": 3243,
+          "reject": 673,
+          "wrong": 84
+        }
+      },
+      "scenario": "independent",
+      "seed": 349,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "independent",
+      "calibration_episodes": 500,
+      "counts": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        3,
+        3,
+        9,
+        0,
+        0,
+        0,
+        10,
+        1,
+        10,
+        12,
+        34,
+        2,
+        3,
+        1,
+        11,
+        2,
+        13,
+        11,
+        39,
+        1,
+        16,
+        12,
+        41,
+        13,
+        40,
+        40,
+        171
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 3168,
+          "wrong": 832
+        },
+        "independent@0.9": {
+          "correct": 3168,
+          "wrong": 832
+        },
+        "joint@0.51": {
+          "correct": 3168,
+          "wrong": 832
+        },
+        "joint@0.9": {
+          "correct": 3168,
+          "wrong": 832
+        }
+      },
+      "scenario": "common_shift",
+      "seed": 349,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "independent",
+      "calibration_episodes": 500,
+      "counts": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        3,
+        3,
+        9,
+        0,
+        0,
+        0,
+        10,
+        1,
+        10,
+        12,
+        34,
+        2,
+        3,
+        1,
+        11,
+        2,
+        13,
+        11,
+        39,
+        1,
+        16,
+        12,
+        41,
+        13,
+        40,
+        40,
+        171
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 777,
+          "wrong": 3223
+        },
+        "independent@0.9": {
+          "correct": 750,
+          "reject": 2121,
+          "wrong": 1129
+        },
+        "joint@0.51": {
+          "correct": 777,
+          "wrong": 3223
+        },
+        "joint@0.9": {
+          "correct": 750,
+          "reject": 2121,
+          "wrong": 1129
+        }
+      },
+      "scenario": "reversed_shift",
+      "seed": 349,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "cloned",
+      "calibration_episodes": 500,
+      "counts": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        22,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        66,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        59,
+        55,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        263
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 3173,
+          "wrong": 827
+        },
+        "independent@0.9": {
+          "correct": 3054,
+          "reject": 658,
+          "wrong": 288
+        },
+        "joint@0.51": {
+          "correct": 3593,
+          "wrong": 407
+        },
+        "joint@0.9": {
+          "correct": 2042,
+          "reject": 1931,
+          "wrong": 27
+        }
+      },
+      "scenario": "cloned",
+      "seed": 503,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "cloned",
+      "calibration_episodes": 500,
+      "counts": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        22,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        66,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        59,
+        55,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        263
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 3200,
+          "wrong": 800
+        },
+        "independent@0.9": {
+          "correct": 3200,
+          "wrong": 800
+        },
+        "joint@0.51": {
+          "correct": 3200,
+          "wrong": 800
+        },
+        "joint@0.9": {
+          "correct": 3200,
+          "wrong": 800
+        }
+      },
+      "scenario": "common_shift",
+      "seed": 503,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "cloned",
+      "calibration_episodes": 500,
+      "counts": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        22,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        66,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        59,
+        55,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        263
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 819,
+          "wrong": 3181
+        },
+        "independent@0.9": {
+          "correct": 796,
+          "reject": 2074,
+          "wrong": 1130
+        },
+        "joint@0.51": {
+          "correct": 2847,
+          "wrong": 1153
+        },
+        "joint@0.9": {
+          "correct": 538,
+          "reject": 3335,
+          "wrong": 127
+        }
+      },
+      "scenario": "reversed_shift",
+      "seed": 503,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "independent",
+      "calibration_episodes": 500,
+      "counts": [
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        5,
+        10,
+        0,
+        5,
+        1,
+        8,
+        2,
+        3,
+        9,
+        36,
+        1,
+        3,
+        3,
+        11,
+        5,
+        10,
+        15,
+        37,
+        1,
+        14,
+        10,
+        43,
+        8,
+        45,
+        42,
+        167
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 3794,
+          "wrong": 206
+        },
+        "independent@0.9": {
+          "correct": 2997,
+          "reject": 981,
+          "wrong": 22
+        },
+        "joint@0.51": {
+          "correct": 3716,
+          "reject": 94,
+          "wrong": 190
+        },
+        "joint@0.9": {
+          "correct": 2997,
+          "reject": 981,
+          "wrong": 22
+        }
+      },
+      "scenario": "independent",
+      "seed": 503,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "independent",
+      "calibration_episodes": 500,
+      "counts": [
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        5,
+        10,
+        0,
+        5,
+        1,
+        8,
+        2,
+        3,
+        9,
+        36,
+        1,
+        3,
+        3,
+        11,
+        5,
+        10,
+        15,
+        37,
+        1,
+        14,
+        10,
+        43,
+        8,
+        45,
+        42,
+        167
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 3191,
+          "wrong": 809
+        },
+        "independent@0.9": {
+          "correct": 3191,
+          "wrong": 809
+        },
+        "joint@0.51": {
+          "correct": 3191,
+          "wrong": 809
+        },
+        "joint@0.9": {
+          "correct": 3191,
+          "wrong": 809
+        }
+      },
+      "scenario": "common_shift",
+      "seed": 503,
+      "test_episodes": 4000
+    },
+    {
+      "calibration": "independent",
+      "calibration_episodes": 500,
+      "counts": [
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        5,
+        10,
+        0,
+        5,
+        1,
+        8,
+        2,
+        3,
+        9,
+        36,
+        1,
+        3,
+        3,
+        11,
+        5,
+        10,
+        15,
+        37,
+        1,
+        14,
+        10,
+        43,
+        8,
+        45,
+        42,
+        167
+      ],
+      "metrics": {
+        "independent@0.51": {
+          "correct": 758,
+          "wrong": 3242
+        },
+        "independent@0.9": {
+          "correct": 736,
+          "reject": 2095,
+          "wrong": 1169
+        },
+        "joint@0.51": {
+          "correct": 758,
+          "wrong": 3242
+        },
+        "joint@0.9": {
+          "correct": 736,
+          "reject": 2095,
+          "wrong": 1169
+        }
+      },
+      "scenario": "reversed_shift",
+      "seed": 503,
+      "test_episodes": 4000
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+"""Run from repository root with python -m agi_ai.train --device cpu."""
+
+import argparse
+import json
+from pathlib import Path
+from time import perf_counter
+
+import torch
+
+from agi_ai.evidence_calibration import EvidenceCalibration
+from agi_ai.unified import UnifiedModel
+
+
+def memory(n):
+    keys = torch.randint(4, (n, 24))
+    values = torch.randint(8, keys.shape)
+    query = keys[torch.arange(n), torch.randint(24, (n,))]
+    match = keys == query[:, None]
+    x = torch.zeros(n, 24, 5)
+    x[:, :, 0] = match
+    x[:, :, 1] = torch.linspace(1, 0, 24)
+    x[:, :, 4] = 1
+    index = (match * torch.arange(24)).max(1).values
+    return x, values, 8, values[torch.arange(n), index]
+
+
+def world(n):
+    before = torch.randint(2, (n, 16, 6))
+    route = torch.rand(n, 6).argsort(1)
+    after = before.gather(2, route[:, None, :].expand_as(before))
+    state = torch.randint(2, (n, 6))
+    x = torch.zeros(n, 6, 6, 5)
+    x[..., 0] = (after[:, :, :, None] == before[:, :, None, :]).float().mean(1)
+    return (
+        x.reshape(-1, 6, 5),
+        state[:, None, :].expand(-1, 6, -1).reshape(-1, 6),
+        2,
+        state.gather(1, route).flatten(),
+    )
+
+
+def evidence(n, shift=False):
+    # First three channels share a source. Verified independent calibration split.
+    def draw(size):
+        ok = torch.rand(size, 3) < 0.8
+        if shift:
+            ok[:, 0] = ~ok[:, 0]
+        return ok[:, [0, 0, 0, 1, 2]]
+
+    calibration = draw(256)
+    y = torch.randint(2, (n,))
+    v = torch.where(draw(n), y[:, None], 1 - y[:, None])
+    x = torch.zeros(n, 5, 5)
+    x[:, :, 2] = (calibration[:, :, None] == calibration[:, None, :]).all(0).float().mean(1)
+    x[:, :, 3] = calibration.float().mean(0)
+    return x, v, 2, y, calibration
+
+
+def code(files):
+    rows = []
+    for file in files:
+        data = torch.tensor(list(Path("src/agi_ai", file + ".py").read_bytes()))
+        windows = data.unfold(0, 69, 1)
+        contexts = windows.unfold(1, 5, 1)
+        x = torch.zeros(len(windows), 64, 5)
+        matches = contexts[:, :64, :4] == contexts[:, 64:, :4]
+        x[:, :, 0] = matches.flip(2).cumprod(2).sum(2) / 4
+        x[:, :, 1] = torch.linspace(1, 0, 64)
+        rows.append((x, contexts[:, :64, 4], windows[:, -1]))
+    a, b, c = [torch.cat(parts) for parts in zip(*rows)]
+    return a, b, 256, c
+
+
+def batch(data, n):
+    x, v, k, y = data[:4]
+    i = torch.randint(len(y), (n,))
+    return x[i], v[i], k, y[i]
+
+
+def predict(model, data, fixed=False):
+    x, v, k, y = data[:4]
+    device = next(model.parameters()).device
+    return model(x.to(device), v.to(device), k, fixed), y.to(device)
+
+
+@torch.no_grad()
+def rollout(model):
+    scores = []
+    for _ in range(32):
+        d = 12
+        actions = []
+        for _ in range(3):
+            route = torch.randperm(d)
+            before = torch.randint(2, (20, d))
+            actions.append((before, before[:, route], route))
+        true = state = torch.randint(2, (d,))
+        row = []
+        for step in range(32):
+            a, b, r = actions[int(torch.randint(3, ()))]
+            state = model.transition(a, b, state).argmax(1)
+            true = true[r]
+            if step in (0, 7, 31):
+                row.append(float(torch.equal(true, state)))
+        scores.append(row)
+    return torch.tensor(scores).mean(0).tolist()
+
+
+def run(seed, steps, width, device, train, test, output):
+    torch.manual_seed(seed)
+    model = UnifiedModel(width).to(device)
+    optimizer = torch.optim.Adam(model.parameters(), lr=0.025)
+    start = perf_counter()
+    for _ in range(steps):
+        losses = []
+        for data in (memory(64), world(16), evidence(64), batch(train, 64)):
+            p, y = predict(model, data)
+            # Uncopyable bytes have no support. Evaluate them as misses.
+            mass = p.gather(1, y[:, None])
+            losses.append(-mass.clamp_min(1e-9).log().mean())
+        optimizer.zero_grad()
+        sum(losses).backward()
+        optimizer.step()
+    model.cpu().eval()
+    result = {
+        "seed": seed,
+        "params": sum(p.numel() for p in model.parameters()),
+        "seconds": perf_counter() - start,
+    }
+    torch.manual_seed(190000 + seed)
+    with torch.no_grad():
+        for name, data in zip(
+            ("memory", "transition", "code", "normal", "shift"),
+            (memory(1024), world(256), test, evidence(2048), evidence(2048, True)),
+        ):
+            metrics = {}
+            for fixed in (True, False):
+                p, y = predict(model, data, fixed)
+                conf, guess = p.max(1)
+                metrics["fixed" if fixed else "trained"] = (guess == y).float().mean().item()
+            metrics["wrong_confident"] = ((guess != y) & (conf >= 0.9)).float().mean().item()
+            metrics["coverage90"] = (conf >= 0.9).float().mean().item()
+            if name in ("normal", "shift"):
+                cal = EvidenceCalibration.fit(tuple("abcde"), tuple(map(tuple, data[4].tolist())))
+                probs = torch.tensor([cal.posterior(tuple(row)) for row in data[1].bool().tolist()])
+                metrics["joint_calibration"] = ((probs > 0.5) == y).float().mean().item()
+                # Compare stale and fresh verified channel histories on identical votes.
+                stale = data[0].clone()
+                stale[:, :, 3] = 0.8
+                for label, prob in (
+                    ("stale", model(stale, data[1], 2)),
+                    ("reoriented", model.calibrated_votes(data[0], data[1])),
+                ):
+                    score, answers = prob.max(1)
+                    metrics[label] = (answers == y).float().mean().item()
+                    metrics[label + "_wrong90"] = (
+                        ((answers != y) & (score >= 0.9)).float().mean().item()
+                    )
+                    metrics[label + "_coverage90"] = (score >= 0.9).float().mean().item()
+            if name == "memory":
+                x, v, k, _ = data
+                masked = x.clone()
+                masked[:, :, 1] = 0
+                metrics["without_age"] = (model(masked, v, k).argmax(1) == y).float().mean().item()
+                metrics["last_match"] = (
+                    (v[torch.arange(len(y)), 23 - x[:, :, 0].flip(1).argmax(1)] == y)
+                    .float()
+                    .mean()
+                    .item()
+                )
+            result[name] = metrics
+        result["depth_1_8_32"] = rollout(model)
+    if seed == 0:
+        path = output / "weights.json"
+        path.write_text(json.dumps({k: v.tolist() for k, v in model.state_dict().items()}))
+        copy = UnifiedModel(width)
+        copy.load_state_dict({k: torch.tensor(v) for k, v in json.loads(path.read_text()).items()})
+        assert torch.equal(predict(copy, test)[0], predict(model, test)[0])
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
+    parser.add_argument("--steps", type=int, default=160)
+    parser.add_argument("--seeds", type=int, default=10)
+    parser.add_argument("--width", type=int, default=16)
+    parser.add_argument("--output", type=Path, default=Path("experiments/unified"))
+    args = parser.parse_args()
+    if min(args.steps, args.width, args.seeds) < 1:
+        parser.error("positive budgets required")
+    torch.set_num_threads(1)
+    args.output.mkdir(exist_ok=True, parents=True)
+    train = code(["cognition", "composition", "world_model", "numeric_cognition"])
+    test = code(["evidence_calibration"])
+    runs = [
+        run(i, args.steps, args.width, args.device, train, test, args.output)
+        for i in range(args.seeds)
+    ]
+    report = {
+        "config": vars(args),
+        "torch": torch.__version__,
+        "train": len(train[3]),
+        "test": len(test[3]),
+        "runs": runs,
+    }
+    (args.output / "results.json").write_text(json.dumps(report, default=str, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    main()
