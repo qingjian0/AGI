@@ -1,0 +1,266 @@
+{
+  "seed": {
+    "defs": {
+      "@0": [
+        "modpoly",
+        11,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "tasks": {
+      "gap": [
+        "gap",
+        "@0",
+        "old"
+      ],
+      "floor": [
+        "max",
+        "@0",
+        3
+      ],
+      "offset": [
+        "add",
+        "@0",
+        2
+      ]
+    }
+  },
+  "gap_plus": {
+    "probes": 44,
+    "scanned": 726,
+    "accepted": true
+  },
+  "gap_min": {
+    "probes": 56,
+    "scanned": 751,
+    "accepted": true
+  },
+  "floor_plus": {
+    "probes": 44,
+    "scanned": 776,
+    "accepted": true
+  },
+  "0": {
+    "tokens": 60,
+    "removed": [
+      {
+        "expr": [
+          "max",
+          [
+            "modpoly",
+            11,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          3
+        ],
+        "support": 2,
+        "marginal_tokens": 0
+      },
+      {
+        "expr": [
+          "gap",
+          [
+            "modpoly",
+            11,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "old"
+        ],
+        "support": 3,
+        "marginal_tokens": 2
+      },
+      {
+        "expr": [
+          "modpoly",
+          11,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "support": 6,
+        "marginal_tokens": 28
+      }
+    ],
+    "replay": 1080
+  },
+  "1": {
+    "tokens": 32,
+    "removed": [
+      {
+        "expr": [
+          "max",
+          [
+            "modpoly",
+            11,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          3
+        ],
+        "support": 2,
+        "marginal_tokens": 0
+      },
+      {
+        "expr": [
+          "gap",
+          [
+            "modpoly",
+            11,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "old"
+        ],
+        "support": 3,
+        "marginal_tokens": 2
+      }
+    ],
+    "replay": 1080
+  },
+  "2": {
+    "tokens": 30,
+    "removed": [
+      {
+        "expr": [
+          "max",
+          [
+            "modpoly",
+            11,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          3
+        ],
+        "support": 2,
+        "marginal_tokens": 0
+      }
+    ],
+    "replay": 1080
+  },
+  "3": {
+    "tokens": 30,
+    "removed": [],
+    "replay": 1080
+  },
+  "source_child": {
+    "all_tasks": {
+      "probes": 28,
+      "scanned": 4446,
+      "accepted": false
+    },
+    "one": {
+      "probes": 44,
+      "scanned": 676,
+      "accepted": true,
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 623
+    },
+    "two": {
+      "probes": 44,
+      "scanned": 701,
+      "accepted": true,
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 623
+    },
+    "three": {
+      "probes": 48,
+      "scanned": 726,
+      "accepted": true,
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 623
+    }
+  },
+  "gap_child": {
+    "all_tasks": {
+      "probes": 64,
+      "scanned": 801,
+      "accepted": true,
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 549
+    },
+    "one": {
+      "probes": 32,
+      "scanned": 4321,
+      "accepted": false
+    },
+    "two": {
+      "probes": 64,
+      "scanned": 701,
+      "accepted": true,
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 549
+    },
+    "three": {
+      "probes": 64,
+      "scanned": 726,
+      "accepted": true,
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 549
+    }
+  },
+  "floor_child": {
+    "all_tasks": {
+      "probes": 44,
+      "scanned": 801,
+      "accepted": true,
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 605
+    },
+    "one": {
+      "probes": 16,
+      "scanned": 4321,
+      "accepted": false
+    },
+    "two": {
+      "probes": 16,
+      "scanned": 4346,
+      "accepted": false
+    },
+    "three": {
+      "probes": 44,
+      "scanned": 726,
+      "accepted": true,
+      "correct": 60,
+      "solved": 360,
+      "tasks": 360,
+      "actions": 605
+    }
+  }
+}
