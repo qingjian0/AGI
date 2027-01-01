@@ -1,0 +1,101 @@
+[
+  {
+    "seed": 51,
+    "sets": {
+      "in_domain": {
+        "n": 1024,
+        "correct": 1024,
+        "both": 512,
+        "all_pointers": 1024,
+        "oracle_correct": 1024
+      },
+      "syntax_only": {
+        "n": 1024,
+        "correct": 246,
+        "both": 116,
+        "all_pointers": 0,
+        "oracle_correct": 1022
+      },
+      "noise_only": {
+        "n": 1024,
+        "correct": 1024,
+        "both": 512,
+        "all_pointers": 1024,
+        "oracle_correct": 1024
+      },
+      "combined": {
+        "n": 1024,
+        "correct": 254,
+        "both": 120,
+        "all_pointers": 0,
+        "oracle_correct": 1024
+      }
+    }
+  },
+  {
+    "seed": 71,
+    "sets": {
+      "in_domain": {
+        "n": 1024,
+        "correct": 1024,
+        "both": 512,
+        "all_pointers": 1024,
+        "oracle_correct": 1024
+      },
+      "syntax_only": {
+        "n": 1024,
+        "correct": 137,
+        "both": 32,
+        "all_pointers": 0,
+        "oracle_correct": 1024
+      },
+      "noise_only": {
+        "n": 1024,
+        "correct": 1024,
+        "both": 512,
+        "all_pointers": 1024,
+        "oracle_correct": 1024
+      },
+      "combined": {
+        "n": 1024,
+        "correct": 270,
+        "both": 83,
+        "all_pointers": 0,
+        "oracle_correct": 1024
+      }
+    }
+  },
+  {
+    "seed": 89,
+    "sets": {
+      "in_domain": {
+        "n": 1024,
+        "correct": 1023,
+        "both": 511,
+        "all_pointers": 1024,
+        "oracle_correct": 1023
+      },
+      "syntax_only": {
+        "n": 1024,
+        "correct": 129,
+        "both": 56,
+        "all_pointers": 0,
+        "oracle_correct": 1024
+      },
+      "noise_only": {
+        "n": 1024,
+        "correct": 1023,
+        "both": 511,
+        "all_pointers": 1024,
+        "oracle_correct": 1023
+      },
+      "combined": {
+        "n": 1024,
+        "correct": 229,
+        "both": 104,
+        "all_pointers": 0,
+        "oracle_correct": 1024
+      }
+    }
+  }
+]

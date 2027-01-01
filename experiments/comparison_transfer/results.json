@@ -1,0 +1,50 @@
+[
+  {
+    "seed": 51,
+    "direction": false,
+    "n": 1024,
+    "correct": 512,
+    "both": 0,
+    "all_pointers": 0
+  },
+  {
+    "seed": 51,
+    "direction": true,
+    "n": 1024,
+    "correct": 254,
+    "both": 120,
+    "all_pointers": 0
+  },
+  {
+    "seed": 71,
+    "direction": false,
+    "n": 1024,
+    "correct": 512,
+    "both": 17,
+    "all_pointers": 0
+  },
+  {
+    "seed": 71,
+    "direction": true,
+    "n": 1024,
+    "correct": 270,
+    "both": 83,
+    "all_pointers": 0
+  },
+  {
+    "seed": 89,
+    "direction": false,
+    "n": 1024,
+    "correct": 516,
+    "both": 9,
+    "all_pointers": 0
+  },
+  {
+    "seed": 89,
+    "direction": true,
+    "n": 1024,
+    "correct": 229,
+    "both": 104,
+    "all_pointers": 0
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 51,
+    "n": 1024,
+    "correct": 1020,
+    "both": 508,
+    "all_pointers": 1024,
+    "oracle_correct": 1023
+  },
+  {
+    "seed": 71,
+    "n": 1024,
+    "correct": 748,
+    "both": 341,
+    "all_pointers": 0,
+    "oracle_correct": 1024
+  },
+  {
+    "seed": 89,
+    "n": 1024,
+    "correct": 637,
+    "both": 312,
+    "all_pointers": 332,
+    "oracle_correct": 1024
+  }
+]
