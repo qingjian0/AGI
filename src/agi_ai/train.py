@@ -261,8 +261,15 @@ def main():
     parser.add_argument("--output", type=Path, default=None)
     parser.add_argument("--hybrid", action="store_true")
     parser.add_argument("--routing", action="store_true")
-    parser.add_argument("--compact", action="store_true")
+    storage = parser.add_mutually_exclusive_group()
+    storage.add_argument("--compact", action="store_true")
+    storage.add_argument("--offset-support", type=int, help="minimum suffix count (1 is exact)")
     args = parser.parse_args()
+    if args.offset_support is not None:
+        if args.offset_support < 1:
+            parser.error("minimum support must be positive")
+        args.hybrid = True
+        args.output = args.output or Path(f"experiments/offset_run_{args.offset_support}")
     if args.compact:
         args.hybrid = True
         args.output = args.output or Path("experiments/compact_run")
@@ -279,9 +286,14 @@ def main():
     test = code(["evidence_calibration"])
     banks = {}
     if args.hybrid:
+        from functools import partial
+
         from agi_ai.compact import CompactMemory
+        from agi_ai.offset_memory import OffsetMemory
 
         factory = CompactMemory if args.compact else SuffixMemory
+        if args.offset_support:
+            factory = partial(OffsetMemory, min_support=args.offset_support)
         store = factory(
             bytes(row) for row in torch.cat((train[1][:, -8:], train[3][:, None]), 1).tolist()
         )
