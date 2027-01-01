@@ -2,6 +2,7 @@ from itertools import combinations, product
 
 import numpy as np
 
+
 def run():
     x=np.array(list(product(range(2),repeat=8)),dtype=np.uint8)
     triples=list(combinations(range(8),3))

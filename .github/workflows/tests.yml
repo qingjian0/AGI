@@ -24,6 +24,10 @@ jobs:
         run: python -m pip install -e ".[dev]"
       - name: Run unit tests
         run: python -m pytest
+      - name: Run E318-E source-family evaluation
+        env:
+          PYTHONPATH: src
+        run: python -m experiments.e318_e.evaluate
       - name: Run lint
         run: ruff check src tests experiments
 

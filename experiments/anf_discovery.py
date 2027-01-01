@@ -2,6 +2,7 @@ from itertools import combinations
 
 import numpy as np
 
+
 def run():
     d=8
     x=((np.arange(256)[:,None]>>np.arange(d))&1).astype(np.uint8)
