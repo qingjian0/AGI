@@ -2,6 +2,7 @@
 import itertools
 import random
 
+
 def run():
     terms=[sum(1<<i for i in c) for k in range(4) for c in itertools.combinations(range(8),k)]
     rows=[sum(1<<j for j,t in enumerate(terms) if x&t==t) for x in range(256)]
