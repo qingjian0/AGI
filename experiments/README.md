@@ -77,3 +77,16 @@ removes the supplied transition boundary; neural segmentation did not beat the
 analytic changepoint posterior. [Source stability context guard](source_stability_robust/README.md)
 compares context-conditioned and pooled reliability, with parity, spoofed metadata
 and silent inversion counterexamples; no default promotion.
+
+[Learned composition](learned_composition/README.md) removes the fixed truth
+table but retains operation IDs and a shared latent pair law. [Core relation](core_relation/README.md)
+tests transfer with the actual shared Core and exposes negative transfer and
+old byte regression. [Semantic code](semantic_code/README.md) tests executed
+Python behavior on held templates against sorted-byte and exact controls.
+[Noise dependence](noise_dependence/README.md) falsifies confidence guarantees
+under common-mode errors with matched evidence budgets. The cognitive
+snapshot tests now reject nested mutable aliases and malformed schema/collections.
+All are CPU experiments; no broad semantic or AGI promotion. The added SciPy
+train dependency supports the fixed-horizon inference test and existing
+shared-noise research. Historical experiments reading project files as corpus
+must use their stated pinned commits after edits to cognition.py.

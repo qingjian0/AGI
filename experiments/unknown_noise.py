@@ -1,4 +1,6 @@
-import random, math
+import math
+import random
+
 
 def run(trials=2000):
     for p in (.05,.1,.2,.3):

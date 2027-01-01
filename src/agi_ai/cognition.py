@@ -23,8 +23,12 @@ class Concept:
             raise ValueError("concept_id must not be empty")
         if not self.label.strip():
             raise ValueError("label must not be empty")
-        if any(not feature.strip() for feature in self.features):
-            raise ValueError("features must not contain empty values")
+        if isinstance(self.features, (str, bytes)):
+            raise TypeError("features must be a sequence of strings")
+        features = tuple(self.features)
+        if any(not isinstance(feature, str) or not feature.strip() for feature in features):
+            raise ValueError("features must contain non-empty strings")
+        object.__setattr__(self, "features", features)
 
 
 @dataclass(frozen=True, slots=True)
@@ -53,6 +57,8 @@ class CognitiveState:
     relations: tuple[Relation, ...] = ()
 
     def __post_init__(self) -> None:
+        object.__setattr__(self, "concepts", tuple(self.concepts))
+        object.__setattr__(self, "relations", tuple(self.relations))
         concept_ids = [concept.concept_id for concept in self.concepts]
         if len(concept_ids) != len(set(concept_ids)):
             raise ValueError("concept_id values must be unique")

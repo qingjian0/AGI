@@ -3,7 +3,6 @@ import json
 import math
 import random
 
-
 QUERY_COUNT = 93
 NOISE_RATES = (0.05, 0.10, 0.20)
 REPETITIONS = (1, 3, 5, 9, 15)

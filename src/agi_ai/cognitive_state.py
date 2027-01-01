@@ -213,7 +213,8 @@ class CognitiveSnapshot:
         """Build a validated snapshot from schema-versioned JSON-compatible data."""
         if not isinstance(payload, dict):
             raise TypeError("snapshot payload must be a dictionary")
-        if payload.get("schema_version") != cls.SCHEMA_VERSION:
+        if (type(payload.get("schema_version")) is not int
+                or payload["schema_version"] != cls.SCHEMA_VERSION):
             raise ValueError("unsupported cognitive snapshot schema version")
 
         try:
@@ -225,7 +226,7 @@ class CognitiveSnapshot:
                 Concept(
                     concept_id=row["concept_id"],
                     label=row["label"],
-                    features=tuple(row.get("features", ())),
+                    features=row.get("features", ()),
                 )
                 for row in graph_payload["concepts"]
             )
@@ -255,13 +256,16 @@ class CognitiveSnapshot:
                 )
                 for row in payload["evidence"]
             )
+            facts = world_payload["facts"]
+            if not isinstance(facts, (list, tuple, set, frozenset)):
+                raise TypeError("world facts must be a collection of strings")
             return cls(
                 graph=CognitiveState(concepts=concepts, relations=relations),
-                world=WorldState(frozenset(world_payload["facts"])),
+                world=WorldState(frozenset(facts)),
                 evidence=evidence,
             )
         except (KeyError, TypeError) as error:
-            raise ValueError("invalid cognitive snapshot payload") from error
+            raise ValueError(f"invalid cognitive snapshot payload: {error}") from error
 
     @classmethod
     def from_json(cls, value: str) -> CognitiveSnapshot:

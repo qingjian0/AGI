@@ -1,0 +1,371 @@
+{
+  "rows": [
+    {
+      "seed": 13,
+      "ordered": true,
+      "params": 12041,
+      "steps": 600,
+      "panels": {
+        "same_family": {
+          "n": 816,
+          "hits": 618,
+          "pairs": 408,
+          "both": 210,
+          "changed_n": 222,
+          "changed_both": 124,
+          "majority": 402,
+          "oracle": 816,
+          "parity_hits": 617,
+          "parity_both": 209,
+          "parity_changed_both": 119
+        },
+        "renamed": {
+          "n": 1024,
+          "hits": 786,
+          "pairs": 512,
+          "both": 274,
+          "changed_n": 281,
+          "changed_both": 143,
+          "majority": 511,
+          "oracle": 1024,
+          "parity_hits": 776,
+          "parity_both": 264,
+          "parity_changed_both": 149
+        },
+        "ternary": {
+          "n": 1024,
+          "hits": 755,
+          "pairs": 512,
+          "both": 243,
+          "changed_n": 244,
+          "changed_both": 118,
+          "majority": 512,
+          "oracle": 1024,
+          "parity_hits": 768,
+          "parity_both": 256,
+          "parity_changed_both": 122
+        },
+        "joint": {
+          "n": 1024,
+          "hits": 754,
+          "pairs": 512,
+          "both": 242,
+          "changed_n": 244,
+          "changed_both": 108,
+          "majority": 512,
+          "oracle": 1024,
+          "parity_hits": 768,
+          "parity_both": 256,
+          "parity_changed_both": 122
+        }
+      }
+    },
+    {
+      "seed": 13,
+      "ordered": false,
+      "params": 12041,
+      "steps": 600,
+      "panels": {
+        "same_family": {
+          "n": 816,
+          "hits": 601,
+          "pairs": 408,
+          "both": 193,
+          "changed_n": 222,
+          "changed_both": 108,
+          "majority": 402,
+          "oracle": 816,
+          "parity_hits": 617,
+          "parity_both": 209,
+          "parity_changed_both": 119
+        },
+        "renamed": {
+          "n": 1024,
+          "hits": 751,
+          "pairs": 512,
+          "both": 239,
+          "changed_n": 281,
+          "changed_both": 131,
+          "majority": 511,
+          "oracle": 1024,
+          "parity_hits": 776,
+          "parity_both": 264,
+          "parity_changed_both": 149
+        },
+        "ternary": {
+          "n": 1024,
+          "hits": 774,
+          "pairs": 512,
+          "both": 262,
+          "changed_n": 244,
+          "changed_both": 117,
+          "majority": 512,
+          "oracle": 1024,
+          "parity_hits": 768,
+          "parity_both": 256,
+          "parity_changed_both": 122
+        },
+        "joint": {
+          "n": 1024,
+          "hits": 769,
+          "pairs": 512,
+          "both": 257,
+          "changed_n": 244,
+          "changed_both": 116,
+          "majority": 512,
+          "oracle": 1024,
+          "parity_hits": 768,
+          "parity_both": 256,
+          "parity_changed_both": 122
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "ordered": true,
+      "params": 12041,
+      "steps": 600,
+      "panels": {
+        "same_family": {
+          "n": 792,
+          "hits": 607,
+          "pairs": 396,
+          "both": 211,
+          "changed_n": 196,
+          "changed_both": 90,
+          "majority": 430,
+          "oracle": 792,
+          "parity_hits": 581,
+          "parity_both": 185,
+          "parity_changed_both": 102
+        },
+        "renamed": {
+          "n": 1024,
+          "hits": 783,
+          "pairs": 512,
+          "both": 271,
+          "changed_n": 256,
+          "changed_both": 113,
+          "majority": 544,
+          "oracle": 1024,
+          "parity_hits": 754,
+          "parity_both": 242,
+          "parity_changed_both": 130
+        },
+        "ternary": {
+          "n": 1024,
+          "hits": 774,
+          "pairs": 512,
+          "both": 262,
+          "changed_n": 256,
+          "changed_both": 130,
+          "majority": 510,
+          "oracle": 1024,
+          "parity_hits": 762,
+          "parity_both": 250,
+          "parity_changed_both": 121
+        },
+        "joint": {
+          "n": 1024,
+          "hits": 778,
+          "pairs": 512,
+          "both": 266,
+          "changed_n": 256,
+          "changed_both": 125,
+          "majority": 510,
+          "oracle": 1024,
+          "parity_hits": 762,
+          "parity_both": 250,
+          "parity_changed_both": 121
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "ordered": false,
+      "params": 12041,
+      "steps": 600,
+      "panels": {
+        "same_family": {
+          "n": 792,
+          "hits": 602,
+          "pairs": 396,
+          "both": 206,
+          "changed_n": 196,
+          "changed_both": 100,
+          "majority": 430,
+          "oracle": 792,
+          "parity_hits": 581,
+          "parity_both": 185,
+          "parity_changed_both": 102
+        },
+        "renamed": {
+          "n": 1024,
+          "hits": 782,
+          "pairs": 512,
+          "both": 270,
+          "changed_n": 256,
+          "changed_both": 129,
+          "majority": 544,
+          "oracle": 1024,
+          "parity_hits": 754,
+          "parity_both": 242,
+          "parity_changed_both": 130
+        },
+        "ternary": {
+          "n": 1024,
+          "hits": 778,
+          "pairs": 512,
+          "both": 266,
+          "changed_n": 256,
+          "changed_both": 136,
+          "majority": 510,
+          "oracle": 1024,
+          "parity_hits": 762,
+          "parity_both": 250,
+          "parity_changed_both": 121
+        },
+        "joint": {
+          "n": 1024,
+          "hits": 769,
+          "pairs": 512,
+          "both": 259,
+          "changed_n": 256,
+          "changed_both": 134,
+          "majority": 510,
+          "oracle": 1024,
+          "parity_hits": 762,
+          "parity_both": 250,
+          "parity_changed_both": 121
+        }
+      }
+    },
+    {
+      "seed": 47,
+      "ordered": true,
+      "params": 12041,
+      "steps": 600,
+      "panels": {
+        "same_family": {
+          "n": 798,
+          "hits": 609,
+          "pairs": 399,
+          "both": 210,
+          "changed_n": 201,
+          "changed_both": 94,
+          "majority": 381,
+          "oracle": 798,
+          "parity_hits": 587,
+          "parity_both": 188,
+          "parity_changed_both": 98
+        },
+        "renamed": {
+          "n": 1024,
+          "hits": 770,
+          "pairs": 512,
+          "both": 258,
+          "changed_n": 257,
+          "changed_both": 93,
+          "majority": 505,
+          "oracle": 1024,
+          "parity_hits": 765,
+          "parity_both": 253,
+          "parity_changed_both": 129
+        },
+        "ternary": {
+          "n": 1024,
+          "hits": 758,
+          "pairs": 512,
+          "both": 246,
+          "changed_n": 260,
+          "changed_both": 118,
+          "majority": 500,
+          "oracle": 1024,
+          "parity_hits": 779,
+          "parity_both": 267,
+          "parity_changed_both": 147
+        },
+        "joint": {
+          "n": 1024,
+          "hits": 758,
+          "pairs": 512,
+          "both": 246,
+          "changed_n": 260,
+          "changed_both": 97,
+          "majority": 500,
+          "oracle": 1024,
+          "parity_hits": 779,
+          "parity_both": 267,
+          "parity_changed_both": 147
+        }
+      }
+    },
+    {
+      "seed": 47,
+      "ordered": false,
+      "params": 12041,
+      "steps": 600,
+      "panels": {
+        "same_family": {
+          "n": 798,
+          "hits": 596,
+          "pairs": 399,
+          "both": 197,
+          "changed_n": 201,
+          "changed_both": 96,
+          "majority": 381,
+          "oracle": 798,
+          "parity_hits": 587,
+          "parity_both": 188,
+          "parity_changed_both": 98
+        },
+        "renamed": {
+          "n": 1024,
+          "hits": 766,
+          "pairs": 512,
+          "both": 254,
+          "changed_n": 257,
+          "changed_both": 120,
+          "majority": 505,
+          "oracle": 1024,
+          "parity_hits": 765,
+          "parity_both": 253,
+          "parity_changed_both": 129
+        },
+        "ternary": {
+          "n": 1024,
+          "hits": 780,
+          "pairs": 512,
+          "both": 268,
+          "changed_n": 260,
+          "changed_both": 139,
+          "majority": 500,
+          "oracle": 1024,
+          "parity_hits": 779,
+          "parity_both": 267,
+          "parity_changed_both": 147
+        },
+        "joint": {
+          "n": 1024,
+          "hits": 779,
+          "pairs": 512,
+          "both": 267,
+          "changed_n": 260,
+          "changed_both": 131,
+          "majority": 500,
+          "oracle": 1024,
+          "parity_hits": 779,
+          "parity_both": 267,
+          "parity_changed_both": 147
+        }
+      }
+    }
+  ],
+  "train_hashes": {
+    "13": "bd5f09a9739413ed79813ea0f21f8165d23b28b7843faded149176060a54dadf",
+    "29": "02c7f4b9d809b8a9b2528a4194efe4d401a69fa33fb02de42db50a4a45b0a8b6",
+    "47": "ebad2c285a5a16afbd5788846d457b458eb9739a28c4f9799e8ca0e9d8f0a339"
+  },
+  "torch": "2.16.0+cpu",
+  "train_examples_per_seed": 6000
+}

@@ -1,6 +1,7 @@
 import numpy as np
 from scipy.stats import beta
 
+
 def run():
     for p in (.05,.1,.2,.3):
         rng=np.random.default_rng(2027); N=2000; D=93

@@ -3,7 +3,6 @@ import itertools
 import json
 import random
 
-
 DIMENSIONS = 8
 MAX_DEGREE = 3
 TERM_COUNT = sum(
