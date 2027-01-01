@@ -24,6 +24,9 @@ class Propagation:
     def radius(self, value, copy):
         return self.copy if copy else self.literal
 
+    def transition_radius(self, previous, value, copy):
+        return self.radius(value, copy)
+
     def execute(self, probe):
         """Copy current values, replacing previous inbound links on every write."""
         values, children, parent = {}, {}, {}
@@ -32,7 +35,7 @@ class Propagation:
                 children[parent.pop(dst)].remove(dst)
             if src.isdigit() and len(src) == 1:
                 value = src[0]
-                limit = self.radius(value, False)
+                limit = self.transition_radius(values.get(dst), value, False)
             else:
                 if src not in values:
                     return None
@@ -42,7 +45,7 @@ class Propagation:
                 if node == dst:
                     return None
                 value = values[src]
-                limit = self.radius(value, True)
+                limit = self.transition_radius(values.get(dst), value, True)
                 parent[dst] = src
                 children.setdefault(src, set()).add(dst)
             values[dst] = value

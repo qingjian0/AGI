@@ -1,0 +1,292 @@
+{
+  "asc5": {
+    "correct": 285,
+    "wrong": 3,
+    "reject": 0,
+    "reached": 168,
+    "failed": 12,
+    "no_plan": 0,
+    "planned_steps": 240,
+    "one_step": 120
+  },
+  "asc5_calls": 120,
+  "base": {
+    "calls": 1080,
+    "no_history": {
+      "conflicts": 0,
+      "held": {
+        "correct": 288,
+        "wrong": 0,
+        "reject": 0,
+        "reached": 180,
+        "failed": 0,
+        "no_plan": 0,
+        "planned_steps": 240,
+        "one_step": 120
+      }
+    },
+    "select": {
+      "conflicts": 0,
+      "held": {
+        "correct": 288,
+        "wrong": 0,
+        "reject": 0,
+        "reached": 180,
+        "failed": 0,
+        "no_plan": 0,
+        "planned_steps": 240,
+        "one_step": 120
+      }
+    }
+  },
+  "digit": {
+    "calls": 1080,
+    "no_history": {
+      "conflicts": 0,
+      "held": {
+        "correct": 288,
+        "wrong": 0,
+        "reject": 0,
+        "reached": 180,
+        "failed": 0,
+        "no_plan": 0,
+        "planned_steps": 252,
+        "one_step": 108
+      }
+    },
+    "select": {
+      "conflicts": 0,
+      "held": {
+        "correct": 288,
+        "wrong": 0,
+        "reject": 0,
+        "reached": 180,
+        "failed": 0,
+        "no_plan": 0,
+        "planned_steps": 252,
+        "one_step": 108
+      }
+    }
+  },
+  "history": {
+    "calls": 1080,
+    "no_history": {
+      "conflicts": 2,
+      "held": {
+        "correct": 282,
+        "wrong": 6,
+        "reject": 0,
+        "reached": 168,
+        "failed": 12,
+        "no_plan": 0,
+        "planned_steps": 240,
+        "one_step": 120
+      }
+    },
+    "select": {
+      "conflicts": 0,
+      "held": {
+        "correct": 288,
+        "wrong": 0,
+        "reject": 0,
+        "reached": 180,
+        "failed": 0,
+        "no_plan": 0,
+        "planned_steps": 252,
+        "one_step": 108
+      }
+    }
+  },
+  "replay_original": {
+    "correct": 288,
+    "wrong": 0,
+    "reject": 0,
+    "reached": 180,
+    "failed": 0,
+    "no_plan": 0,
+    "planned_steps": 252,
+    "one_step": 108
+  },
+  "unchanged": {
+    "correct": 282,
+    "wrong": 0,
+    "reject": 0,
+    "reached": 162,
+    "failed": 0,
+    "no_plan": 0,
+    "planned_steps": 216,
+    "one_step": 108
+  },
+  "old_environment": {
+    "correct": 282,
+    "wrong": 6,
+    "reject": 0,
+    "reached": 180,
+    "failed": 0,
+    "no_plan": 0,
+    "planned_steps": 252,
+    "one_step": 108
+  },
+  "switch": [
+    {
+      "environment": "base",
+      "probes": [
+        [
+          false,
+          48,
+          57,
+          3,
+          57
+        ],
+        [
+          false,
+          56,
+          57,
+          3,
+          57
+        ]
+      ],
+      "scores": {
+        "correct": 288,
+        "wrong": 0,
+        "reject": 0,
+        "reached": 180,
+        "failed": 0,
+        "no_plan": 0,
+        "planned_steps": 240,
+        "one_step": 120
+      }
+    },
+    {
+      "environment": "digit",
+      "probes": [
+        [
+          false,
+          48,
+          57,
+          3,
+          48
+        ]
+      ],
+      "scores": {
+        "correct": 288,
+        "wrong": 0,
+        "reject": 0,
+        "reached": 180,
+        "failed": 0,
+        "no_plan": 0,
+        "planned_steps": 252,
+        "one_step": 108
+      }
+    },
+    {
+      "environment": "history",
+      "probes": [
+        [
+          false,
+          48,
+          57,
+          3,
+          57
+        ],
+        [
+          false,
+          56,
+          57,
+          3,
+          56
+        ]
+      ],
+      "scores": {
+        "correct": 288,
+        "wrong": 0,
+        "reject": 0,
+        "reached": 180,
+        "failed": 0,
+        "no_plan": 0,
+        "planned_steps": 252,
+        "one_step": 108
+      }
+    },
+    {
+      "environment": "base",
+      "probes": [
+        [
+          false,
+          48,
+          57,
+          3,
+          57
+        ],
+        [
+          false,
+          56,
+          57,
+          3,
+          57
+        ]
+      ],
+      "scores": {
+        "correct": 288,
+        "wrong": 0,
+        "reject": 0,
+        "reached": 180,
+        "failed": 0,
+        "no_plan": 0,
+        "planned_steps": 240,
+        "one_step": 120
+      }
+    },
+    {
+      "environment": "history",
+      "probes": [
+        [
+          false,
+          48,
+          57,
+          3,
+          57
+        ],
+        [
+          false,
+          56,
+          57,
+          3,
+          56
+        ]
+      ],
+      "scores": {
+        "correct": 288,
+        "wrong": 0,
+        "reject": 0,
+        "reached": 180,
+        "failed": 0,
+        "no_plan": 0,
+        "planned_steps": 252,
+        "one_step": 108
+      }
+    },
+    {
+      "environment": "digit",
+      "probes": [
+        [
+          false,
+          48,
+          57,
+          3,
+          48
+        ]
+      ],
+      "scores": {
+        "correct": 288,
+        "wrong": 0,
+        "reject": 0,
+        "reached": 180,
+        "failed": 0,
+        "no_plan": 0,
+        "planned_steps": 252,
+        "one_step": 108
+      }
+    }
+  ]
+}

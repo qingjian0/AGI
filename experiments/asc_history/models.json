@@ -1,0 +1,101 @@
+{
+  "base/no_history": {
+    "literal": 3,
+    "copy": 7,
+    "fields": [
+      0
+    ],
+    "exceptions": []
+  },
+  "base/select": {
+    "literal": 3,
+    "copy": 7,
+    "fields": [
+      0
+    ],
+    "exceptions": []
+  },
+  "digit/no_history": {
+    "literal": 3,
+    "copy": 7,
+    "fields": [
+      0,
+      1
+    ],
+    "exceptions": [
+      [
+        [
+          false,
+          57
+        ],
+        0
+      ],
+      [
+        [
+          true,
+          57
+        ],
+        0
+      ]
+    ]
+  },
+  "digit/select": {
+    "literal": 3,
+    "copy": 7,
+    "fields": [
+      0,
+      1
+    ],
+    "exceptions": [
+      [
+        [
+          false,
+          57
+        ],
+        0
+      ],
+      [
+        [
+          true,
+          57
+        ],
+        0
+      ]
+    ]
+  },
+  "history/no_history": {
+    "literal": 3,
+    "copy": 7,
+    "fields": [
+      0
+    ],
+    "exceptions": []
+  },
+  "history/select": {
+    "literal": 3,
+    "copy": 7,
+    "fields": [
+      0,
+      1,
+      2
+    ],
+    "exceptions": [
+      [
+        [
+          false,
+          57,
+          56
+        ],
+        0
+      ],
+      [
+        [
+          true,
+          57,
+          56
+        ],
+        0
+      ]
+    ]
+  }
+}
