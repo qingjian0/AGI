@@ -1,5 +1,7 @@
 # AGI-AI
 
+[原生认知研读指南](native/course/guide.md) · [315课完整目录](native/course/README.md)
+
 Research and engineering project for a **personal-computer, fully local, general-purpose intelligence system**.
 
 The objective is not to repackage an existing chat model as AGI. The project investigates native cognitive and computational architectures that can learn, reason, plan, generalize, retain knowledge, and improve through measurable experiments.
