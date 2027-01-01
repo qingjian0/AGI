@@ -159,4 +159,4 @@ E318-F: promotion review. Keep the existing selector as default unless the full 
 
 ## 13. Immediate next deliverable
 
-Run E318-A/B/C/D/E against the existing E317 and evidence-calibration fixtures, preserve both baselines, and compare E318-D against E317 unanimity at matched coverage, add calibration plots and per-seed intervals, complete anchor-budget/delay sweeps and resource profiling, and review every gate before any promotion. The adapter must be compared with supplied-group E317, independent marginal calibration, full joint calibration, and always-abstain controls.
+Run E318-A/B/C/D/E against the existing E317 and evidence-calibration fixtures, preserve both baselines, and investigate whether richer source topologies or partially observed channels give E318-D a gain beyond strict unanimity, add calibration plots, complete anchor-budget/delay sweeps and resource profiling, and review every gate before any promotion. The adapter must be compared with supplied-group E317, independent marginal calibration, full joint calibration, and always-abstain controls.

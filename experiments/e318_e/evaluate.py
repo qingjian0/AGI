@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import json
 import random
+import statistics
 import time
 from itertools import product
 
@@ -35,6 +36,7 @@ METHODS = (
 )
 SEED_COUNT = 10
 TARGET_COVERAGE = 0.25
+T_CRITICAL_DF9_95 = 2.2621571627409915
 _FIRST_MAPPING = Mapping(b"ab", (0, 1))
 _SECOND_MAPPING = Mapping(b"ab", (1, 0))
 _CANDIDATES = (
@@ -173,6 +175,22 @@ def _measure(records, probabilities, threshold):
     }
 
 
+def _seed_mean_ci(values):
+    """Student-t 95% interval over independent seed-level measurements."""
+    if not values:
+        return {"mean": None, "ci95_low": None, "ci95_high": None, "n_seeds": 0}
+    mean = statistics.mean(values)
+    if len(values) < 2:
+        return {"mean": mean, "ci95_low": None, "ci95_high": None, "n_seeds": len(values)}
+    margin = T_CRITICAL_DF9_95 * statistics.stdev(values) / len(values) ** 0.5
+    return {
+        "mean": mean,
+        "ci95_low": max(0.0, mean - margin),
+        "ci95_high": min(1.0, mean + margin),
+        "n_seeds": len(values),
+    }
+
+
 def _aggregate(rows, family_key):
     output = {}
     for method in METHODS:
@@ -264,6 +282,18 @@ def _aggregate_selectors(rows, family_key):
             "abstain": abstain,
             "coverage": accepted / n if n else 0.0,
             "wrong_accepted_rate": wrong / accepted if accepted else 0.0,
+            "seed_ci95": {
+                "coverage": _seed_mean_ci([
+                    row["selector_methods"][method][family_key]["coverage"]
+                    for row in rows
+                ]),
+                "wrong_accepted_rate": _seed_mean_ci([
+                    row["selector_methods"][method][family_key]["wrong_accepted_rate"]
+                    for row in rows
+                    if row["selector_methods"][method][family_key]["correct"]
+                    + row["selector_methods"][method][family_key]["wrong"] > 0
+                ]),
+            },
         }
     return output
 
@@ -340,6 +370,7 @@ def run() -> dict:
         "stable": {"streams": 0, "detections": 0},
         "shifted": {"streams": 0, "detections": 0},
     }
+    anchor_per_seed = []
 
     for seed in range(SEED_COUNT):
         training = (
@@ -444,13 +475,19 @@ def run() -> dict:
             **measured,
         })
 
+        seed_anchor = {}
         for mode, key in (("stable", "stable"), ("shifted", "shifted")):
             outcome = _anchor_streams(seed, mode)
+            seed_anchor[key] = outcome
             anchor_totals[key]["streams"] += outcome["streams"]
             anchor_totals[key]["detections"] += outcome["detections"]
+        anchor_per_seed.append(seed_anchor)
 
-    for value in anchor_totals.values():
+    for key, value in anchor_totals.items():
         value["rate"] = value["detections"] / value["streams"]
+        value["seed_ci95"] = _seed_mean_ci([
+            row[key]["rate"] for row in anchor_per_seed
+        ])
 
     return {
         "config": {
@@ -476,6 +513,7 @@ def run() -> dict:
             "runtime_seconds": time.perf_counter() - started,
         },
         "per_seed": per_seed,
+        "anchor_per_seed": anchor_per_seed,
         "interpretation": (
             "Synthetic protocol benchmark only. Context models abstain on an "
             "unseen family by construction; pooled methods are distribution-"

@@ -43,6 +43,18 @@ def test_e318_e_multiseed_holdout_threshold_and_anchor_protocol():
     assert selectors["seen_families"]["e318d_context_guard"]["n"] == 2560
     assert selectors["heldout_family"]["e318d_context_guard"]["coverage"] == 0.0
     assert selectors["heldout_family"]["always_abstain"]["coverage"] == 0.0
+    assert (
+        selectors["seen_families"]["e317_unanimous"]
+        == selectors["seen_families"]["e318d_context_guard"]
+    )
+    assert (
+        result["summary"]["seen_families"]["context_joint"]["seed_ci95"]
+        ["coverage"]["n_seeds"] == 10
+    )
+    assert (
+        result["summary"]["anchor_streams"]["stable"]["seed_ci95"]["n_seeds"]
+        == 10
+    )
     anchors = result["summary"]["anchor_streams"]
     assert anchors["stable"]["streams"] == 1000
     assert anchors["shifted"]["streams"] == 1000

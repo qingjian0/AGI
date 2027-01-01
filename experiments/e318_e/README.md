@@ -26,7 +26,10 @@ PYTHONPATH=src python -m pytest tests/test_e318_e.py
   the frozen 0.74 baseline and detection under the declared 0.26 shift.
 - E317 majority, E317 unanimity, and the E318-D context-specific dependency
   guard process the same three-channel observations with the same discriminating
-  query budget. The unanimity control uses min_groups=3/min_margin=3.
+  query budget. The unanimity control uses min_groups=3/min_margin=3; in the
+  current three-channel fixtures, its decisions exactly match the E318-D guard.
+- Seed-level Student-t 95% intervals are reported instead of treating all
+  episodes across seeds as independent replicates.
 - Exact parity fixtures test the inability of pairwise correlations to orient
   higher-order silent inversion.
 
