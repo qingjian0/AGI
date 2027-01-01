@@ -2,14 +2,11 @@ import math
 
 import pytest
 
-from experiments.active_anf_rank import TERM_COUNT
-from experiments.active_anf_rank import build_evaluation_rows
-from experiments.active_anf_rank import gf2_rank
-from experiments.active_anf_rank import run
-from experiments.noisy_active_anf import majority_error_probability
-from experiments.noisy_active_anf import run as run_noisy
+from experiments.active_anf_rank import TERM_COUNT, build_evaluation_rows, gf2_rank, run
 from experiments.adaptive_noisy_anf import run as run_adaptive
 from experiments.adaptive_noisy_anf import stopping_boundary
+from experiments.noisy_active_anf import majority_error_probability
+from experiments.noisy_active_anf import run as run_noisy
 
 
 def test_structured_low_weight_anf_design_is_square_and_full_rank():
