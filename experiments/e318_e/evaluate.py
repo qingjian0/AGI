@@ -82,7 +82,7 @@ def _tie_key(identity: str) -> int:
 
 
 def _posterior_map(record, pooled, contextual):
-    family, votes, _target = record
+    family, votes, _target, _identity = record
     return {
         "pooled_joint": pooled.posterior(votes),
         "pooled_marginal": pooled.posterior(votes, independent=True),
