@@ -18,6 +18,11 @@ from agi_ai.numeric_cognition import (
     learn_candidates,
     select_mapping,
 )
+from agi_ai.source_stability import (
+    DependencyEdge,
+    PairwiseDependencyModel,
+    ResolvedEvidenceEpisode,
+)
 from agi_ai.world_model import ActionSchema, WorldState, find_plan, simulate
 
 __version__ = "0.3.0"
@@ -26,13 +31,16 @@ __all__ = [
     "ActionSchema",
     "CognitiveState",
     "Concept",
-    "EvidenceCalibration",\n    "DependencyEdge",\n    "PairwiseDependencyModel",\n    "ResolvedEvidenceEpisode",
+    "DependencyEdge",
+    "EvidenceCalibration",
     "NumericCandidate",
     "NumericEvidence",
     "NumericMapping",
     "NumericObservation",
     "NumericQuery",
+    "PairwiseDependencyModel",
     "Relation",
+    "ResolvedEvidenceEpisode",
     "WorldState",
     "__version__",
     "agreement_probe",
