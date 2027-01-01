@@ -1,0 +1,110 @@
+[
+  {
+    "checkpoint": "weights_311_0.0.npz",
+    "format0": {
+      "correct": 178,
+      "n": 512
+    },
+    "format1": {
+      "correct": 196,
+      "n": 512
+    },
+    "format2": {
+      "correct": 146,
+      "n": 512
+    },
+    "semantic": {
+      "correct": 0,
+      "n": 96
+    },
+    "memory": {
+      "correct": 0,
+      "n": 96
+    },
+    "correction": {
+      "correct": 0,
+      "n": 96
+    }
+  },
+  {
+    "checkpoint": "weights_311_0.2.npz",
+    "format0": {
+      "correct": 294,
+      "n": 512
+    },
+    "format1": {
+      "correct": 289,
+      "n": 512
+    },
+    "format2": {
+      "correct": 210,
+      "n": 512
+    },
+    "semantic": {
+      "correct": 0,
+      "n": 96
+    },
+    "memory": {
+      "correct": 0,
+      "n": 96
+    },
+    "correction": {
+      "correct": 0,
+      "n": 96
+    }
+  },
+  {
+    "checkpoint": "weights_313_0.0.npz",
+    "format0": {
+      "correct": 240,
+      "n": 512
+    },
+    "format1": {
+      "correct": 190,
+      "n": 512
+    },
+    "format2": {
+      "correct": 258,
+      "n": 512
+    },
+    "semantic": {
+      "correct": 0,
+      "n": 96
+    },
+    "memory": {
+      "correct": 0,
+      "n": 96
+    },
+    "correction": {
+      "correct": 0,
+      "n": 96
+    }
+  },
+  {
+    "checkpoint": "weights_313_0.2.npz",
+    "format0": {
+      "correct": 257,
+      "n": 512
+    },
+    "format1": {
+      "correct": 244,
+      "n": 512
+    },
+    "format2": {
+      "correct": 204,
+      "n": 512
+    },
+    "semantic": {
+      "correct": 0,
+      "n": 96
+    },
+    "memory": {
+      "correct": 0,
+      "n": 96
+    },
+    "correction": {
+      "correct": 0,
+      "n": 96
+    }
+  }
+]

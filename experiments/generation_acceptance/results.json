@@ -1,0 +1,6539 @@
+{
+  "policy": {
+    "width": 4,
+    "limit": 24,
+    "score": "sum log probability, no normalization; newline stops",
+    "fixed_before_test": true,
+    "training_updates": 0,
+    "test_seed": 47521
+  },
+  "training_distinct_calls": 1680,
+  "manifest": {
+    "str.removeprefix": {
+      "doc_sha256": "8e9bf8fa01c2dcaa70256cc6c72eaa8ee084aae2b8335eb382d980c47d0ed2de",
+      "source_sha256": null
+    },
+    "str.removesuffix": {
+      "doc_sha256": "0f88d9c723ce047cdf584c30548162707a3c6a2c81ab5c6901e25621318ddd22",
+      "source_sha256": null
+    },
+    "str.replace": {
+      "doc_sha256": "b40402d4cc0358efd25210bf07bef5162bb3ea3a9689cce3b4ace525e9e41811",
+      "source_sha256": null
+    },
+    "str.join": {
+      "doc_sha256": "cec4c691ad071ee628e4c42dfd2403b9a42934da8e18e19dafaf2d08d6333b40",
+      "source_sha256": null
+    },
+    "str.partition": {
+      "doc_sha256": "8f0dab970dd07f5f8d3432310d6ed6450e521bc353137a9c8128da14e8862caa",
+      "source_sha256": null
+    },
+    "operator.concat": {
+      "doc_sha256": "4fa848e63944adc5c63cc506498d37f5309545137ec4c4b94257b4ed1c187992",
+      "source_sha256": "b2af20f67667203c1730e686cc5d0427becc94db4c97f1d3efe3ed2158473f6a"
+    },
+    "ntpath.basename": {
+      "doc_sha256": "c84353f6326fb92aae45df341afe46723afe311db7b30c5ec3ccf8f2bcb4dbd0",
+      "source_sha256": "6c0d55ee892f98ef87b1ed3c50c9dfc7e267a98d2db47e08d3dc67529af56725"
+    },
+    "ntpath.dirname": {
+      "doc_sha256": "cd2cb51783f35ab0a9203eb05cdcf7a1b4eb2b902abf6f7c9b0ec37e7283244c",
+      "source_sha256": "6c0d55ee892f98ef87b1ed3c50c9dfc7e267a98d2db47e08d3dc67529af56725"
+    },
+    "str.capitalize": {
+      "doc_sha256": "4a6ebe604c94b5bf7e9e8e8221b92982024cfb5aa7c97d2392f042d10845999a",
+      "source_sha256": null
+    },
+    "str.swapcase": {
+      "doc_sha256": "6817ce3ed133188812e1e88c3449e20237b42f3044032b45879738416cd4bb6f",
+      "source_sha256": null
+    },
+    "str.lstrip": {
+      "doc_sha256": "22122aa9b025157f0d4cd340935b1003c0d8a2a8792e4ef2fabe2b7eb34040e3",
+      "source_sha256": null
+    }
+  },
+  "models": [
+    {
+      "mode": "delta32",
+      "weight_sha256": "9b84fa3fb081495a6c9acd696464c68e70434bedf1922785f6ef70f70ef89abc",
+      "summary": {
+        "n": 48,
+        "pairs": 24,
+        "answer_bpb": 5.04505082327065,
+        "rank": 24,
+        "paired_rank": 0,
+        "greedy_exact": 0,
+        "paired_greedy_exact": 0,
+        "beam_exact": 0,
+        "paired_beam_exact": 0,
+        "beam_contains": 0,
+        "paired_beam_contains": 0,
+        "nearest_exact": 0,
+        "paired_nearest_exact": 0,
+        "edit_copy_exact": 14,
+        "paired_edit_copy_exact": 4,
+        "first_byte_correct": 48,
+        "teacher_tokens_correct": 137,
+        "target_tokens": 480,
+        "eos_teacher_correct": 48,
+        "greedy_eos": 48,
+        "greedy_length_match": 0,
+        "greedy_prefix_bytes": 48,
+        "repeat_target_tokens": 90,
+        "repeat_teacher_correct": 38,
+        "new_byte_target_tokens": 42,
+        "new_byte_teacher_correct": 0,
+        "after_divergence_target_bytes": 384,
+        "after_divergence_teacher_correct": 89,
+        "after_divergence_free_correct": 0,
+        "repeated_tail_8": 0,
+        "prefix_histogram": {
+          "1": 48
+        }
+      },
+      "old_held_families": {
+        "n": 24,
+        "pairs": 12,
+        "answer_bpb": 3.924256362493359,
+        "rank": 12,
+        "paired_rank": 0,
+        "greedy_exact": 0,
+        "paired_greedy_exact": 0,
+        "beam_exact": 0,
+        "paired_beam_exact": 0,
+        "beam_contains": 0,
+        "paired_beam_contains": 0,
+        "nearest_exact": 0,
+        "paired_nearest_exact": 0,
+        "edit_copy_exact": 14,
+        "paired_edit_copy_exact": 4,
+        "first_byte_correct": 24,
+        "teacher_tokens_correct": 69,
+        "target_tokens": 220,
+        "eos_teacher_correct": 24,
+        "greedy_eos": 24,
+        "greedy_length_match": 0,
+        "greedy_prefix_bytes": 24,
+        "repeat_target_tokens": 41,
+        "repeat_teacher_correct": 18,
+        "new_byte_target_tokens": 0,
+        "new_byte_teacher_correct": 0,
+        "after_divergence_target_bytes": 172,
+        "after_divergence_teacher_correct": 45,
+        "after_divergence_free_correct": 0,
+        "repeated_tail_8": 0,
+        "prefix_histogram": {
+          "1": 24
+        }
+      },
+      "new_families": {
+        "n": 24,
+        "pairs": 12,
+        "answer_bpb": 5.993415367005279,
+        "rank": 12,
+        "paired_rank": 0,
+        "greedy_exact": 0,
+        "paired_greedy_exact": 0,
+        "beam_exact": 0,
+        "paired_beam_exact": 0,
+        "beam_contains": 0,
+        "paired_beam_contains": 0,
+        "nearest_exact": 0,
+        "paired_nearest_exact": 0,
+        "edit_copy_exact": 0,
+        "paired_edit_copy_exact": 0,
+        "first_byte_correct": 24,
+        "teacher_tokens_correct": 68,
+        "target_tokens": 260,
+        "eos_teacher_correct": 24,
+        "greedy_eos": 24,
+        "greedy_length_match": 0,
+        "greedy_prefix_bytes": 24,
+        "repeat_target_tokens": 49,
+        "repeat_teacher_correct": 20,
+        "new_byte_target_tokens": 42,
+        "new_byte_teacher_correct": 0,
+        "after_divergence_target_bytes": 212,
+        "after_divergence_teacher_correct": 44,
+        "after_divergence_free_correct": 0,
+        "repeated_tail_8": 0,
+        "prefix_histogram": {
+          "1": 24
+        }
+      },
+      "forward_rows": [
+        194,
+        1731
+      ],
+      "seconds": 6.27276150199998,
+      "cases": [
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e636174282772786e626f272c20277572696f7a2729",
+          "prompt_sha256": "1dd47b9a4f179c60f6fc89d52966acf834424d4091fd96067821e9404486cda0",
+          "answer": "2772786e626f7572696f7a270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.6592356860637665
+            ],
+            [
+              "272c20272d270a",
+              -7.474604070186615
+            ],
+            [
+              "272d272c20272d270a",
+              -9.060343936085701
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -11.756773479282856
+            ]
+          ],
+          "target_length": 13,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            4,
+            24,
+            11,
+            26,
+            16,
+            16,
+            8,
+            12,
+            10,
+            26,
+            1,
+            1
+          ],
+          "nll": 38.63056182861328,
+          "foil_nll": 38.26103210449219,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e63617428277572696f7a272c202772786e626f2729",
+          "prompt_sha256": "14ee3ec89b12898d986a45a83f4eeb5a5adc27829cd1cb0787db4a997f64e65c",
+          "answer": "277572696f7a72786e626f270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.508702218532562
+            ],
+            [
+              "272d272c20272d270a",
+              -8.77950381115079
+            ],
+            [
+              "272d272c20272d272c20272d270a",
+              -12.698384962975979
+            ],
+            [
+              "272d272c20272d272c20272c20272d270a",
+              -15.460825152695179
+            ]
+          ],
+          "target_length": 13,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            8,
+            5,
+            9,
+            11,
+            26,
+            5,
+            27,
+            4,
+            25,
+            14,
+            1,
+            1
+          ],
+          "nll": 38.17759323120117,
+          "foil_nll": 38.55182647705078,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e6361742827646e6574272c20276f666d706d2729",
+          "prompt_sha256": "cd24e39afb296905f82f907c45e2ae0f4ee9538dfeb69938b9359a2140c4e051",
+          "answer": "27646e65746f666d706d270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.253853663802147
+            ],
+            [
+              "28272d270a",
+              -6.56549271941185
+            ],
+            [
+              "272d272c20272d270a",
+              -8.24008248373866
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -11.124278914183378
+            ]
+          ],
+          "target_length": 12,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            19,
+            4,
+            16,
+            2,
+            4,
+            14,
+            18,
+            9,
+            25,
+            1,
+            1
+          ],
+          "nll": 33.0712890625,
+          "foil_nll": 33.59134292602539,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e63617428276f666d706d272c2027646e65742729",
+          "prompt_sha256": "490423da146f6ae24da64322515426af8491b22e2f1ae86d4e5347e7a0356b8e",
+          "answer": "276f666d706d646e6574270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.392596185207367
+            ],
+            [
+              "28272d270a",
+              -6.80537237226963
+            ],
+            [
+              "272d272c20272d272c20272d272c20272d272c20272c2027",
+              -18.714623872190714
+            ],
+            [
+              "272d272c20272d272c20272d272c20272d272c20272d272c",
+              -19.398085813969374
+            ]
+          ],
+          "target_length": 12,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            15,
+            13,
+            21,
+            9,
+            25,
+            19,
+            2,
+            11,
+            2,
+            1,
+            1
+          ],
+          "nll": 33.48780822753906,
+          "foil_nll": 32.935890197753906,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e63617428276e63646c68272c202762746f6a682729",
+          "prompt_sha256": "debbdb4a2f3041ee730454587d662b73234c7421f410e47444fe406176d17d30",
+          "answer": "276e63646c6862746f6a68270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.9079314917325974
+            ],
+            [
+              "272d272c20272d270a",
+              -8.013080172240734
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -10.559718124568462
+            ],
+            [
+              "272d272c20272d272c20272d270a",
+              -11.895385194569826
+            ]
+          ],
+          "target_length": 13,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            14,
+            9,
+            11,
+            8,
+            26,
+            23,
+            4,
+            12,
+            27,
+            16,
+            1,
+            1
+          ],
+          "nll": 39.389381408691406,
+          "foil_nll": 38.49661636352539,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e636174282762746f6a68272c20276e63646c682729",
+          "prompt_sha256": "d1fdffb38f55623e883152c68e097a27078a261a618022567d11a2a47cb19770",
+          "answer": "2762746f6a686e63646c68270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.930445060133934
+            ],
+            [
+              "272d272c20272d270a",
+              -8.156999543309212
+            ],
+            [
+              "272c20272c20272d270a",
+              -9.176147505640984
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -10.665810987353325
+            ]
+          ],
+          "target_length": 13,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            27,
+            5,
+            13,
+            28,
+            15,
+            5,
+            14,
+            11,
+            9,
+            26,
+            1,
+            1
+          ],
+          "nll": 38.60279083251953,
+          "foil_nll": 39.420257568359375,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e63617428276d6a73716c272c20277a6f646a6e2729",
+          "prompt_sha256": "0c559bc95d110f46e629d7f9e526220c3848c1cd2a136fa6696699bd5bab3ab3",
+          "answer": "276d6a73716c7a6f646a6e270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.08190344274044
+            ],
+            [
+              "272c20272d270a",
+              -6.912204146385193
+            ],
+            [
+              "272d272c20272d270a",
+              -8.086900528520346
+            ],
+            [
+              "272d272c20272d272c20272d270a",
+              -11.765231519937515
+            ]
+          ],
+          "target_length": 13,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            26,
+            32,
+            4,
+            26,
+            16,
+            22,
+            18,
+            13,
+            27,
+            2,
+            1,
+            1
+          ],
+          "nll": 40.65064239501953,
+          "foil_nll": 39.85059356689453,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e63617428277a6f646a6e272c20276d6a73716c2729",
+          "prompt_sha256": "43290b9e54b41a1d4fad65df61de16016da4449ab8e6fb39f5e77fa05dff41e9",
+          "answer": "277a6f646a6e6d6a73716c270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.082661151885986
+            ],
+            [
+              "272c20272d270a",
+              -6.908854991197586
+            ],
+            [
+              "272d272c20272d270a",
+              -8.03998327627778
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -10.782809052616358
+            ]
+          ],
+          "target_length": 13,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            22,
+            18,
+            9,
+            28,
+            3,
+            15,
+            28,
+            5,
+            26,
+            15,
+            1,
+            1
+          ],
+          "nll": 39.9320068359375,
+          "foil_nll": 40.76764678955078,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d652827706e73715c5c7967646b2729",
+          "prompt_sha256": "fab324bc2fee5dec463b51134d4e387ff46e04b002a93ee883ee3d7f3ba96d89",
+          "answer": "277967646b270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -5.196875870227814
+            ],
+            [
+              "28272c20272d270a",
+              -8.437264636158943
+            ],
+            [
+              "28272c20272d272c20272d270a",
+              -13.159080445766449
+            ],
+            [
+              "28272c20272d272c20272d20272d270a",
+              -18.103569984436035
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            17,
+            10,
+            6,
+            18,
+            1,
+            1
+          ],
+          "nll": 16.095863342285156,
+          "foil_nll": 16.48677635192871,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d6528277967646b5c5c706e73712729",
+          "prompt_sha256": "3a2124211ab8ea40bbe71e8fd23964245573f049ee657fb6e26799bd8b0ff4de",
+          "answer": "27706e7371270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -5.498759090900421
+            ],
+            [
+              "28272c20272c20272c20272d270a",
+              -15.079473823308945
+            ],
+            [
+              "28272c20272c20272c20272c20272c20272c20272c20272d",
+              -24.41271959990263
+            ],
+            [
+              "28272c20272c20272c20272c20272c20272c20272c20272c",
+              -24.991273276507854
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            15,
+            12,
+            1,
+            25,
+            1,
+            1
+          ],
+          "nll": 16.393346786499023,
+          "foil_nll": 16.035432815551758,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d652827797274625c5c64736d732729",
+          "prompt_sha256": "e3e88d0453dbde907a6c8b7ac5f87b86b5eb3438b5142c2c93fc6252e2d5543b",
+          "answer": "2764736d73270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.906028926372528
+            ],
+            [
+              "272c20272c20272d270a",
+              -9.969099633395672
+            ],
+            [
+              "272c20272c20272c20272d270a",
+              -12.526445254683495
+            ],
+            [
+              "272c20272c20272c20272c20272c20272c20272c20272c20",
+              -20.74242862686515
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            21,
+            3,
+            17,
+            5,
+            12,
+            1
+          ],
+          "nll": 16.743045806884766,
+          "foil_nll": 16.323366165161133,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d65282764736d735c5c797274622729",
+          "prompt_sha256": "1c2efe008ea691a9dee84331ca1934a8b229ee91be58a4494f3a1782cbea4484",
+          "answer": "2779727462270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -5.085756957530975
+            ],
+            [
+              "272c20272c20272c20272c20272c20272d270a",
+              -17.977265544235706
+            ],
+            [
+              "272c20272c20272c20272c20272c20272c20272d270a",
+              -20.629847705364227
+            ],
+            [
+              "272c20272c20272c20272c20272c20272c20272c20272d27",
+              -22.747382394969463
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            20,
+            11,
+            1,
+            24,
+            1,
+            1
+          ],
+          "nll": 16.372112274169922,
+          "foil_nll": 16.965742111206055,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d65282778687870645c5c7a6d66652729",
+          "prompt_sha256": "c848806cb957b913c829541dc81961382db4b70f2c16133b9cf8c80d8e79cdc3",
+          "answer": "277a6d6665270a",
+          "greedy": "272d762d270a",
+          "beam": [
+            [
+              "272c2027290a",
+              -6.478456303477287
+            ],
+            [
+              "272c20272c20272c20272c20272c20272c20272c20272c20",
+              -22.388255521655083
+            ],
+            [
+              "28272c20272c20272c20272c20272c20272c20272c20272d",
+              -23.98929313570261
+            ],
+            [
+              "28272c20272c20272c20272c20272c20272c20272c20272c",
+              -24.293175019323826
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            25,
+            17,
+            19,
+            2,
+            17,
+            1
+          ],
+          "nll": 18.220550537109375,
+          "foil_nll": 22.200145721435547,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d6528277a6d66655c5c78687870642729",
+          "prompt_sha256": "1048e1244b1e8964d496682df3c6ea4d2e2da2e6484280fc3d9a3f4172caaa15",
+          "answer": "277868787064270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -5.524016469717026
+            ],
+            [
+              "272c20272c20272c20272c20272c20272c20272c20272c20",
+              -23.86604068800807
+            ],
+            [
+              "28272c20272c20272c20272c20272c20272c20272c20272d",
+              -24.724056277424097
+            ],
+            [
+              "28272c20272c20272c20272c20272c20272c20272c20272c",
+              -25.18564346805215
+            ]
+          ],
+          "target_length": 8,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            24,
+            26,
+            26,
+            6,
+            13,
+            2,
+            1
+          ],
+          "nll": 22.01067352294922,
+          "foil_nll": 17.97667121887207,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d652827746b74775c5c6c6b73636d2729",
+          "prompt_sha256": "5118d1b014479b47773ba9f7474306dd44f32ee8308dd0116d3a63d1a509c7d8",
+          "answer": "276c6b73636d270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.259804457426071
+            ],
+            [
+              "272d272c20272d270a",
+              -8.7118582688272
+            ],
+            [
+              "272c20272c20272d270a",
+              -9.686825789511204
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -11.524112951010466
+            ]
+          ],
+          "target_length": 8,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            12,
+            18,
+            2,
+            21,
+            20,
+            1,
+            1
+          ],
+          "nll": 20.056791305541992,
+          "foil_nll": 15.444923400878906,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d6528276c6b73636d5c5c746b74772729",
+          "prompt_sha256": "81fdf939e7152b9e2a8286426aec2beb5d8b8fbd31f9066783e73fd2c6870939",
+          "answer": "27746b7477270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.250925377011299
+            ],
+            [
+              "272c20272c20272d270a",
+              -9.332543686032295
+            ],
+            [
+              "272c20272c20272c20272c20272d270a",
+              -14.386588159948587
+            ],
+            [
+              "272c20272c20272c20272c20272c20272c20272c20272c20",
+              -20.398767661303282
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            5,
+            18,
+            5,
+            20,
+            1,
+            1
+          ],
+          "nll": 15.67972183227539,
+          "foil_nll": 20.14596176147461,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d652827647779695c5c7a7a646d702729",
+          "prompt_sha256": "2de4dc956ee2bb6589b80422ad49bc4c467ad34522ca3786689f6afde8d35b44",
+          "answer": "2764777969270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -5.565079152584076
+            ],
+            [
+              "272c20272c20272c20272c20272c20272c20272c20272c20",
+              -22.01098246872425
+            ],
+            [
+              "28272c20272c20272c20272c20272c20272c20272c20272d",
+              -22.95038739219308
+            ],
+            [
+              "28272c20272c20272c20272c20272c20272c20272c20272c",
+              -23.189598236232996
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            20,
+            17,
+            28,
+            18,
+            1,
+            1
+          ],
+          "nll": 18.13617706298828,
+          "foil_nll": 21.311952590942383,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d6528277a7a646d705c5c647779692729",
+          "prompt_sha256": "a4edffe972dd13a214397c53338ef5ed2b08820d7ef581951f861160123c5128",
+          "answer": "277a7a646d70270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -5.512012094259262
+            ],
+            [
+              "28272c20272c20272d270a",
+              -11.510615486651659
+            ],
+            [
+              "272c20272c20202020202020202020202020202020202020",
+              -12.602510266005993
+            ],
+            [
+              "272c20272c20202020202020202020202020202020202069",
+              -16.015574298799038
+            ]
+          ],
+          "target_length": 8,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            23,
+            27,
+            16,
+            17,
+            10,
+            1,
+            1
+          ],
+          "nll": 21.469310760498047,
+          "foil_nll": 18.243484497070312,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d6528276a63626a635c5c6c67756d2729",
+          "prompt_sha256": "fa3cb384e7f60c4f8edde363e8eebcecb903e67ddf32819bf07a7b95cdb2b6d4",
+          "answer": "276a63626a63270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -5.195003390312195
+            ],
+            [
+              "28272c20272d270a",
+              -8.748374208807945
+            ],
+            [
+              "28272c20272d272c20272d272c20272d272c20272d272c20",
+              -21.576641369611025
+            ],
+            [
+              "28272c20272d272c20272d272c20272d272c20272c20272d",
+              -22.286063689738512
+            ]
+          ],
+          "target_length": 8,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            29,
+            23,
+            26,
+            25,
+            13,
+            1,
+            1
+          ],
+          "nll": 22.48920249938965,
+          "foil_nll": 17.762773513793945,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d6528276c67756d5c5c6a63626a632729",
+          "prompt_sha256": "7562a12d597381f7e0a522f62b3977270bf6d392d34b2f09b560f8c160787e6c",
+          "answer": "276c67756d270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -5.141727268695831
+            ],
+            [
+              "272c20272c20272c20272c20272d270a",
+              -15.826489802449942
+            ],
+            [
+              "272c20272c20272c20272c20272c20272d270a",
+              -18.502535667270422
+            ],
+            [
+              "272c20272c20272c20272c20272d272c20272d270a",
+              -20.571186996996403
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            10,
+            20,
+            15,
+            16,
+            5,
+            1
+          ],
+          "nll": 17.765287399291992,
+          "foil_nll": 22.366621017456055,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d6528276a64756a6f5c5c68746369792729",
+          "prompt_sha256": "3286a03656ed03304f6da1948b13b4d39b0ea1bf529b9ddb4e19642c9ec3e443",
+          "answer": "276a64756a6f270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.548580825328827
+            ],
+            [
+              "272c20272d270a",
+              -7.313681706786156
+            ],
+            [
+              "272d272c20272d270a",
+              -8.733297426253557
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -11.5814343765378
+            ]
+          ],
+          "target_length": 8,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            29,
+            15,
+            13,
+            28,
+            7,
+            1,
+            1
+          ],
+          "nll": 21.596778869628906,
+          "foil_nll": 20.397085189819336,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d65282768746369795c5c6a64756a6f2729",
+          "prompt_sha256": "4cbb39db556d1418b5cb555c8434254b251f33b25da5835ff531551a1197c049",
+          "answer": "276874636979270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -5.032930552959442
+            ],
+            [
+              "272c20272d270a",
+              -7.531139135360718
+            ],
+            [
+              "28272c20272d270a",
+              -8.563464909791946
+            ],
+            [
+              "272d272c20272d270a",
+              -9.48353274911642
+            ]
+          ],
+          "target_length": 8,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            18,
+            2,
+            20,
+            11,
+            19,
+            2,
+            1
+          ],
+          "nll": 20.528419494628906,
+          "foil_nll": 21.960514068603516,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d652827656774755c5c746965642729",
+          "prompt_sha256": "1ffdc781562f7f8766fb4fba4c8031acc5c009b035ff1984415ba4390250d0a9",
+          "answer": "2765677475270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.633377432823181
+            ],
+            [
+              "272c20272c20272d270a",
+              -9.741712223738432
+            ],
+            [
+              "272c20272c20272c20272d270a",
+              -12.36549699679017
+            ],
+            [
+              "272c20272c20272c20272c20272d270a",
+              -15.01461996883154
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            22,
+            23,
+            1,
+            17,
+            1,
+            1
+          ],
+          "nll": 16.711196899414062,
+          "foil_nll": 16.244630813598633,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d652827746965645c5c656774752729",
+          "prompt_sha256": "41fb9ea29c2a2deaeb125ac5413887f608ab23b2bf72066a2fec6c06c86d7f41",
+          "answer": "2774696564270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.71445968747139
+            ],
+            [
+              "272c20272c20272d270a",
+              -9.889161460101604
+            ],
+            [
+              "272c20272c20272c20272d270a",
+              -12.633177757263184
+            ],
+            [
+              "272c20272c20272c20272c20272d270a",
+              -15.401100501418114
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            4,
+            10,
+            4,
+            15,
+            5,
+            1
+          ],
+          "nll": 16.20863914489746,
+          "foil_nll": 16.65699005126953,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a652827756b6d6c6d6d65702729",
+          "prompt_sha256": "772e00b0d5381984cc5c3ea5c0aeaa5f6de221a5573ad210c661c9ac1b5380a1",
+          "answer": "27556b6d6c6d6d6570270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.093283265829086
+            ],
+            [
+              "272c20272d270a",
+              -7.197351515293121
+            ],
+            [
+              "272d272c20272d270a",
+              -8.140844717621803
+            ],
+            [
+              "272c20272d272c20272d270a",
+              -11.117589011788368
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            108,
+            15,
+            21,
+            14,
+            21,
+            21,
+            5,
+            8,
+            1,
+            1
+          ],
+          "nll": 37.68782043457031,
+          "foil_nll": 36.850852966308594,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a6528276d6d6570756b6d6c2729",
+          "prompt_sha256": "7177c434cd824a2d1749860e1c7a402c73595d209cba973d11118cb6c36ca59c",
+          "answer": "274d6d6570756b6d6c270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.833136811852455
+            ],
+            [
+              "272c20272d270a",
+              -6.7256463170051575
+            ],
+            [
+              "272d272c20272d270a",
+              -7.665885843336582
+            ],
+            [
+              "272c20272d272c20272d270a",
+              -10.459629621356726
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            101,
+            25,
+            12,
+            7,
+            15,
+            14,
+            23,
+            12,
+            1,
+            1
+          ],
+          "nll": 36.85050964355469,
+          "foil_nll": 38.158634185791016,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a6528277073736b61656b682729",
+          "prompt_sha256": "359b0a6cc719873828fbbcbd022253eb7708d48e22fba863067fb209e2784e8d",
+          "answer": "275073736b61656b68270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.124729678034782
+            ],
+            [
+              "272c20272d270a",
+              -7.1944959461688995
+            ],
+            [
+              "272d272c20272d270a",
+              -8.28619323298335
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -11.361111287027597
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            67,
+            17,
+            2,
+            19,
+            11,
+            21,
+            18,
+            22,
+            1,
+            1
+          ],
+          "nll": 38.42661666870117,
+          "foil_nll": 34.0832633972168,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a65282761656b687073736b2729",
+          "prompt_sha256": "afc327830bc3db6b4ecd705fe0bf611b1a4db771fb828be31633041494f454a9",
+          "answer": "2741656b687073736b270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.13823027908802
+            ],
+            [
+              "272c20272d270a",
+              -7.169007770717144
+            ],
+            [
+              "272d272c20272d270a",
+              -8.321873515844345
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -11.314891904592514
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            60,
+            12,
+            19,
+            22,
+            6,
+            6,
+            5,
+            14,
+            1,
+            1
+          ],
+          "nll": 34.102272033691406,
+          "foil_nll": 38.5283203125,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a6528276466786e6f7764732729",
+          "prompt_sha256": "81bf5c8f95e1da88537208a5c60b05d8107d31a64c88a6e7420ee4759c88a5b7",
+          "answer": "274466786e6f776473270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.435858279466629
+            ],
+            [
+              "28272d270a",
+              -6.5643905103206635
+            ],
+            [
+              "272d272c20272d270a",
+              -8.802962366491556
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -12.183841485530138
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            62,
+            4,
+            29,
+            4,
+            5,
+            19,
+            6,
+            4,
+            2,
+            1
+          ],
+          "nll": 35.24628448486328,
+          "foil_nll": 38.44029998779297,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a6528276f7764736466786e2729",
+          "prompt_sha256": "ed130f19f206e7d9fa4c124b4227fa0425cb5350197a76be9f5812986a2df3f3",
+          "answer": "274f7764736466786e270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.567108899354935
+            ],
+            [
+              "28272d270a",
+              -6.586514592170715
+            ],
+            [
+              "272d272c20272d270a",
+              -8.951721023768187
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -12.269246350973845
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            60,
+            31,
+            13,
+            5,
+            9,
+            18,
+            28,
+            3,
+            1,
+            1
+          ],
+          "nll": 38.3881950378418,
+          "foil_nll": 35.31897735595703,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a65282778697770706961672729",
+          "prompt_sha256": "642f844b47d4272ce2e1667a502a7cbce61c3025248d067a922e36fa4b18ef21",
+          "answer": "275869777070696167270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.397510275244713
+            ],
+            [
+              "272c20272d270a",
+              -7.097645558416843
+            ],
+            [
+              "272d272c20272d270a",
+              -8.750807549804449
+            ],
+            [
+              "272c20272d272c20272d270a",
+              -11.368512265384197
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            192,
+            10,
+            17,
+            7,
+            8,
+            21,
+            6,
+            21,
+            1,
+            1
+          ],
+          "nll": 37.766117095947266,
+          "foil_nll": 38.25959396362305,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a65282770696167786977702729",
+          "prompt_sha256": "6e525cd41750cbe332d63d68c33d29dd56fb4d1e4a165264cad8d662d8721548",
+          "answer": "275069616778697770270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -4.409303903579712
+            ],
+            [
+              "272c20272d270a",
+              -7.109711080789566
+            ],
+            [
+              "272d272c20272d270a",
+              -8.774559248238802
+            ],
+            [
+              "272c20272d272c20272d270a",
+              -11.360430128872395
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            65,
+            14,
+            11,
+            20,
+            27,
+            12,
+            16,
+            8,
+            1,
+            1
+          ],
+          "nll": 38.28907012939453,
+          "foil_nll": 37.804420471191406,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e737761706361736528277468616e656572762729",
+          "prompt_sha256": "62c775ba9e26273883863d5f9a346a6eebd86e1f1736c9f8a7942c4a35c856d0",
+          "answer": "275448414e45455256270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.659433603286743
+            ],
+            [
+              "272c20272d270a",
+              -6.655649736523628
+            ],
+            [
+              "272d272c20272d270a",
+              -7.865814354270697
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -10.621458027511835
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            64,
+            99,
+            50,
+            40,
+            38,
+            40,
+            40,
+            65,
+            1,
+            1
+          ],
+          "nll": 62.438255310058594,
+          "foil_nll": 61.49205017089844,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 3,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e73776170636173652827656572767468616e2729",
+          "prompt_sha256": "118ba0c4872faba474518b016537ea2eaa7669961a23b0a4b8869249745e0d0f",
+          "answer": "27454552565448414e270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.644339770078659
+            ],
+            [
+              "272d272c20272d270a",
+              -7.804378412663937
+            ],
+            [
+              "272d272c20272c20272c20272d270a",
+              -12.803878664970398
+            ],
+            [
+              "272c20272c20272c20272c20272c20272c20272c20272c20",
+              -19.739169217646122
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            37,
+            36,
+            55,
+            73,
+            43,
+            77,
+            47,
+            38,
+            21,
+            1
+          ],
+          "nll": 61.206329345703125,
+          "foil_nll": 61.941707611083984,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 0,
+          "novel_n": 3,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e7377617063617365282770636964636c6f782729",
+          "prompt_sha256": "cd96c4b51b01e8c818f1f654eb00263dce177af691e88c1a97b149187d20ef35",
+          "answer": "2750434944434c4f58270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.7827551811933517
+            ],
+            [
+              "272d272c20272d270a",
+              -8.006047859787941
+            ],
+            [
+              "272c20272c20272d270a",
+              -9.021143533289433
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -10.664581414312124
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            65,
+            100,
+            42,
+            70,
+            48,
+            55,
+            37,
+            62,
+            6,
+            1
+          ],
+          "nll": 63.32586669921875,
+          "foil_nll": 56.749671936035156,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 0,
+          "novel_n": 5,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e73776170636173652827636c6f78706369642729",
+          "prompt_sha256": "a5e97f49ee2fff53c3c7b58a6a1a1f0b1f05fbab6082951bf1ccb671a0f59e35",
+          "answer": "27434c4f5850434944270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.7404282093048096
+            ],
+            [
+              "272c20272d270a",
+              -6.575540855526924
+            ],
+            [
+              "272d272c20272d270a",
+              -7.943578884005547
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -10.687448609620333
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            107,
+            61,
+            35,
+            63,
+            59,
+            70,
+            40,
+            70,
+            1,
+            1
+          ],
+          "nll": 56.69017791748047,
+          "foil_nll": 63.20827865600586,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 5,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e73776170636173652827636a786c717779622729",
+          "prompt_sha256": "2fec70d027bd024daf4c5454e3a07dd8b9e99b29dbe279499d8297fb4e169fce",
+          "answer": "27434a584c51575942270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.63770654797554
+            ],
+            [
+              "272c20272d270a",
+              -6.686942018568516
+            ],
+            [
+              "272d272c20272d270a",
+              -7.780055791139603
+            ],
+            [
+              "272d272c20272c20272d270a",
+              -10.63735407218337
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            104,
+            199,
+            130,
+            61,
+            57,
+            121,
+            144,
+            165,
+            1,
+            1
+          ],
+          "nll": 68.90969848632812,
+          "foil_nll": 80.98902130126953,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 5,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e7377617063617365282771777962636a786c2729",
+          "prompt_sha256": "f9607ce26e8f625e2b19b4c074e91aa96083531dc29b58aa95621b6df4413ff8",
+          "answer": "2751575942434a584c270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.600228175520897
+            ],
+            [
+              "272c20272d270a",
+              -6.567231260240078
+            ],
+            [
+              "272d272c20272d270a",
+              -7.6852051839232445
+            ],
+            [
+              "272d272c20272d272c20272d270a",
+              -11.5119459182024
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            250,
+            110,
+            125,
+            131,
+            66,
+            195,
+            126,
+            52,
+            51,
+            1
+          ],
+          "nll": 80.81477355957031,
+          "foil_nll": 68.48345947265625,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 5,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e7377617063617365282767656b786a7669672729",
+          "prompt_sha256": "e6e08d9ca5d0de6962f35007aa04593f23d9b41541665dbc962e35cbf9e5de43",
+          "answer": "2747454b584a564947270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.4822614043951035
+            ],
+            [
+              "272c20272d270a",
+              -6.476693823933601
+            ],
+            [
+              "272d272c20272d270a",
+              -7.631141558289528
+            ],
+            [
+              "272c20272c20272d270a",
+              -8.916403271257877
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            127,
+            45,
+            87,
+            228,
+            164,
+            135,
+            42,
+            93,
+            1,
+            1
+          ],
+          "nll": 73.1897964477539,
+          "foil_nll": 74.73070526123047,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 4,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e737761706361736528276a76696767656b782729",
+          "prompt_sha256": "c594ab90527be780489c67e05d3c1d5596f6a41fe6c95c8342e30a165b0e54e3",
+          "answer": "274a56494747454b58270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.688230410218239
+            ],
+            [
+              "272c20272d270a",
+              -6.78660586476326
+            ],
+            [
+              "272d272c20272d270a",
+              -8.01427736505866
+            ],
+            [
+              "272c20272c20272d270a",
+              -9.221207085996866
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            171,
+            150,
+            46,
+            109,
+            115,
+            56,
+            97,
+            220,
+            1,
+            1
+          ],
+          "nll": 74.30668640136719,
+          "foil_nll": 73.04924011230469,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 4,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c737472697028276569716a7a6b7067272c2027652729",
+          "prompt_sha256": "6bfe456d3f41a90cad9531ec7d0d2c46c9f123f7f21a8bc808037b554a9ca615",
+          "answer": "2769716a7a6b7067270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.630625367164612
+            ],
+            [
+              "2777270a",
+              -5.135192513465881
+            ],
+            [
+              "2776270a",
+              -5.536136209964752
+            ],
+            [
+              "272d272c20272d270a",
+              -7.61263095587492
+            ]
+          ],
+          "target_length": 10,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            21,
+            24,
+            27,
+            23,
+            12,
+            8,
+            18,
+            1,
+            1
+          ],
+          "nll": 28.655475616455078,
+          "foil_nll": 32.47407913208008,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c737472697028277a6b70676569716a272c2027652729",
+          "prompt_sha256": "e051fe75b8aba1bff8cf26b396a5ce7feaca83be685c005053cb9934ee2a57ea",
+          "answer": "277a6b70676569716a270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.628022700548172
+            ],
+            [
+              "2777270a",
+              -5.083469063043594
+            ],
+            [
+              "2776270a",
+              -5.474927574396133
+            ],
+            [
+              "272d272c20272d270a",
+              -7.538075257092714
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            19,
+            5,
+            8,
+            18,
+            21,
+            22,
+            28,
+            28,
+            1,
+            1
+          ],
+          "nll": 32.54477310180664,
+          "foil_nll": 28.850997924804688,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c737472697028277567796c66626969272c2027752729",
+          "prompt_sha256": "c09b903ee3088500763c7300a056362d71adf78672cdb184d4cef9bab41c59a6",
+          "answer": "2767796c66626969270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.5781347304582596
+            ],
+            [
+              "2777270a",
+              -5.020290270447731
+            ],
+            [
+              "2776270a",
+              -5.322892144322395
+            ],
+            [
+              "272d272c20272d270a",
+              -7.2535463608801365
+            ]
+          ],
+          "target_length": 10,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            6,
+            21,
+            10,
+            4,
+            22,
+            25,
+            23,
+            1,
+            1
+          ],
+          "nll": 27.591617584228516,
+          "foil_nll": 32.1292724609375,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c73747269702827666269697567796c272c2027752729",
+          "prompt_sha256": "3d712519dc9cc845217228831274203218c5abf3a413a5faa650df987fcdc76f",
+          "answer": "27666269697567796c270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.5816381350159645
+            ],
+            [
+              "2777270a",
+              -5.098530121147633
+            ],
+            [
+              "2776270a",
+              -5.444342620670795
+            ],
+            [
+              "272d272c20272d270a",
+              -7.222644556313753
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            11,
+            25,
+            25,
+            22,
+            9,
+            24,
+            8,
+            10,
+            1,
+            1
+          ],
+          "nll": 32.00179672241211,
+          "foil_nll": 27.525175094604492,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c7374726970282770626a7171667964272c2027702729",
+          "prompt_sha256": "40cc16c26def4018a6f41b633233f57d6e5a3893b4964ae2088c4bd6cc18506c",
+          "answer": "27626a7171667964270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.5717646926641464
+            ],
+            [
+              "2777270a",
+              -5.43767474591732
+            ],
+            [
+              "2776270a",
+              -5.6465984135866165
+            ],
+            [
+              "272d272c20272d270a",
+              -7.445550639182329
+            ]
+          ],
+          "target_length": 10,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            24,
+            19,
+            28,
+            26,
+            15,
+            16,
+            8,
+            1,
+            1
+          ],
+          "nll": 30.107879638671875,
+          "foil_nll": 31.68027114868164,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c737472697028277166796470626a71272c2027702729",
+          "prompt_sha256": "812f28078e668d1a85888bd6f2d4df6362ede691d4673ea228f720e50c74c5c7",
+          "answer": "277166796470626a71270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.5340367555618286
+            ],
+            [
+              "2777270a",
+              -5.2779605984687805
+            ],
+            [
+              "2776270a",
+              -5.562105029821396
+            ],
+            [
+              "272d272c20272d270a",
+              -7.310909077525139
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            23,
+            14,
+            20,
+            8,
+            4,
+            19,
+            13,
+            29,
+            1,
+            1
+          ],
+          "nll": 31.7827091217041,
+          "foil_nll": 30.349735260009766,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c73747269702827686b77616d666177272c2027682729",
+          "prompt_sha256": "c406f84382019c5b0d9596286d8ad68012bfb09e16a2ea5f7931b2f0371f08ca",
+          "answer": "276b77616d666177270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.55065755546093
+            ],
+            [
+              "2777270a",
+              -5.117287829518318
+            ],
+            [
+              "2776270a",
+              -5.520719453692436
+            ],
+            [
+              "272d272c20272d270a",
+              -7.340090222656727
+            ]
+          ],
+          "target_length": 10,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            8,
+            6,
+            15,
+            22,
+            20,
+            7,
+            10,
+            1,
+            1
+          ],
+          "nll": 28.09900665283203,
+          "foil_nll": 31.665691375732422,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c737472697028276d666177686b7761272c2027682729",
+          "prompt_sha256": "0f50dfab6398f16539a9e90ac37cd6344a38786d3c0da11aedec86e1c7c24245",
+          "answer": "276d666177686b7761270a",
+          "greedy": "272d270a",
+          "beam": [
+            [
+              "272d270a",
+              -3.526617705821991
+            ],
+            [
+              "2777270a",
+              -5.111005544662476
+            ],
+            [
+              "2776270a",
+              -5.527504503726959
+            ],
+            [
+              "272d272c20272d270a",
+              -7.235737707465887
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            24,
+            16,
+            10,
+            9,
+            27,
+            7,
+            3,
+            13,
+            1,
+            1
+          ],
+          "nll": 31.701202392578125,
+          "foil_nll": 28.111324310302734,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        }
+      ]
+    },
+    {
+      "mode": "copy31",
+      "weight_sha256": "2885a1506b5aaeb3d49dc4d6e0d17f67eab0391c3069aca4d9a4a5b68c098e21",
+      "summary": {
+        "n": 48,
+        "pairs": 24,
+        "answer_bpb": 4.290622851257879,
+        "rank": 33,
+        "paired_rank": 10,
+        "greedy_exact": 0,
+        "paired_greedy_exact": 0,
+        "beam_exact": 0,
+        "paired_beam_exact": 0,
+        "beam_contains": 0,
+        "paired_beam_contains": 0,
+        "nearest_exact": 0,
+        "paired_nearest_exact": 0,
+        "edit_copy_exact": 14,
+        "paired_edit_copy_exact": 4,
+        "first_byte_correct": 48,
+        "teacher_tokens_correct": 169,
+        "target_tokens": 480,
+        "eos_teacher_correct": 48,
+        "greedy_eos": 20,
+        "greedy_length_match": 1,
+        "greedy_prefix_bytes": 69,
+        "repeat_target_tokens": 90,
+        "repeat_teacher_correct": 31,
+        "new_byte_target_tokens": 42,
+        "new_byte_teacher_correct": 0,
+        "after_divergence_target_bytes": 363,
+        "after_divergence_teacher_correct": 100,
+        "after_divergence_free_correct": 30,
+        "repeated_tail_8": 28,
+        "prefix_histogram": {
+          "1": 34,
+          "2": 8,
+          "3": 5,
+          "4": 1
+        }
+      },
+      "old_held_families": {
+        "n": 24,
+        "pairs": 12,
+        "answer_bpb": 2.7898458736878,
+        "rank": 15,
+        "paired_rank": 4,
+        "greedy_exact": 0,
+        "paired_greedy_exact": 0,
+        "beam_exact": 0,
+        "paired_beam_exact": 0,
+        "beam_contains": 0,
+        "paired_beam_contains": 0,
+        "nearest_exact": 0,
+        "paired_nearest_exact": 0,
+        "edit_copy_exact": 14,
+        "paired_edit_copy_exact": 4,
+        "first_byte_correct": 24,
+        "teacher_tokens_correct": 88,
+        "target_tokens": 220,
+        "eos_teacher_correct": 24,
+        "greedy_eos": 9,
+        "greedy_length_match": 1,
+        "greedy_prefix_bytes": 41,
+        "repeat_target_tokens": 41,
+        "repeat_teacher_correct": 13,
+        "new_byte_target_tokens": 0,
+        "new_byte_teacher_correct": 0,
+        "after_divergence_target_bytes": 155,
+        "after_divergence_teacher_correct": 47,
+        "after_divergence_free_correct": 14,
+        "repeated_tail_8": 15,
+        "prefix_histogram": {
+          "1": 13,
+          "2": 6,
+          "3": 4,
+          "4": 1
+        }
+      },
+      "new_families": {
+        "n": 24,
+        "pairs": 12,
+        "answer_bpb": 5.560511063047947,
+        "rank": 18,
+        "paired_rank": 6,
+        "greedy_exact": 0,
+        "paired_greedy_exact": 0,
+        "beam_exact": 0,
+        "paired_beam_exact": 0,
+        "beam_contains": 0,
+        "paired_beam_contains": 0,
+        "nearest_exact": 0,
+        "paired_nearest_exact": 0,
+        "edit_copy_exact": 0,
+        "paired_edit_copy_exact": 0,
+        "first_byte_correct": 24,
+        "teacher_tokens_correct": 81,
+        "target_tokens": 260,
+        "eos_teacher_correct": 24,
+        "greedy_eos": 11,
+        "greedy_length_match": 0,
+        "greedy_prefix_bytes": 28,
+        "repeat_target_tokens": 49,
+        "repeat_teacher_correct": 18,
+        "new_byte_target_tokens": 42,
+        "new_byte_teacher_correct": 0,
+        "after_divergence_target_bytes": 208,
+        "after_divergence_teacher_correct": 53,
+        "after_divergence_free_correct": 16,
+        "repeated_tail_8": 13,
+        "prefix_histogram": {
+          "1": 21,
+          "3": 1,
+          "2": 2
+        }
+      },
+      "forward_rows": [
+        800,
+        2367
+      ],
+      "seconds": 22.817867966999984,
+      "cases": [
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e636174282772786e626f272c20277572696f7a2729",
+          "prompt_sha256": "1dd47b9a4f179c60f6fc89d52966acf834424d4091fd96067821e9404486cda0",
+          "answer": "2772786e626f7572696f7a270a",
+          "greedy": "2775726f6f270a",
+          "beam": [
+            [
+              "270a",
+              -2.0606139451265335
+            ],
+            [
+              "2775726f6f270a",
+              -4.589451909065247
+            ],
+            [
+              "27756f6f6f270a",
+              -4.986706972122192
+            ],
+            [
+              "27726f6f6f270a",
+              -5.0707546174526215
+            ]
+          ],
+          "target_length": 13,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            2,
+            6,
+            6,
+            5,
+            2,
+            17,
+            3,
+            7,
+            3,
+            4,
+            1,
+            1
+          ],
+          "nll": 33.09809112548828,
+          "foil_nll": 28.03050994873047,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e63617428277572696f7a272c202772786e626f2729",
+          "prompt_sha256": "14ee3ec89b12898d986a45a83f4eeb5a5adc27829cd1cb0787db4a997f64e65c",
+          "answer": "277572696f7a72786e626f270a",
+          "greedy": "27726f6f270a",
+          "beam": [
+            [
+              "270a",
+              -1.9964042007923126
+            ],
+            [
+              "27726f6f270a",
+              -3.330528602004051
+            ],
+            [
+              "27726f6f6f270a",
+              -4.1580304354429245
+            ],
+            [
+              "27726f6f6f6f270a",
+              -5.4530637711286545
+            ]
+          ],
+          "target_length": 13,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            2,
+            1,
+            4,
+            1,
+            3,
+            4,
+            9,
+            9,
+            12,
+            3,
+            2,
+            1
+          ],
+          "nll": 29.354074478149414,
+          "foil_nll": 33.6480712890625,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 3,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e6361742827646e6574272c20276f666d706d2729",
+          "prompt_sha256": "cd24e39afb296905f82f907c45e2ae0f4ee9538dfeb69938b9359a2140c4e051",
+          "answer": "27646e65746f666d706d270a",
+          "greedy": "276f6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d",
+          "beam": [
+            [
+              "270a",
+              -1.3614303320646286
+            ],
+            [
+              "28270a",
+              -3.273662507534027
+            ],
+            [
+              "276f6d6d6d270a",
+              -4.7107571214437485
+            ],
+            [
+              "276f6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d",
+              -14.910124108195305
+            ]
+          ],
+          "target_length": 12,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            3,
+            4,
+            2,
+            4,
+            6,
+            11,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "nll": 24.843290328979492,
+          "foil_nll": 29.690458297729492,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e63617428276f666d706d272c2027646e65742729",
+          "prompt_sha256": "490423da146f6ae24da64322515426af8491b22e2f1ae86d4e5347e7a0356b8e",
+          "answer": "276f666d706d646e6574270a",
+          "greedy": "276f6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d",
+          "beam": [
+            [
+              "270a",
+              -1.4642883986234665
+            ],
+            [
+              "276f6d6d270a",
+              -3.873297706246376
+            ],
+            [
+              "276f6d6d6d270a",
+              -4.244895294308662
+            ],
+            [
+              "276f6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d",
+              -16.86088065803051
+            ]
+          ],
+          "target_length": 12,
+          "greedy_prefix": 2,
+          "teacher_top1": [
+            true,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            5,
+            1,
+            2,
+            2,
+            18,
+            7,
+            2,
+            4,
+            1,
+            1
+          ],
+          "nll": 27.617271423339844,
+          "foil_nll": 24.789958953857422,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e63617428276e63646c68272c202762746f6a682729",
+          "prompt_sha256": "debbdb4a2f3041ee730454587d662b73234c7421f410e47444fe406176d17d30",
+          "answer": "276e63646c6862746f6a68270a",
+          "greedy": "276e63686868686868686868686868686868686868686868",
+          "beam": [
+            [
+              "270a",
+              -2.219503551721573
+            ],
+            [
+              "686868686868686868686868686868686868686868686868",
+              -4.125589121133089
+            ],
+            [
+              "276e6f686868686868686868686868686868686868686868",
+              -6.041933931410313
+            ],
+            [
+              "276e63686868686868686868686868686868686868686868",
+              -7.169624302536249
+            ]
+          ],
+          "target_length": 13,
+          "greedy_prefix": 3,
+          "teacher_top1": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            1,
+            6,
+            2,
+            2,
+            15,
+            10,
+            8,
+            6,
+            1,
+            2,
+            1
+          ],
+          "nll": 28.489700317382812,
+          "foil_nll": 32.807029724121094,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e636174282762746f6a68272c20276e63646c682729",
+          "prompt_sha256": "d1fdffb38f55623e883152c68e097a27078a261a618022567d11a2a47cb19770",
+          "answer": "2762746f6a686e63646c68270a",
+          "greedy": "276e6f686868686868686868686868686868686868686868",
+          "beam": [
+            [
+              "270a",
+              -2.5767681300640106
+            ],
+            [
+              "276e6f68270a",
+              -3.954744189977646
+            ],
+            [
+              "686868686868686868686868686868686868686868686868",
+              -5.052233904600143
+            ],
+            [
+              "276e6f686868686868686868686868686868686868686868",
+              -6.257514454424381
+            ]
+          ],
+          "target_length": 13,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            2,
+            7,
+            5,
+            3,
+            1,
+            13,
+            3,
+            9,
+            4,
+            2,
+            1,
+            1
+          ],
+          "nll": 30.69916343688965,
+          "foil_nll": 31.14610481262207,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e63617428276d6a73716c272c20277a6f646a6e2729",
+          "prompt_sha256": "0c559bc95d110f46e629d7f9e526220c3848c1cd2a136fa6696699bd5bab3ab3",
+          "answer": "276d6a73716c7a6f646a6e270a",
+          "greedy": "277a6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f",
+          "beam": [
+            [
+              "277a6f6f6f270a",
+              -5.140814647078514
+            ],
+            [
+              "277a6f646464270a",
+              -6.13708708435297
+            ],
+            [
+              "277a6f64646464270a",
+              -7.232253789901733
+            ],
+            [
+              "277a6f6f6464646464646464646464646464646464646464",
+              -24.220446407794952
+            ]
+          ],
+          "target_length": 13,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            3,
+            3,
+            9,
+            6,
+            8,
+            14,
+            5,
+            5,
+            4,
+            5,
+            1,
+            1
+          ],
+          "nll": 33.3323974609375,
+          "foil_nll": 32.37094497680664,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "operator.concat",
+          "call": "6f70657261746f722e636f6e63617428277a6f646a6e272c20276d6a73716c2729",
+          "prompt_sha256": "43290b9e54b41a1d4fad65df61de16016da4449ab8e6fb39f5e77fa05dff41e9",
+          "answer": "277a6f646a6e6d6a73716c270a",
+          "greedy": "277a6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f",
+          "beam": [
+            [
+              "277a6f6f270a",
+              -4.503260541707277
+            ],
+            [
+              "277a6f6f6f270a",
+              -5.246927209198475
+            ],
+            [
+              "277a6f6f6f6f6f270a",
+              -7.143934406340122
+            ],
+            [
+              "277a6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f",
+              -14.652941226959229
+            ]
+          ],
+          "target_length": 13,
+          "greedy_prefix": 3,
+          "teacher_top1": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            5,
+            15,
+            3,
+            10,
+            8,
+            10,
+            1,
+            1
+          ],
+          "nll": 30.73257827758789,
+          "foil_nll": 33.45662307739258,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d652827706e73715c5c7967646b2729",
+          "prompt_sha256": "fab324bc2fee5dec463b51134d4e387ff46e04b002a93ee883ee3d7f3ba96d89",
+          "answer": "277967646b270a",
+          "greedy": "277067676767270a",
+          "beam": [
+            [
+              "270a",
+              -2.745327904820442
+            ],
+            [
+              "277067676767270a",
+              -7.364424958825111
+            ],
+            [
+              "277067675c5c0a",
+              -7.405099853873253
+            ],
+            [
+              "27706767675c5c0a",
+              -8.581066116690636
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            8,
+            1,
+            2,
+            2,
+            3,
+            1
+          ],
+          "nll": 11.063698768615723,
+          "foil_nll": 11.94261360168457,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d6528277967646b5c5c706e73712729",
+          "prompt_sha256": "3a2124211ab8ea40bbe71e8fd23964245573f049ee657fb6e26799bd8b0ff4de",
+          "answer": "27706e7371270a",
+          "greedy": "270a",
+          "beam": [
+            [
+              "270a",
+              -1.4575063586235046
+            ],
+            [
+              "277967707070707070707070707070707070707070707070",
+              -18.651025533676147
+            ],
+            [
+              "277967717070707070707070707070707070707070707070",
+              -19.580425202846527
+            ],
+            [
+              "277967707070707070707070707070707070707070707073",
+              -20.864404380321503
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            10,
+            5,
+            4,
+            3,
+            7,
+            1
+          ],
+          "nll": 14.741921424865723,
+          "foil_nll": 10.984176635742188,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d652827797274625c5c64736d732729",
+          "prompt_sha256": "e3e88d0453dbde907a6c8b7ac5f87b86b5eb3438b5142c2c93fc6252e2d5543b",
+          "answer": "2764736d73270a",
+          "greedy": "270a",
+          "beam": [
+            [
+              "270a",
+              -0.8626198172569275
+            ],
+            [
+              "27726d6d270a",
+              -5.599481463432312
+            ],
+            [
+              "27726d6d6d270a",
+              -6.361496597528458
+            ],
+            [
+              "27726d6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -10.431381821632385
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            4,
+            5,
+            2,
+            3,
+            2,
+            1
+          ],
+          "nll": 11.379395484924316,
+          "foil_nll": 10.158395767211914,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d65282764736d735c5c797274622729",
+          "prompt_sha256": "1c2efe008ea691a9dee84331ca1934a8b229ee91be58a4494f3a1782cbea4484",
+          "answer": "2779727462270a",
+          "greedy": "270a",
+          "beam": [
+            [
+              "270a",
+              -1.1785781234502792
+            ],
+            [
+              "27727272270a",
+              -4.770867317914963
+            ],
+            [
+              "2772727272270a",
+              -5.347599655389786
+            ],
+            [
+              "277272727272270a",
+              -6.40656042098999
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            7,
+            1,
+            3,
+            4,
+            1,
+            1
+          ],
+          "nll": 10.992981910705566,
+          "foil_nll": 11.106422424316406,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d65282778687870645c5c7a6d66652729",
+          "prompt_sha256": "c848806cb957b913c829541dc81961382db4b70f2c16133b9cf8c80d8e79cdc3",
+          "answer": "277a6d6665270a",
+          "greedy": "277878707070707070707070707070707070707070707070",
+          "beam": [
+            [
+              "277870707070707070707070707070707070707070707070",
+              -13.180361911654472
+            ],
+            [
+              "277878707070707070707070707070707070707070707070",
+              -13.898486122488976
+            ],
+            [
+              "277878707870707070707070707070707070707070707070",
+              -14.543235763907433
+            ],
+            [
+              "277878787070707070707070707070707070707070707070",
+              -15.246032252907753
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            8,
+            1,
+            7,
+            11,
+            1,
+            1
+          ],
+          "nll": 17.399169921875,
+          "foil_nll": 10.594100952148438,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d6528277a6d66655c5c78687870642729",
+          "prompt_sha256": "1048e1244b1e8964d496682df3c6ea4d2e2da2e6484280fc3d9a3f4172caaa15",
+          "answer": "277868787064270a",
+          "greedy": "277a6d686868686868686868686868686868686868686868",
+          "beam": [
+            [
+              "277a6d686868686868686868686868686868686868686868",
+              -7.638661749660969
+            ],
+            [
+              "277a6d786868686868686868686868686868686868686868",
+              -9.72737331688404
+            ],
+            [
+              "277a68686868686868686868686868686868686868686868",
+              -10.951211705803871
+            ],
+            [
+              "277a6d686868686868686868686868686868686868686878",
+              -11.057810626924038
+            ]
+          ],
+          "target_length": 8,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            4,
+            6,
+            1
+          ],
+          "nll": 13.184857368469238,
+          "foil_nll": 12.974481582641602,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d652827746b74775c5c6c6b73636d2729",
+          "prompt_sha256": "5118d1b014479b47773ba9f7474306dd44f32ee8308dd0116d3a63d1a509c7d8",
+          "answer": "276c6b73636d270a",
+          "greedy": "270a",
+          "beam": [
+            [
+              "270a",
+              -1.2941475063562393
+            ],
+            [
+              "276b6d6d6d270a",
+              -7.430439040064812
+            ],
+            [
+              "276b6d6d6d6d270a",
+              -8.647148355841637
+            ],
+            [
+              "276b6d6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -14.832842245697975
+            ]
+          ],
+          "target_length": 8,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            4,
+            4,
+            6,
+            1,
+            5,
+            3,
+            1
+          ],
+          "nll": 13.294245719909668,
+          "foil_nll": 11.183037757873535,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.basename",
+          "call": "6e74706174682e626173656e616d6528276c6b73636d5c5c746b74772729",
+          "prompt_sha256": "81fdf939e7152b9e2a8286426aec2beb5d8b8fbd31f9066783e73fd2c6870939",
+          "answer": "27746b7477270a",
+          "greedy": "276c6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+          "beam": [
+            [
+              "270a",
+              -2.201804131269455
+            ],
+            [
+              "276c6d6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -10.169646054506302
+            ],
+            [
+              "276c6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -10.224451467394829
+            ],
+            [
+              "276c6d6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c6d",
+              -12.828490868210793
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            8,
+            1,
+            1,
+            3,
+            4,
+            1
+          ],
+          "nll": 11.635011672973633,
+          "foil_nll": 13.076662063598633,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d652827647779695c5c7a7a646d702729",
+          "prompt_sha256": "2de4dc956ee2bb6589b80422ad49bc4c467ad34522ca3786689f6afde8d35b44",
+          "answer": "2764777969270a",
+          "greedy": "2764775c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+          "beam": [
+            [
+              "270a",
+              -2.2763761579990387
+            ],
+            [
+              "27646d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -13.309684693813324
+            ],
+            [
+              "2764775c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -14.91567212343216
+            ],
+            [
+              "27646d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c6d",
+              -15.403930842876434
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 3,
+          "teacher_top1": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            1,
+            10,
+            7,
+            3,
+            1
+          ],
+          "nll": 11.697809219360352,
+          "foil_nll": 12.572930335998535,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d6528277a7a646d705c5c647779692729",
+          "prompt_sha256": "a4edffe972dd13a214397c53338ef5ed2b08820d7ef581951f861160123c5128",
+          "answer": "277a7a646d70270a",
+          "greedy": "277a6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+          "beam": [
+            [
+              "277a6d6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -14.772774793207645
+            ],
+            [
+              "277a6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -15.853262610733509
+            ],
+            [
+              "277a6d6d5c5c5c5c645c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -16.346064634621143
+            ],
+            [
+              "277a6d6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c64",
+              -16.433779515326023
+            ]
+          ],
+          "target_length": 8,
+          "greedy_prefix": 2,
+          "teacher_top1": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            4,
+            4,
+            3,
+            4,
+            2,
+            1
+          ],
+          "nll": 10.255988121032715,
+          "foil_nll": 14.013952255249023,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d6528276a63626a635c5c6c67756d2729",
+          "prompt_sha256": "fa3cb384e7f60c4f8edde363e8eebcecb903e67ddf32819bf07a7b95cdb2b6d4",
+          "answer": "276a63626a63270a",
+          "greedy": "276a63636363270a",
+          "beam": [
+            [
+              "276a6d6d6d270a",
+              -5.509533688426018
+            ],
+            [
+              "276a676767270a",
+              -5.871855735778809
+            ],
+            [
+              "276a6d6d6d6d270a",
+              -6.616125538945198
+            ],
+            [
+              "276a676d6d6d270a",
+              -6.8736468851566315
+            ]
+          ],
+          "target_length": 8,
+          "greedy_prefix": 3,
+          "teacher_top1": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            1,
+            8,
+            5,
+            1,
+            1,
+            1
+          ],
+          "nll": 10.1200590133667,
+          "foil_nll": 10.262873649597168,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": true,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 2,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d6528276c67756d5c5c6a63626a632729",
+          "prompt_sha256": "7562a12d597381f7e0a522f62b3977270bf6d392d34b2f09b560f8c160787e6c",
+          "answer": "276c67756d270a",
+          "greedy": "276c6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+          "beam": [
+            [
+              "276c6d6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -8.26604238152504
+            ],
+            [
+              "276c6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -8.570549979805946
+            ],
+            [
+              "276c676d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -9.400814205408096
+            ],
+            [
+              "276c6d6d5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c6d",
+              -10.773682877421379
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 2,
+          "teacher_top1": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            2,
+            5,
+            2,
+            4,
+            1
+          ],
+          "nll": 8.133084297180176,
+          "foil_nll": 13.091232299804688,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d6528276a64756a6f5c5c68746369792729",
+          "prompt_sha256": "3286a03656ed03304f6da1948b13b4d39b0ea1bf529b9ddb4e19642c9ec3e443",
+          "answer": "276a64756a6f270a",
+          "greedy": "276a74747474747474747474747474747474747474747474",
+          "beam": [
+            [
+              "276a6868270a",
+              -5.090923085808754
+            ],
+            [
+              "276a686868270a",
+              -6.2073699198663235
+            ],
+            [
+              "276a68686868270a",
+              -7.382273245602846
+            ],
+            [
+              "276a68686868686868686868686868686868686868686868",
+              -11.120942294597626
+            ]
+          ],
+          "target_length": 8,
+          "greedy_prefix": 2,
+          "teacher_top1": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            7,
+            5,
+            7,
+            8,
+            1,
+            1
+          ],
+          "nll": 13.288168907165527,
+          "foil_nll": 15.874849319458008,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": true,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d65282768746369795c5c6a64756a6f2729",
+          "prompt_sha256": "4cbb39db556d1418b5cb555c8434254b251f33b25da5835ff531551a1197c049",
+          "answer": "276874636979270a",
+          "greedy": "27686a6a270a",
+          "beam": [
+            [
+              "27686a6a270a",
+              -5.049160897731781
+            ],
+            [
+              "27686a5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -11.080476582050323
+            ],
+            [
+              "27686a6a5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -11.655259877443314
+            ],
+            [
+              "2768635c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c",
+              -12.637539848685265
+            ]
+          ],
+          "target_length": 8,
+          "greedy_prefix": 2,
+          "teacher_top1": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            4,
+            3,
+            8,
+            9,
+            2,
+            1
+          ],
+          "nll": 12.570926666259766,
+          "foil_nll": 14.883496284484863,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d652827656774755c5c746965642729",
+          "prompt_sha256": "1ffdc781562f7f8766fb4fba4c8031acc5c009b035ff1984415ba4390250d0a9",
+          "answer": "2765677475270a",
+          "greedy": "276567747474747474747474747474747474747474747474",
+          "beam": [
+            [
+              "27656774270a",
+              -5.17554783821106
+            ],
+            [
+              "2765677474270a",
+              -6.354697838425636
+            ],
+            [
+              "276567747474747474747474747474747474747474747474",
+              -27.000937342643738
+            ],
+            [
+              "276574747474747474747474747474747474747474747474",
+              -27.081034541130066
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 4,
+          "teacher_top1": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            1,
+            1,
+            6,
+            4,
+            1
+          ],
+          "nll": 7.672274112701416,
+          "foil_nll": 15.157158851623535,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "ntpath.dirname",
+          "call": "6e74706174682e6469726e616d652827746965645c5c656774752729",
+          "prompt_sha256": "41fb9ea29c2a2deaeb125ac5413887f608ab23b2bf72066a2fec6c06c86d7f41",
+          "answer": "2774696564270a",
+          "greedy": "277465656565656565656565656565656565656565656565",
+          "beam": [
+            [
+              "277467656565656565656565656565656565656565656565",
+              -22.980339035391808
+            ],
+            [
+              "277465656565656565656565656565656565656565656565",
+              -23.16977797448635
+            ],
+            [
+              "277465676565656565656565656565656565656565656565",
+              -24.023663505911827
+            ],
+            [
+              "277465656565656565656565746565656565656565656565",
+              -24.61087767779827
+            ]
+          ],
+          "target_length": 7,
+          "greedy_prefix": 2,
+          "teacher_top1": [
+            true,
+            true,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            3,
+            1,
+            8,
+            6,
+            1
+          ],
+          "nll": 9.834076881408691,
+          "foil_nll": 10.998530387878418,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a652827756b6d6c6d6d65702729",
+          "prompt_sha256": "772e00b0d5381984cc5c3ea5c0aeaa5f6de221a5573ad210c661c9ac1b5380a1",
+          "answer": "27556b6d6c6d6d6570270a",
+          "greedy": "27756d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d",
+          "beam": [
+            [
+              "27756d6c270a",
+              -3.53198117390275
+            ],
+            [
+              "27756d6d6c270a",
+              -3.9905489087104797
+            ],
+            [
+              "27756d6d6d270a",
+              -4.582580596208572
+            ],
+            [
+              "27756d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d",
+              -17.026446521282196
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            185,
+            2,
+            1,
+            2,
+            3,
+            1,
+            6,
+            4,
+            1,
+            1
+          ],
+          "nll": 24.679759979248047,
+          "foil_nll": 32.16817092895508,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 2,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a6528276d6d6570756b6d6c2729",
+          "prompt_sha256": "7177c434cd824a2d1749860e1c7a402c73595d209cba973d11118cb6c36ca59c",
+          "answer": "274d6d6570756b6d6c270a",
+          "greedy": "276d6d6d6d270a",
+          "beam": [
+            [
+              "276d6d6d270a",
+              -3.6465966664254665
+            ],
+            [
+              "276d6d65270a",
+              -3.801648288965225
+            ],
+            [
+              "276d6d68270a",
+              -3.835594817996025
+            ],
+            [
+              "276d6d6d6d270a",
+              -4.66503893584013
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            145,
+            1,
+            2,
+            5,
+            6,
+            5,
+            2,
+            7,
+            1,
+            1
+          ],
+          "nll": 29.023632049560547,
+          "foil_nll": 27.269851684570312,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a6528277073736b61656b682729",
+          "prompt_sha256": "359b0a6cc719873828fbbcbd022253eb7708d48e22fba863067fb209e2784e8d",
+          "answer": "275073736b61656b68270a",
+          "greedy": "277070707070707070707070707070707070707070707070",
+          "beam": [
+            [
+              "27706b6868270a",
+              -5.620707578957081
+            ],
+            [
+              "27706b686868270a",
+              -6.526377186179161
+            ],
+            [
+              "27706b686868686868686868686868686868686868686868",
+              -9.44150659441948
+            ],
+            [
+              "27706b6b6868686868686868686868686868686868686868",
+              -9.449727445840836
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            126,
+            2,
+            2,
+            1,
+            5,
+            4,
+            3,
+            1,
+            2,
+            1
+          ],
+          "nll": 25.552278518676758,
+          "foil_nll": 28.099567413330078,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 0,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a65282761656b687073736b2729",
+          "prompt_sha256": "afc327830bc3db6b4ecd705fe0bf611b1a4db771fb828be31633041494f454a9",
+          "answer": "2741656b687073736b270a",
+          "greedy": "27616b686868686868686868686868686868686868686868",
+          "beam": [
+            [
+              "27616b6b6868686868686868686868686868686868686868",
+              -13.88575429469347
+            ],
+            [
+              "27616b686868686868686868686868686868686868686868",
+              -14.829040937125683
+            ],
+            [
+              "27616b6b6868686868686868686868686868686868686873",
+              -16.579642675817013
+            ],
+            [
+              "27616b6b6868686868686868686868686868686868686870",
+              -16.636768482625484
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            108,
+            4,
+            2,
+            3,
+            2,
+            1,
+            1,
+            2,
+            4,
+            1
+          ],
+          "nll": 24.768529891967773,
+          "foil_nll": 28.197105407714844,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a6528276466786e6f7764732729",
+          "prompt_sha256": "81bf5c8f95e1da88537208a5c60b05d8107d31a64c88a6e7420ee4759c88a5b7",
+          "answer": "274466786e6f776473270a",
+          "greedy": "276477777777777777777777777777777777777777777777",
+          "beam": [
+            [
+              "2764777777270a",
+              -6.081905514001846
+            ],
+            [
+              "27646f6f77270a",
+              -6.141550675034523
+            ],
+            [
+              "27647777777777270a",
+              -8.083113178610802
+            ],
+            [
+              "276477777777777777777777777777777777777777777777",
+              -25.512996159493923
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            207,
+            4,
+            5,
+            4,
+            3,
+            2,
+            4,
+            6,
+            1,
+            1
+          ],
+          "nll": 29.03567123413086,
+          "foil_nll": 29.060707092285156,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a6528276f7764736466786e2729",
+          "prompt_sha256": "ed130f19f206e7d9fa4c124b4227fa0425cb5350197a76be9f5812986a2df3f3",
+          "answer": "274f7764736466786e270a",
+          "greedy": "276f77777777270a",
+          "beam": [
+            [
+              "276f7777270a",
+              -3.5374519862234592
+            ],
+            [
+              "276f777777270a",
+              -4.3109044171869755
+            ],
+            [
+              "276f77777777270a",
+              -5.344348106533289
+            ],
+            [
+              "276f7777777777270a",
+              -6.522977456450462
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            41,
+            2,
+            2,
+            6,
+            3,
+            7,
+            6,
+            6,
+            1,
+            1
+          ],
+          "nll": 26.419715881347656,
+          "foil_nll": 33.7578010559082,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a65282778697770706961672729",
+          "prompt_sha256": "642f844b47d4272ce2e1667a502a7cbce61c3025248d067a922e36fa4b18ef21",
+          "answer": "275869777070696167270a",
+          "greedy": "277870707070707070707070707070707070707070707070",
+          "beam": [
+            [
+              "277870707070270a",
+              -6.291158612817526
+            ],
+            [
+              "27787070707070270a",
+              -7.114265725016594
+            ],
+            [
+              "277870707070707070707070707070707070707070707070",
+              -16.92303839325905
+            ],
+            [
+              "277877707070707070707070707070707070707070707070",
+              -17.385619938373566
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            167,
+            3,
+            2,
+            1,
+            1,
+            4,
+            6,
+            5,
+            2,
+            1
+          ],
+          "nll": 26.879621505737305,
+          "foil_nll": 31.322751998901367,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.capitalize",
+          "call": "7374722e6361706974616c697a65282770696167786977702729",
+          "prompt_sha256": "6e525cd41750cbe332d63d68c33d29dd56fb4d1e4a165264cad8d662d8721548",
+          "answer": "275069616778697770270a",
+          "greedy": "277070707070707070707070707070707070707070707070",
+          "beam": [
+            [
+              "27707070270a",
+              -4.640043642371893
+            ],
+            [
+              "2770707070270a",
+              -5.381294213235378
+            ],
+            [
+              "277070707070270a",
+              -6.273792527616024
+            ],
+            [
+              "277070707070707070707070707070707070707070707070",
+              -17.84208257496357
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            121,
+            3,
+            4,
+            2,
+            5,
+            6,
+            5,
+            2,
+            2,
+            1
+          ],
+          "nll": 28.23417854309082,
+          "foil_nll": 27.72524642944336,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 0,
+          "novel_n": 1,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e737761706361736528277468616e656572762729",
+          "prompt_sha256": "62c775ba9e26273883863d5f9a346a6eebd86e1f1736c9f8a7942c4a35c856d0",
+          "answer": "275448414e45455256270a",
+          "greedy": "277468616565656565656565656565656565656565656565",
+          "beam": [
+            [
+              "270a",
+              -2.768167555332184
+            ],
+            [
+              "27746861270a",
+              -4.918495228514075
+            ],
+            [
+              "277468616565656565656565656565270a",
+              -21.500586301088333
+            ],
+            [
+              "277468616565656565656565656565656565656565656565",
+              -29.89201632142067
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            61,
+            88,
+            46,
+            60,
+            94,
+            11,
+            119,
+            54,
+            4,
+            1
+          ],
+          "nll": 74.25841522216797,
+          "foil_nll": 59.40585708618164,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 0,
+          "novel_n": 3,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e73776170636173652827656572767468616e2729",
+          "prompt_sha256": "118ba0c4872faba474518b016537ea2eaa7669961a23b0a4b8869249745e0d0f",
+          "answer": "27454552565448414e270a",
+          "greedy": "276572727272270a",
+          "beam": [
+            [
+              "2765727261270a",
+              -5.942931160330772
+            ],
+            [
+              "2765727268270a",
+              -6.05539908260107
+            ],
+            [
+              "276572727272270a",
+              -7.618508487939835
+            ],
+            [
+              "276565656565656565656565656565656565656565656565",
+              -26.907213032245636
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            64,
+            3,
+            127,
+            48,
+            21,
+            46,
+            64,
+            53,
+            1,
+            1
+          ],
+          "nll": 59.62743377685547,
+          "foil_nll": 74.40686798095703,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 3,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e7377617063617365282770636964636c6f782729",
+          "prompt_sha256": "cd96c4b51b01e8c818f1f654eb00263dce177af691e88c1a97b149187d20ef35",
+          "answer": "2750434944434c4f58270a",
+          "greedy": "277070707070707070707070707070707070707070707070",
+          "beam": [
+            [
+              "270a",
+              -1.8770891726016998
+            ],
+            [
+              "2770707070707070707070270a",
+              -9.286758683621883
+            ],
+            [
+              "277070707070707070707070707070707070707070707070",
+              -11.677846148610115
+            ],
+            [
+              "277070707070707070707070707070707070707070707063",
+              -13.982549786567688
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            96,
+            43,
+            59,
+            53,
+            18,
+            123,
+            69,
+            160,
+            1,
+            1
+          ],
+          "nll": 84.2229232788086,
+          "foil_nll": 85.24391174316406,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 5,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e73776170636173652827636c6f78706369642729",
+          "prompt_sha256": "a5e97f49ee2fff53c3c7b58a6a1a1f0b1f05fbab6082951bf1ccb671a0f59e35",
+          "answer": "27434c4f5850434944270a",
+          "greedy": "27636c6f7070707070707070707070707070707070707070",
+          "beam": [
+            [
+              "270a",
+              -1.8573681712150574
+            ],
+            [
+              "27636c6f63270a",
+              -6.371032327413559
+            ],
+            [
+              "27636f707070707070707070707070707070707070707070",
+              -16.75304463505745
+            ],
+            [
+              "27636c6f7070707070707070707070707070707070707070",
+              -17.079247891902924
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            111,
+            175,
+            75,
+            123,
+            56,
+            13,
+            68,
+            54,
+            1,
+            1
+          ],
+          "nll": 85.67300415039062,
+          "foil_nll": 84.8792724609375,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 5,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e73776170636173652827636a786c717779622729",
+          "prompt_sha256": "2fec70d027bd024daf4c5454e3a07dd8b9e99b29dbe279499d8297fb4e169fce",
+          "answer": "27434a584c51575942270a",
+          "greedy": "27636a7171717171270a",
+          "beam": [
+            [
+              "27636a716c270a",
+              -6.730611953884363
+            ],
+            [
+              "27636a7177270a",
+              -6.834811359643936
+            ],
+            [
+              "27636a71716c270a",
+              -7.994856283068657
+            ],
+            [
+              "27636a7171717171270a",
+              -11.008874211460352
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            128,
+            32,
+            75,
+            35,
+            218,
+            181,
+            89,
+            119,
+            4,
+            1
+          ],
+          "nll": 93.81527709960938,
+          "foil_nll": 95.51901245117188,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 5,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e7377617063617365282771777962636a786c2729",
+          "prompt_sha256": "f9607ce26e8f625e2b19b4c074e91aa96083531dc29b58aa95621b6df4413ff8",
+          "answer": "2751575942434a584c270a",
+          "greedy": "277177777777270a",
+          "beam": [
+            [
+              "27717777270a",
+              -4.076136879622936
+            ],
+            [
+              "2771777777270a",
+              -4.512166902422905
+            ],
+            [
+              "277177777777270a",
+              -5.545806340873241
+            ],
+            [
+              "27717777777777270a",
+              -6.878167694434524
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            250,
+            178,
+            107,
+            146,
+            130,
+            41,
+            81,
+            62,
+            3,
+            1
+          ],
+          "nll": 94.64418029785156,
+          "foil_nll": 92.93791198730469,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 0,
+          "novel_n": 5,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e7377617063617365282767656b786a7669672729",
+          "prompt_sha256": "e6e08d9ca5d0de6962f35007aa04593f23d9b41541665dbc962e35cbf9e5de43",
+          "answer": "2747454b584a564947270a",
+          "greedy": "27676b767676767676767676767676767676767676767676",
+          "beam": [
+            [
+              "27676b7676270a",
+              -6.96073891222477
+            ],
+            [
+              "27676b767676270a",
+              -7.9311546459794044
+            ],
+            [
+              "27676b767676767676767676767676767676767676767676",
+              -16.579081118106842
+            ],
+            [
+              "276776767676767676767676767676767676767676767676",
+              -17.053571701049805
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            198,
+            44,
+            30,
+            180,
+            18,
+            69,
+            81,
+            18,
+            1,
+            1
+          ],
+          "nll": 77.76655578613281,
+          "foil_nll": 82.13761138916016,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 4,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.swapcase",
+          "call": "7374722e737761706361736528276a76696767656b782729",
+          "prompt_sha256": "c594ab90527be780489c67e05d3c1d5596f6a41fe6c95c8342e30a165b0e54e3",
+          "answer": "274a56494747454b58270a",
+          "greedy": "276a76676767676767676767676767676767676767676767",
+          "beam": [
+            [
+              "4a270a",
+              -2.8458845615386963
+            ],
+            [
+              "270a",
+              -2.8661813735961914
+            ],
+            [
+              "276a6767676767270a",
+              -7.709191892296076
+            ],
+            [
+              "276a67676767676767676767676767676767676767676767",
+              -15.175191074609756
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            49,
+            164,
+            52,
+            208,
+            2,
+            38,
+            39,
+            191,
+            2,
+            1
+          ],
+          "nll": 80.33879852294922,
+          "foil_nll": 75.72514343261719,
+          "rank": false,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 0,
+          "novel_n": 4,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c737472697028276569716a7a6b7067272c2027652729",
+          "prompt_sha256": "6bfe456d3f41a90cad9531ec7d0d2c46c9f123f7f21a8bc808037b554a9ca615",
+          "answer": "2769716a7a6b7067270a",
+          "greedy": "2765717167270a",
+          "beam": [
+            [
+              "2765717167270a",
+              -6.373256277292967
+            ],
+            [
+              "276571716767270a",
+              -7.268505606800318
+            ],
+            [
+              "276565656565656565270a",
+              -11.495253194123507
+            ],
+            [
+              "276565656565656565656565656565656565656565656565",
+              -27.87593486532569
+            ]
+          ],
+          "target_length": 10,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            3,
+            1,
+            3,
+            8,
+            4,
+            3,
+            2,
+            1,
+            1
+          ],
+          "nll": 17.484519958496094,
+          "foil_nll": 24.938457489013672,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c737472697028277a6b70676569716a272c2027652729",
+          "prompt_sha256": "e051fe75b8aba1bff8cf26b396a5ce7feaca83be685c005053cb9934ee2a57ea",
+          "answer": "277a6b70676569716a270a",
+          "greedy": "277a6b6767270a",
+          "beam": [
+            [
+              "277a6b6767270a",
+              -5.725798204541206
+            ],
+            [
+              "277a676767270a",
+              -5.774959467351437
+            ],
+            [
+              "277a6b676565656565656565656565656565656565656565",
+              -25.111483074724674
+            ],
+            [
+              "277a6b676765656565656565656565656565656565656565",
+              -25.157567359507084
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 3,
+          "teacher_top1": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            8,
+            6,
+            7,
+            1,
+            1
+          ],
+          "nll": 16.725318908691406,
+          "foil_nll": 23.55648422241211,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 1,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c737472697028277567796c66626969272c2027752729",
+          "prompt_sha256": "c09b903ee3088500763c7300a056362d71adf78672cdb184d4cef9bab41c59a6",
+          "answer": "2767796c66626969270a",
+          "greedy": "27756c6c69270a",
+          "beam": [
+            [
+              "2775676c270a",
+              -4.663305282592773
+            ],
+            [
+              "27756c6c69270a",
+              -5.619209052994847
+            ],
+            [
+              "27756c6c6c270a",
+              -5.760432302951813
+            ],
+            [
+              "2775676c69270a",
+              -5.763408090919256
+            ]
+          ],
+          "target_length": 10,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            2,
+            5,
+            1,
+            4,
+            4,
+            2,
+            2,
+            1,
+            1
+          ],
+          "nll": 15.680437088012695,
+          "foil_nll": 24.282541275024414,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c73747269702827666269697567796c272c2027752729",
+          "prompt_sha256": "3d712519dc9cc845217228831274203218c5abf3a413a5faa650df987fcdc76f",
+          "answer": "27666269697567796c270a",
+          "greedy": "27666c6c79270a",
+          "beam": [
+            [
+              "27666c6c6c270a",
+              -5.378570802509785
+            ],
+            [
+              "27666c6c69270a",
+              -5.537903478369117
+            ],
+            [
+              "27666c6c79270a",
+              -5.54563282430172
+            ],
+            [
+              "27666c6c6c79270a",
+              -6.889838956296444
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 2,
+          "teacher_top1": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            5,
+            2,
+            3,
+            6,
+            5,
+            2,
+            4,
+            2,
+            1
+          ],
+          "nll": 16.938411712646484,
+          "foil_nll": 22.135534286499023,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 0,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c7374726970282770626a7171667964272c2027702729",
+          "prompt_sha256": "40cc16c26def4018a6f41b633233f57d6e5a3893b4964ae2088c4bd6cc18506c",
+          "answer": "27626a7171667964270a",
+          "greedy": "277070707070707070707070707070707070707070707070",
+          "beam": [
+            [
+              "277070707070270a",
+              -5.694376200437546
+            ],
+            [
+              "27707070707070270a",
+              -6.642363041639328
+            ],
+            [
+              "2770707070707070270a",
+              -7.618641223758459
+            ],
+            [
+              "277070707070707070707070707070707070707070707070",
+              -19.44540472328663
+            ]
+          ],
+          "target_length": 10,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            5,
+            3,
+            1,
+            1,
+            6,
+            7,
+            8,
+            2,
+            1
+          ],
+          "nll": 19.82120132446289,
+          "foil_nll": 23.597278594970703,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c737472697028277166796470626a71272c2027702729",
+          "prompt_sha256": "812f28078e668d1a85888bd6f2d4df6362ede691d4673ea228f720e50c74c5c7",
+          "answer": "277166796470626a71270a",
+          "greedy": "2771717070270a",
+          "beam": [
+            [
+              "2771717170270a",
+              -5.870255663990974
+            ],
+            [
+              "2771717070270a",
+              -5.908165767788887
+            ],
+            [
+              "2771707170270a",
+              -5.95783082395792
+            ],
+            [
+              "277170717170270a",
+              -7.2018851563334465
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 2,
+          "teacher_top1": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            1,
+            3,
+            4,
+            8,
+            1,
+            4,
+            5,
+            3,
+            1,
+            1
+          ],
+          "nll": 17.619853973388672,
+          "foil_nll": 25.484752655029297,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 2,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c73747269702827686b77616d666177272c2027682729",
+          "prompt_sha256": "c406f84382019c5b0d9596286d8ad68012bfb09e16a2ea5f7931b2f0371f08ca",
+          "answer": "276b77616d666177270a",
+          "greedy": "27687777777777270a",
+          "beam": [
+            [
+              "27687761270a",
+              -4.127218838781118
+            ],
+            [
+              "2768777777270a",
+              -5.382918186485767
+            ],
+            [
+              "2768777761270a",
+              -5.399112742394209
+            ],
+            [
+              "27687777777777270a",
+              -7.903625946491957
+            ]
+          ],
+          "target_length": 10,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            2,
+            2,
+            3,
+            5,
+            6,
+            2,
+            3,
+            1,
+            1
+          ],
+          "nll": 16.35416030883789,
+          "foil_nll": 22.675312042236328,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": true,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        },
+        {
+          "family": "str.lstrip",
+          "call": "7374722e6c737472697028276d666177686b7761272c2027682729",
+          "prompt_sha256": "0f50dfab6398f16539a9e90ac37cd6344a38786d3c0da11aedec86e1c7c24245",
+          "answer": "276d666177686b7761270a",
+          "greedy": "276877777777777777777777777777777777777777777777",
+          "beam": [
+            [
+              "27687777777777270a",
+              -9.213147785514593
+            ],
+            [
+              "27687768686868686868270a",
+              -13.16995818912983
+            ],
+            [
+              "2768776868686868686868270a",
+              -14.196089342236519
+            ],
+            [
+              "276877686868686868686868686868686868686868686868",
+              -20.974490240216255
+            ]
+          ],
+          "target_length": 11,
+          "greedy_prefix": 1,
+          "teacher_top1": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "teacher_ranks": [
+            1,
+            2,
+            5,
+            4,
+            4,
+            5,
+            3,
+            5,
+            5,
+            1,
+            1
+          ],
+          "nll": 16.54178810119629,
+          "foil_nll": 21.47771644592285,
+          "rank": true,
+          "greedy_exact": false,
+          "beam_exact": false,
+          "beam_contains": false,
+          "greedy_length_match": false,
+          "greedy_terminated": false,
+          "nearest_exact": false,
+          "edit_copy_exact": false,
+          "repeat_n": 3,
+          "repeat_ok": 1,
+          "novel_n": 0,
+          "novel_ok": 0
+        }
+      ]
+    }
+  ]
+}

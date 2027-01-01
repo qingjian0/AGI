@@ -1,0 +1,1433 @@
+{
+  "source_docs": {
+    "add": {
+      "module": "_operator",
+      "doc_sha256": "f3e71829955909e5e3acc64eccebac2e4259e5ed0dd1f6e7d96c798b574f70c4"
+    },
+    "sub": {
+      "module": "_operator",
+      "doc_sha256": "3ab4bbb9a3bbb820fcf18303c1f0345dd0a2642e3dc12d6986f9d4a51d2a83a4"
+    },
+    "mul": {
+      "module": "_operator",
+      "doc_sha256": "0ac1a5293cd9f7f7fbecc41024389a14e712ee5624e99160c4008a784db1d911"
+    },
+    "floordiv": {
+      "module": "_operator",
+      "doc_sha256": "bcbe360e16b7cddb19d67e3ee644665a4b2d2db45da20a8df0878562876a2ea3"
+    },
+    "mod": {
+      "module": "_operator",
+      "doc_sha256": "67f7af7d73ff49352e8056a2d2ee7c2973dd576f89be62603e3307a195d7fa79"
+    },
+    "comb": {
+      "module": "math",
+      "doc_sha256": "4d50a42d5e3b2a1a83da43f55ac4f14cd77086cac8e1243a9cf70a433c477c7d"
+    },
+    "perm": {
+      "module": "math",
+      "doc_sha256": "2b761ef1e61b0cef3cc6d194726ab4ddd6471442123ae71217287e07054d0dcf"
+    }
+  },
+  "python": "3.12.16",
+  "torch": "2.16.0+cpu",
+  "task_scope": "Held one-byte synthetic memory/correction and API Boolean classification; not free text",
+  "rows": [
+    {
+      "seed": 307,
+      "structural": false,
+      "scores": {
+        "semantic": {
+          "correct": 29,
+          "n": 128,
+          "bpb": 3.8191200096687963
+        },
+        "memory": {
+          "correct": 0,
+          "n": 128,
+          "bpb": 12.089175101238201
+        },
+        "correction": {
+          "correct": 0,
+          "n": 128,
+          "bpb": 11.95900900003678
+        }
+      },
+      "panels": {
+        "held_add": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_add": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_sub": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_sub": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_mul": {
+          "novel_digit_generated": 23,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_mul": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_floordiv": {
+          "novel_digit_generated": 22,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_floordiv": {
+          "novel_digit_generated": 22,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_mod": {
+          "novel_digit_generated": 13,
+          "valid_integer": 14,
+          "count": 24
+        },
+        "long_mod": {
+          "novel_digit_generated": 12,
+          "valid_integer": 15,
+          "count": 24
+        },
+        "unseen_comb": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "unseen_perm": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        }
+      },
+      "first_operand_order_correct": {
+        "held_add": 12,
+        "long_add": 12,
+        "held_sub": 12,
+        "long_sub": 12,
+        "held_mul": 12,
+        "long_mul": 12,
+        "held_floordiv": 12,
+        "long_floordiv": 12,
+        "held_mod": 4,
+        "long_mod": 5,
+        "unseen_comb": 12,
+        "unseen_perm": 12
+      },
+      "balanced_cross_operand_audit": {
+        "mod": {
+          "exact": 10,
+          "paired_exact": 0,
+          "n": 48,
+          "bpb": 1.6461367009200467,
+          "scalar_order_correct": 12,
+          "scalar_mae": 1.1556008243175035,
+          "examples": [
+            {
+              "prompt": "Same as a % b.\n_operator.mod(465,6) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(466,5) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(604,7) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(607,4) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(392,7) => ",
+              "answer": "0\n",
+              "generated": "0a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(397,2) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(522,7) => ",
+              "answer": "4\n",
+              "generated": "0a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(527,2) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(272,7) => ",
+              "answer": "6\n",
+              "generated": "0a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(277,2) => ",
+              "answer": "1\n",
+              "generated": "0a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(768,9) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(769,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(297,9) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(299,7) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(686,9) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(689,6) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(407,9) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(409,7) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(235,9) => ",
+              "answer": "1\n",
+              "generated": "0a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(239,5) => ",
+              "answer": "4\n",
+              "generated": "0a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(633,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(638,3) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(794,9) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(799,4) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(296,9) => ",
+              "answer": "8\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(299,6) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(897,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(898,7) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(888,9) => ",
+              "answer": "6\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(889,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(877,8) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(878,7) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(433,4) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(434,3) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(374,8) => ",
+              "answer": "6\n",
+              "generated": "0a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(378,4) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(863,7) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(867,3) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(642,3) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(643,2) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(867,8) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(868,7) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(213,9) => ",
+              "answer": "6\n",
+              "generated": "0a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(219,3) => ",
+              "answer": "0\n",
+              "generated": "0a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(756,8) => ",
+              "answer": "4\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(758,6) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(745,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(748,5) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 307,
+      "structural": true,
+      "scores": {
+        "semantic": {
+          "correct": 63,
+          "n": 128,
+          "bpb": 3.2667812160884035
+        },
+        "memory": {
+          "correct": 0,
+          "n": 128,
+          "bpb": 12.459924293078588
+        },
+        "correction": {
+          "correct": 0,
+          "n": 128,
+          "bpb": 12.329055126800439
+        }
+      },
+      "panels": {
+        "held_add": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_add": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_sub": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_sub": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_mul": {
+          "novel_digit_generated": 22,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_mul": {
+          "novel_digit_generated": 22,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_floordiv": {
+          "novel_digit_generated": 22,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_floordiv": {
+          "novel_digit_generated": 21,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_mod": {
+          "novel_digit_generated": 22,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_mod": {
+          "novel_digit_generated": 16,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "unseen_comb": {
+          "novel_digit_generated": 9,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "unseen_perm": {
+          "novel_digit_generated": 19,
+          "valid_integer": 24,
+          "count": 24
+        }
+      },
+      "first_operand_order_correct": {
+        "held_add": 12,
+        "long_add": 12,
+        "held_sub": 12,
+        "long_sub": 12,
+        "held_mul": 12,
+        "long_mul": 12,
+        "held_floordiv": 12,
+        "long_floordiv": 12,
+        "held_mod": 4,
+        "long_mod": 5,
+        "unseen_comb": 12,
+        "unseen_perm": 12
+      },
+      "balanced_cross_operand_audit": {
+        "mod": {
+          "exact": 12,
+          "paired_exact": 0,
+          "n": 48,
+          "bpb": 1.5325682440605426,
+          "scalar_order_correct": 14,
+          "scalar_mae": 0.7780244846698219,
+          "examples": [
+            {
+              "prompt": "Same as a % b.\n_operator.mod(465,6) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(466,5) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(604,7) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(607,4) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(392,7) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(397,2) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(522,7) => ",
+              "answer": "4\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(527,2) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(272,7) => ",
+              "answer": "6\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(277,2) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(768,9) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(769,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(297,9) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(299,7) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(686,9) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(689,6) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(407,9) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(409,7) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(235,9) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(239,5) => ",
+              "answer": "4\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(633,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(638,3) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(794,9) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(799,4) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(296,9) => ",
+              "answer": "8\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(299,6) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(897,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(898,7) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(888,9) => ",
+              "answer": "6\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(889,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(877,8) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(878,7) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(433,4) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(434,3) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(374,8) => ",
+              "answer": "6\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(378,4) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(863,7) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(867,3) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(642,3) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(643,2) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(867,8) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(868,7) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(213,9) => ",
+              "answer": "6\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(219,3) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(756,8) => ",
+              "answer": "4\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(758,6) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(745,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(748,5) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 311,
+      "structural": false,
+      "scores": {
+        "semantic": {
+          "correct": 1,
+          "n": 128,
+          "bpb": 3.969232658717287
+        },
+        "memory": {
+          "correct": 0,
+          "n": 128,
+          "bpb": 9.474766387604543
+        },
+        "correction": {
+          "correct": 0,
+          "n": 128,
+          "bpb": 9.199030731059823
+        }
+      },
+      "panels": {
+        "held_add": {
+          "novel_digit_generated": 23,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_add": {
+          "novel_digit_generated": 22,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_sub": {
+          "novel_digit_generated": 22,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_sub": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_mul": {
+          "novel_digit_generated": 20,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_mul": {
+          "novel_digit_generated": 22,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_floordiv": {
+          "novel_digit_generated": 18,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_floordiv": {
+          "novel_digit_generated": 17,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_mod": {
+          "novel_digit_generated": 22,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_mod": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "unseen_comb": {
+          "novel_digit_generated": 12,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "unseen_perm": {
+          "novel_digit_generated": 4,
+          "valid_integer": 24,
+          "count": 24
+        }
+      },
+      "first_operand_order_correct": {
+        "held_add": 12,
+        "long_add": 12,
+        "held_sub": 12,
+        "long_sub": 12,
+        "held_mul": 12,
+        "long_mul": 12,
+        "held_floordiv": 12,
+        "long_floordiv": 12,
+        "held_mod": 4,
+        "long_mod": 5,
+        "unseen_comb": 12,
+        "unseen_perm": 12
+      },
+      "balanced_cross_operand_audit": {
+        "mod": {
+          "exact": 12,
+          "paired_exact": 1,
+          "n": 48,
+          "bpb": 1.6271548037616677,
+          "scalar_order_correct": 15,
+          "scalar_mae": 0.5265102516311532,
+          "examples": [
+            {
+              "prompt": "Same as a % b.\n_operator.mod(465,6) => ",
+              "answer": "3\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(466,5) => ",
+              "answer": "1\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(604,7) => ",
+              "answer": "2\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(607,4) => ",
+              "answer": "3\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(392,7) => ",
+              "answer": "0\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(397,2) => ",
+              "answer": "1\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(522,7) => ",
+              "answer": "4\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(527,2) => ",
+              "answer": "1\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(272,7) => ",
+              "answer": "6\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(277,2) => ",
+              "answer": "1\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(768,9) => ",
+              "answer": "3\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(769,8) => ",
+              "answer": "1\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(297,9) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(299,7) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(686,9) => ",
+              "answer": "2\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(689,6) => ",
+              "answer": "5\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(407,9) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(409,7) => ",
+              "answer": "3\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(235,9) => ",
+              "answer": "1\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(239,5) => ",
+              "answer": "4\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(633,8) => ",
+              "answer": "1\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(638,3) => ",
+              "answer": "2\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(794,9) => ",
+              "answer": "2\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(799,4) => ",
+              "answer": "3\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(296,9) => ",
+              "answer": "8\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(299,6) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(897,8) => ",
+              "answer": "1\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(898,7) => ",
+              "answer": "2\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(888,9) => ",
+              "answer": "6\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(889,8) => ",
+              "answer": "1\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(877,8) => ",
+              "answer": "5\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(878,7) => ",
+              "answer": "3\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(433,4) => ",
+              "answer": "1\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(434,3) => ",
+              "answer": "2\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(374,8) => ",
+              "answer": "6\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(378,4) => ",
+              "answer": "2\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(863,7) => ",
+              "answer": "2\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(867,3) => ",
+              "answer": "0\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(642,3) => ",
+              "answer": "0\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(643,2) => ",
+              "answer": "1\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(867,8) => ",
+              "answer": "3\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(868,7) => ",
+              "answer": "0\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(213,9) => ",
+              "answer": "6\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(219,3) => ",
+              "answer": "0\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(756,8) => ",
+              "answer": "4\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(758,6) => ",
+              "answer": "2\n",
+              "generated": "320a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(745,8) => ",
+              "answer": "1\n",
+              "generated": "330a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(748,5) => ",
+              "answer": "3\n",
+              "generated": "330a"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 311,
+      "structural": true,
+      "scores": {
+        "semantic": {
+          "correct": 20,
+          "n": 128,
+          "bpb": 3.389712007168027
+        },
+        "memory": {
+          "correct": 0,
+          "n": 128,
+          "bpb": 11.089647706814937
+        },
+        "correction": {
+          "correct": 0,
+          "n": 128,
+          "bpb": 10.921789887850421
+        }
+      },
+      "panels": {
+        "held_add": {
+          "novel_digit_generated": 23,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_add": {
+          "novel_digit_generated": 23,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_sub": {
+          "novel_digit_generated": 21,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_sub": {
+          "novel_digit_generated": 23,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_mul": {
+          "novel_digit_generated": 18,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_mul": {
+          "novel_digit_generated": 22,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_floordiv": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_floordiv": {
+          "novel_digit_generated": 24,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "held_mod": {
+          "novel_digit_generated": 23,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "long_mod": {
+          "novel_digit_generated": 15,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "unseen_comb": {
+          "novel_digit_generated": 8,
+          "valid_integer": 24,
+          "count": 24
+        },
+        "unseen_perm": {
+          "novel_digit_generated": 20,
+          "valid_integer": 24,
+          "count": 24
+        }
+      },
+      "first_operand_order_correct": {
+        "held_add": 12,
+        "long_add": 12,
+        "held_sub": 12,
+        "long_sub": 12,
+        "held_mul": 12,
+        "long_mul": 12,
+        "held_floordiv": 12,
+        "long_floordiv": 12,
+        "held_mod": 4,
+        "long_mod": 5,
+        "unseen_comb": 12,
+        "unseen_perm": 12
+      },
+      "balanced_cross_operand_audit": {
+        "mod": {
+          "exact": 15,
+          "paired_exact": 1,
+          "n": 48,
+          "bpb": 1.5218693753330181,
+          "scalar_order_correct": 12,
+          "scalar_mae": 0.5333714984512068,
+          "examples": [
+            {
+              "prompt": "Same as a % b.\n_operator.mod(465,6) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(466,5) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(604,7) => ",
+              "answer": "2\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(607,4) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(392,7) => ",
+              "answer": "0\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(397,2) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(522,7) => ",
+              "answer": "4\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(527,2) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(272,7) => ",
+              "answer": "6\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(277,2) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(768,9) => ",
+              "answer": "3\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(769,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(297,9) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(299,7) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(686,9) => ",
+              "answer": "2\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(689,6) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(407,9) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(409,7) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(235,9) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(239,5) => ",
+              "answer": "4\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(633,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(638,3) => ",
+              "answer": "2\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(794,9) => ",
+              "answer": "2\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(799,4) => ",
+              "answer": "3\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(296,9) => ",
+              "answer": "8\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(299,6) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(897,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(898,7) => ",
+              "answer": "2\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(888,9) => ",
+              "answer": "6\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(889,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(877,8) => ",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(878,7) => ",
+              "answer": "3\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(433,4) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(434,3) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(374,8) => ",
+              "answer": "6\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(378,4) => ",
+              "answer": "2\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(863,7) => ",
+              "answer": "2\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(867,3) => ",
+              "answer": "0\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(642,3) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(643,2) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(867,8) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(868,7) => ",
+              "answer": "0\n",
+              "generated": "300a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(213,9) => ",
+              "answer": "6\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(219,3) => ",
+              "answer": "0\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(756,8) => ",
+              "answer": "4\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(758,6) => ",
+              "answer": "2\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(745,8) => ",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "Same as a % b.\n_operator.mod(748,5) => ",
+              "answer": "3\n",
+              "generated": "310a"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

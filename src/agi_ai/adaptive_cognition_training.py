@@ -56,3 +56,14 @@ class CopySequence(nn.Module):
         out = base.new_zeros(base.shape)
         out[rows, cols] = combined[rows, pos[rows, cols]]
         return out
+
+    @property
+    def embedding(self):
+        """Expose the shared byte embedding to the causal session interface."""
+        return self.base.embedding
+
+    def advance(self, ids, state=None, mask=None):
+        """Carry exact prefix-copy history across chunks, without reference bytes."""
+        from .copy_stream import advance
+
+        return advance(self, ids, state, mask)

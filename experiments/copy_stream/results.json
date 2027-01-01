@@ -1,0 +1,27 @@
+{
+  "weight_sha256": "2885a1506b5aaeb3d49dc4d6e0d17f67eab0391c3069aca4d9a4a5b68c098e21",
+  "torch": "2.16.0+cpu",
+  "updates": 0,
+  "scope": "exact learned copy; CPU",
+  "pointer_bytes_per_observed_byte": 132,
+  "rows": [
+    {
+      "batch": 1,
+      "cases": 24,
+      "exact": 0,
+      "identical": 24,
+      "full_seconds": 4.184807588000041,
+      "stream_seconds": 1.3525330599998426,
+      "speedup": 3.0940519768149164
+    },
+    {
+      "batch": 8,
+      "cases": 24,
+      "exact": 0,
+      "identical": 24,
+      "full_seconds": 1.7807705170000077,
+      "stream_seconds": 0.5439085250000062,
+      "speedup": 3.2740257509293267
+    }
+  ]
+}
