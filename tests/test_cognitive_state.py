@@ -93,9 +93,9 @@ def test_snapshot_freezes_mutable_evidence_input():
 
 
 def test_snapshot_rejects_untyped_components():
-    with pytest.raises(ValueError, match="graph must be a CognitiveState"):
+    with pytest.raises(TypeError, match="graph must be a CognitiveState"):
         CognitiveSnapshot(graph=object())
-    with pytest.raises(ValueError, match="world must be a WorldState"):
+    with pytest.raises(TypeError, match="world must be a WorldState"):
         CognitiveSnapshot(world=object())
 
 

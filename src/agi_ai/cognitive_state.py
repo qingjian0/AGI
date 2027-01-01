@@ -76,12 +76,12 @@ class CognitiveSnapshot:
 
     def __post_init__(self) -> None:
         if not isinstance(self.graph, CognitiveState):
-            raise ValueError("graph must be a CognitiveState")
+            raise TypeError("graph must be a CognitiveState")
         if not isinstance(self.world, WorldState):
-            raise ValueError("world must be a WorldState")
+            raise TypeError("world must be a WorldState")
         evidence = tuple(self.evidence)
         if any(not isinstance(item, EvidenceObservation) for item in evidence):
-            raise ValueError("evidence must contain EvidenceObservation values")
+            raise TypeError("evidence must contain EvidenceObservation values")
         object.__setattr__(self, "evidence", evidence)
 
         concept_ids = {
@@ -145,7 +145,7 @@ class CognitiveSnapshot:
     def apply_action(self, action: ActionSchema) -> CognitiveSnapshot:
         """Apply one symbolic world action and return a new coherent snapshot."""
         if not isinstance(action, ActionSchema):
-            raise ValueError("action must be an ActionSchema")
+            raise TypeError("action must be an ActionSchema")
         return CognitiveSnapshot(
             graph=self.graph,
             world=action.apply(self.world),
