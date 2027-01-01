@@ -6,7 +6,7 @@ It does not identify causal ancestry or prove source independence.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from math import isfinite, sqrt
+from math import comb, isfinite, sqrt
 
 
 @dataclass(frozen=True, slots=True)
