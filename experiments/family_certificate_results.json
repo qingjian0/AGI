@@ -1,0 +1,30 @@
+{
+  "paired": {
+    "trials": 40,
+    "singletons": 30,
+    "calibration_calls": 7680,
+    "rows": {
+      "held": {
+        "correct": 30,
+        "false": 0,
+        "abstain": 0,
+        "calls": 1906
+      },
+      "family": {
+        "correct": 30,
+        "false": 0,
+        "abstain": 0,
+        "calls": 614
+      }
+    },
+    "elapsed_seconds": 0.147
+  },
+  "hard_negatives": {
+    "wrong_pairs": 552,
+    "random_held_false": 0,
+    "family_false": 0,
+    "adversarial_pairs": 264,
+    "adversarial_held_false": 264,
+    "adversarial_family_false": 0
+  }
+}
