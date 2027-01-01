@@ -8,6 +8,7 @@ from time import perf_counter
 import torch
 
 from agi_ai.evidence_calibration import EvidenceCalibration
+from agi_ai.routing import Router
 from agi_ai.unified import HybridModel, SuffixMemory, UnifiedModel
 
 
@@ -134,6 +135,17 @@ def run(seed, steps, width, device, train, test, output, hybrid=False, banks=Non
         "params": sum(p.numel() for p in model.parameters()),
         "seconds": perf_counter() - start,
     }
+    routers = {}
+    if banks and "calibration" in banks:
+        (cx, cv, _, cy), cp = banks["calibration"]
+        with torch.no_grad():
+            cl, cg, _ = model.components(cx, cv)
+        for key in ("constant", "dynamic"):
+            router = Router(key == "dynamic").fit(cp, cl, cg, cy)
+            routers[key] = router
+            (output / f"{key}_{seed}.json").write_text(
+                json.dumps({k: v.tolist() for k, v in router.state_dict().items()})
+            )
     torch.manual_seed(190000 + seed)
     with torch.no_grad():
         for name, data in zip(
@@ -150,6 +162,8 @@ def run(seed, steps, width, device, train, test, output, hybrid=False, banks=Non
             if name == "code" and banks:
                 result["long_memory"] = {}
                 for label, (dataset, prior) in banks.items():
+                    if label == "calibration":
+                        continue
                     xx, vv, _, yy = dataset
                     local, gen, _ = model.components(xx, vv)
                     result["long_memory"][label] = {"n": len(yy)}
@@ -160,6 +174,14 @@ def run(seed, steps, width, device, train, test, output, hybrid=False, banks=Non
                         ("fusion", model.fuse(prior, local, gen)),
                     ):
                         result["long_memory"][label][method] = int((dist.argmax(1) == yy).sum())
+                    if routers:
+                        row = result["long_memory"][label]
+                        for key, fn in {"fusion": model.fuse, **routers}.items():
+                            q = fn(prior, local, gen)
+                            row[key] = int((q.argmax(1) == yy).sum())
+                            row[key + "_bpb"] = float(
+                                -q.gather(1, yy[:, None]).clamp_min(1e-12).log2().mean()
+                            )
             if name == "code" and hybrid:
                 result["code_breakdown"] = breakdown(model, data)
                 result["transfer_tests"] = breakdown(
@@ -238,7 +260,11 @@ def main():
     parser.add_argument("--width", type=int, default=16)
     parser.add_argument("--output", type=Path, default=None)
     parser.add_argument("--hybrid", action="store_true")
+    parser.add_argument("--routing", action="store_true")
     args = parser.parse_args()
+    if args.routing:
+        args.hybrid = True
+        args.output = args.output or Path("experiments/routing")
     if args.output is None:
         args.output = Path("experiments/hybrid" if args.hybrid else "experiments/unified")
     if min(args.steps, args.width, args.seeds) < 1:
@@ -264,6 +290,13 @@ def main():
         )
         for label, data in (("code", test), ("tests", transfer), ("init", code(["__init__"]))):
             banks[label] = (data, store.read(data[1]))
+        if args.routing:
+            for label, data in [
+                ("calibration", code(["test_unified", "test_silent_inversion"], Path("tests"))),
+                ("raw", code(["raw_numeric"])),
+                ("raw_tests", code(["test_raw_numeric"], Path("tests"))),
+            ]:
+                banks[label] = (data, store.read(data[1]))
     runs = [
         run(i, args.steps, args.width, args.device, train, test, args.output, args.hybrid, banks)
         for i in range(args.seeds)
