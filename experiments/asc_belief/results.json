@@ -1,0 +1,66 @@
+{
+  "noise=0.0,bonus=0.0,repeat=0.0": {
+    "localized": 988,
+    "initial": 31,
+    "actions": 1183,
+    "map_exact": 12,
+    "solved": 122,
+    "episodes": 128
+  },
+  "noise=0.0,bonus=2.0,repeat=0.0": {
+    "localized": 966,
+    "initial": 31,
+    "actions": 1119,
+    "map_exact": 15,
+    "solved": 125,
+    "episodes": 128
+  },
+  "noise=0.0,bonus=2.0,repeat=1.0": {
+    "localized": 925,
+    "initial": 31,
+    "actions": 1078,
+    "map_exact": 15,
+    "solved": 128,
+    "episodes": 128
+  },
+  "noise=0.1,bonus=0.0,repeat=0.0": {
+    "localized": 897,
+    "initial": 22,
+    "actions": 1264,
+    "map_exact": 31,
+    "solved": 126,
+    "episodes": 128
+  },
+  "noise=0.1,bonus=2.0,repeat=0.0": {
+    "localized": 886,
+    "initial": 22,
+    "actions": 1209,
+    "map_exact": 37,
+    "solved": 128,
+    "episodes": 128
+  },
+  "noise=0.1,bonus=2.0,repeat=1.0": {
+    "localized": 886,
+    "initial": 22,
+    "actions": 1209,
+    "map_exact": 37,
+    "solved": 128,
+    "episodes": 128
+  },
+  "holdout_noise=0.0": {
+    "localized": 828,
+    "initial": 29,
+    "actions": 985,
+    "map_exact": 13,
+    "solved": 128,
+    "episodes": 128
+  },
+  "holdout_noise=0.1": {
+    "localized": 785,
+    "initial": 15,
+    "actions": 1109,
+    "map_exact": 29,
+    "solved": 128,
+    "episodes": 128
+  }
+}
