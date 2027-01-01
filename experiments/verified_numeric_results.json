@@ -1,0 +1,52 @@
+{
+  "pipeline": {
+    "trials": 40,
+    "singleton": 29,
+    "singleton_correct": 28,
+    "selected": 33,
+    "correct": 33,
+    "false": 0,
+    "baseline_selected": 5,
+    "baseline_correct": 5,
+    "response_calls": 1716,
+    "calibration_calls": 10240
+  },
+  "noise": [
+    {
+      "noise": 0,
+      "trials": 100,
+      "correct_accept": 100,
+      "false_accept": 0,
+      "total_accepted": 100,
+      "response_calls": 2778,
+      "calibration_calls": 25600
+    },
+    {
+      "noise": 0.1,
+      "trials": 100,
+      "correct_accept": 100,
+      "false_accept": 0,
+      "total_accepted": 100,
+      "response_calls": 6793,
+      "calibration_calls": 25600
+    },
+    {
+      "noise": 0.25,
+      "trials": 100,
+      "correct_accept": 100,
+      "false_accept": 0,
+      "total_accepted": 100,
+      "response_calls": 23469,
+      "calibration_calls": 134144
+    },
+    {
+      "noise": 0.45,
+      "trials": 100,
+      "correct_accept": 0,
+      "false_accept": 0,
+      "total_accepted": 0,
+      "response_calls": 0,
+      "calibration_calls": 1638400
+    }
+  ]
+}
