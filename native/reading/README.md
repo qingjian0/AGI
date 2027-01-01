@@ -1,5 +1,7 @@
 # 从第1课开始读
 
+[第501–600课复审与同预算实验](review0501-0600.md) · [逐课来源](review0501-0600.csv)
+
 [第1–1212课回答缺口与来源](inventory.md) · [逐课明细](inventory.csv)
 
 [第401–500课复审](review0401-0500.md) · [逐课索引](review0401-0500.csv) · [迁移复现实验](followup0401/README.md)
