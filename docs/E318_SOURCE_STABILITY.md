@@ -1,6 +1,6 @@
 # E318 — Source stability, dependency learning, and anchored evidence selection
 
-Status: E318-A/B and an initial E318-C prototype committed. E318-D/E/F and all promotion gates remain pending; latest full CI is pending. This experiment extends the E317 candidate selector and the optional evidence-calibration component. It does not replace either baseline.
+Status: E318-A/B/C prototypes and an initial E318-D adapter committed. E318-E/F and all promotion gates remain pending; latest full CI is pending. This experiment extends the E317 candidate selector and the optional evidence-calibration component. It does not replace either baseline.
 
 ## 1. Research question
 
@@ -143,7 +143,7 @@ E318-B: pairwise dependency estimator and small-channel joint-model comparison.
 
 E318-C: delayed-anchor drift monitor prototype committed in `src/agi_ai/source_stability.py`. It queues independently grounded anchor outcomes, reveals them only at their declared verification tick, and makes a one-shot exact-binomial fixed-block decision against a frozen baseline. The deterministic test reproduces the 21-observation, three-tick-delay example (10 agreements; p-value 0.008803244; decision at tick 24). This is a conditional synthetic positive control, not proof that real anchors are independent or stationary. Full stream-scenario evaluation remains pending.
 
-E318-D: integration adapter for E317 selection without changing its candidate-generation algorithm (not implemented).
+E318-D: initial adapter committed as `select_mapping_with_dependency_guard` in `src/agi_ai/source_stability.py`. It keeps E317 candidate generation unchanged, merges channels whose shrunk pairwise dependence reaches a frozen threshold, and conservatively merges under-observed pairs rather than treating missing evidence as independence. Unknown channel IDs abstain. This connected-component guard is a predictive heuristic; it is not causal source discovery. Synthetic unit coverage is committed, while source-family holdout and matched-budget performance evaluation remain pending.
 
 E318-E: source-family holdout, silent-inversion controls, calibration plots, and CPU reproduction (not implemented).
 
@@ -159,4 +159,4 @@ E318-F: promotion review. Keep the existing selector as default unless the full 
 
 ## 13. Immediate next deliverable
 
-Implement E318-A and E318-B as an optional module with deterministic tests. Run it against the existing E317 and evidence-calibration fixtures, preserve the current baselines, then proceed to delayed-anchor drift experiments only after the typed data contract and split checks pass.
+Run E318-A/B/C/D against the existing E317 and evidence-calibration fixtures, preserve both baselines, and complete source-family holdout, silent-inversion, calibration, and matched-budget comparisons before any promotion. The adapter must be compared with supplied-group E317, independent marginal calibration, full joint calibration, and always-abstain controls.
