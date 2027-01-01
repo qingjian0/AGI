@@ -143,3 +143,64 @@ def test_delayed_anchor_detector_rejects_copied_or_reused_anchor_records():
     with pytest.raises(ValueError, match="monotonic"):
         monitor.advance(2)
         monitor.advance(1)
+
+
+
+def test_dependency_guard_collapses_copied_channels_before_e317_voting():
+    from agi_ai.numeric_cognition import Candidate, Evidence, Mapping, Observation, Query
+    from agi_ai.source_stability import select_mapping_with_dependency_guard
+
+    rows = tuple(
+        episode(index, a, a, c)
+        for index, (a, c) in enumerate(
+            (a, c) for a in (True, False) for c in (True, False) for _ in range(10)
+        )
+    )
+    model = PairwiseDependencyModel.fit(("a", "b", "c"), rows, prior_strength=10)
+    first = Mapping(b"ab", (0, 1))
+    second = Mapping(b"ab", (1, 0))
+    candidates = (Candidate(first, 1, 1), Candidate(second, 1, 1))
+    query = Query("+", ord("a"), ord("a"), 0)
+    first_answer = Observation(query, ord("a"), 0)
+    second_answer = Observation(query, ord("b"), 0)
+    evidence = (
+        Evidence("a", first_answer),
+        Evidence("b", first_answer),
+        Evidence("c", second_answer),
+    )
+
+    ordinary = __import__("agi_ai.numeric_cognition", fromlist=["select_mapping"]).select_mapping(
+        candidates, evidence, min_groups=3, min_margin=1
+    )
+    guarded = select_mapping_with_dependency_guard(
+        candidates, evidence, model, dependence_threshold=0.25,
+        min_groups=2, min_margin=1,
+    )
+    assert ordinary.mapping == first
+    assert guarded.mapping is None
+    assert guarded.independent_groups == 2
+
+
+def test_dependency_guard_fails_closed_for_unseen_or_unknown_channels():
+    from agi_ai.numeric_cognition import Candidate, Evidence, Mapping, Observation, Query
+    from agi_ai.source_stability import select_mapping_with_dependency_guard
+
+    rows = (episode(0, True, True), episode(1, False, False))
+    model = PairwiseDependencyModel.fit(("a", "b", "c"), rows, prior_strength=10)
+    candidate = Candidate(Mapping(b"ab", (0, 1)), 1, 1)
+    evidence = (Evidence("unregistered", Observation(Query("+", 97, 97, 0), 97, 0)),)
+    result = select_mapping_with_dependency_guard((candidate,), evidence, model)
+    assert result.mapping is None
+    assert result.independent_groups == 0
+
+
+def test_dependency_guard_validates_threshold():
+    from agi_ai.numeric_cognition import Candidate, Mapping
+    from agi_ai.source_stability import select_mapping_with_dependency_guard
+
+    model = PairwiseDependencyModel.fit(
+        ("a", "b"), (episode(0, True, True), episode(1, False, False))
+    )
+    candidate = Candidate(Mapping(b"ab", (0, 1)), 1, 1)
+    with pytest.raises(ValueError, match="dependence_threshold"):
+        select_mapping_with_dependency_guard((candidate,), (), model, dependence_threshold=1.1)
