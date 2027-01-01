@@ -1,0 +1,146 @@
+[
+  {
+    "width": 16,
+    "learned": false,
+    "layout": "spread",
+    "n": 256,
+    "correct": {
+      "1": 256,
+      "2": 256,
+      "8": 256,
+      "32": 256
+    }
+  },
+  {
+    "width": 16,
+    "learned": false,
+    "layout": "collide",
+    "n": 256,
+    "correct": {
+      "1": 198,
+      "2": 154,
+      "8": 34,
+      "32": 4
+    }
+  },
+  {
+    "width": 16,
+    "learned": false,
+    "layout": "repair",
+    "n": 256,
+    "correct": {
+      "1": 256,
+      "2": 256,
+      "8": 256,
+      "32": 256
+    }
+  },
+  {
+    "width": 16,
+    "learned": true,
+    "layout": "spread",
+    "n": 256,
+    "correct": {
+      "1": 256,
+      "2": 256,
+      "8": 256,
+      "32": 256
+    }
+  },
+  {
+    "width": 16,
+    "learned": true,
+    "layout": "collide",
+    "n": 256,
+    "correct": {
+      "1": 186,
+      "2": 136,
+      "8": 20,
+      "32": 2
+    }
+  },
+  {
+    "width": 16,
+    "learned": true,
+    "layout": "repair",
+    "n": 256,
+    "correct": {
+      "1": 256,
+      "2": 256,
+      "8": 256,
+      "32": 256
+    }
+  },
+  {
+    "width": 32,
+    "learned": false,
+    "layout": "spread",
+    "n": 256,
+    "correct": {
+      "1": 256,
+      "2": 256,
+      "8": 256,
+      "32": 256
+    }
+  },
+  {
+    "width": 32,
+    "learned": false,
+    "layout": "collide",
+    "n": 256,
+    "correct": {
+      "1": 255,
+      "2": 255,
+      "8": 249,
+      "32": 243
+    }
+  },
+  {
+    "width": 32,
+    "learned": false,
+    "layout": "repair",
+    "n": 256,
+    "correct": {
+      "1": 256,
+      "2": 256,
+      "8": 256,
+      "32": 256
+    }
+  },
+  {
+    "width": 32,
+    "learned": true,
+    "layout": "spread",
+    "n": 256,
+    "correct": {
+      "1": 256,
+      "2": 256,
+      "8": 256,
+      "32": 256
+    }
+  },
+  {
+    "width": 32,
+    "learned": true,
+    "layout": "collide",
+    "n": 256,
+    "correct": {
+      "1": 256,
+      "2": 251,
+      "8": 236,
+      "32": 189
+    }
+  },
+  {
+    "width": 32,
+    "learned": true,
+    "layout": "repair",
+    "n": 256,
+    "correct": {
+      "1": 256,
+      "2": 256,
+      "8": 256,
+      "32": 256
+    }
+  }
+]

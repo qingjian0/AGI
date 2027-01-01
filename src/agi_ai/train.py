@@ -268,10 +268,17 @@ def main():
     parser.add_argument(
         "--retention", choices=["gain", "random", "frequency", "diverse"], default="diverse"
     )
-    parser.add_argument("--relation-state", action="store_true")
+    relation = parser.add_mutually_exclusive_group()
+    relation.add_argument("--relation-state", action="store_true")
+    relation.add_argument("--capacity", action="store_true")
     args = parser.parse_args()
-    if args.relation_state:
-        from agi_ai.state import benchmark
+    if args.relation_state or args.capacity:
+        if args.capacity:
+            from agi_ai.capacity import benchmark
+
+            args.output = args.output or Path("experiments/capacity")
+        else:
+            from agi_ai.state import benchmark
 
         if (
             args.hybrid
