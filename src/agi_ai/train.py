@@ -264,7 +264,18 @@ def main():
     storage = parser.add_mutually_exclusive_group()
     storage.add_argument("--compact", action="store_true")
     storage.add_argument("--offset-support", type=int, help="minimum suffix count (1 is exact)")
+    storage.add_argument("--replay-budget", type=int)
+    parser.add_argument(
+        "--retention", choices=["gain", "random", "frequency", "diverse"], default="diverse"
+    )
     args = parser.parse_args()
+    if args.replay_budget is not None:
+        if args.replay_budget < 1:
+            parser.error("positive replay budget required")
+        args.hybrid = True
+        args.output = args.output or Path(
+            f"experiments/replay_{args.retention}_{args.replay_budget}"
+        )
     if args.offset_support is not None:
         if args.offset_support < 1:
             parser.error("minimum support must be positive")
@@ -294,6 +305,10 @@ def main():
         factory = CompactMemory if args.compact else SuffixMemory
         if args.offset_support:
             factory = partial(OffsetMemory, min_support=args.offset_support)
+        if args.replay_budget:
+            from agi_ai.retention import ReplayMemory
+
+            factory = partial(ReplayMemory, budget=args.replay_budget, policy=args.retention)
         store = factory(
             bytes(row) for row in torch.cat((train[1][:, -8:], train[3][:, None]), 1).tolist()
         )
