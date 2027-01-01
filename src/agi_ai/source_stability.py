@@ -8,6 +8,8 @@ from __future__ import annotations
 from dataclasses import dataclass
 from math import comb, isfinite, sqrt
 
+from agi_ai.numeric_cognition import Candidate, Evidence, Selection, select_mapping
+
 
 @dataclass(frozen=True, slots=True)
 class ResolvedEvidenceEpisode:
@@ -299,3 +301,65 @@ class DelayedAnchorDriftMonitor:
             direction=self.direction,
         )
         return self._decision
+
+
+
+def select_mapping_with_dependency_guard(
+    candidates: tuple[Candidate, ...],
+    evidence: tuple[Evidence, ...],
+    dependency_model: PairwiseDependencyModel,
+    *,
+    dependence_threshold: float = 0.25,
+    min_groups: int = 3,
+    min_margin: int = 1,
+    reject_unmatched: bool = False,
+) -> Selection:
+    """Apply the E317 selector after conservatively collapsing dependent channels.
+
+    Evidence.group must contain a stable channel ID from dependency_model.
+    Channels with a shrunk dependence at or above the threshold are merged.
+    Pairs with too few co-observations are also merged: missing evidence is not
+    treated as proof of independence. This is a conservative connected-
+    component approximation, not causal source discovery.
+    """
+    if not isfinite(dependence_threshold) or not 0.0 <= dependence_threshold <= 1.0:
+        raise ValueError("dependence_threshold must be finite and in [0, 1]")
+    zero_votes = tuple(0 for _ in candidates)
+    if not candidates:
+        return Selection(None, zero_votes, 0)
+    if any(item.group not in dependency_model.channels for item in evidence):
+        return Selection(None, zero_votes, 0)
+
+    parent = {channel: channel for channel in dependency_model.channels}
+
+    def find(channel: str) -> str:
+        while parent[channel] != channel:
+            parent[channel] = parent[parent[channel]]
+            channel = parent[channel]
+        return channel
+
+    def union(left: str, right: str) -> None:
+        root_left, root_right = find(left), find(right)
+        if root_left != root_right:
+            # Stable representative keeps grouping deterministic.
+            if dependency_model.channels.index(root_left) <= dependency_model.channels.index(root_right):
+                parent[root_right] = root_left
+            else:
+                parent[root_left] = root_right
+
+    for edge in dependency_model.edges:
+        insufficient = edge.observations < dependency_model.min_pair_observations
+        if insufficient or edge.weight >= dependence_threshold:
+            union(edge.left, edge.right)
+
+    guarded = tuple(
+        Evidence(group=find(item.group), observation=item.observation)
+        for item in evidence
+    )
+    return select_mapping(
+        candidates,
+        guarded,
+        min_groups=min_groups,
+        min_margin=min_margin,
+        reject_unmatched=reject_unmatched,
+    )
