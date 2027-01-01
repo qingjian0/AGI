@@ -7,6 +7,7 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 
+from agi_ai.numeric_execution import execute_with_evidence
 from agi_ai.state import RelationState
 
 
@@ -16,6 +17,14 @@ class Core(RelationState):
         self.stop = nn.Linear(1, 1)
         self.decoder = nn.Sequential(nn.Linear(3 * width, 64), nn.GELU(), nn.Linear(64, 256))
         self.rule = nn.Sequential(nn.Linear(16, 64), nn.GELU(), nn.Linear(64, 2))
+
+    def execute_numeric(self, op, left, right, candidates, queries, observe, calibration,
+                        *, budget=4096, alpha=0.008):
+        """Opt-in evidence-gated numeric execution; leaves neural state unchanged."""
+        return execute_with_evidence(
+            op, left, right, candidates, queries, observe, calibration,
+            budget=budget, alpha=alpha,
+        )
 
     def edge(self, state, node, kind):
         logits = self.lookup(state, node + 128 * kind, 1)[:, :128]
@@ -133,3 +142,4 @@ def benchmark(args):
     (args.output / "metrics.json").write_text(
         json.dumps({"width": args.width, "steps": args.steps, "rows": rows}, indent=2) + "\n"
     )
+
