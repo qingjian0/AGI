@@ -3,10 +3,11 @@ from collections.abc import Callable
 from dataclasses import dataclass
 
 from agi_ai.active_mapping import ActiveSelection, select_active_mapping
-from agi_ai.family_certificate import FamilyCertificate, certify_mapping
+from agi_ai.family_certificate import FamilyCertificate
 from agi_ai.mapping_verification import Verification, verify_mapping
 from agi_ai.numeric_cognition import Candidate, Observation, Query
 from agi_ai.sequential_evidence import Calibration
+from agi_ai.successor_certificate import certify_successor
 
 
 @dataclass(frozen=True, slots=True)
@@ -46,7 +47,7 @@ def execute_with_evidence(
             raise ValueError("probe contains a symbol outside the candidate alphabet")
     if len({c.mapping for c in candidates}) == 1 and certify_singleton:
         mapping = candidates[0].mapping
-        certificate = certify_mapping(mapping, observe, calibration, budget=budget, alpha=alpha)
+        certificate = certify_successor(mapping, observe, calibration, budget=budget, alpha=alpha)
         selected = mapping if certificate.accepted else None
         selection = ActiveSelection(selected, (), 0, certificate.reason)
         output = None if selected is None else selected.execute(op, left, right)
