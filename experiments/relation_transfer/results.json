@@ -1,0 +1,1484 @@
+{
+  "seeds": [
+    13,
+    29,
+    47,
+    71,
+    101
+  ],
+  "params": 161,
+  "batch": 16,
+  "rows": [
+    {
+      "seed": 13,
+      "arm": "transfer",
+      "target_updates": 0,
+      "total_updates": 150,
+      "correct": 3899,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "transfer",
+      "target_updates": 1,
+      "total_updates": 151,
+      "correct": 3593,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "transfer",
+      "target_updates": 5,
+      "total_updates": 155,
+      "correct": 4080,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "transfer",
+      "target_updates": 10,
+      "total_updates": 160,
+      "correct": 4042,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "transfer",
+      "target_updates": 30,
+      "total_updates": 180,
+      "correct": 4096,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "unrelated",
+      "target_updates": 0,
+      "total_updates": 150,
+      "correct": 2070,
+      "analytic": 2376,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "unrelated",
+      "target_updates": 1,
+      "total_updates": 151,
+      "correct": 2089,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "unrelated",
+      "target_updates": 5,
+      "total_updates": 155,
+      "correct": 2064,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "unrelated",
+      "target_updates": 10,
+      "total_updates": 160,
+      "correct": 2075,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "unrelated",
+      "target_updates": 30,
+      "total_updates": 180,
+      "correct": 2060,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "fresh",
+      "target_updates": 0,
+      "total_updates": 0,
+      "correct": 2085,
+      "analytic": 2376,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "fresh",
+      "target_updates": 1,
+      "total_updates": 1,
+      "correct": 2101,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "fresh",
+      "target_updates": 5,
+      "total_updates": 5,
+      "correct": 2108,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "fresh",
+      "target_updates": 10,
+      "total_updates": 10,
+      "correct": 2053,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "fresh",
+      "target_updates": 30,
+      "total_updates": 30,
+      "correct": 2081,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "total",
+      "target_updates": 0,
+      "total_updates": 0,
+      "correct": 2085,
+      "analytic": 2376,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "total",
+      "target_updates": 1,
+      "total_updates": 1,
+      "correct": 2101,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "total",
+      "target_updates": 5,
+      "total_updates": 5,
+      "correct": 2108,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "total",
+      "target_updates": 10,
+      "total_updates": 10,
+      "correct": 2053,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "total",
+      "target_updates": 30,
+      "total_updates": 30,
+      "correct": 2081,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 13,
+      "arm": "total",
+      "target_updates": 180,
+      "total_updates": 180,
+      "correct": 2100,
+      "analytic": 4096,
+      "source_rule": [
+        0,
+        6
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "transfer",
+      "target_updates": 0,
+      "total_updates": 150,
+      "correct": 4096,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "transfer",
+      "target_updates": 1,
+      "total_updates": 151,
+      "correct": 4096,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "transfer",
+      "target_updates": 5,
+      "total_updates": 155,
+      "correct": 3990,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "transfer",
+      "target_updates": 10,
+      "total_updates": 160,
+      "correct": 4096,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "transfer",
+      "target_updates": 30,
+      "total_updates": 180,
+      "correct": 4096,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "unrelated",
+      "target_updates": 0,
+      "total_updates": 150,
+      "correct": 2017,
+      "analytic": 2328,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "unrelated",
+      "target_updates": 1,
+      "total_updates": 151,
+      "correct": 2007,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "unrelated",
+      "target_updates": 5,
+      "total_updates": 155,
+      "correct": 1992,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "unrelated",
+      "target_updates": 10,
+      "total_updates": 160,
+      "correct": 2039,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "unrelated",
+      "target_updates": 30,
+      "total_updates": 180,
+      "correct": 2025,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "fresh",
+      "target_updates": 0,
+      "total_updates": 0,
+      "correct": 2090,
+      "analytic": 2328,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "fresh",
+      "target_updates": 1,
+      "total_updates": 1,
+      "correct": 2041,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "fresh",
+      "target_updates": 5,
+      "total_updates": 5,
+      "correct": 2037,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "fresh",
+      "target_updates": 10,
+      "total_updates": 10,
+      "correct": 2069,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "fresh",
+      "target_updates": 30,
+      "total_updates": 30,
+      "correct": 2061,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "total",
+      "target_updates": 0,
+      "total_updates": 0,
+      "correct": 2090,
+      "analytic": 2328,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "total",
+      "target_updates": 1,
+      "total_updates": 1,
+      "correct": 2041,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "total",
+      "target_updates": 5,
+      "total_updates": 5,
+      "correct": 2037,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "total",
+      "target_updates": 10,
+      "total_updates": 10,
+      "correct": 2069,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "total",
+      "target_updates": 30,
+      "total_updates": 30,
+      "correct": 2061,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 29,
+      "arm": "total",
+      "target_updates": 180,
+      "total_updates": 180,
+      "correct": 2254,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "transfer",
+      "target_updates": 0,
+      "total_updates": 150,
+      "correct": 3750,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "transfer",
+      "target_updates": 1,
+      "total_updates": 151,
+      "correct": 3418,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "transfer",
+      "target_updates": 5,
+      "total_updates": 155,
+      "correct": 2878,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "transfer",
+      "target_updates": 10,
+      "total_updates": 160,
+      "correct": 3791,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "transfer",
+      "target_updates": 30,
+      "total_updates": 180,
+      "correct": 3949,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "unrelated",
+      "target_updates": 0,
+      "total_updates": 150,
+      "correct": 2048,
+      "analytic": 2368,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "unrelated",
+      "target_updates": 1,
+      "total_updates": 151,
+      "correct": 2039,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "unrelated",
+      "target_updates": 5,
+      "total_updates": 155,
+      "correct": 2047,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "unrelated",
+      "target_updates": 10,
+      "total_updates": 160,
+      "correct": 2047,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "unrelated",
+      "target_updates": 30,
+      "total_updates": 180,
+      "correct": 2023,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "fresh",
+      "target_updates": 0,
+      "total_updates": 0,
+      "correct": 2023,
+      "analytic": 2368,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "fresh",
+      "target_updates": 1,
+      "total_updates": 1,
+      "correct": 2003,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "fresh",
+      "target_updates": 5,
+      "total_updates": 5,
+      "correct": 2041,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "fresh",
+      "target_updates": 10,
+      "total_updates": 10,
+      "correct": 2063,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "fresh",
+      "target_updates": 30,
+      "total_updates": 30,
+      "correct": 2047,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "total",
+      "target_updates": 0,
+      "total_updates": 0,
+      "correct": 2023,
+      "analytic": 2368,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "total",
+      "target_updates": 1,
+      "total_updates": 1,
+      "correct": 2003,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "total",
+      "target_updates": 5,
+      "total_updates": 5,
+      "correct": 2041,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "total",
+      "target_updates": 10,
+      "total_updates": 10,
+      "correct": 2063,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "total",
+      "target_updates": 30,
+      "total_updates": 30,
+      "correct": 2047,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 47,
+      "arm": "total",
+      "target_updates": 180,
+      "total_updates": 180,
+      "correct": 2200,
+      "analytic": 4096,
+      "source_rule": [
+        1,
+        7
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "transfer",
+      "target_updates": 0,
+      "total_updates": 150,
+      "correct": 2716,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "transfer",
+      "target_updates": 1,
+      "total_updates": 151,
+      "correct": 2663,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "transfer",
+      "target_updates": 5,
+      "total_updates": 155,
+      "correct": 2655,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "transfer",
+      "target_updates": 10,
+      "total_updates": 160,
+      "correct": 2624,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "transfer",
+      "target_updates": 30,
+      "total_updates": 180,
+      "correct": 3488,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "unrelated",
+      "target_updates": 0,
+      "total_updates": 150,
+      "correct": 2027,
+      "analytic": 2334,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "unrelated",
+      "target_updates": 1,
+      "total_updates": 151,
+      "correct": 2019,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "unrelated",
+      "target_updates": 5,
+      "total_updates": 155,
+      "correct": 2013,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "unrelated",
+      "target_updates": 10,
+      "total_updates": 160,
+      "correct": 2008,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "unrelated",
+      "target_updates": 30,
+      "total_updates": 180,
+      "correct": 2035,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "fresh",
+      "target_updates": 0,
+      "total_updates": 0,
+      "correct": 2061,
+      "analytic": 2334,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "fresh",
+      "target_updates": 1,
+      "total_updates": 1,
+      "correct": 2071,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "fresh",
+      "target_updates": 5,
+      "total_updates": 5,
+      "correct": 2071,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "fresh",
+      "target_updates": 10,
+      "total_updates": 10,
+      "correct": 2120,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "fresh",
+      "target_updates": 30,
+      "total_updates": 30,
+      "correct": 2098,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "total",
+      "target_updates": 0,
+      "total_updates": 0,
+      "correct": 2061,
+      "analytic": 2334,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "total",
+      "target_updates": 1,
+      "total_updates": 1,
+      "correct": 2071,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "total",
+      "target_updates": 5,
+      "total_updates": 5,
+      "correct": 2071,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "total",
+      "target_updates": 10,
+      "total_updates": 10,
+      "correct": 2120,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "total",
+      "target_updates": 30,
+      "total_updates": 30,
+      "correct": 2098,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 71,
+      "arm": "total",
+      "target_updates": 180,
+      "total_updates": 180,
+      "correct": 2121,
+      "analytic": 4096,
+      "source_rule": [
+        3,
+        4
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "transfer",
+      "target_updates": 0,
+      "total_updates": 150,
+      "correct": 4096,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "transfer",
+      "target_updates": 1,
+      "total_updates": 151,
+      "correct": 4096,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "transfer",
+      "target_updates": 5,
+      "total_updates": 155,
+      "correct": 4096,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "transfer",
+      "target_updates": 10,
+      "total_updates": 160,
+      "correct": 4096,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "transfer",
+      "target_updates": 30,
+      "total_updates": 180,
+      "correct": 4096,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "unrelated",
+      "target_updates": 0,
+      "total_updates": 150,
+      "correct": 1998,
+      "analytic": 2273,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "unrelated",
+      "target_updates": 1,
+      "total_updates": 151,
+      "correct": 1998,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "unrelated",
+      "target_updates": 5,
+      "total_updates": 155,
+      "correct": 1998,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "unrelated",
+      "target_updates": 10,
+      "total_updates": 160,
+      "correct": 2018,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "unrelated",
+      "target_updates": 30,
+      "total_updates": 180,
+      "correct": 2008,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "fresh",
+      "target_updates": 0,
+      "total_updates": 0,
+      "correct": 2023,
+      "analytic": 2273,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "fresh",
+      "target_updates": 1,
+      "total_updates": 1,
+      "correct": 2022,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "fresh",
+      "target_updates": 5,
+      "total_updates": 5,
+      "correct": 2024,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "fresh",
+      "target_updates": 10,
+      "total_updates": 10,
+      "correct": 2048,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "fresh",
+      "target_updates": 30,
+      "total_updates": 30,
+      "correct": 2052,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "total",
+      "target_updates": 0,
+      "total_updates": 0,
+      "correct": 2023,
+      "analytic": 2273,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 28,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "total",
+      "target_updates": 1,
+      "total_updates": 1,
+      "correct": 2022,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "total",
+      "target_updates": 5,
+      "total_updates": 5,
+      "correct": 2024,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "total",
+      "target_updates": 10,
+      "total_updates": 10,
+      "correct": 2048,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "total",
+      "target_updates": 30,
+      "total_updates": 30,
+      "correct": 2052,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    },
+    {
+      "seed": 101,
+      "arm": "total",
+      "target_updates": 180,
+      "total_updates": 180,
+      "correct": 2072,
+      "analytic": 4096,
+      "source_rule": [
+        2,
+        3
+      ],
+      "legal_hypotheses": 1,
+      "n": 4096
+    }
+  ],
+  "source_steps": 150
+}

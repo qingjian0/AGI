@@ -69,3 +69,11 @@ partitioning, reducing local training interference but not achieving positive
 transfer. [Nonlinear world](nonlinear_world/README.md) probes held coordinate
 pairs and unseen triple parity with raw observations and counterfactual tests.
 None promoted as a default model.
+
+[Relation transfer](relation_transfer/README.md) demonstrates restricted shared-law
+sample-efficiency transfer with a fixed relational composition prior; stronger
+known-family analytic control remains dominant. [Latent switch](latent_switch/README.md)
+removes the supplied transition boundary; neural segmentation did not beat the
+analytic changepoint posterior. [Source stability context guard](source_stability_robust/README.md)
+compares context-conditioned and pooled reliability, with parity, spoofed metadata
+and silent inversion counterexamples; no default promotion.
