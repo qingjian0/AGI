@@ -97,3 +97,24 @@ def test_snapshot_rejects_untyped_components():
         CognitiveSnapshot(graph=object())
     with pytest.raises(ValueError, match="world must be a WorldState"):
         CognitiveSnapshot(world=object())
+
+
+def test_snapshot_action_transition_updates_only_world_component():
+    from agi_ai.world_model import ActionSchema
+
+    state = sample_snapshot()
+    action = ActionSchema(
+        "travel_home_to_paris",
+        preconditions=frozenset({"alice_at_home"}),
+        add_effects=frozenset({"alice_in_paris"}),
+        delete_effects=frozenset({"alice_at_home"}),
+    )
+    next_state = state.apply_action(action)
+
+    assert "alice_at_home" in state.world.facts
+    assert "alice_in_paris" not in state.world.facts
+    assert next_state.world.facts == frozenset(
+        {"paris_exists", "alice_in_paris"}
+    )
+    assert next_state.graph is state.graph
+    assert next_state.evidence is state.evidence

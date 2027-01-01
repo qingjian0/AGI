@@ -10,7 +10,7 @@ from dataclasses import dataclass, field
 from math import isfinite
 
 from agi_ai.cognition import CognitiveState, Concept, Relation
-from agi_ai.world_model import WorldState
+from agi_ai.world_model import ActionSchema, WorldState
 
 
 @dataclass(frozen=True, slots=True)
@@ -140,6 +140,16 @@ class CognitiveSnapshot:
             graph=self.graph,
             world=self.world,
             evidence=(*self.evidence, observation),
+        )
+
+    def apply_action(self, action: ActionSchema) -> CognitiveSnapshot:
+        """Apply one symbolic world action and return a new coherent snapshot."""
+        if not isinstance(action, ActionSchema):
+            raise ValueError("action must be an ActionSchema")
+        return CognitiveSnapshot(
+            graph=self.graph,
+            world=action.apply(self.world),
+            evidence=self.evidence,
         )
 
 
