@@ -21,7 +21,7 @@ def run():
                 rng.shuffle(values)
                 truth = Mapping(bytes(range(size)), tuple(values))
 
-                def observe(q):
+                def observe(q, truth=truth, rng=rng, noise=noise):
                     value, carry = truth.predict(q)
                     if rng.random() < noise:
                         carry = 1 - carry
@@ -40,10 +40,10 @@ def run():
                         q = Query(rng.choice("+-"), rng.randrange(size), rng.randrange(size),
                                   rng.randrange(2))
                         held_hits += result.mapping.predict(q) == truth.predict(q)
-            rows.append(dict(size=size, noise=noise, trials=trials, correct=correct,
-                             false=false, abstain=abstain, mean_queries=unique / trials,
-                             mean_observations=calls / trials, held_correct=held_hits,
-                             seconds=round(perf_counter() - start, 4)))
+            rows.append({"size": size, "noise": noise, "trials": trials, "correct": correct,
+                             "false": false, "abstain": abstain, "mean_queries": unique / trials,
+                             "mean_observations": calls / trials, "held_correct": held_hits,
+                             "seconds": round(perf_counter() - start, 4)})
     return rows
 
 

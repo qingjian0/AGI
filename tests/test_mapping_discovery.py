@@ -14,7 +14,7 @@ class MappingDiscoveryTests(unittest.TestCase):
             for values in itertools.permutations(range(size)):
                 truth = Mapping(symbols, values)
 
-                def observe(q):
+                def observe(q, truth=truth):
                     return Observation(q, *truth.predict(q))
 
                 result = discover_mapping(symbols, observe, Calibration(0, 0))

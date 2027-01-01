@@ -19,7 +19,7 @@ class NumericExecutionTests(unittest.TestCase):
     def test_all_mappings_execute_with_carries(self):
         maps, candidates, queries = fixture()
         for truth in maps:
-            def observe(q):
+            def observe(q, truth=truth):
                 return Observation(q, *truth.predict(q))
 
             result = execute_with_evidence(

@@ -15,8 +15,8 @@ def run(trials=40):
     maps = tuple(Mapping(b"0123", p) for p in itertools.permutations(range(4)))
     queries = tuple(Query(op, a, b, c) for op, a, b, c in
                     itertools.product("+-", b"0123", b"0123", range(2)))
-    rows = {"held": dict(correct=0, false=0, abstain=0, calls=0),
-            "family": dict(correct=0, false=0, abstain=0, calls=0)}
+    rows = {"held": {"correct": 0, "false": 0, "abstain": 0, "calls": 0},
+            "family": {"correct": 0, "false": 0, "abstain": 0, "calls": 0}}
     singletons = calibration_calls = 0
     started = perf_counter()
     for _ in range(trials):
@@ -30,15 +30,15 @@ def run(trials=40):
             continue
         singletons += 1
         proposal = candidates[0].mapping
-        calibration = calibrate(((rng.random() >= .1, rng.random() >= .1)
-                                 for _ in range(8192)))
+        calibration = calibrate((rng.random() >= .1, rng.random() >= .1)
+                                 for _ in range(8192))
         calibration_calls += 2 * calibration.pairs
         held = tuple(rng.sample([q for q in queries if q not in training], 8))
         noise_seed = rng.randrange(1000000)
-        for method in rows:
+        for method, row in rows.items():
             noise = random.Random(noise_seed)
 
-            def observe(q):
+            def observe(q, truth=truth, noise=noise):
                 value = truth.predict(q)
                 if noise.random() < .1:
                     alternatives = sorted({m.predict(q) for m in maps} - {value})
@@ -48,7 +48,6 @@ def run(trials=40):
 
             result = (verify_mapping(proposal, held, observe, calibration) if method == "held"
                       else certify_mapping(proposal, observe, calibration))
-            row = rows[method]
             row["calls"] += result.observations
             if not result.accepted:
                 row["abstain"] += 1
@@ -56,8 +55,8 @@ def run(trials=40):
                 row["correct"] += 1
             else:
                 row["false"] += 1
-    return dict(trials=trials, singletons=singletons, calibration_calls=calibration_calls,
-                rows=rows, elapsed_seconds=round(perf_counter() - started, 3))
+    return {"trials": trials, "singletons": singletons, "calibration_calls": calibration_calls,
+                "rows": rows, "elapsed_seconds": round(perf_counter() - started, 3)}
 
 
 if __name__ == "__main__":

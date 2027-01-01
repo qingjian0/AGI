@@ -65,7 +65,7 @@ def certify_mapping(
         q, answer = queries[index], expected[index]
         invalid = False
 
-        def votes():
+        def votes(q=q, answer=answer):
             nonlocal count, invalid
             while count < budget:
                 response = observe(q)

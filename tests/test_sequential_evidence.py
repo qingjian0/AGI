@@ -2,7 +2,12 @@ import random
 import unittest
 
 from agi_ai.numeric_cognition import Mapping, Observation, Query
-from agi_ai.sequential_evidence import Calibration, calibrate, decide, select_mapping_from_repeats
+from agi_ai.sequential_evidence import (
+    Calibration,
+    calibrate,
+    decide,
+    select_mapping_from_repeats,
+)
 
 
 class SequentialEvidenceTests(unittest.TestCase):
@@ -49,3 +54,4 @@ class SequentialEvidenceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

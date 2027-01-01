@@ -27,10 +27,11 @@ def run(trials=100, decisions=8):
                 all_correct &= result.bit == truth
             completed += all_done
             correct += all_done and all_correct
-        rows.append(dict(noise=p, trials=trials, decisions=decisions, completed=completed,
-                         correct=correct, mean_observations=cost / trials))
+        rows.append({"noise": p, "trials": trials, "decisions": decisions, "completed": completed,
+                         "correct": correct, "mean_observations": cost / trials})
     return rows
 
 
 if __name__ == "__main__":
     print(json.dumps(run(), indent=2))
+

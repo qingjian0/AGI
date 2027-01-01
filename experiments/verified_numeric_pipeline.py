@@ -25,12 +25,12 @@ def run(trials=40):
         candidates = learn_candidates(b"0123", tuple(observations), attempts=48,
                                       seed=rng.randrange(100000), min_support_fraction=.3)
         singleton += len(candidates) == 1
-        calibration = calibrate(((rng.random() >= .1, rng.random() >= .1)
-                                 for _ in range(8192)))
+        calibration = calibrate((rng.random() >= .1, rng.random() >= .1)
+                                 for _ in range(8192))
         calibration_calls += 2 * calibration.pairs
         held = tuple(rng.sample([q for q in queries if q not in training_queries], 8))
 
-        def observe(q):
+        def observe(q, truth=truth):
             nonlocal calls
             calls += 1
             value = truth.predict(q)
@@ -49,10 +49,10 @@ def run(trials=40):
         correct += result.selection.mapping == truth
         false += result.selection.mapping is not None and result.selection.mapping != truth
         singleton_correct += len(candidates) == 1 and result.selection.mapping == truth
-    return dict(trials=trials, singleton=singleton, singleton_correct=singleton_correct,
-                selected=selected, correct=correct, false=false,
-                baseline_selected=baseline_selected, baseline_correct=baseline_correct,
-                response_calls=calls, calibration_calls=calibration_calls)
+    return {"trials": trials, "singleton": singleton, "singleton_correct": singleton_correct,
+                "selected": selected, "correct": correct, "false": false,
+                "baseline_selected": baseline_selected, "baseline_correct": baseline_correct,
+                "response_calls": calls, "calibration_calls": calibration_calls}
 
 
 if __name__ == "__main__":

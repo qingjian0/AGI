@@ -72,9 +72,9 @@ def select_active_mapping(
         used = 0
         invalid = False
 
-        def votes():
+        def votes(query=query, allowed=allowed, first=first, limit=budget - cost):
             nonlocal used, invalid
-            while used < budget - cost:
+            while used < limit:
                 response = observe(query)
                 used += 1
                 value = (response.result, response.carry)

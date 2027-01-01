@@ -18,12 +18,12 @@ def run(trials=100):
         accepted = false_accept = correct_accept = calls = calibration_calls = 0
         for _ in range(trials):
             truth, wrong = rng.sample(maps, 2)
-            calibration = calibrate(((rng.random() >= noise, rng.random() >= noise)
-                                     for _ in range(8192)))
+            calibration = calibrate((rng.random() >= noise, rng.random() >= noise)
+                                     for _ in range(8192))
             calibration_calls += 2 * calibration.pairs
             held = tuple(rng.sample(queries, 8))
             for proposed in (truth, wrong):
-                def observe(q):
+                def observe(q, truth=truth, rng=rng, noise=noise):
                     value = truth.predict(q)
                     if rng.random() < noise:
                         alternatives = sorted({m.predict(q) for m in maps} - {value})
@@ -36,9 +36,9 @@ def run(trials=100):
                 accepted += result.accepted
                 correct_accept += result.accepted and proposed == truth
                 false_accept += result.accepted and proposed != truth
-        rows.append(dict(noise=noise, trials=trials, correct_accept=correct_accept,
-                         false_accept=false_accept, total_accepted=accepted,
-                         response_calls=calls, calibration_calls=calibration_calls))
+        rows.append({"noise": noise, "trials": trials, "correct_accept": correct_accept,
+                         "false_accept": false_accept, "total_accepted": accepted,
+                         "response_calls": calls, "calibration_calls": calibration_calls})
     return rows
 
 

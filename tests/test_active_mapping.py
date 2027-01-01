@@ -19,7 +19,7 @@ class ActiveMappingTests(unittest.TestCase):
         for truth in self.maps:
             calls = []
 
-            def observe(q):
+            def observe(q, truth=truth, calls=calls):
                 calls.append(q)
                 return Observation(q, *truth.predict(q))
 

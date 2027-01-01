@@ -20,11 +20,11 @@ def run(trials=100):
         for _ in range(trials):
             truth = rng.choice(maps)
             calibration = calibrate(
-                ((rng.random() >= noise, rng.random() >= noise) for _ in range(8192))
+                (rng.random() >= noise, rng.random() >= noise) for _ in range(8192)
             )
             calibration_calls += 2 * calibration.pairs
 
-            def observe(q):
+            def observe(q, truth=truth, rng=rng, noise=noise):
                 nonlocal calls
                 calls += 1
                 value = truth.predict(q)
@@ -37,9 +37,9 @@ def run(trials=100):
             result = select_active_mapping(candidates, queries, observe, calibration)
             selected += result.mapping is not None
             correct += result.mapping == truth
-        rows.append(dict(noise=noise, trials=trials, selected=selected, correct=correct,
-                         mean_response_calls=calls / trials,
-                         mean_calibration_calls=calibration_calls / trials))
+        rows.append({"noise": noise, "trials": trials, "selected": selected, "correct": correct,
+                         "mean_response_calls": calls / trials,
+                         "mean_calibration_calls": calibration_calls / trials})
     return rows
 
 

@@ -41,7 +41,7 @@ def verify_mapping(
             return Verification(False, checked, count, "budget_exhausted")
         invalid = False
 
-        def votes():
+        def votes(q=q, answer=answer):
             nonlocal count, invalid
             while count < budget:
                 response = observe(q)

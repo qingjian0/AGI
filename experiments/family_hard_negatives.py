@@ -17,7 +17,7 @@ def run():
     calibration = Calibration(.2, 128)
     n = held_false = family_false = hard_held_false = hard_family_false = hard_n = 0
     for truth in maps:
-        def observe(q):
+        def observe(q, truth=truth):
             return Observation(q, *truth.predict(q))
 
         for proposal in maps:
@@ -34,9 +34,9 @@ def run():
                     proposal, tuple(agreeing[:8]), observe, calibration
                 ).accepted
                 hard_family_false += certify_mapping(proposal, observe, calibration).accepted
-    return dict(wrong_pairs=n, random_held_false=held_false, family_false=family_false,
-                adversarial_pairs=hard_n, adversarial_held_false=hard_held_false,
-                adversarial_family_false=hard_family_false)
+    return {"wrong_pairs": n, "random_held_false": held_false, "family_false": family_false,
+                "adversarial_pairs": hard_n, "adversarial_held_false": hard_held_false,
+                "adversarial_family_false": hard_family_false}
 
 
 if __name__ == "__main__":

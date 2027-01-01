@@ -27,7 +27,7 @@ def run(trials=20):
                     wrong_values[0], wrong_values[1] = wrong_values[1], wrong_values[0]
                     wrong = Mapping(truth.symbols, tuple(wrong_values))
                     for proposal in (truth, wrong):
-                        def observe(q):
+                        def observe(q, truth=truth, noise_rng=noise_rng, noise=noise):
                             symbol, carry = truth.predict(q)
                             if noise_rng.random() < noise:
                                 carry = 1 - carry
@@ -40,9 +40,9 @@ def run(trials=20):
                         correct += result.accepted and proposal == truth
                         false += result.accepted and proposal != truth
                         abstain += not result.accepted
-                rows.append(dict(size=size, noise=noise, method=method, trials=trials,
-                                 correct=correct, false=false, abstain=abstain,
-                                 calls=calls, seconds=round(perf_counter() - start, 4)))
+                rows.append({"size": size, "noise": noise, "method": method, "trials": trials,
+                                 "correct": correct, "false": false, "abstain": abstain,
+                                 "calls": calls, "seconds": round(perf_counter() - start, 4)})
     return rows
 
 

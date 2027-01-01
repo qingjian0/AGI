@@ -1,6 +1,7 @@
 import numpy as np
 from scipy.stats import beta
 
+
 def run():
     for p in (.05,.1,.2,.3):
         for m in (128,256,512,1024):
@@ -14,3 +15,4 @@ def run():
             cost=2*m+93*h*(1-2*e)/(1-2*p)
             print(p,m,round(good.mean(),4),round(cost.mean(),2))
 if __name__=='__main__': run()
+

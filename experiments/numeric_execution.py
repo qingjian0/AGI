@@ -26,11 +26,11 @@ def run(trials=40):
         counts["empty" if not candidates else "single" if len(candidates) == 1 else "multiple"] += 1
         included += any(c.mapping == truth for c in candidates)
         baseline += bool(candidates and candidates[0].mapping == truth)
-        calibration = calibrate(((rng.random() >= .1, rng.random() >= .1)
-                                 for _ in range(8192)))
+        calibration = calibrate((rng.random() >= .1, rng.random() >= .1)
+                                 for _ in range(8192))
         calibration_calls += 2 * calibration.pairs
 
-        def observe(q):
+        def observe(q, truth=truth):
             nonlocal calls
             calls += 1
             answer = truth.predict(q)
@@ -44,9 +44,9 @@ def run(trials=40):
                                        observe, calibration)
         selected += result.selection.mapping is not None
         correct += result.selection.mapping == truth
-    return dict(trials=trials, truth_in_candidates=included, top_support_correct=baseline,
-                selected=selected, correct=correct, candidate_counts=counts, response_calls=calls,
-                calibration_calls=calibration_calls)
+    return {"trials": trials, "truth_in_candidates": included, "top_support_correct": baseline,
+                "selected": selected, "correct": correct, "candidate_counts": counts, "response_calls": calls,
+                "calibration_calls": calibration_calls}
 
 
 if __name__ == "__main__":
