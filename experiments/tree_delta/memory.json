@@ -1,0 +1,12 @@
+[
+  {
+    "mode": "block",
+    "rss_peak_kib": 375256,
+    "saved_logical_bytes": 45633648
+  },
+  {
+    "mode": "tree",
+    "rss_peak_kib": 394008,
+    "saved_logical_bytes": 62016880
+  }
+]

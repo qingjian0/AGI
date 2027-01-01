@@ -1,0 +1,60 @@
+clean
+naive_alias_fixed_b8 {'correct': 4906, 'calls': 40000, 'groups': 40000, 'abstain': 75, 'wrong': 19}
+group_fixed_b8 {'correct': 4952, 'calls': 40000, 'groups': 36804, 'wrong': 25, 'abstain': 23}
+robust_group_fixed_b8 {'correct': 4371, 'calls': 40000, 'groups': 36804, 'abstain': 629}
+robust_diverse_fixed_b8 {'correct': 4687, 'calls': 40000, 'groups': 40000, 'abstain': 313}
+robust_diverse_sequential_b8 {'correct': 3794, 'calls': 35390, 'groups': 35390, 'abstain': 1206}
+sensitivity_k8_b8 {'abstain': 5000, 'calls': 40000, 'groups': 40000}
+coarse_all_may_share_b8 {'abstain': 5000, 'calls': 40000, 'groups': 5000}
+naive_alias_fixed_b24 {'correct': 4998, 'calls': 120000, 'groups': 120000, 'abstain': 2}
+group_fixed_b24 {'correct': 5000, 'calls': 120000, 'groups': 91174}
+robust_group_fixed_b24 {'correct': 5000, 'calls': 120000, 'groups': 91174}
+robust_diverse_fixed_b24 {'correct': 5000, 'calls': 120000, 'groups': 120000}
+robust_diverse_sequential_b24 {'correct': 5000, 'calls': 38563, 'groups': 38563}
+sensitivity_k8_b24 {'correct': 5000, 'calls': 120000, 'groups': 120000}
+coarse_all_may_share_b24 {'abstain': 5000, 'calls': 120000, 'groups': 5000}
+bounded_bad
+naive_alias_fixed_b8 {'correct': 4689, 'calls': 40000, 'groups': 40000, 'abstain': 254, 'wrong': 57}
+group_fixed_b8 {'correct': 4787, 'calls': 40000, 'groups': 36847, 'abstain': 142, 'wrong': 71}
+robust_group_fixed_b8 {'abstain': 1531, 'calls': 40000, 'groups': 36847, 'correct': 3467, 'wrong': 2}
+robust_diverse_fixed_b8 {'correct': 3968, 'calls': 40000, 'groups': 40000, 'abstain': 1029, 'wrong': 3}
+robust_diverse_sequential_b8 {'correct': 2394, 'calls': 37654, 'groups': 37654, 'abstain': 2606}
+sensitivity_k8_b8 {'abstain': 5000, 'calls': 40000, 'groups': 40000}
+coarse_all_may_share_b8 {'abstain': 5000, 'calls': 40000, 'groups': 5000}
+naive_alias_fixed_b24 {'correct': 4981, 'calls': 120000, 'groups': 120000, 'abstain': 14, 'wrong': 5}
+group_fixed_b24 {'correct': 4996, 'calls': 120000, 'groups': 91146, 'wrong': 3, 'abstain': 1}
+robust_group_fixed_b24 {'correct': 4996, 'calls': 120000, 'groups': 91146, 'wrong': 3, 'abstain': 1}
+robust_diverse_fixed_b24 {'correct': 4999, 'calls': 120000, 'groups': 120000, 'abstain': 1}
+robust_diverse_sequential_b24 {'correct': 4996, 'calls': 46038, 'groups': 46038, 'wrong': 4}
+sensitivity_k8_b24 {'correct': 4999, 'calls': 120000, 'groups': 120000, 'abstain': 1}
+coarse_all_may_share_b24 {'abstain': 5000, 'calls': 120000, 'groups': 5000}
+stale
+naive_alias_fixed_b8 {'correct': 4672, 'calls': 40000, 'groups': 40000, 'abstain': 257, 'wrong': 71}
+group_fixed_b8 {'correct': 4772, 'calls': 40000, 'groups': 36807, 'abstain': 148, 'wrong': 80}
+robust_group_fixed_b8 {'correct': 3435, 'calls': 40000, 'groups': 36807, 'abstain': 1557, 'wrong': 8}
+robust_diverse_fixed_b8 {'abstain': 961, 'calls': 40000, 'groups': 40000, 'correct': 4036, 'wrong': 3}
+robust_diverse_sequential_b8 {'abstain': 2499, 'calls': 37492, 'groups': 37492, 'correct': 2500, 'wrong': 1}
+sensitivity_k8_b8 {'abstain': 5000, 'calls': 40000, 'groups': 40000}
+coarse_all_may_share_b8 {'abstain': 5000, 'calls': 40000, 'groups': 5000}
+naive_alias_fixed_b24 {'correct': 4986, 'calls': 120000, 'groups': 120000, 'abstain': 8, 'wrong': 6}
+group_fixed_b24 {'correct': 4993, 'calls': 120000, 'groups': 90976, 'abstain': 7}
+robust_group_fixed_b24 {'correct': 4993, 'calls': 120000, 'groups': 90976, 'abstain': 7}
+robust_diverse_fixed_b24 {'correct': 4999, 'calls': 120000, 'groups': 120000, 'abstain': 1}
+robust_diverse_sequential_b24 {'correct': 4995, 'calls': 45502, 'groups': 45502, 'wrong': 5}
+sensitivity_k8_b24 {'correct': 4999, 'calls': 120000, 'groups': 120000, 'abstain': 1}
+coarse_all_may_share_b24 {'abstain': 5000, 'calls': 120000, 'groups': 5000}
+hidden_common
+naive_alias_fixed_b8 {'correct': 4438, 'calls': 40000, 'groups': 40000, 'wrong': 562}
+group_fixed_b8 {'correct': 4438, 'calls': 40000, 'groups': 36779, 'wrong': 562}
+robust_group_fixed_b8 {'correct': 4438, 'calls': 40000, 'groups': 36779, 'wrong': 562}
+robust_diverse_fixed_b8 {'correct': 4438, 'calls': 40000, 'groups': 40000, 'wrong': 562}
+robust_diverse_sequential_b8 {'correct': 4438, 'calls': 30000, 'groups': 30000, 'wrong': 562}
+sensitivity_k8_b8 {'abstain': 5000, 'calls': 40000, 'groups': 40000}
+coarse_all_may_share_b8 {'abstain': 5000, 'calls': 40000, 'groups': 5000}
+naive_alias_fixed_b24 {'correct': 4438, 'calls': 120000, 'groups': 120000, 'wrong': 562}
+group_fixed_b24 {'correct': 4438, 'calls': 120000, 'groups': 91044, 'wrong': 562}
+robust_group_fixed_b24 {'correct': 4438, 'calls': 120000, 'groups': 91044, 'wrong': 562}
+robust_diverse_fixed_b24 {'correct': 4438, 'calls': 120000, 'groups': 120000, 'wrong': 562}
+robust_diverse_sequential_b24 {'correct': 4438, 'calls': 30000, 'groups': 30000, 'wrong': 562}
+sensitivity_k8_b24 {'correct': 4438, 'calls': 120000, 'groups': 120000, 'wrong': 562}
+coarse_all_may_share_b24 {'abstain': 5000, 'calls': 120000, 'groups': 5000}

@@ -20,6 +20,12 @@ class Core(RelationState):
         self.decoder = nn.Sequential(nn.Linear(3 * width, 64), nn.GELU(), nn.Linear(64, 256))
         self.rule = nn.Sequential(nn.Linear(16, 64), nn.GELU(), nn.Linear(64, 2))
 
+    def compile_rollout(self, state, kind, *, chunk=32):
+        """Opt-in inference-only rollout over frozen hard model decisions."""
+        from agi_ai.compiled_rollout import compile_core
+
+        return compile_core(self, state, kind, chunk=chunk)
+
     def discover_numeric(self, symbols, observe, calibration, *, budget=4096, alpha=0.008,
                          strategy="cycle"):
         """Conditional arithmetic coordinate discovery; doubling is opt-in."""
