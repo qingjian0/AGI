@@ -40,3 +40,5 @@ Each experiment directory should contain:
 ## Implemented benchmark
 
 [317 — learned numeric coordinates, independent evidence, and open-set challenges](317/README.md). The core implementation is in src/agi_ai/numeric_cognition.py, with deterministic CPU experiments and fixed-budget tests.
+
+[Evidence calibration — learned dependence and source-shift counterexamples](evidence_calibration/README.md). Optional research implementation; not promoted.

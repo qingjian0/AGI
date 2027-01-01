@@ -6,6 +6,7 @@ It does not claim to implement artificial general intelligence.
 
 from agi_ai.cognition import CognitiveState, Concept, Relation
 from agi_ai.composition import find_relation_paths
+from agi_ai.evidence_calibration import EvidenceCalibration
 from agi_ai.numeric_cognition import Candidate as NumericCandidate
 from agi_ai.numeric_cognition import Evidence as NumericEvidence
 from agi_ai.numeric_cognition import Mapping as NumericMapping
@@ -25,6 +26,7 @@ __all__ = [
     "ActionSchema",
     "CognitiveState",
     "Concept",
+    "EvidenceCalibration",
     "NumericCandidate",
     "NumericEvidence",
     "NumericMapping",

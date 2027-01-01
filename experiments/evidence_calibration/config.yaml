@@ -1,0 +1,7 @@
+calibration: 500 verified episodes per seed and regime
+test: 4000 fresh paired episodes per seed and scenario
+seeds: [271, 349, 503]
+channels: 5
+noise: 0.2
+thresholds: [0.51, 0.9]
+primary_gate: "cloned regime, 0.51 threshold: joint wrong rate < marginal wrong rate for all seeds; no promotion under source shift"
