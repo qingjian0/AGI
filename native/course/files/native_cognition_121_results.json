@@ -1,0 +1,146 @@
+{
+  "grammar_cost_layers": [
+    10,
+    60,
+    456
+  ],
+  "seeds": 5,
+  "requested_tasks_per_seed": 100,
+  "summary": [
+    {
+      "method": "shallow_random",
+      "observations": 4,
+      "trials": 500,
+      "exact_rate": 0.0,
+      "heldout_accuracy": 0.5986666666666667,
+      "consistency_rate": 0.98,
+      "mean_candidates": 5.194
+    },
+    {
+      "method": "shallow_random",
+      "observations": 6,
+      "trials": 500,
+      "exact_rate": 0.0,
+      "heldout_accuracy": 0.6326,
+      "consistency_rate": 0.762,
+      "mean_candidates": 1.686
+    },
+    {
+      "method": "shallow_random",
+      "observations": 8,
+      "trials": 500,
+      "exact_rate": 0.0,
+      "heldout_accuracy": 0.65125,
+      "consistency_rate": 0.49,
+      "mean_candidates": 0.684
+    },
+    {
+      "method": "shallow_random",
+      "observations": 10,
+      "trials": 500,
+      "exact_rate": 0.0,
+      "heldout_accuracy": 0.6413333333333333,
+      "consistency_rate": 0.268,
+      "mean_candidates": 0.292
+    },
+    {
+      "method": "shallow_random",
+      "observations": 12,
+      "trials": 500,
+      "exact_rate": 0.0,
+      "heldout_accuracy": 0.6085,
+      "consistency_rate": 0.096,
+      "mean_candidates": 0.096
+    },
+    {
+      "method": "deep_random",
+      "observations": 4,
+      "trials": 500,
+      "exact_rate": 0.002,
+      "heldout_accuracy": 0.5976666666666667,
+      "consistency_rate": 1.0,
+      "mean_candidates": 37.92
+    },
+    {
+      "method": "deep_random",
+      "observations": 6,
+      "trials": 500,
+      "exact_rate": 0.062,
+      "heldout_accuracy": 0.6408,
+      "consistency_rate": 1.0,
+      "mean_candidates": 11.982
+    },
+    {
+      "method": "deep_random",
+      "observations": 8,
+      "trials": 500,
+      "exact_rate": 0.25,
+      "heldout_accuracy": 0.72,
+      "consistency_rate": 1.0,
+      "mean_candidates": 4.714
+    },
+    {
+      "method": "deep_random",
+      "observations": 10,
+      "trials": 500,
+      "exact_rate": 0.524,
+      "heldout_accuracy": 0.8006666666666666,
+      "consistency_rate": 1.0,
+      "mean_candidates": 2.274
+    },
+    {
+      "method": "deep_random",
+      "observations": 12,
+      "trials": 500,
+      "exact_rate": 0.792,
+      "heldout_accuracy": 0.891,
+      "consistency_rate": 1.0,
+      "mean_candidates": 1.35
+    },
+    {
+      "method": "deep_active",
+      "observations": 4,
+      "trials": 500,
+      "exact_rate": 0.0,
+      "heldout_accuracy": 0.6153333333333333,
+      "consistency_rate": 1.0,
+      "mean_candidates": 33.946
+    },
+    {
+      "method": "deep_active",
+      "observations": 6,
+      "trials": 500,
+      "exact_rate": 0.026,
+      "heldout_accuracy": 0.656,
+      "consistency_rate": 1.0,
+      "mean_candidates": 8.942
+    },
+    {
+      "method": "deep_active",
+      "observations": 8,
+      "trials": 500,
+      "exact_rate": 0.384,
+      "heldout_accuracy": 0.7995,
+      "consistency_rate": 1.0,
+      "mean_candidates": 2.386
+    },
+    {
+      "method": "deep_active",
+      "observations": 10,
+      "trials": 500,
+      "exact_rate": 0.99,
+      "heldout_accuracy": 0.9966666666666667,
+      "consistency_rate": 1.0,
+      "mean_candidates": 1.026
+    },
+    {
+      "method": "deep_active",
+      "observations": 12,
+      "trials": 500,
+      "exact_rate": 1.0,
+      "heldout_accuracy": 1.0,
+      "consistency_rate": 1.0,
+      "mean_candidates": 1.0
+    }
+  ]
+}

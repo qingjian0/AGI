@@ -1,7 +1,8 @@
 from pathlib import Path
-import os,re,csv,collections
+import os,re,csv,collections,json
 D=Path(__file__).resolve().parent
 os.chdir(D)
+lookup=json.loads(Path('links.json').read_text())
 R=D.parent/'reading'
 groups=collections.defaultdict(list)
 for n,_,solo,joint,_ in list(csv.reader(open(R/'inventory.csv')))[1:]:
@@ -20,6 +21,9 @@ def read(p):
   if url.startswith(('https://','http://','#')):return m[0]
   path=(R/name).parent/url.split('#')[0]
   if path.is_file():return ']('+os.path.relpath(path,D)+')'
+  n=Path(url).name
+  if n=="[私有引用已移除]" and "native_cognition_338_360_results.csv" in m.string[m.start()-45:m.start()]:n="native_cognition_338_360_results.csv"
+  if n in lookup:return ']('+lookup[n]+')'
   return ']（旧链接未核实）'
  return re.sub(r'\]\(([^)\n]+)\)',link,s.strip())
 titles={250: '因果识别、主动实验与反事实', 261: '从解析求解走向联合学习', 262: '记忆机制与历史复核', 263: '概率更新与记忆时间尺度', 264: '联合记忆实验的复跑与反证', 265: '联合研发与历史复审', 266: '可学习结构生成与约束分解', 267: '规则切换与旧知识恢复', 268: '新规则验证与重新拟合', 269: '结构选择与跨任务迁移', 270: '分层竞争与主动选题', 271: '记忆窗口与环境返回', 272: '变化检测与记忆选择', 273: '从观察到行动的六灯世界', 274: '逐开关选择与反馈规划', 276: '连续频率搜索与库外规律', 277: '局部真值表与预测熵选题', 278: '世界模型的多场景复核', 280: '记忆扩容与旧统计量的一致性约束', 281: '联合结构与时间尺度竞争', 282: '统一训练、结构泛化与弱知识保护', 290: '条件门控与反例验证', 304: '真实变量引用与记忆读出', 286: '小型神经网络与持续学习', 287: '主动取证和结构修复', 288: '残差驱动的局部结构扩展', 289: '等候选预算下的中心搜索', 291: '冻结旧网络与局部残差修复', 292: '知识调用与任务混淆', 293: '未知规律拒绝', 294: '环境变化下的动态校准', 295: '未知噪声估计', 296: '相关证据与重复观测', 297: '隐藏来源下的主动取证', 298: '联合估计来源可靠性与独立性', 299: '神经选源策略', 300: '可学习非线性基函数', 301: '持久化与跨任务检索', 302: '跨折确认与负迁移'}
@@ -57,7 +61,7 @@ with open('对应表.csv','w') as f:
  for n in sorted(back):w.writerow([n,' / '.join(map(str,back[n]))])
 Path('README.md').write_text(f"""# 原生认知课程合编本
 
-[研读指南](guide.md) · [从第一课读起](001.md) · [旧课号反查](对应表.csv) · [原始档案](../reading/README.md)
+[找回的附件](archive.md) · [研读指南](guide.md) · [从第一课读起](001.md) · [旧课号反查](对应表.csv) · [原始档案](../reading/README.md)
 
 原有1232个编号合编为{len(index)}课。每份联合回答集中讲一次，单课续答与正文合并。同号不同研究分别保留，反查表允许一对多。阅读时以页首新编号为准，正文中的编号沿用历史记录。
 

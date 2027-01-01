@@ -1,0 +1,1085 @@
+{
+  "rows": [
+    {
+      "seed": 0,
+      "family": "related",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        0.05,
+        0.325,
+        0.175
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 0,
+      "family": "related",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.025,
+        0.175,
+        0.125
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 0,
+      "family": "related",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        0.15,
+        0.8,
+        0.75
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 0,
+      "family": "related",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.1,
+        0.8,
+        0.575
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 0,
+      "family": "unrelated",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 0,
+      "family": "unrelated",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 0,
+      "family": "unrelated",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 0,
+      "family": "unrelated",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 0,
+      "family": "simple",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        1.0,
+        0.975,
+        1.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 0,
+      "family": "simple",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.825,
+        0.7,
+        0.925
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 0,
+      "family": "simple",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 0,
+      "family": "simple",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.85,
+        0.85,
+        0.975
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 1,
+      "family": "related",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        0.05,
+        0.475,
+        0.225
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 1,
+      "family": "related",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.05,
+        0.225,
+        0.15
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 1,
+      "family": "related",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        0.125,
+        0.975,
+        0.825
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 1,
+      "family": "related",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.1,
+        0.725,
+        0.425
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 1,
+      "family": "unrelated",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 1,
+      "family": "unrelated",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 1,
+      "family": "unrelated",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 1,
+      "family": "unrelated",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 1,
+      "family": "simple",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 1,
+      "family": "simple",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.825,
+        0.775,
+        0.925
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 1,
+      "family": "simple",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 1,
+      "family": "simple",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.925,
+        0.9,
+        1.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 2,
+      "family": "related",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        0.1,
+        0.475,
+        0.2
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 2,
+      "family": "related",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.15,
+        0.525,
+        0.35
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 2,
+      "family": "related",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        0.175,
+        0.95,
+        0.75
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 2,
+      "family": "related",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.2,
+        0.775,
+        0.7
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 2,
+      "family": "unrelated",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 2,
+      "family": "unrelated",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 2,
+      "family": "unrelated",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 2,
+      "family": "unrelated",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 2,
+      "family": "simple",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 2,
+      "family": "simple",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.75,
+        0.6,
+        0.825
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 2,
+      "family": "simple",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 2,
+      "family": "simple",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.95,
+        0.85,
+        0.975
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 3,
+      "family": "related",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        0.1,
+        0.425,
+        0.2
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 3,
+      "family": "related",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.025,
+        0.15,
+        0.15
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 3,
+      "family": "related",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        0.15,
+        0.925,
+        0.7
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 3,
+      "family": "related",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.05,
+        0.7,
+        0.5
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 3,
+      "family": "unrelated",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 3,
+      "family": "unrelated",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 3,
+      "family": "unrelated",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 3,
+      "family": "unrelated",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 3,
+      "family": "simple",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        1.0,
+        0.975,
+        1.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 3,
+      "family": "simple",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.775,
+        0.75,
+        0.925
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 3,
+      "family": "simple",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 3,
+      "family": "simple",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.9,
+        0.85,
+        0.975
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 4,
+      "family": "related",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        0.15,
+        0.625,
+        0.275
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 4,
+      "family": "related",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.025,
+        0.2,
+        0.125
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 4,
+      "family": "related",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        0.225,
+        0.975,
+        0.85
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 4,
+      "family": "related",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.2,
+        0.75,
+        0.625
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 4,
+      "family": "unrelated",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 4,
+      "family": "unrelated",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 4,
+      "family": "unrelated",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 4,
+      "family": "unrelated",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 4,
+      "family": "simple",
+      "count": 16,
+      "noise": 0,
+      "exact": [
+        1.0,
+        0.95,
+        1.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 4,
+      "family": "simple",
+      "count": 16,
+      "noise": 0.05,
+      "exact": [
+        0.675,
+        0.625,
+        0.975
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 4,
+      "family": "simple",
+      "count": 32,
+      "noise": 0,
+      "exact": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    },
+    {
+      "seed": 4,
+      "family": "simple",
+      "count": 32,
+      "noise": 0.05,
+      "exact": [
+        0.925,
+        0.875,
+        1.0
+      ],
+      "cost": [
+        2000.0,
+        2000.0,
+        2000.0
+      ],
+      "memory": 4,
+      "source_cost": 24000
+    }
+  ],
+  "seconds": 8.97652195199953
+}

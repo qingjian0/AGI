@@ -1,0 +1,67 @@
+{
+  "description": "Finite Boolean hypothesis identification; generated actions flip fourth bit into initially unavailable domain",
+  "hypotheses": 64,
+  "base_actions": 8,
+  "constructed_actions": 8,
+  "initial_observations": 4,
+  "additional_actions": 4,
+  "seeds": 5,
+  "tasks_per_seed": 200,
+  "results": [
+    {
+      "noise": 0.0,
+      "strategy": "base_only",
+      "tasks": 1000,
+      "exact_accuracy": 0.249,
+      "unseen_accuracy": 0.5035,
+      "constructed_mean": 0.0
+    },
+    {
+      "noise": 0.0,
+      "strategy": "random_construct",
+      "tasks": 1000,
+      "exact_accuracy": 0.961,
+      "unseen_accuracy": 0.978,
+      "constructed_mean": 4.0
+    },
+    {
+      "noise": 0.0,
+      "strategy": "disagreement_construct",
+      "tasks": 1000,
+      "exact_accuracy": 0.985,
+      "unseen_accuracy": 0.9925,
+      "constructed_mean": 4.0
+    },
+    {
+      "noise": 0.05,
+      "strategy": "base_only",
+      "tasks": 1000,
+      "exact_accuracy": 0.236,
+      "unseen_accuracy": 0.505,
+      "constructed_mean": 0.0
+    },
+    {
+      "noise": 0.05,
+      "strategy": "random_construct",
+      "tasks": 1000,
+      "exact_accuracy": 0.703,
+      "unseen_accuracy": 0.8371,
+      "constructed_mean": 4.0
+    },
+    {
+      "noise": 0.05,
+      "strategy": "disagreement_construct",
+      "tasks": 1000,
+      "exact_accuracy": 0.745,
+      "unseen_accuracy": 0.8599,
+      "constructed_mean": 4.0
+    }
+  ],
+  "seconds": 3.331,
+  "limitations": [
+    "All 64 target functions are pre-enumerated",
+    "Constructed action grammar is manually defined",
+    "No neural network training",
+    "No causal discovery or open-world scientific experiments"
+  ]
+}

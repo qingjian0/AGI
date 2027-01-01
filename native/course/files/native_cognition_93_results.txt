@@ -1,0 +1,12 @@
+0.2 known   closed     correct_or_reject=100.0% reject=  0.0% confident_known=100.0%
+0.2 known   open       correct_or_reject=100.0% reject=  0.0% confident_known= 99.8%
+0.2 known   open_audit correct_or_reject=100.0% reject=  0.0% confident_known= 99.8%
+0.2 unknown closed     correct_or_reject=  0.0% reject=  0.0% confident_known=100.0%
+0.2 unknown open       correct_or_reject=100.0% reject=100.0% confident_known=  0.0%
+0.2 unknown open_audit correct_or_reject=100.0% reject=100.0% confident_known=  0.0%
+0.8 known   closed     correct_or_reject=100.0% reject=  0.0% confident_known=100.0%
+0.8 known   open       correct_or_reject= 99.4% reject=  0.6% confident_known= 82.0%
+0.8 known   open_audit correct_or_reject= 99.4% reject=  0.6% confident_known= 82.2%
+0.8 unknown closed     correct_or_reject=  0.0% reject=  0.0% confident_known=100.0%
+0.8 unknown open       correct_or_reject= 75.8% reject= 75.8% confident_known=  1.2%
+0.8 unknown open_audit correct_or_reject= 75.8% reject= 75.8% confident_known=  1.2%

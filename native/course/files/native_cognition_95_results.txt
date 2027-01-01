@@ -1,0 +1,11 @@
+100 seeds; 200 source tasks/seed (full search); 100 target tasks per phase/seed; 64 candidates; 8 evaluations per target strategy; noise sd=.01
+phase 0
+fixed exact functional match 35.820%; OOD MSE 4.25655870; train MSE 0.01067313
+random exact functional match 14.370%; OOD MSE 15.88534491; train MSE 0.02261520
+historical exact functional match 39.740%; OOD MSE 4.24806986; train MSE 0.01312985
+adaptive exact functional match 32.920%; OOD MSE 6.47751876; train MSE 0.01670541
+phase 1
+fixed exact functional match 4.590%; OOD MSE 27.07314566; train MSE 0.01589091
+random exact functional match 17.210%; OOD MSE 38.10274329; train MSE 0.01670537
+historical exact functional match 5.260%; OOD MSE 27.08981018; train MSE 0.01291482
+adaptive exact functional match 19.080%; OOD MSE 32.03287977; train MSE 0.01689439

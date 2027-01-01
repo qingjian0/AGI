@@ -1,0 +1,67 @@
+{
+  "noise": 0.1,
+  "seeds": 5,
+  "tasks_per_setting": 15000,
+  "results": {
+    "16_uniform": {
+      "false_alarm": 0.4905946168899181,
+      "detection": 0.7623184936181808,
+      "correct_location": 0.26761411019701115
+    },
+    "16_random": {
+      "false_alarm": 0.2920954600800995,
+      "detection": 0.5774033813198697,
+      "correct_location": 0.34340108086952686
+    },
+    "16_active": {
+      "false_alarm": 0.020439101328240228,
+      "detection": 0.6846941364081571,
+      "correct_location": 0.6768890930874392
+    },
+    "48_uniform": {
+      "false_alarm": 0.08192753139369147,
+      "detection": 0.8126951720576411,
+      "correct_location": 0.752244600732378
+    },
+    "48_random": {
+      "false_alarm": 0.09101358460186665,
+      "detection": 0.7654421763732002,
+      "correct_location": 0.7167580363848762
+    },
+    "48_active": {
+      "false_alarm": 0.00040774787035237944,
+      "detection": 0.9882684845583315,
+      "correct_location": 0.9882684845583315
+    },
+    "112_uniform": {
+      "false_alarm": 0.0029555396615738795,
+      "detection": 0.976947624231158,
+      "correct_location": 0.9768122146170753
+    },
+    "112_random": {
+      "false_alarm": 0.016525890213687704,
+      "detection": 0.9586125023510018,
+      "correct_location": 0.9567610446117276
+    },
+    "112_active": {
+      "false_alarm": 0.0,
+      "detection": 1.0,
+      "correct_location": 1.0
+    },
+    "240_uniform": {
+      "false_alarm": 0.0,
+      "detection": 0.9993414020109783,
+      "correct_location": 0.9993414020109783
+    },
+    "240_random": {
+      "false_alarm": 0.000803355903848096,
+      "detection": 0.9981498484633597,
+      "correct_location": 0.9981498484633597
+    },
+    "240_active": {
+      "false_alarm": 0.0,
+      "detection": 1.0,
+      "correct_location": 1.0
+    }
+  }
+}

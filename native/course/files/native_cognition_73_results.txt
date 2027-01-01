@@ -1,0 +1,26 @@
+Gate finite differences passed. 3 seeds x 600 updates x 96 streams x 24 steps.
+Error %: normal, fast, first8 B, first8 returned A, matched CBA first8 A, last16 A, CBA minus ABA pp
+fixed72 [ 8.6382 18.1326 33.3646 33.1417 33.1417 16.8     0.    ] normal/fast seeds [[ 8.6    17.3667]
+ [ 8.5021 18.075 ]
+ [ 8.8125 18.9562]] mean gate parameters [1.  0.  0.  1.4 0.  0. ]
+hebb [8.73750e+00 1.83875e+01 4.39792e+01 4.32646e+01 4.32708e+01 1.53667e+01
+ 6.30000e-03] normal/fast seeds [[ 8.8667 17.5438]
+ [ 8.5729 18.4792]
+ [ 8.7729 19.1396]] mean gate parameters [1.  0.  0.  1.4 0.  0. ]
+delta [7.08190e+00 1.50611e+01 4.22625e+01 4.17167e+01 4.17208e+01 1.06156e+01
+ 4.20000e-03] normal/fast seeds [[ 6.8375 14.275 ]
+ [ 7.2042 14.7042]
+ [ 7.2042 16.2042]] mean gate parameters [1.  0.  0.  1.4 0.  0. ]
+write [ 8.3563 17.5368 39.5896 38.9604 38.9604 15.2125  0.    ] normal/fast seeds [[ 8.425  16.5229]
+ [ 8.2042 17.3646]
+ [ 8.4396 18.7229]] mean gate parameters [ 1.652  2.13  -0.278  1.4    0.     0.   ]
+forget [ 7.8431 16.7243 33.7458 33.4396 33.4396 14.5281  0.    ] normal/fast seeds [[ 7.5875 15.6875]
+ [ 7.8312 16.6833]
+ [ 8.1104 17.8021]] mean gate parameters [1.    0.    0.    1.908 0.542 0.   ]
+meta [8.03330e+00 1.72382e+01 4.81583e+01 4.74938e+01 4.75062e+01 1.32260e+01
+ 1.25000e-02] normal/fast seeds [[ 7.9854 16.1479]
+ [ 7.9292 17.3083]
+ [ 8.1854 18.2583]] mean gate parameters [ 0.202  0.411 -1.74   2.415  0.557 -0.697]
+joint [ 7.2201 15.2986 43.6479 42.9125 42.9125 10.9979  0.    ] normal/fast seeds [[ 7.1271 14.3   ]
+ [ 7.1854 14.9875]
+ [ 7.3479 16.6083]] mean gate parameters [ 1.574  1.233 -0.162  2.181  0.998  0.874]

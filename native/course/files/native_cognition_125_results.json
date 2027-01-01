@@ -1,0 +1,55 @@
+{
+  "experiment": "125 cost-aware active evidence acquisition",
+  "hypotheses": 32,
+  "inputs": 16,
+  "cost_definition": "1 if fewer than 2 active bits, else 2",
+  "budget": 10,
+  "seeds": 5,
+  "tasks_per_seed": 300,
+  "note": "Finite prespecified hypothesis class; Bayesian scoring with known noise; no neural training.",
+  "results": {
+    "random_noise_0.0": {
+      "exact_percent": 93.27,
+      "truth_table_accuracy_percent": 96.63,
+      "mean_cost": 9.99,
+      "mean_observations": 6.14,
+      "tasks": 1500
+    },
+    "information_noise_0.0": {
+      "exact_percent": 100.0,
+      "truth_table_accuracy_percent": 100.0,
+      "mean_cost": 9.25,
+      "mean_observations": 7.0,
+      "tasks": 1500
+    },
+    "cost_aware_noise_0.0": {
+      "exact_percent": 100.0,
+      "truth_table_accuracy_percent": 100.0,
+      "mean_cost": 9.0,
+      "mean_observations": 7.0,
+      "tasks": 1500
+    },
+    "random_noise_0.1": {
+      "exact_percent": 56.73,
+      "truth_table_accuracy_percent": 78.37,
+      "mean_cost": 9.99,
+      "mean_observations": 6.14,
+      "tasks": 1500
+    },
+    "information_noise_0.1": {
+      "exact_percent": 64.33,
+      "truth_table_accuracy_percent": 82.17,
+      "mean_cost": 9.0,
+      "mean_observations": 7.0,
+      "tasks": 1500
+    },
+    "cost_aware_noise_0.1": {
+      "exact_percent": 64.33,
+      "truth_table_accuracy_percent": 82.17,
+      "mean_cost": 9.0,
+      "mean_observations": 7.0,
+      "tasks": 1500
+    }
+  },
+  "elapsed_seconds": 4.86
+}

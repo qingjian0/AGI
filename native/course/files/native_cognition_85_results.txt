@@ -1,0 +1,6 @@
+500 seeds; median and 95th percentile angular error in degrees [0.35861918 0.76553737]
+alarm %, accepted linear constraint %, mean test RMSE: raw, unweighted sum, frozen learned, adaptive
+new pipes [  0.      100.        0.25029   0.61926   0.21784   0.21784] adaptive beats raw % 100.0
+new sensor scale [100.      100.        0.25004   1.9912    1.66727   0.21752] adaptive beats raw % 100.0
+external flow [100.        0.        0.25008   1.12563   0.83743   0.25008] adaptive beats raw % 0.0
+weak external flow [ 14.6     100.        0.25023   0.6332    0.24354   0.24368] adaptive beats raw % 79.2

@@ -1,0 +1,19 @@
+curve 9 truths, queries 3..10, uniform prior
+active N 9 mean 1 max 1 identified by 3 1
+random N 9000 mean 2.3179 max 8 identified by 3 0.8024
+ascending N 9 mean 4.8889 max 8 identified by 3 0.3333
+active trace h=2
+x 10 y 164 remaining [2]
+step 9 truths, queries 3..10, uniform prior
+active N 9 mean 3.2222 max 4 identified by 3 0.7778
+random N 9000 mean 5.6639 max 8 identified by 3 0.1661
+ascending N 9 mean 4.8889 max 8 identified by 3 0.3333
+active trace h=2
+x 6 y 37 remaining [2, 3, 4, 5]
+x 4 y 17 remaining [2, 3]
+x 3 y 10 remaining [2]
+out of family: step h=2.5
+x 6 y 37 remaining [2, 3, 4, 5]
+x 4 y 17 remaining [2, 3]
+x 3 y 10 remaining [2]
+selected 2 x=2.25 predicted 6.0625 actual 5.0625

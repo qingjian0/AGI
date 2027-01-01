@@ -1,0 +1,9 @@
+return fast overall 74.330 first20_return 45.886 last40 80.733 slots 1.00
+return slow overall 60.927 first20_return 48.311 last40 80.128 slots 1.00
+return archive overall 69.526 first20_return 24.161 last40 82.789 slots 2.03
+novel fast overall 75.595 first20_return 59.151 last40 80.735 slots 1.00
+novel slow overall 62.207 first20_return 56.212 last40 80.639 slots 1.00
+novel archive overall 70.330 first20_return 39.876 last40 79.174 slots 2.48
+no_feedback fast overall 61.513 first20_return 84.874 last40 84.584 slots 1.00
+no_feedback slow overall 61.513 first20_return 84.874 last40 84.584 slots 1.00
+no_feedback archive overall 61.513 first20_return 84.874 last40 84.584 slots 1.00

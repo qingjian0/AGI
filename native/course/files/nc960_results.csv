@@ -1,0 +1,5 @@
+noise,classic_false,robust_false,classic_detect,robust_detect
+normal,0.0508,0.0607,1.0,1.0
+heavy,0.0457,0.044,0.989,1.0
+hetero,0.0788,0.0455,0.9968,0.9995
+outliers,0.0307,0.0493,0.6895,0.9958

@@ -1,0 +1,6 @@
+300 seeds per world; 24 fit + 24 selection + 32 audit observations; 401 noiseless extrapolation points; 15 candidate structures
+world | median MSE base, unrestricted selection, penalized selection | exact structure %, expansion %, audit rejection %
+base [0.00756 0.01369 0.00756] [99.67  0.33  0.  ]
+sin4 [1.47118 0.00855 0.00855] [ 99.   100.     0.33]
+cubic [3.84099 0.77892 0.78139] [31.   96.33  0.67]
+outside [1.1802  3.41892 3.41892] [  0.    96.33 100.  ]

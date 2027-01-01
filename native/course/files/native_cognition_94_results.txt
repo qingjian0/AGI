@@ -1,0 +1,15 @@
+sin(sq(x)) 1 5 MSE=0.1988068 exact=0.00% reject=77.00%
+sin(sq(x)) 2 21 MSE=0.0000000 exact=100.00% reject=0.00%
+sin(sq(x)) 3 85 MSE=0.0000000 exact=100.00% reject=0.00%
+sq(sin(x)) 1 5 MSE=0.2024353 exact=0.00% reject=100.00%
+sq(sin(x)) 2 21 MSE=0.0000000 exact=100.00% reject=0.00%
+sq(sin(x)) 3 85 MSE=0.0000000 exact=100.00% reject=0.00%
+cos(cube(x)) 1 5 MSE=0.2009340 exact=0.00% reject=100.00%
+cos(cube(x)) 2 21 MSE=0.0000000 exact=100.00% reject=0.00%
+cos(cube(x)) 3 85 MSE=0.0000000 exact=100.00% reject=0.00%
+x 1 5 MSE=0.0000000 exact=100.00% reject=0.00%
+x 2 21 MSE=0.0000000 exact=100.00% reject=0.00%
+x 3 85 MSE=0.0000000 exact=100.00% reject=0.00%
+outside 1 5 MSE=2.2358778 exact=0.00% reject=100.00%
+outside 2 21 MSE=3.1316496 exact=0.00% reject=100.00%
+outside 3 85 MSE=2.1922106 exact=0.00% reject=100.00%

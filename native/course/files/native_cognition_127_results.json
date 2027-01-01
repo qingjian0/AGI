@@ -1,0 +1,53 @@
+{
+  "description": "Fixed library of 32 affine functions; novelty is an x0*x3 interaction",
+  "noise": 0.02,
+  "observations": 12,
+  "unseen_inputs": 4,
+  "seeds": [
+    {
+      "known_false_alarm": 0.021484375,
+      "unknown_detection": 0.875,
+      "known_unseen_accuracy": 0.998046875,
+      "unknown_unseen_accuracy_after_expansion": 0.90234375,
+      "unknown_unseen_accuracy_old_library": 0.52490234375,
+      "n_known": 512,
+      "n_unknown": 512
+    },
+    {
+      "known_false_alarm": 0.01953125,
+      "unknown_detection": 0.900390625,
+      "known_unseen_accuracy": 0.99462890625,
+      "unknown_unseen_accuracy_after_expansion": 0.9296875,
+      "unknown_unseen_accuracy_old_library": 0.541015625,
+      "n_known": 512,
+      "n_unknown": 512
+    },
+    {
+      "known_false_alarm": 0.0234375,
+      "unknown_detection": 0.88671875,
+      "known_unseen_accuracy": 0.998046875,
+      "unknown_unseen_accuracy_after_expansion": 0.91650390625,
+      "unknown_unseen_accuracy_old_library": 0.52734375,
+      "n_known": 512,
+      "n_unknown": 512
+    },
+    {
+      "known_false_alarm": 0.041015625,
+      "unknown_detection": 0.912109375,
+      "known_unseen_accuracy": 0.9970703125,
+      "unknown_unseen_accuracy_after_expansion": 0.93359375,
+      "unknown_unseen_accuracy_old_library": 0.54736328125,
+      "n_known": 512,
+      "n_unknown": 512
+    },
+    {
+      "known_false_alarm": 0.0234375,
+      "unknown_detection": 0.875,
+      "known_unseen_accuracy": 0.9970703125,
+      "unknown_unseen_accuracy_after_expansion": 0.90771484375,
+      "unknown_unseen_accuracy_old_library": 0.533203125,
+      "n_known": 512,
+      "n_unknown": 512
+    }
+  ]
+}

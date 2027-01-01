@@ -1,0 +1,39 @@
+Full truth tables. Candidate counts exclude routing (20 partitions per task), indexed searches reused across targets.
+related 2220 targets
+budget 12000 base/fixed 0.0 80.0
+library 1 equal, route, route+pair, matched, pair hits % 80.0 80.0 80.0 100.0 0.0
+library 2 equal, route, route+pair, matched, pair hits % 38.92 80.0 80.0 100.0 0.0
+library 5 equal, route, route+pair, matched, pair hits % 5.68 80.0 80.0 100.0 0.0
+library 9 equal, route, route+pair, matched, pair hits % 0.0 80.0 80.0 100.0 0.0
+budget 50000 base/fixed 46.76 100.0
+library 1 equal, route, route+pair, matched, pair hits % 100.0 100.0 100.0 100.0 0.0
+library 2 equal, route, route+pair, matched, pair hits % 100.0 100.0 100.0 100.0 0.0
+library 5 equal, route, route+pair, matched, pair hits % 65.14 100.0 100.0 100.0 0.0
+library 9 equal, route, route+pair, matched, pair hits % 33.65 100.0 100.0 100.0 0.0
+single route 9 tools 12000 shuffled priority min mean max 80.0 80.0 80.0
+different 2220 targets
+budget 12000 base/fixed 0.0 0.0
+library 1 equal, route, route+pair, matched, pair hits % 0.0 0.0 0.0 0.0 0.0
+library 2 equal, route, route+pair, matched, pair hits % 41.08 84.05 84.05 100.0 0.0
+library 5 equal, route, route+pair, matched, pair hits % 7.97 84.05 84.05 100.0 0.0
+library 9 equal, route, route+pair, matched, pair hits % 0.0 84.05 84.05 100.0 0.0
+budget 50000 base/fixed 46.76 20.27
+library 1 equal, route, route+pair, matched, pair hits % 20.27 46.76 46.76 0.0 0.0
+library 2 equal, route, route+pair, matched, pair hits % 100.0 100.0 100.0 100.0 0.0
+library 5 equal, route, route+pair, matched, pair hits % 71.62 100.0 100.0 100.0 0.0
+library 9 equal, route, route+pair, matched, pair hits % 37.84 100.0 100.0 100.0 0.0
+single route 9 tools 12000 shuffled priority min mean max 84.05405405405405 84.05405405405405 84.05405405405405
+combined 540 targets
+budget 12000 base/fixed 0.0 0.0
+library 1 equal, route, route+pair, matched, pair hits % 0.0 0.0 0.0 100.0 0.0
+library 2 equal, route, route+pair, matched, pair hits % 0.0 0.0 100.0 100.0 100.0
+library 5 equal, route, route+pair, matched, pair hits % 0.0 0.0 100.0 100.0 100.0
+library 9 equal, route, route+pair, matched, pair hits % 0.0 0.0 100.0 100.0 100.0
+budget 50000 base/fixed 0.0 0.56
+library 1 equal, route, route+pair, matched, pair hits % 0.56 0.56 0.56 100.0 0.0
+library 2 equal, route, route+pair, matched, pair hits % 0.0 0.56 100.0 100.0 100.0
+library 5 equal, route, route+pair, matched, pair hits % 0.0 0.56 100.0 100.0 100.0
+library 9 equal, route, route+pair, matched, pair hits % 0.0 0.56 100.0 100.0 100.0
+single route 9 tools 12000 shuffled priority min mean max 0.0 0.0 0.0
+matches on 180 old tasks Counter({0: 180})
+library order [('&', '^'), ('|', '&'), ('&', '&'), ('&', '|'), ('|', '|'), ('|', '^'), ('^', '&'), ('^', '|'), ('^', '^')]

@@ -1,0 +1,5 @@
+truth [0, 1, 0] mean OOD variance ratios %, selected degree, coefficients [ 8.399395e+01  8.399540e+01  2.123900e-01  2.204900e-01  2.123900e-01
+  2.000000e+00 -3.000000e-05  9.997500e-01  0.000000e+00]
+truth [0.7, -0.8, 0.3] mean OOD variance ratios %, selected degree, coefficients [92.62328 87.33285 58.57874  0.27489  0.27489  3.       0.69998 -0.79955
+  0.29968]
+truth [0, 0, 0] mean OOD variance ratios %, selected degree, coefficients [0.08439 0.08461 0.08519 0.08859 0.08439 0.      0.      0.      0.     ]

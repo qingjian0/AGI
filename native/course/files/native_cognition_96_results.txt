@@ -1,0 +1,29 @@
+learned threshold 3.5
+ID
+fixed 4 (np.float64(0.7999), 4)
+fixed 8 (np.float64(0.8614333333333334), 8)
+fixed 16 (np.float64(0.9141333333333334), 16)
+fixed 32 (np.float64(0.9550333333333333), 32)
+adaptive (np.float64(0.9458333333333333), np.float64(11.754733333333334), np.float64(0.038566666666666666))
+95% stop (np.float64(0.9311), np.float64(9.011066666666666), np.float64(0.06186666666666667))
+hard OOD
+fixed 4 (np.float64(0.5795666666666667), 4)
+fixed 8 (np.float64(0.6156333333333334), 8)
+fixed 16 (np.float64(0.6602666666666667), 16)
+fixed 32 (np.float64(0.7110333333333333), 32)
+adaptive (np.float64(0.6986), np.float64(18.6388), np.float64(0.2259))
+95% stop (np.float64(0.6826), np.float64(13.920266666666667), np.float64(0.2819333333333333))
+easy OOD
+fixed 4 (np.float64(0.9666), 4)
+fixed 8 (np.float64(0.9938), 8)
+fixed 16 (np.float64(0.9998333333333334), 16)
+fixed 32 (np.float64(1.0), 32)
+adaptive (np.float64(0.9999), np.float64(6.345566666666667), np.float64(0.0001))
+95% stop (np.float64(0.9996), np.float64(5.0666), np.float64(0.0004))
+misleading OOD
+fixed 4 (np.float64(0.3532666666666667), 4)
+fixed 8 (np.float64(0.2950333333333333), 8)
+fixed 16 (np.float64(0.22933333333333333), 16)
+fixed 32 (np.float64(0.16316666666666665), 32)
+adaptive (np.float64(0.17813333333333334), np.float64(16.7818), np.float64(0.7531333333333333))
+95% stop (np.float64(0.20243333333333333), np.float64(12.642866666666666), np.float64(0.7661666666666667))

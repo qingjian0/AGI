@@ -1,0 +1,544 @@
+{
+  "budget": 48,
+  "calibration_cost": 40,
+  "means": {
+    "0.02": {
+      "fixed_bayes": {
+        "detection": 1.0,
+        "false_alarm": 0.0,
+        "location": 1.0
+      },
+      "estimated_bayes": {
+        "detection": 0.9996084891204413,
+        "false_alarm": 0.0,
+        "location": 0.9996084891204413
+      },
+      "known_bayes": {
+        "detection": 1.0,
+        "false_alarm": 0.0002044989775051125,
+        "location": 1.0
+      },
+      "neural_fixed": {
+        "detection": 0.8516104621262214,
+        "false_alarm": 0.015620530390186137,
+        "location": 0.8344950775108367
+      }
+    },
+    "0.1": {
+      "fixed_bayes": {
+        "detection": 0.9880033045047643,
+        "false_alarm": 0.00020986358866736623,
+        "location": 0.9880033045047643
+      },
+      "estimated_bayes": {
+        "detection": 0.9904950691990827,
+        "false_alarm": 0.0002044989775051125,
+        "location": 0.9904950691990827
+      },
+      "known_bayes": {
+        "detection": 0.990304715497239,
+        "false_alarm": 0.00041458301111855784,
+        "location": 0.990304715497239
+      },
+      "neural_fixed": {
+        "detection": 0.8733181281661473,
+        "false_alarm": 0.10906462602108062,
+        "location": 0.7839734804547375
+      }
+    },
+    "0.25": {
+      "fixed_bayes": {
+        "detection": 0.7655883493156692,
+        "false_alarm": 0.04077014264533561,
+        "location": 0.7512633198067846
+      },
+      "estimated_bayes": {
+        "detection": 0.7590938375613794,
+        "false_alarm": 0.020836452755329242,
+        "location": 0.7519414005612493
+      },
+      "known_bayes": {
+        "detection": 0.751197745959525,
+        "false_alarm": 0.017594757880416038,
+        "location": 0.744777855350086
+      },
+      "neural_fixed": {
+        "detection": 0.7833385830466894,
+        "false_alarm": 0.39539599917519275,
+        "location": 0.5114378088593723
+      }
+    },
+    "0.4": {
+      "fixed_bayes": {
+        "detection": 0.6320770388880572,
+        "false_alarm": 0.4711569799813507,
+        "location": 0.26006021945146796
+      },
+      "estimated_bayes": {
+        "detection": 0.3681844372540258,
+        "false_alarm": 0.20821924907023942,
+        "location": 0.20788456274771944
+      },
+      "known_bayes": {
+        "detection": 0.3931612398194489,
+        "false_alarm": 0.2082781375258395,
+        "location": 0.22463739479331343
+      },
+      "neural_fixed": {
+        "detection": 0.7465445259798864,
+        "false_alarm": 0.6896749994272136,
+        "location": 0.17050349056813652
+      }
+    }
+  },
+  "runs": {
+    "0.02": [
+      {
+        "fixed_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        },
+        "estimated_bayes": {
+          "detection": 0.999003984063745,
+          "false_alarm": 0.0,
+          "location": 0.999003984063745
+        },
+        "known_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        },
+        "neural_fixed": {
+          "detection": 1.0,
+          "false_alarm": 0.001004016064257028,
+          "location": 1.0
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        },
+        "estimated_bayes": {
+          "detection": 0.9990384615384615,
+          "false_alarm": 0.0,
+          "location": 0.9990384615384615
+        },
+        "known_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        },
+        "neural_fixed": {
+          "detection": 0.31153846153846154,
+          "false_alarm": 0.075,
+          "location": 0.22596153846153846
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        },
+        "estimated_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        },
+        "known_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0010224948875255625,
+          "location": 1.0
+        },
+        "neural_fixed": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        },
+        "estimated_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        },
+        "known_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        },
+        "neural_fixed": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        },
+        "estimated_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        },
+        "known_bayes": {
+          "detection": 1.0,
+          "false_alarm": 0.0,
+          "location": 1.0
+        },
+        "neural_fixed": {
+          "detection": 0.9465138490926457,
+          "false_alarm": 0.002098635886673662,
+          "location": 0.9465138490926457
+        }
+      }
+    ],
+    "0.1": [
+      {
+        "fixed_bayes": {
+          "detection": 0.9900398406374502,
+          "false_alarm": 0.0,
+          "location": 0.9900398406374502
+        },
+        "estimated_bayes": {
+          "detection": 0.9880478087649402,
+          "false_alarm": 0.0,
+          "location": 0.9880478087649402
+        },
+        "known_bayes": {
+          "detection": 0.9890438247011952,
+          "false_alarm": 0.0,
+          "location": 0.9890438247011952
+        },
+        "neural_fixed": {
+          "detection": 0.9701195219123506,
+          "false_alarm": 0.004016064257028112,
+          "location": 0.9701195219123506
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 0.9865384615384616,
+          "false_alarm": 0.0,
+          "location": 0.9865384615384616
+        },
+        "estimated_bayes": {
+          "detection": 0.9884615384615385,
+          "false_alarm": 0.0,
+          "location": 0.9884615384615385
+        },
+        "known_bayes": {
+          "detection": 0.989423076923077,
+          "false_alarm": 0.0,
+          "location": 0.989423076923077
+        },
+        "neural_fixed": {
+          "detection": 0.6240384615384615,
+          "false_alarm": 0.4479166666666667,
+          "location": 0.23557692307692307
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 0.9882583170254403,
+          "false_alarm": 0.0,
+          "location": 0.9882583170254403
+        },
+        "estimated_bayes": {
+          "detection": 0.9931506849315068,
+          "false_alarm": 0.0010224948875255625,
+          "location": 0.9931506849315068
+        },
+        "known_bayes": {
+          "detection": 0.9911937377690803,
+          "false_alarm": 0.0010224948875255625,
+          "location": 0.9911937377690803
+        },
+        "neural_fixed": {
+          "detection": 0.9882583170254403,
+          "false_alarm": 0.0,
+          "location": 0.9882583170254403
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 0.9866412213740458,
+          "false_alarm": 0.0,
+          "location": 0.9866412213740458
+        },
+        "estimated_bayes": {
+          "detection": 0.9923664122137404,
+          "false_alarm": 0.0,
+          "location": 0.9923664122137404
+        },
+        "known_bayes": {
+          "detection": 0.9895038167938931,
+          "false_alarm": 0.0010504201680672268,
+          "location": 0.9895038167938931
+        },
+        "neural_fixed": {
+          "detection": 0.9694656488549618,
+          "false_alarm": 0.0010504201680672268,
+          "location": 0.9694656488549618
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 0.9885386819484241,
+          "false_alarm": 0.001049317943336831,
+          "location": 0.9885386819484241
+        },
+        "estimated_bayes": {
+          "detection": 0.9904489016236867,
+          "false_alarm": 0.0,
+          "location": 0.9904489016236867
+        },
+        "known_bayes": {
+          "detection": 0.9923591212989494,
+          "false_alarm": 0.0,
+          "location": 0.9923591212989494
+        },
+        "neural_fixed": {
+          "detection": 0.8147086914995224,
+          "false_alarm": 0.09233997901364113,
+          "location": 0.7564469914040115
+        }
+      }
+    ],
+    "0.25": [
+      {
+        "fixed_bayes": {
+          "detection": 0.7798804780876494,
+          "false_alarm": 0.03614457831325301,
+          "location": 0.7679282868525896
+        },
+        "estimated_bayes": {
+          "detection": 0.750996015936255,
+          "false_alarm": 0.02208835341365462,
+          "location": 0.7470119521912351
+        },
+        "known_bayes": {
+          "detection": 0.74800796812749,
+          "false_alarm": 0.01606425702811245,
+          "location": 0.7390438247011952
+        },
+        "neural_fixed": {
+          "detection": 0.7898406374501992,
+          "false_alarm": 0.2429718875502008,
+          "location": 0.6792828685258964
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 0.7673076923076924,
+          "false_alarm": 0.05,
+          "location": 0.75
+        },
+        "estimated_bayes": {
+          "detection": 0.7711538461538462,
+          "false_alarm": 0.010416666666666666,
+          "location": 0.7596153846153846
+        },
+        "known_bayes": {
+          "detection": 0.7586538461538461,
+          "false_alarm": 0.01875,
+          "location": 0.7538461538461538
+        },
+        "neural_fixed": {
+          "detection": 0.9442307692307692,
+          "false_alarm": 0.8875,
+          "location": 0.18173076923076922
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 0.7485322896281801,
+          "false_alarm": 0.034764826175869123,
+          "location": 0.7338551859099804
+        },
+        "estimated_bayes": {
+          "detection": 0.7573385518590998,
+          "false_alarm": 0.028629856850715747,
+          "location": 0.7495107632093934
+        },
+        "known_bayes": {
+          "detection": 0.7514677103718199,
+          "false_alarm": 0.014314928425357873,
+          "location": 0.7436399217221135
+        },
+        "neural_fixed": {
+          "detection": 0.7485322896281801,
+          "false_alarm": 0.053169734151329244,
+          "location": 0.7348336594911937
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 0.7643129770992366,
+          "false_alarm": 0.0430672268907563,
+          "location": 0.7538167938931297
+        },
+        "estimated_bayes": {
+          "detection": 0.7681297709923665,
+          "false_alarm": 0.02415966386554622,
+          "location": 0.7633587786259542
+        },
+        "known_bayes": {
+          "detection": 0.7414122137404581,
+          "false_alarm": 0.018907563025210083,
+          "location": 0.7347328244274809
+        },
+        "neural_fixed": {
+          "detection": 0.5085877862595419,
+          "false_alarm": 0.051470588235294115,
+          "location": 0.4751908396946565
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 0.7679083094555874,
+          "false_alarm": 0.03987408184679958,
+          "location": 0.7507163323782235
+        },
+        "estimated_bayes": {
+          "detection": 0.7478510028653295,
+          "false_alarm": 0.01888772298006296,
+          "location": 0.7402101241642789
+        },
+        "known_bayes": {
+          "detection": 0.7564469914040115,
+          "false_alarm": 0.01993704092339979,
+          "location": 0.7526265520534862
+        },
+        "neural_fixed": {
+          "detection": 0.9255014326647565,
+          "false_alarm": 0.7418677859391396,
+          "location": 0.48615090735434574
+        }
+      }
+    ],
+    "0.4": [
+      {
+        "fixed_bayes": {
+          "detection": 0.6145418326693227,
+          "false_alarm": 0.4759036144578313,
+          "location": 0.2739043824701195
+        },
+        "estimated_bayes": {
+          "detection": 0.3456175298804781,
+          "false_alarm": 0.19979919678714858,
+          "location": 0.18725099601593626
+        },
+        "known_bayes": {
+          "detection": 0.41832669322709165,
+          "false_alarm": 0.19477911646586346,
+          "location": 0.23804780876494025
+        },
+        "neural_fixed": {
+          "detection": 0.9033864541832669,
+          "false_alarm": 0.8765060240963856,
+          "location": 0.24302788844621515
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 0.6451923076923077,
+          "false_alarm": 0.496875,
+          "location": 0.23942307692307693
+        },
+        "estimated_bayes": {
+          "detection": 0.38076923076923075,
+          "false_alarm": 0.2,
+          "location": 0.2221153846153846
+        },
+        "known_bayes": {
+          "detection": 0.3903846153846154,
+          "false_alarm": 0.2125,
+          "location": 0.23653846153846153
+        },
+        "neural_fixed": {
+          "detection": 0.9971153846153846,
+          "false_alarm": 0.9947916666666666,
+          "location": 0.10192307692307692
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 0.62426614481409,
+          "false_alarm": 0.45807770961145194,
+          "location": 0.24853228962818003
+        },
+        "estimated_bayes": {
+          "detection": 0.37181996086105673,
+          "false_alarm": 0.20245398773006135,
+          "location": 0.19569471624266144
+        },
+        "known_bayes": {
+          "detection": 0.3943248532289628,
+          "false_alarm": 0.2361963190184049,
+          "location": 0.21232876712328766
+        },
+        "neural_fixed": {
+          "detection": 0.5450097847358122,
+          "false_alarm": 0.40899795501022496,
+          "location": 0.22211350293542073
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 0.625,
+          "false_alarm": 0.4569327731092437,
+          "location": 0.25190839694656486
+        },
+        "estimated_bayes": {
+          "detection": 0.37690839694656486,
+          "false_alarm": 0.21743697478991597,
+          "location": 0.22328244274809161
+        },
+        "known_bayes": {
+          "detection": 0.3797709923664122,
+          "false_alarm": 0.21323529411764705,
+          "location": 0.22328244274809161
+        },
+        "neural_fixed": {
+          "detection": 0.2900763358778626,
+          "false_alarm": 0.1796218487394958,
+          "location": 0.13072519083969467
+        }
+      },
+      {
+        "fixed_bayes": {
+          "detection": 0.6513849092645654,
+          "false_alarm": 0.46799580272822666,
+          "location": 0.28653295128939826
+        },
+        "estimated_bayes": {
+          "detection": 0.3658070678127985,
+          "false_alarm": 0.22140608604407136,
+          "location": 0.2110792741165234
+        },
+        "known_bayes": {
+          "detection": 0.38299904489016234,
+          "false_alarm": 0.18467995802728226,
+          "location": 0.21298949379178606
+        },
+        "neural_fixed": {
+          "detection": 0.997134670487106,
+          "false_alarm": 0.9884575026232949,
+          "location": 0.15472779369627507
+        }
+      }
+    ]
+  }
+}

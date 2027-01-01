@@ -1,0 +1,23 @@
+x, old prediction, observation, lower inclusive, upper exclusive
+(2.5, 7.25, 6.25, 2.5, 3)
+(2.75, 8.5625, 8.5625, 2.5, 2.75)
+(2.625, 7.890625, 7.890625, 2.5, 2.625)
+(2.5625, 7.56640625, 7.56640625, 2.5, 2.5625)
+integer 8 tasks; budget, exact count, local accuracy, integer errors
+0 8 100.000000% 0
+1 8 100.000000% 0
+2 8 100.000000% 0
+3 8 100.000000% 0
+4 8 100.000000% 0
+sixteenths 120 tasks; budget, exact count, local accuracy, integer errors
+0 0 50.000000% 0
+1 8 76.666667% 0
+2 24 90.000000% 0
+3 56 96.666667% 0
+4 120 100.000000% 0
+off-grid 128 tasks; budget, exact count, local accuracy, integer errors
+0 0 50.000000% 0
+1 0 75.000000% 0
+2 0 87.500000% 0
+3 0 93.750000% 0
+4 0 96.875000% 0

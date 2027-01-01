@@ -1,0 +1,41 @@
+N=8, budget 32, 3000 paired trees per setting. Accuracy %, first edit correct % (no fault: unchanged %), diagnosis % where available, mean reads/checks/total
+faults 0 verification noise 0.1
+once 100 100 - 8 0 8
+repeat 100 100 - 32 0 32
+backtrack 99.9 99.9 - 8.23 3.2 11.43
+beam 88.1 88.1 - 15 16 31
+local 79.67 79.67 79.67 8 24 32
+bisect 100 100 96.63 8.0 3.47 11.47
+guarded 99.37 99.37 99.37 8.02 3.57 11.59
+faults 1 verification noise 0
+once 0 0 - 8 0 8
+repeat 0 0 - 32 0 32
+backtrack 42.57 42.57 - 13.21 8.24 21.45
+beam 100 100 - 15 16 31
+local 100 100 100 8 24 32
+bisect 100 100 100 11.49 17 28.49
+guarded 100 100 100 11.49 18.27 29.75
+faults 1 verification noise 0.1
+once 0 0 - 8 0 8
+repeat 0 0 - 32 0 32
+backtrack 39.5 39.5 - 12.97 8.02 20.99
+beam 75.93 80.07 - 15 16 31
+local 79.67 87.73 87.73 8 24 32
+bisect 88.0 88.0 89.13 11.36 16.53 27.89
+guarded 71.0 85.47 85.47 11.6 18.27 29.87
+faults 2 verification noise 0.1
+once 0 0 - 8 0 8
+repeat 0 0 - 32 0 32
+backtrack 0 0.97 - 13.96 8.71 22.67
+beam 63.53 80.77 - 15 16 31
+local 79.67 91.53 91.53 8 24 32
+bisect 0 1.13 89.13 12.76 16.53 29.29
+guarded 66.73 89.23 89.23 12.91 17.44 30.35
+faults 1 verification noise 0.25
+once 0 0 - 8 0 8
+repeat 0 0 - 32 0 32
+backtrack 28.53 28.53 - 12.14 7.23 19.36
+beam 35.67 47.5 - 15 16 31
+local 25.53 49.03 49.03 8 24 32
+bisect 45.33 45.33 50.93 10.95 14.9 25.84
+guarded 17.7 42.0 42.0 11.99 16.1 28.1

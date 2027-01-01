@@ -1,0 +1,18 @@
+fresh seeds 78000-78099, train 512, iid test 512, shifted test 512. 12 leave-one-column-out predictions/row. Tie=0.5.
+k, shared-copy probability, mean inferred k, exact partition, IID pool, shifted best single, shifted ridge, shifted pool, complete mean k, complete exact, complete shifted, original any groups rate
+0 0 [0.       1.       0.5      0.500314 0.499829 0.5      0.       1.
+ 0.5     ] 0.0
+2 0 [2.       1.       0.868589 0.678592 0.754709 0.763812 2.       1.
+ 0.763812] 1.0
+3 0 [3.       1.       0.848646 0.678962 0.731353 0.735711 3.01     0.99
+ 0.735485] 1.0
+4 0 [4.       1.       0.788285 0.678039 0.678055 0.678604 4.       1.
+ 0.678604] 1.0
+3 0.6 [1.       0.       0.730959 0.678812 0.729985 0.595534 3.       1.
+ 0.736686] 1.0
+3 0.9 [1.       0.       0.835425 0.678433 0.698545 0.595534 2.56     0.69
+ 0.701328] 1.0
+common cause [[0.41 0.09]
+ [0.09 0.41]] direct [[0.41 0.09]
+ [0.09 0.41]]
+P(Y=1 | do(X=1)): common cause 0.5 direct 0.82

@@ -1,0 +1,10 @@
+parameters 369 3 seeds × 1200 batches × 512 tasks
+MAE after 3 probes, 20000 tasks per row; lower is better
+Beta(1,5) mirrored, cue x1: random=0.057838 bisect=0.031444 net=0.020250 seeds=[0.02025 0.02025 0.02025]
+Beta(1,5) mirrored, cue x-1: random=0.057838 bisect=0.031444 net=0.082552 seeds=[0.082552 0.082552 0.082552]
+Beta(1,5) mirrored, cue x0: random=0.057838 bisect=0.031444 net=0.043236 seeds=[0.039172 0.051366 0.039172]
+Beta(1,12) mirrored, cue x1: random=0.051261 bisect=0.032446 net=0.016161 seeds=[0.016161 0.016161 0.016161]
+Beta(1,1) mirrored, cue x1: random=0.063351 bisect=0.031258 net=0.046890 seeds=[0.04689 0.04689 0.04689]
+first probes left/right [0.3 0.7]
+first probes left/right [0.3 0.7]
+first probes left/right [0.3 0.7]

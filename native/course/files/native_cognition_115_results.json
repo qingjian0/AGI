@@ -1,0 +1,905 @@
+{
+  "seconds": 4.552869558334351,
+  "rows": [
+    {
+      "seed": 0,
+      "family": "linear",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.94140625,
+      "expanded": 0.8046875,
+      "adaptive": 0.94140625,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 0,
+      "family": "linear",
+      "noise": 0,
+      "n": 16,
+      "fixed": 1.0,
+      "expanded": 0.984375,
+      "adaptive": 1.0,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 0,
+      "family": "linear",
+      "noise": 0,
+      "n": 32,
+      "fixed": 1.0,
+      "expanded": 1.0,
+      "adaptive": 1.0,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 0,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.77734375,
+      "expanded": 0.609375,
+      "adaptive": 0.6796875,
+      "expand_rate": 0.3203125
+    },
+    {
+      "seed": 0,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.9765625,
+      "expanded": 0.7109375,
+      "adaptive": 0.71875,
+      "expand_rate": 0.58984375
+    },
+    {
+      "seed": 0,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 1.0,
+      "expanded": 0.9609375,
+      "adaptive": 0.9609375,
+      "expand_rate": 0.45703125
+    },
+    {
+      "seed": 0,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.01171875,
+      "expanded": 0.05859375,
+      "adaptive": 0.0546875,
+      "expand_rate": 0.625
+    },
+    {
+      "seed": 0,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 16,
+      "fixed": 0.01171875,
+      "expanded": 0.57421875,
+      "adaptive": 0.57421875,
+      "expand_rate": 0.96484375
+    },
+    {
+      "seed": 0,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 32,
+      "fixed": 0.0234375,
+      "expanded": 0.9921875,
+      "adaptive": 0.9921875,
+      "expand_rate": 0.9765625
+    },
+    {
+      "seed": 0,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.01171875,
+      "expanded": 0.02734375,
+      "adaptive": 0.02734375,
+      "expand_rate": 0.640625
+    },
+    {
+      "seed": 0,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.015625,
+      "expanded": 0.421875,
+      "adaptive": 0.421875,
+      "expand_rate": 0.9921875
+    },
+    {
+      "seed": 0,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 0.00390625,
+      "expanded": 0.8828125,
+      "adaptive": 0.8828125,
+      "expand_rate": 0.99609375
+    },
+    {
+      "seed": 0,
+      "family": "cubic",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.625
+    },
+    {
+      "seed": 0,
+      "family": "cubic",
+      "noise": 0,
+      "n": 16,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.96484375
+    },
+    {
+      "seed": 0,
+      "family": "cubic",
+      "noise": 0,
+      "n": 32,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 1.0
+    },
+    {
+      "seed": 0,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.6953125
+    },
+    {
+      "seed": 0,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.98046875
+    },
+    {
+      "seed": 0,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.99609375
+    },
+    {
+      "seed": 1,
+      "family": "linear",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.94921875,
+      "expanded": 0.86328125,
+      "adaptive": 0.94921875,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 1,
+      "family": "linear",
+      "noise": 0,
+      "n": 16,
+      "fixed": 1.0,
+      "expanded": 0.9921875,
+      "adaptive": 1.0,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 1,
+      "family": "linear",
+      "noise": 0,
+      "n": 32,
+      "fixed": 1.0,
+      "expanded": 1.0,
+      "adaptive": 1.0,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 1,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.8046875,
+      "expanded": 0.6328125,
+      "adaptive": 0.72265625,
+      "expand_rate": 0.26171875
+    },
+    {
+      "seed": 1,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.9765625,
+      "expanded": 0.77734375,
+      "adaptive": 0.7890625,
+      "expand_rate": 0.546875
+    },
+    {
+      "seed": 1,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 1.0,
+      "expanded": 0.9375,
+      "adaptive": 0.94140625,
+      "expand_rate": 0.4765625
+    },
+    {
+      "seed": 1,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.0234375,
+      "expanded": 0.07421875,
+      "adaptive": 0.07421875,
+      "expand_rate": 0.578125
+    },
+    {
+      "seed": 1,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 16,
+      "fixed": 0.0,
+      "expanded": 0.5625,
+      "adaptive": 0.5625,
+      "expand_rate": 0.98046875
+    },
+    {
+      "seed": 1,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 32,
+      "fixed": 0.04296875,
+      "expanded": 1.0,
+      "adaptive": 1.0,
+      "expand_rate": 0.95703125
+    },
+    {
+      "seed": 1,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.01171875,
+      "expanded": 0.01953125,
+      "adaptive": 0.01953125,
+      "expand_rate": 0.65625
+    },
+    {
+      "seed": 1,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.00390625,
+      "expanded": 0.328125,
+      "adaptive": 0.328125,
+      "expand_rate": 0.9921875
+    },
+    {
+      "seed": 1,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 0.01953125,
+      "expanded": 0.87890625,
+      "adaptive": 0.87890625,
+      "expand_rate": 0.984375
+    },
+    {
+      "seed": 1,
+      "family": "cubic",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.54296875
+    },
+    {
+      "seed": 1,
+      "family": "cubic",
+      "noise": 0,
+      "n": 16,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.95703125
+    },
+    {
+      "seed": 1,
+      "family": "cubic",
+      "noise": 0,
+      "n": 32,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 1.0
+    },
+    {
+      "seed": 1,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.68359375
+    },
+    {
+      "seed": 1,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.984375
+    },
+    {
+      "seed": 1,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.98828125
+    },
+    {
+      "seed": 2,
+      "family": "linear",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.96484375,
+      "expanded": 0.828125,
+      "adaptive": 0.96484375,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 2,
+      "family": "linear",
+      "noise": 0,
+      "n": 16,
+      "fixed": 1.0,
+      "expanded": 0.96484375,
+      "adaptive": 1.0,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 2,
+      "family": "linear",
+      "noise": 0,
+      "n": 32,
+      "fixed": 1.0,
+      "expanded": 1.0,
+      "adaptive": 1.0,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 2,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.7890625,
+      "expanded": 0.58984375,
+      "adaptive": 0.67578125,
+      "expand_rate": 0.3203125
+    },
+    {
+      "seed": 2,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.984375,
+      "expanded": 0.7578125,
+      "adaptive": 0.76171875,
+      "expand_rate": 0.578125
+    },
+    {
+      "seed": 2,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 1.0,
+      "expanded": 0.95703125,
+      "adaptive": 0.95703125,
+      "expand_rate": 0.45703125
+    },
+    {
+      "seed": 2,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.02734375,
+      "expanded": 0.0390625,
+      "adaptive": 0.04296875,
+      "expand_rate": 0.5703125
+    },
+    {
+      "seed": 2,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 16,
+      "fixed": 0.0078125,
+      "expanded": 0.58203125,
+      "adaptive": 0.58203125,
+      "expand_rate": 0.9609375
+    },
+    {
+      "seed": 2,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 32,
+      "fixed": 0.02734375,
+      "expanded": 0.99609375,
+      "adaptive": 0.99609375,
+      "expand_rate": 0.97265625
+    },
+    {
+      "seed": 2,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.0078125,
+      "expanded": 0.03125,
+      "adaptive": 0.03515625,
+      "expand_rate": 0.65625
+    },
+    {
+      "seed": 2,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.0390625,
+      "expanded": 0.4296875,
+      "adaptive": 0.42578125,
+      "expand_rate": 0.953125
+    },
+    {
+      "seed": 2,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 0.01171875,
+      "expanded": 0.90625,
+      "adaptive": 0.90625,
+      "expand_rate": 0.9921875
+    },
+    {
+      "seed": 2,
+      "family": "cubic",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.625
+    },
+    {
+      "seed": 2,
+      "family": "cubic",
+      "noise": 0,
+      "n": 16,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.94140625
+    },
+    {
+      "seed": 2,
+      "family": "cubic",
+      "noise": 0,
+      "n": 32,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.99609375
+    },
+    {
+      "seed": 2,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.68359375
+    },
+    {
+      "seed": 2,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.98828125
+    },
+    {
+      "seed": 2,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.99609375
+    },
+    {
+      "seed": 3,
+      "family": "linear",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.9609375,
+      "expanded": 0.8125,
+      "adaptive": 0.9609375,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 3,
+      "family": "linear",
+      "noise": 0,
+      "n": 16,
+      "fixed": 1.0,
+      "expanded": 0.9921875,
+      "adaptive": 1.0,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 3,
+      "family": "linear",
+      "noise": 0,
+      "n": 32,
+      "fixed": 1.0,
+      "expanded": 0.99609375,
+      "adaptive": 1.0,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 3,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.7890625,
+      "expanded": 0.62109375,
+      "adaptive": 0.68359375,
+      "expand_rate": 0.32421875
+    },
+    {
+      "seed": 3,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.99609375,
+      "expanded": 0.74609375,
+      "adaptive": 0.74609375,
+      "expand_rate": 0.57421875
+    },
+    {
+      "seed": 3,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 1.0,
+      "expanded": 0.9609375,
+      "adaptive": 0.9609375,
+      "expand_rate": 0.5
+    },
+    {
+      "seed": 3,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.01953125,
+      "expanded": 0.0703125,
+      "adaptive": 0.07421875,
+      "expand_rate": 0.60546875
+    },
+    {
+      "seed": 3,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 16,
+      "fixed": 0.0078125,
+      "expanded": 0.546875,
+      "adaptive": 0.546875,
+      "expand_rate": 0.95703125
+    },
+    {
+      "seed": 3,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 32,
+      "fixed": 0.0078125,
+      "expanded": 0.99609375,
+      "adaptive": 0.99609375,
+      "expand_rate": 0.9921875
+    },
+    {
+      "seed": 3,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.01953125,
+      "expanded": 0.046875,
+      "adaptive": 0.046875,
+      "expand_rate": 0.6328125
+    },
+    {
+      "seed": 3,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.015625,
+      "expanded": 0.3359375,
+      "adaptive": 0.3359375,
+      "expand_rate": 0.96875
+    },
+    {
+      "seed": 3,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 0.03125,
+      "expanded": 0.90625,
+      "adaptive": 0.90625,
+      "expand_rate": 0.98828125
+    },
+    {
+      "seed": 3,
+      "family": "cubic",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.578125
+    },
+    {
+      "seed": 3,
+      "family": "cubic",
+      "noise": 0,
+      "n": 16,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.98828125
+    },
+    {
+      "seed": 3,
+      "family": "cubic",
+      "noise": 0,
+      "n": 32,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.99609375
+    },
+    {
+      "seed": 3,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.703125
+    },
+    {
+      "seed": 3,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.98828125
+    },
+    {
+      "seed": 3,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 1.0
+    },
+    {
+      "seed": 4,
+      "family": "linear",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.9296875,
+      "expanded": 0.84375,
+      "adaptive": 0.9296875,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 4,
+      "family": "linear",
+      "noise": 0,
+      "n": 16,
+      "fixed": 1.0,
+      "expanded": 0.96875,
+      "adaptive": 1.0,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 4,
+      "family": "linear",
+      "noise": 0,
+      "n": 32,
+      "fixed": 1.0,
+      "expanded": 1.0,
+      "adaptive": 1.0,
+      "expand_rate": 0.0
+    },
+    {
+      "seed": 4,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.828125,
+      "expanded": 0.63671875,
+      "adaptive": 0.71484375,
+      "expand_rate": 0.27734375
+    },
+    {
+      "seed": 4,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 1.0,
+      "expanded": 0.78125,
+      "adaptive": 0.78125,
+      "expand_rate": 0.49609375
+    },
+    {
+      "seed": 4,
+      "family": "linear",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 1.0,
+      "expanded": 0.96484375,
+      "adaptive": 0.96484375,
+      "expand_rate": 0.5234375
+    },
+    {
+      "seed": 4,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.01953125,
+      "expanded": 0.03125,
+      "adaptive": 0.03125,
+      "expand_rate": 0.578125
+    },
+    {
+      "seed": 4,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 16,
+      "fixed": 0.015625,
+      "expanded": 0.61328125,
+      "adaptive": 0.61328125,
+      "expand_rate": 0.9453125
+    },
+    {
+      "seed": 4,
+      "family": "quadratic",
+      "noise": 0,
+      "n": 32,
+      "fixed": 0.01171875,
+      "expanded": 0.99609375,
+      "adaptive": 0.99609375,
+      "expand_rate": 0.98828125
+    },
+    {
+      "seed": 4,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.0,
+      "expanded": 0.01953125,
+      "adaptive": 0.01953125,
+      "expand_rate": 0.68359375
+    },
+    {
+      "seed": 4,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.0234375,
+      "expanded": 0.390625,
+      "adaptive": 0.390625,
+      "expand_rate": 0.96875
+    },
+    {
+      "seed": 4,
+      "family": "quadratic",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 0.01953125,
+      "expanded": 0.90234375,
+      "adaptive": 0.8984375,
+      "expand_rate": 0.98828125
+    },
+    {
+      "seed": 4,
+      "family": "cubic",
+      "noise": 0,
+      "n": 8,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.578125
+    },
+    {
+      "seed": 4,
+      "family": "cubic",
+      "noise": 0,
+      "n": 16,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.96875
+    },
+    {
+      "seed": 4,
+      "family": "cubic",
+      "noise": 0,
+      "n": 32,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.99609375
+    },
+    {
+      "seed": 4,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 8,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.70703125
+    },
+    {
+      "seed": 4,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 16,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.99609375
+    },
+    {
+      "seed": 4,
+      "family": "cubic",
+      "noise": 0.05,
+      "n": 32,
+      "fixed": 0.0,
+      "expanded": 0.0,
+      "adaptive": 0.0,
+      "expand_rate": 0.99609375
+    }
+  ]
+}

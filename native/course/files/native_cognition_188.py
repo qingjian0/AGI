@@ -1,0 +1,120 @@
+"""188: clean symbolic diagnostic, numpy only. Run python3 native_cognition_188.py."""
+import time, resource,json
+V=[sum(((j>>i)&1)<<j for j in range(16)) for i in range(4)]
+M=65535
+ops={'and':lambda a,b:a&b,'or':lambda a,b:a|b,'xor':lambda a,b:a^b,
+     'nand':lambda a,b:M^(a&b),'eq':lambda a,b:M^(a^b),'nor':lambda a,b:M^(a|b)}
+extra=list(ops)[2:]
+def build(keys):
+    layers=[dict.fromkeys(V,'base')];seen=set(V);attempts=0
+    for n in range(1,4):
+        d={}
+        def add(z,k):
+            nonlocal attempts
+            attempts+=1
+            if z not in seen:d.setdefault(z,k)
+        for a,k in layers[-1].items():add(M^a,k)
+        for i in range((n-1)//2+1):
+            for a,u in layers[i].items():
+                for b,v in layers[n-1-i].items():
+                    for k in ['and','or']+keys:
+                        add(ops[k](a,b),k if k in extra else u if u!='base' else v)
+        seen.update(d);layers.append(d)
+    return [(z,k) for d in layers for z,k in d.items()],attempts
+import numpy as np
+Z=np.array([z for z,_ in build(extra)[0]])
+T=((Z[:,None]>>np.arange(16))&1).astype(np.int8)
+def bits(z):return ((z[:,None]>>np.arange(16))&1).astype(float)
+def sig(x):return 1/(1+np.exp(-np.clip(x,-40,40)))
+def forward(P,obs,mode='full'):
+    # 16 addressable slots, learned write strengths and shared read projection.
+    w,r,b,v,c=P
+    enc=np.column_stack([obs,abs(obs)])
+    gate=sig(enc@w)
+    if mode=="fixed_gate":gate=np.full_like(enc,.5)
+    mem=enc*gate
+    if mode=='no_memory':mem*=0
+    h=np.tanh(mem@r+b)
+    return sig(h@v+c),(enc,gate,mem,h)
+def train(seed,rng,pool,unknown):
+    n=128
+    P=[rng.normal(0,.1,(32,32)),rng.normal(0,.2,(32,64)),np.zeros(64),rng.normal(0,.1,(64,34)),np.zeros(34)]
+    m=[0]*5;u=[0]*5
+    for t in range(1,1201):
+        unk=rng.random(n)<.2
+        z=np.where(unk,rng.choice(unknown,n),np.where(rng.random(n)<.5,rng.choice(Z[pool[:32]],n),rng.choice(Z[pool[32:]],n)))
+        y=bits(z);mask=rng.random(y.shape).argsort(1)<rng.integers(10,17,(n,1))
+        p,(enc,g,mem,h)=forward(P,(2*y-1)*mask)
+        err=((p[:,:16]>.5)!=y)&~mask
+        # Supervised targets: unknown, and whether the current decision is correct.
+        safe=np.where(p[:,32]>.5,unk,~unk&~err.any(1))
+        target=np.column_stack([y,err,unk,safe])
+        d=(p-target)/n
+        d[:,:16]*=~mask;d[:,16:32]*=~mask
+        dh=(d@P[3].T)*(1-h*h)
+        grads=[enc.T@((dh@P[1].T)*enc*g*(1-g)),mem.T@dh,dh.sum(0),h.T@d,d.sum(0)]
+        for i,grad in enumerate(grads):
+            m[i]=.9*m[i]+.1*grad;u[i]=.999*u[i]+.001*grad**2
+            P[i]-=.006*m[i]/(1-.9**t)/(np.sqrt(u[i]/(1-.999**t))+1e-8)
+    return P
+def run(seed):
+    rng=np.random.default_rng(seed);ids=rng.permutation(len(Z))
+    outside=rng.permutation(np.setdiff1d(np.arange(65536),Z))
+    P=train(seed,rng,ids[:1096],outside[:6000])
+    y=bits(np.r_[rng.choice(Z[ids[:32]],600),rng.choice(Z[ids[1096:]],600),outside[6000:6300]])
+    seen=rng.random(y.shape).argsort(1)<10
+    # Replay 187 training for identical RNG state and neural query baseline.
+    mass=np.full(65536,.2/len(outside))
+    mass[Z]=.4/(len(Z)-32)
+    mass[Z[ids[:32]]]=.4/32
+    legal=np.zeros(65536,bool)
+    legal[Z]=True
+    answers=y.astype(int)@(1<<np.arange(16))
+    initial=[]
+    for a,row in zip(answers,seen):
+        missing=np.flatnonzero(~row)
+        initial.append(a ^ (bits(np.arange(64))[:,:6].astype(int)@(1<<missing)))
+    c=np.array(initial)
+    assert (legal[answers]==(np.arange(len(y))<1200)).all()
+    out={}
+    order=np.random.default_rng(900+seed).random(y.shape)
+    for mode in ['random','neural','entropy']:
+        states=c.copy()
+        mask=seen.copy()
+        paths=[]
+        for t in range(7):
+            w=mass[states]
+            w=w/w.sum(1,keepdims=True)
+            known=w*legal[states]
+            pred=states[np.arange(len(y)),known.argmax(1)]
+            prob=known.max(1)
+            reject=1-known.sum(1)
+            paths.append((pred,prob,reject))
+            if t==6:break
+            if mode=='random':score=order
+            elif mode=='neural':score=forward(P,(2*y-1)*mask)[0][:,16:32]
+            else:
+                # Binary outcome entropy is largest closest to p=0.5.
+                score=-abs(((states[:,:,None]>>np.arange(16))&1).__mul__(w[:,:,None]).sum(1)-.5)
+            q=np.where(mask,-np.inf,score).argmax(1)
+            i=np.arange(len(y))
+            assert not mask[i,q].any()
+            mask[i,q]=True
+            keep=((states>>q[:,None])&1)==y[i,q,None]
+            states=states[keep].reshape(len(y),-1)
+        for cut in [.90,.98,.999,1.0]:
+            pred,p,r=np.array(paths).transpose(1,0,2)
+            stop=(np.maximum(p,r)>=cut)
+            assert stop[-1].all()
+            t=stop.argmax(0)
+            j=(t,np.arange(len(y)))
+            abstain=r[j]>p[j]
+            ok=(pred[j]==answers)&~abstain
+            assert not ok[1200:].any()
+            out[mode+str(cut)]=[ok[:1200].mean(),ok[:600].mean(),ok[600:1200].mean(),abstain[:1200].mean(),abstain[1200:].mean(),t.mean()]
+    return out
+raw=[run(s) for s in range(5)]
+mean={k:np.mean([d[k] for d in raw],0).tolist() for k in raw[0]}
+for k,v in mean.items():print(k,np.round(v,5))
+with open('native_cognition_188_results.json','w') as f:
+    json.dump(dict(columns=['known_exact','cached_exact','heldout_exact','false_reject','outside_reject','queries'],mean=mean,raw=raw),f,indent=2)

@@ -1,0 +1,1138 @@
+{
+  "means": {
+    "single": {
+      "train": {
+        "per_goal": [
+          0.8125,
+          0.6875,
+          0.6875
+        ],
+        "accuracy": 0.7291666666666667,
+        "all_goals": 0.1875
+      },
+      "test": {
+        "per_goal": [
+          0.7875,
+          0.6625,
+          0.7125
+        ],
+        "accuracy": 0.7208333333333333,
+        "all_goals": 0.1875
+      }
+    },
+    "multi": {
+      "train": {
+        "per_goal": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0,
+        "all_goals": 1.0
+      },
+      "test": {
+        "per_goal": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0,
+        "all_goals": 1.0
+      }
+    },
+    "conditional": {
+      "train": {
+        "per_goal": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0,
+        "all_goals": 1.0
+      },
+      "test": {
+        "per_goal": [
+          0.978125,
+          0.996875,
+          0.9875
+        ],
+        "accuracy": 0.9875,
+        "all_goals": 0.9625
+      }
+    },
+    "feedback": {
+      "train": {
+        "per_goal": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0,
+        "all_goals": 1.0
+      },
+      "test": {
+        "per_goal": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0,
+        "all_goals": 1.0
+      }
+    },
+    "oracle": {
+      "train": {
+        "per_goal": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0,
+        "all_goals": 1.0
+      },
+      "test": {
+        "per_goal": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0,
+        "all_goals": 1.0
+      }
+    }
+  },
+  "runs": [
+    {
+      "single": {
+        "train": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        },
+        "test": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        }
+      },
+      "multi": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "conditional": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "feedback": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "oracle": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      }
+    },
+    {
+      "single": {
+        "train": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        },
+        "test": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        }
+      },
+      "multi": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "conditional": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "feedback": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "oracle": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      }
+    },
+    {
+      "single": {
+        "train": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        },
+        "test": {
+          "per_goal": [
+            0.75,
+            0.625,
+            0.75
+          ],
+          "accuracy": 0.7083333333333334,
+          "all_goals": 0.1875
+        }
+      },
+      "multi": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "conditional": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            0.9375
+          ],
+          "accuracy": 0.9791666666666666,
+          "all_goals": 0.9375
+        }
+      },
+      "feedback": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "oracle": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      }
+    },
+    {
+      "single": {
+        "train": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        },
+        "test": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        }
+      },
+      "multi": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "conditional": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            0.96875,
+            0.96875
+          ],
+          "accuracy": 0.9791666666666666,
+          "all_goals": 0.9375
+        }
+      },
+      "feedback": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "oracle": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      }
+    },
+    {
+      "single": {
+        "train": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        },
+        "test": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        }
+      },
+      "multi": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "conditional": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "feedback": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "oracle": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      }
+    },
+    {
+      "single": {
+        "train": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        },
+        "test": {
+          "per_goal": [
+            0.75,
+            0.625,
+            0.75
+          ],
+          "accuracy": 0.7083333333333334,
+          "all_goals": 0.1875
+        }
+      },
+      "multi": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "conditional": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "feedback": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "oracle": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      }
+    },
+    {
+      "single": {
+        "train": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        },
+        "test": {
+          "per_goal": [
+            0.78125,
+            0.65625,
+            0.71875
+          ],
+          "accuracy": 0.71875,
+          "all_goals": 0.1875
+        }
+      },
+      "multi": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "conditional": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            0.96875,
+            1.0,
+            0.96875
+          ],
+          "accuracy": 0.9791666666666666,
+          "all_goals": 0.9375
+        }
+      },
+      "feedback": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "oracle": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      }
+    },
+    {
+      "single": {
+        "train": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        },
+        "test": {
+          "per_goal": [
+            0.75,
+            0.625,
+            0.75
+          ],
+          "accuracy": 0.7083333333333334,
+          "all_goals": 0.1875
+        }
+      },
+      "multi": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "conditional": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "feedback": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "oracle": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      }
+    },
+    {
+      "single": {
+        "train": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        },
+        "test": {
+          "per_goal": [
+            0.78125,
+            0.65625,
+            0.71875
+          ],
+          "accuracy": 0.71875,
+          "all_goals": 0.1875
+        }
+      },
+      "multi": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "conditional": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            0.9375,
+            1.0,
+            1.0
+          ],
+          "accuracy": 0.9791666666666666,
+          "all_goals": 0.9375
+        }
+      },
+      "feedback": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "oracle": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      }
+    },
+    {
+      "single": {
+        "train": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        },
+        "test": {
+          "per_goal": [
+            0.8125,
+            0.6875,
+            0.6875
+          ],
+          "accuracy": 0.7291666666666666,
+          "all_goals": 0.1875
+        }
+      },
+      "multi": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "conditional": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            0.875,
+            1.0,
+            1.0
+          ],
+          "accuracy": 0.9583333333333334,
+          "all_goals": 0.875
+        }
+      },
+      "feedback": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      },
+      "oracle": {
+        "train": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        },
+        "test": {
+          "per_goal": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "accuracy": 1.0,
+          "all_goals": 1.0
+        }
+      }
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "tasks_per_noise": 1500,
+  "seeds": 5,
+  "steps_per_task": 80,
+  "switch_step": 40,
+  "metric": "true rule disagreement probability at sampled inputs, excluding observation noise",
+  "results": {
+    "0.0": {
+      "frozen": {
+        "early": 0.5116,
+        "late": 0.5144,
+        "post": 0.5135
+      },
+      "cumulative": {
+        "early": 0.5116,
+        "late": 0.4536,
+        "post": 0.471
+      },
+      "window12": {
+        "early": 0.3246,
+        "late": 0.0018,
+        "post": 0.0986
+      },
+      "reset_on_surprise": {
+        "early": 0.4981,
+        "late": 0.2541,
+        "post": 0.3273
+      }
+    },
+    "0.1": {
+      "frozen": {
+        "early": 0.5116,
+        "late": 0.5144,
+        "post": 0.5135
+      },
+      "cumulative": {
+        "early": 0.5108,
+        "late": 0.434,
+        "post": 0.457
+      },
+      "window12": {
+        "early": 0.3662,
+        "late": 0.0845,
+        "post": 0.169
+      },
+      "reset_on_surprise": {
+        "early": 0.4989,
+        "late": 0.2793,
+        "post": 0.3452
+      }
+    }
+  }
+}

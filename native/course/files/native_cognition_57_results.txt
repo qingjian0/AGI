@@ -1,0 +1,6 @@
+3 seeds x 1000 streams x 4 phases x 40 tasks; 3 probes/task
+MAE: bisect frozen adaptive; adaptive first/last10; delay median/p90; misses; last10 mode accuracy
+valid 0.031445 0.020325 0.020723 0.020381 0.020711 [0.  2.1] 0 0.98603
+reversed 0.031396 0.082254 0.022491 0.079656 0.020539 [1. 4.] 0 0.98873
+uniform 0.031227 0.046785 0.033551 0.044791 0.032176 [4. 9.] 0 0.9426
+restored 0.03141 0.020345 0.021774 0.032095 0.020664 [4. 7.] 0 0.98717

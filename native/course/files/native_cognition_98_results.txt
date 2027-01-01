@@ -1,0 +1,24 @@
+stable audit 241054
+static     overall=85.01 early=85.16 late=84.78 return=85.15 confident_wrong=1.31
+cumulative overall=84.92 early=85.18 late=84.68 return=84.96 confident_wrong=1.28
+fast       overall=81.40 early=81.30 late=81.05 return=81.14 confident_wrong=4.01
+slow       overall=84.84 early=85.08 late=84.57 return=84.84 confident_wrong=1.40
+adaptive   overall=83.32 early=83.53 late=82.98 return=83.20 confident_wrong=2.13
+abrupt audit 240492
+static     overall=38.35 early=14.91 late=15.06 return=14.77 confident_wrong=28.02
+cumulative overall=38.94 early=14.97 late=15.31 return=15.30 confident_wrong=3.47
+fast       overall=77.98 early=45.84 late=81.05 return=81.50 confident_wrong=4.43
+slow       overall=64.00 early=15.30 late=51.27 return=70.07 confident_wrong=2.00
+adaptive   overall=78.38 early=44.62 late=79.99 return=80.71 confident_wrong=3.75
+gradual audit 240441
+static     overall=47.09 early=64.25 late=21.52 return=15.01 confident_wrong=20.52
+cumulative overall=47.20 early=64.72 late=21.31 return=15.17 confident_wrong=2.36
+fast       overall=72.82 early=61.21 late=67.81 return=79.16 confident_wrong=4.15
+slow       overall=62.89 early=64.65 late=25.72 return=34.71 confident_wrong=1.31
+adaptive   overall=73.03 early=62.09 late=66.19 return=77.70 confident_wrong=3.29
+return audit 240793
+static     overall=61.65 early=14.94 late=14.84 return=84.88 confident_wrong=14.70
+cumulative overall=61.61 early=14.96 late=15.19 return=84.68 confident_wrong=3.46
+fast       overall=74.49 early=45.64 late=81.18 return=45.56 confident_wrong=4.85
+slow       overall=61.01 early=15.33 late=51.48 return=48.48 confident_wrong=2.01
+adaptive   overall=74.69 early=44.53 late=80.05 return=45.18 confident_wrong=4.24

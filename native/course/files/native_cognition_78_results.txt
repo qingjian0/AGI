@@ -1,0 +1,10 @@
+training 180 motifs Counter({('&', '^'): 180}) net saved primitive symbols 178
+last training solution at attempt 8729
+new targets related / different 2220 2220
+budget, suite, baseline %, learned %, mean other macros %, half baseline + half learned %, at most one macro %
+3000 related 0.0 0.0 0.89 0.0 13.38
+3000 different 0.0 0.0 1.23 0.0 0.0
+12000 related 0.0 20.27 3.76 0.0 80.0
+12000 different 0.0 0.0 7.03 0.0 0.0
+50000 related 46.76 71.89 6.62 38.92 100.0
+50000 different 46.76 0.0 16.11 20.27 20.27

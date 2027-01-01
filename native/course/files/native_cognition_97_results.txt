@@ -1,0 +1,21 @@
+N per environment 30000 observations per task 24 calibration per source 40
+normal
+fixed acc=99.080% high_wrong=0.150%
+vote acc=98.540%
+calibrated acc=98.810% high_wrong=0.190%
+single best acc=95.023%
+reversed
+fixed acc=27.637% high_wrong=46.300%
+vote acc=56.953%
+calibrated acc=98.830% high_wrong=0.187%
+single best acc=94.803%
+two reversed
+fixed acc=3.667% high_wrong=87.770%
+vote acc=10.733%
+calibrated acc=98.827% high_wrong=0.220%
+single best acc=94.867%
+shift after calibration
+fixed acc=3.593% high_wrong=88.113%
+vote acc=10.627%
+calibrated acc=5.303% high_wrong=83.813%
+single best acc=7.017%

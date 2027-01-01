@@ -1,0 +1,6 @@
+constant {'constant': 20} OOD MSE 1.0846837446788912e-30
+linear {'linear': 20} OOD MSE 2.8965986363584027e-30
+quadratic {'quadratic': 20} OOD MSE 9.164764129728121e-28
+cubic {'cubic': 20} OOD MSE 1.725366989615451e-27
+sine {'sine': 20} OOD MSE 1.1931713784462243e-30
+random {'unresolved': 20} OOD MSE 0.9809097195485952

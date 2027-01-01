@@ -1,0 +1,12 @@
+sensor sigma 1
+5 seeds x 1000 paired worlds. Exact 8-step path %. Columns single, vote, vote+reverse, four sensors only, fused, unanimous, rescued fraction, spoiled fraction
+independent [ 35.98  72.16  99.18 100.   100.     4.7   64.02   0.  ] fused seeds [100. 100. 100. 100. 100.]
+clean [100. 100. 100. 100. 100. 100.   0.   0.] fused seeds [100. 100. 100. 100. 100.]
+shared wrong move [  0.     0.    96.4  100.    99.98 100.    99.98   0.  ] fused seeds [100.   99.9 100.  100.  100. ]
+shared wrong move + biased sensors [  0.   0.   0.   0.   0. 100.   0.   0.] fused seeds [0. 0. 0. 0. 0.]
+sensor sigma 3
+5 seeds x 1000 paired worlds. Exact 8-step path %. Columns single, vote, vote+reverse, four sensors only, fused, unanimous, rescued fraction, spoiled fraction
+independent [35.98 72.16 88.32 72.58 96.06  4.7  61.    0.92] fused seeds [96.3 96.1 96.5 95.7 95.7]
+clean [100.   100.    99.94  72.58  99.84 100.     0.     0.16] fused seeds [99.8 99.9 99.7 99.9 99.9]
+shared wrong move [  0.     0.    35.98  72.58  73.08 100.    73.08   0.  ] fused seeds [72.9 72.2 73.  72.6 74.7]
+shared wrong move + biased sensors [  0.     0.     0.     1.54   0.   100.     0.     0.  ] fused seeds [0. 0. 0. 0. 0.]

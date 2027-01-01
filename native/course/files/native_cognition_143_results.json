@@ -1,0 +1,690 @@
+{
+  "means": {
+    "0.1_0.0005_fixed": {
+      "error": 0.0058,
+      "observations": 48.0,
+      "loss": 0.0298,
+      "cap": 0.0
+    },
+    "0.1_0.0005_analytic": {
+      "error": 0.0066,
+      "observations": 28.914199999999994,
+      "loss": 0.021057100000000002,
+      "cap": 0.0
+    },
+    "0.1_0.0005_neural": {
+      "error": 0.0,
+      "observations": 240.0,
+      "loss": 0.12,
+      "cap": 1.0
+    },
+    "0.1_0.002_fixed": {
+      "error": 0.0058,
+      "observations": 48.0,
+      "loss": 0.1018,
+      "cap": 0.0
+    },
+    "0.1_0.002_analytic": {
+      "error": 0.0583,
+      "observations": 17.9452,
+      "loss": 0.09419040000000001,
+      "cap": 0.0
+    },
+    "0.1_0.002_neural": {
+      "error": 0.0,
+      "observations": 240.0,
+      "loss": 0.48,
+      "cap": 1.0
+    },
+    "0.25_0.0005_fixed": {
+      "error": 0.1356,
+      "observations": 48.0,
+      "loss": 0.1596,
+      "cap": 0.0
+    },
+    "0.25_0.0005_analytic": {
+      "error": 0.1632,
+      "observations": 31.680500000000002,
+      "loss": 0.17904025000000004,
+      "cap": 0.0
+    },
+    "0.25_0.0005_neural": {
+      "error": 0.0002,
+      "observations": 240.0,
+      "loss": 0.1202,
+      "cap": 1.0
+    },
+    "0.25_0.002_fixed": {
+      "error": 0.1356,
+      "observations": 48.0,
+      "loss": 0.23159999999999997,
+      "cap": 0.0
+    },
+    "0.25_0.002_analytic": {
+      "error": 0.49939999999999996,
+      "observations": 0.0,
+      "loss": 0.49939999999999996,
+      "cap": 0.0
+    },
+    "0.25_0.002_neural": {
+      "error": 0.20190000000000002,
+      "observations": 144.0,
+      "loss": 0.4899,
+      "cap": 0.6
+    },
+    "0.4_0.0005_fixed": {
+      "error": 0.4144,
+      "observations": 48.0,
+      "loss": 0.4384,
+      "cap": 0.0
+    },
+    "0.4_0.0005_analytic": {
+      "error": 0.49939999999999996,
+      "observations": 0.0,
+      "loss": 0.49939999999999996,
+      "cap": 0.0
+    },
+    "0.4_0.0005_neural": {
+      "error": 0.49939999999999996,
+      "observations": 0.0,
+      "loss": 0.49939999999999996,
+      "cap": 0.0
+    },
+    "0.4_0.002_fixed": {
+      "error": 0.4144,
+      "observations": 48.0,
+      "loss": 0.5104,
+      "cap": 0.0
+    },
+    "0.4_0.002_analytic": {
+      "error": 0.49939999999999996,
+      "observations": 0.0,
+      "loss": 0.49939999999999996,
+      "cap": 0.0
+    },
+    "0.4_0.002_neural": {
+      "error": 0.49939999999999996,
+      "observations": 0.0,
+      "loss": 0.49939999999999996,
+      "cap": 0.0
+    }
+  },
+  "runs": {
+    "0.1_0.0005_fixed": [
+      {
+        "error": 0.0075,
+        "observations": 48.0,
+        "loss": 0.0315,
+        "cap": 0.0
+      },
+      {
+        "error": 0.0055,
+        "observations": 48.0,
+        "loss": 0.0295,
+        "cap": 0.0
+      },
+      {
+        "error": 0.0035,
+        "observations": 48.0,
+        "loss": 0.0275,
+        "cap": 0.0
+      },
+      {
+        "error": 0.006,
+        "observations": 48.0,
+        "loss": 0.03,
+        "cap": 0.0
+      },
+      {
+        "error": 0.0065,
+        "observations": 48.0,
+        "loss": 0.0305,
+        "cap": 0.0
+      }
+    ],
+    "0.1_0.0005_analytic": [
+      {
+        "error": 0.008,
+        "observations": 28.9855,
+        "loss": 0.02249275,
+        "cap": 0.0
+      },
+      {
+        "error": 0.0045,
+        "observations": 29.0225,
+        "loss": 0.01901125,
+        "cap": 0.0
+      },
+      {
+        "error": 0.0065,
+        "observations": 28.853,
+        "loss": 0.0209265,
+        "cap": 0.0
+      },
+      {
+        "error": 0.007,
+        "observations": 28.844,
+        "loss": 0.021422,
+        "cap": 0.0
+      },
+      {
+        "error": 0.007,
+        "observations": 28.866,
+        "loss": 0.021433,
+        "cap": 0.0
+      }
+    ],
+    "0.1_0.0005_neural": [
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.12,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.12,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.12,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.12,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.12,
+        "cap": 1.0
+      }
+    ],
+    "0.1_0.002_fixed": [
+      {
+        "error": 0.0075,
+        "observations": 48.0,
+        "loss": 0.10350000000000001,
+        "cap": 0.0
+      },
+      {
+        "error": 0.0055,
+        "observations": 48.0,
+        "loss": 0.1015,
+        "cap": 0.0
+      },
+      {
+        "error": 0.0035,
+        "observations": 48.0,
+        "loss": 0.0995,
+        "cap": 0.0
+      },
+      {
+        "error": 0.006,
+        "observations": 48.0,
+        "loss": 0.10200000000000001,
+        "cap": 0.0
+      },
+      {
+        "error": 0.0065,
+        "observations": 48.0,
+        "loss": 0.10250000000000001,
+        "cap": 0.0
+      }
+    ],
+    "0.1_0.002_analytic": [
+      {
+        "error": 0.061,
+        "observations": 18.0165,
+        "loss": 0.09703300000000001,
+        "cap": 0.0
+      },
+      {
+        "error": 0.058,
+        "observations": 18.0385,
+        "loss": 0.094077,
+        "cap": 0.0
+      },
+      {
+        "error": 0.0615,
+        "observations": 17.9995,
+        "loss": 0.097499,
+        "cap": 0.0
+      },
+      {
+        "error": 0.049,
+        "observations": 17.8965,
+        "loss": 0.08479300000000001,
+        "cap": 0.0
+      },
+      {
+        "error": 0.062,
+        "observations": 17.775,
+        "loss": 0.09755,
+        "cap": 0.0
+      }
+    ],
+    "0.1_0.002_neural": [
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.48,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.48,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.48,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.48,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.48,
+        "cap": 1.0
+      }
+    ],
+    "0.25_0.0005_fixed": [
+      {
+        "error": 0.13,
+        "observations": 48.0,
+        "loss": 0.154,
+        "cap": 0.0
+      },
+      {
+        "error": 0.133,
+        "observations": 48.0,
+        "loss": 0.157,
+        "cap": 0.0
+      },
+      {
+        "error": 0.1435,
+        "observations": 48.0,
+        "loss": 0.16749999999999998,
+        "cap": 0.0
+      },
+      {
+        "error": 0.138,
+        "observations": 48.0,
+        "loss": 0.162,
+        "cap": 0.0
+      },
+      {
+        "error": 0.1335,
+        "observations": 48.0,
+        "loss": 0.1575,
+        "cap": 0.0
+      }
+    ],
+    "0.25_0.0005_analytic": [
+      {
+        "error": 0.1615,
+        "observations": 31.7405,
+        "loss": 0.17737025,
+        "cap": 0.0
+      },
+      {
+        "error": 0.1675,
+        "observations": 31.5655,
+        "loss": 0.18328275000000002,
+        "cap": 0.0
+      },
+      {
+        "error": 0.169,
+        "observations": 31.8335,
+        "loss": 0.18491675000000002,
+        "cap": 0.0
+      },
+      {
+        "error": 0.166,
+        "observations": 31.687,
+        "loss": 0.18184350000000002,
+        "cap": 0.0
+      },
+      {
+        "error": 0.152,
+        "observations": 31.576,
+        "loss": 0.167788,
+        "cap": 0.0
+      }
+    ],
+    "0.25_0.0005_neural": [
+      {
+        "error": 0.001,
+        "observations": 240.0,
+        "loss": 0.121,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.12,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.12,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.12,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.12,
+        "cap": 1.0
+      }
+    ],
+    "0.25_0.002_fixed": [
+      {
+        "error": 0.13,
+        "observations": 48.0,
+        "loss": 0.226,
+        "cap": 0.0
+      },
+      {
+        "error": 0.133,
+        "observations": 48.0,
+        "loss": 0.229,
+        "cap": 0.0
+      },
+      {
+        "error": 0.1435,
+        "observations": 48.0,
+        "loss": 0.2395,
+        "cap": 0.0
+      },
+      {
+        "error": 0.138,
+        "observations": 48.0,
+        "loss": 0.234,
+        "cap": 0.0
+      },
+      {
+        "error": 0.1335,
+        "observations": 48.0,
+        "loss": 0.2295,
+        "cap": 0.0
+      }
+    ],
+    "0.25_0.002_analytic": [
+      {
+        "error": 0.502,
+        "observations": 0.0,
+        "loss": 0.502,
+        "cap": 0.0
+      },
+      {
+        "error": 0.499,
+        "observations": 0.0,
+        "loss": 0.499,
+        "cap": 0.0
+      },
+      {
+        "error": 0.5095,
+        "observations": 0.0,
+        "loss": 0.5095,
+        "cap": 0.0
+      },
+      {
+        "error": 0.4885,
+        "observations": 0.0,
+        "loss": 0.4885,
+        "cap": 0.0
+      },
+      {
+        "error": 0.498,
+        "observations": 0.0,
+        "loss": 0.498,
+        "cap": 0.0
+      }
+    ],
+    "0.25_0.002_neural": [
+      {
+        "error": 0.001,
+        "observations": 240.0,
+        "loss": 0.481,
+        "cap": 1.0
+      },
+      {
+        "error": 0.499,
+        "observations": 0.0,
+        "loss": 0.499,
+        "cap": 0.0
+      },
+      {
+        "error": 0.5095,
+        "observations": 0.0,
+        "loss": 0.5095,
+        "cap": 0.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.48,
+        "cap": 1.0
+      },
+      {
+        "error": 0.0,
+        "observations": 240.0,
+        "loss": 0.48,
+        "cap": 1.0
+      }
+    ],
+    "0.4_0.0005_fixed": [
+      {
+        "error": 0.4095,
+        "observations": 48.0,
+        "loss": 0.4335,
+        "cap": 0.0
+      },
+      {
+        "error": 0.43,
+        "observations": 48.0,
+        "loss": 0.454,
+        "cap": 0.0
+      },
+      {
+        "error": 0.425,
+        "observations": 48.0,
+        "loss": 0.449,
+        "cap": 0.0
+      },
+      {
+        "error": 0.3955,
+        "observations": 48.0,
+        "loss": 0.41950000000000004,
+        "cap": 0.0
+      },
+      {
+        "error": 0.412,
+        "observations": 48.0,
+        "loss": 0.436,
+        "cap": 0.0
+      }
+    ],
+    "0.4_0.0005_analytic": [
+      {
+        "error": 0.502,
+        "observations": 0.0,
+        "loss": 0.502,
+        "cap": 0.0
+      },
+      {
+        "error": 0.499,
+        "observations": 0.0,
+        "loss": 0.499,
+        "cap": 0.0
+      },
+      {
+        "error": 0.5095,
+        "observations": 0.0,
+        "loss": 0.5095,
+        "cap": 0.0
+      },
+      {
+        "error": 0.4885,
+        "observations": 0.0,
+        "loss": 0.4885,
+        "cap": 0.0
+      },
+      {
+        "error": 0.498,
+        "observations": 0.0,
+        "loss": 0.498,
+        "cap": 0.0
+      }
+    ],
+    "0.4_0.0005_neural": [
+      {
+        "error": 0.502,
+        "observations": 0.0,
+        "loss": 0.502,
+        "cap": 0.0
+      },
+      {
+        "error": 0.499,
+        "observations": 0.0,
+        "loss": 0.499,
+        "cap": 0.0
+      },
+      {
+        "error": 0.5095,
+        "observations": 0.0,
+        "loss": 0.5095,
+        "cap": 0.0
+      },
+      {
+        "error": 0.4885,
+        "observations": 0.0,
+        "loss": 0.4885,
+        "cap": 0.0
+      },
+      {
+        "error": 0.498,
+        "observations": 0.0,
+        "loss": 0.498,
+        "cap": 0.0
+      }
+    ],
+    "0.4_0.002_fixed": [
+      {
+        "error": 0.4095,
+        "observations": 48.0,
+        "loss": 0.5055,
+        "cap": 0.0
+      },
+      {
+        "error": 0.43,
+        "observations": 48.0,
+        "loss": 0.526,
+        "cap": 0.0
+      },
+      {
+        "error": 0.425,
+        "observations": 48.0,
+        "loss": 0.521,
+        "cap": 0.0
+      },
+      {
+        "error": 0.3955,
+        "observations": 48.0,
+        "loss": 0.49150000000000005,
+        "cap": 0.0
+      },
+      {
+        "error": 0.412,
+        "observations": 48.0,
+        "loss": 0.508,
+        "cap": 0.0
+      }
+    ],
+    "0.4_0.002_analytic": [
+      {
+        "error": 0.502,
+        "observations": 0.0,
+        "loss": 0.502,
+        "cap": 0.0
+      },
+      {
+        "error": 0.499,
+        "observations": 0.0,
+        "loss": 0.499,
+        "cap": 0.0
+      },
+      {
+        "error": 0.5095,
+        "observations": 0.0,
+        "loss": 0.5095,
+        "cap": 0.0
+      },
+      {
+        "error": 0.4885,
+        "observations": 0.0,
+        "loss": 0.4885,
+        "cap": 0.0
+      },
+      {
+        "error": 0.498,
+        "observations": 0.0,
+        "loss": 0.498,
+        "cap": 0.0
+      }
+    ],
+    "0.4_0.002_neural": [
+      {
+        "error": 0.502,
+        "observations": 0.0,
+        "loss": 0.502,
+        "cap": 0.0
+      },
+      {
+        "error": 0.499,
+        "observations": 0.0,
+        "loss": 0.499,
+        "cap": 0.0
+      },
+      {
+        "error": 0.5095,
+        "observations": 0.0,
+        "loss": 0.5095,
+        "cap": 0.0
+      },
+      {
+        "error": 0.4885,
+        "observations": 0.0,
+        "loss": 0.4885,
+        "cap": 0.0
+      },
+      {
+        "error": 0.498,
+        "observations": 0.0,
+        "loss": 0.498,
+        "cap": 0.0
+      }
+    ]
+  }
+}
