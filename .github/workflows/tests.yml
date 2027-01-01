@@ -28,6 +28,12 @@ jobs:
         env:
           PYTHONPATH: src
         run: python -m experiments.e318_e.evaluate
+      - name: Run structured ANF design benchmark
+        run: python -m experiments.active_anf_rank
+      - name: Run fixed-repetition noisy ANF benchmark
+        run: python -m experiments.noisy_active_anf
+      - name: Run adaptive noisy ANF benchmark
+        run: python -m experiments.adaptive_noisy_anf
       - name: Run lint
         run: ruff check src tests experiments
 
