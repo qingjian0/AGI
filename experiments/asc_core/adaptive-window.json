@@ -1,0 +1,310 @@
+{
+  "metrics": {
+    "threshold": -6,
+    "calibration": [
+      [
+        -1000000.0,
+        221,
+        -282
+      ],
+      [
+        -6,
+        224,
+        -198
+      ],
+      [
+        -4,
+        218,
+        -152
+      ],
+      [
+        -3,
+        210,
+        -105
+      ],
+      [
+        -2,
+        201,
+        -69
+      ],
+      [
+        -1,
+        192,
+        -41
+      ],
+      [
+        0,
+        190,
+        -29
+      ],
+      [
+        1,
+        190,
+        -23
+      ],
+      [
+        2,
+        185,
+        -12
+      ],
+      [
+        4,
+        182,
+        -5
+      ],
+      [
+        1000000.0,
+        180,
+        0
+      ]
+    ],
+    "local192": {
+      "total": {
+        "n": 3142,
+        "correct": 1057,
+        "missing": 560,
+        "fixed": 0,
+        "broken": 0,
+        "expanded": 0,
+        "changed": 0
+      },
+      "projects": {
+        "jinja2": {
+          "n": 482,
+          "correct": 170,
+          "missing": 120,
+          "fixed": 0,
+          "broken": 0,
+          "expanded": 0,
+          "changed": 0
+        },
+        "packaging": {
+          "n": 434,
+          "correct": 171,
+          "missing": 82,
+          "fixed": 0,
+          "broken": 0,
+          "expanded": 0,
+          "changed": 0
+        },
+        "networkx": {
+          "n": 2226,
+          "correct": 716,
+          "missing": 358,
+          "fixed": 0,
+          "broken": 0,
+          "expanded": 0,
+          "changed": 0
+        }
+      }
+    },
+    "adaptive": {
+      "total": {
+        "n": 3142,
+        "correct": 1282,
+        "missing": 116,
+        "fixed": 387,
+        "broken": 162,
+        "expanded": 1761,
+        "changed": 1213
+      },
+      "projects": {
+        "jinja2": {
+          "n": 482,
+          "correct": 213,
+          "missing": 18,
+          "fixed": 64,
+          "broken": 21,
+          "expanded": 298,
+          "changed": 195
+        },
+        "packaging": {
+          "n": 434,
+          "correct": 206,
+          "missing": 17,
+          "fixed": 58,
+          "broken": 23,
+          "expanded": 247,
+          "changed": 159
+        },
+        "networkx": {
+          "n": 2226,
+          "correct": 863,
+          "missing": 81,
+          "fixed": 265,
+          "broken": 118,
+          "expanded": 1216,
+          "changed": 859
+        }
+      }
+    },
+    "full192": {
+      "total": {
+        "n": 3142,
+        "correct": 934,
+        "missing": 560,
+        "fixed": 181,
+        "broken": 304,
+        "expanded": 0,
+        "changed": 1377
+      },
+      "projects": {
+        "jinja2": {
+          "n": 482,
+          "correct": 155,
+          "missing": 120,
+          "fixed": 30,
+          "broken": 45,
+          "expanded": 0,
+          "changed": 237
+        },
+        "packaging": {
+          "n": 434,
+          "correct": 126,
+          "missing": 82,
+          "fixed": 19,
+          "broken": 64,
+          "expanded": 0,
+          "changed": 192
+        },
+        "networkx": {
+          "n": 2226,
+          "correct": 653,
+          "missing": 358,
+          "fixed": 132,
+          "broken": 195,
+          "expanded": 0,
+          "changed": 948
+        }
+      }
+    },
+    "full384": {
+      "total": {
+        "n": 3142,
+        "correct": 1106,
+        "missing": 275,
+        "fixed": 381,
+        "broken": 332,
+        "expanded": 0,
+        "changed": 1715
+      },
+      "projects": {
+        "jinja2": {
+          "n": 482,
+          "correct": 185,
+          "missing": 61,
+          "fixed": 62,
+          "broken": 47,
+          "expanded": 0,
+          "changed": 275
+        },
+        "packaging": {
+          "n": 434,
+          "correct": 167,
+          "missing": 27,
+          "fixed": 51,
+          "broken": 55,
+          "expanded": 0,
+          "changed": 237
+        },
+        "networkx": {
+          "n": 2226,
+          "correct": 754,
+          "missing": 187,
+          "fixed": 268,
+          "broken": 230,
+          "expanded": 0,
+          "changed": 1203
+        }
+      }
+    },
+    "full768": {
+      "total": {
+        "n": 3142,
+        "correct": 1223,
+        "missing": 108,
+        "fixed": 489,
+        "broken": 323,
+        "expanded": 0,
+        "changed": 1791
+      },
+      "projects": {
+        "jinja2": {
+          "n": 482,
+          "correct": 201,
+          "missing": 13,
+          "fixed": 74,
+          "broken": 43,
+          "expanded": 0,
+          "changed": 264
+        },
+        "packaging": {
+          "n": 434,
+          "correct": 186,
+          "missing": 9,
+          "fixed": 61,
+          "broken": 46,
+          "expanded": 0,
+          "changed": 229
+        },
+        "networkx": {
+          "n": 2226,
+          "correct": 836,
+          "missing": 86,
+          "fixed": 354,
+          "broken": 234,
+          "expanded": 0,
+          "changed": 1298
+        }
+      }
+    },
+    "full1536": {
+      "total": {
+        "n": 3142,
+        "correct": 1316,
+        "missing": 25,
+        "fixed": 575,
+        "broken": 316,
+        "expanded": 0,
+        "changed": 1834
+      },
+      "projects": {
+        "jinja2": {
+          "n": 482,
+          "correct": 206,
+          "missing": 2,
+          "fixed": 78,
+          "broken": 42,
+          "expanded": 0,
+          "changed": 267
+        },
+        "packaging": {
+          "n": 434,
+          "correct": 208,
+          "missing": 3,
+          "fixed": 74,
+          "broken": 37,
+          "expanded": 0,
+          "changed": 216
+        },
+        "networkx": {
+          "n": 2226,
+          "correct": 902,
+          "missing": 20,
+          "fixed": 423,
+          "broken": 237,
+          "expanded": 0,
+          "changed": 1351
+        }
+      }
+    }
+  },
+  "seconds": {
+    "local192": 5.473,
+    "adaptive": 25.482,
+    "full192": 5.526,
+    "full384": 8.547,
+    "full768": 14.865,
+    "full1536": 31.822
+  }
+}
