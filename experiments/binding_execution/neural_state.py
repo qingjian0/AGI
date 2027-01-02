@@ -1,12 +1,19 @@
 """OPENBLAS_NUM_THREADS=1 PYTHONPATH=.:src python -m experiments.binding_execution.neural_state
 One masked neural scorer, two memory topologies. Measured-only writes.
 """
-from pathlib import Path
-from concurrent.futures import ProcessPoolExecutor
-import json,sysconfig,tokenize,io,hashlib,keyword
+import hashlib
+import io
+import json
+import keyword
+import sysconfig
+import tokenize
 from collections import defaultdict
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
 import numpy as np
-from .local_state import fit,infer,P,draw,mask,BUDGET,NEAR,POW
+
+from .local_state import BUDGET, NEAR, POW, P, draw, fit, mask
 
 LINE=np.arange(441)[:,None]+np.array([-4,-3,-2,-1,1,2,3,4])
 LINE=np.where((LINE>=0)&(LINE<441),LINE,441)
@@ -152,8 +159,8 @@ def worker(seed):
     for mode,prob in [('fixed',prior),('long',compile_scores(longer,1)),('old',prior),('single',compile_scores(single,0)),('joint',compile_scores(joint,1)),('explore',compile_scores(joint,1))]:
         used=batch(test,probes,prob,LINE,mode)
         stats['source/'+mode]=measure(test,used)
-    return dict(seed=seed,stats=stats,source_counts=[len(src),len(test)],hashes=hashes if seed==33201 else None,
-                weights=[v.tolist() for v in longer] if seed==33201 else None)
+    return {'seed': seed,'stats': stats,'source_counts': [len(src),len(test)],'hashes': hashes if seed==33201 else None,
+                'weights': [v.tolist() for v in longer] if seed==33201 else None}
 
 
 if __name__=='__main__':
@@ -166,6 +173,6 @@ if __name__=='__main__':
     for kind in ('tiny','rect','ring','singleton','dual','clean'):
         assert totals[kind+'/old'][1]==old[kind+'/memory'][1]
     weights=rows[0].pop('weights')
-    (ROOT/'neural_weights.json').write_text(json.dumps(dict(seed=33201,steps=1200,params=weights)))
-    Path(__file__).with_suffix('.json').write_text(json.dumps(dict(
-        fields=['episodes','exact','hits','total_positive','detected'],totals=totals,runs=rows)))
+    (ROOT/'neural_weights.json').write_text(json.dumps({'seed': 33201,'steps': 1200,'params': weights}))
+    Path(__file__).with_suffix('.json').write_text(json.dumps({
+        'fields': ['episodes','exact','hits','total_positive','detected'],'totals': totals,'runs': rows}))

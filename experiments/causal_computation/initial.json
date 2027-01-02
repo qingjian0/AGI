@@ -1,0 +1,506 @@
+{
+  "steps": 600,
+  "batch": 128,
+  "excluded_operand_pairs": 394,
+  "rows": [
+    {
+      "seed": 1583,
+      "recurrent": false,
+      "updates": 600,
+      "params": 4004,
+      "unique_train_pairs": 4912,
+      "train_sha256": "e5022f04fa0d8799d976529347f009e7a11278e395a19a84cfed8eaffdf2cf2e",
+      "weight_sha256": "2fc5edb56b7fc59ef46f6a69d54f587013941e4dc1cd82f4e6a52789f589b0a7",
+      "last_loss": 0.5813712477684021,
+      "panels": {
+        "short": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 114,
+          "strict": 28,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "renamed": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 90,
+          "strict": 21,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "overwritten": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 102,
+          "strict": 24,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "long3": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 90,
+          "strict": 21,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long6": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 8,
+          "strict": 2,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long12": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 0,
+          "strict": 0,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long32": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 0,
+          "strict": 0,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        }
+      },
+      "terminal_anchor": false
+    },
+    {
+      "seed": 1583,
+      "recurrent": true,
+      "updates": 600,
+      "params": 4004,
+      "unique_train_pairs": 4912,
+      "train_sha256": "e5022f04fa0d8799d976529347f009e7a11278e395a19a84cfed8eaffdf2cf2e",
+      "weight_sha256": "8f5a121a1b768c18831b2cd7f4a337afeca0108ec2bc0c5fcf46457afcf870c0",
+      "last_loss": 0.016420021653175354,
+      "panels": {
+        "short": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 192,
+          "strict": 48,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "renamed": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 192,
+          "strict": 48,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "overwritten": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 192,
+          "strict": 48,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "long3": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 256,
+          "strict": 64,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long6": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 256,
+          "strict": 64,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long12": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 256,
+          "strict": 64,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long32": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 256,
+          "strict": 64,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        }
+      },
+      "terminal_anchor": false
+    },
+    {
+      "seed": 1597,
+      "recurrent": false,
+      "updates": 600,
+      "params": 4004,
+      "unique_train_pairs": 4912,
+      "train_sha256": "1524283112cb510114c59af26061c4338e3918197e5077ba773b3a14e5f4a589",
+      "weight_sha256": "ee910c057163be8ba5e1585fd8e85a09acf9013b660a3c358d182581ecf91a33",
+      "last_loss": 0.611521303653717,
+      "panels": {
+        "short": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 114,
+          "strict": 28,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "renamed": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 90,
+          "strict": 21,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "overwritten": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 102,
+          "strict": 24,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "long3": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 90,
+          "strict": 21,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long6": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 8,
+          "strict": 2,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long12": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 0,
+          "strict": 0,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long32": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 0,
+          "strict": 0,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        }
+      },
+      "terminal_anchor": false
+    },
+    {
+      "seed": 1597,
+      "recurrent": true,
+      "updates": 600,
+      "params": 4004,
+      "unique_train_pairs": 4912,
+      "train_sha256": "1524283112cb510114c59af26061c4338e3918197e5077ba773b3a14e5f4a589",
+      "weight_sha256": "71c4c52d4891d61a81d9f46ee03e79521e5cc82358a6809fae1efa3fabdfae69",
+      "last_loss": 0.42852890491485596,
+      "panels": {
+        "short": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 102,
+          "strict": 25,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "renamed": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 82,
+          "strict": 19,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "overwritten": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 90,
+          "strict": 21,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "long3": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 48,
+          "strict": 4,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long6": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 4,
+          "strict": 1,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long12": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 0,
+          "strict": 0,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long32": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 0,
+          "strict": 0,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        }
+      },
+      "terminal_anchor": false
+    },
+    {
+      "seed": 1601,
+      "recurrent": false,
+      "updates": 600,
+      "params": 4004,
+      "unique_train_pairs": 4912,
+      "train_sha256": "ecfabaeedf9c577339db1371832b671efc328a999c606cda9ef6aaa5911bd2b5",
+      "weight_sha256": "05390e79ba6da34ca7adf40d4e936e52b6c62f29e9ee681bcbd92ccff8f30acf",
+      "last_loss": 0.6305012702941895,
+      "panels": {
+        "short": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 114,
+          "strict": 28,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "renamed": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 90,
+          "strict": 21,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "overwritten": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 102,
+          "strict": 24,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "long3": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 90,
+          "strict": 21,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long6": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 8,
+          "strict": 2,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long12": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 0,
+          "strict": 0,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long32": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 0,
+          "strict": 0,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        }
+      },
+      "terminal_anchor": false
+    },
+    {
+      "seed": 1601,
+      "recurrent": true,
+      "updates": 600,
+      "params": 4004,
+      "unique_train_pairs": 4912,
+      "train_sha256": "ecfabaeedf9c577339db1371832b671efc328a999c606cda9ef6aaa5911bd2b5",
+      "weight_sha256": "c16330ad0863bd7fdb812c3b46397c98e50b1ee3117c192081fc643fd908b2b5",
+      "last_loss": 0.016991382464766502,
+      "panels": {
+        "short": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 192,
+          "strict": 48,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "renamed": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 192,
+          "strict": 48,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "overwritten": {
+          "n": 192,
+          "quads": 48,
+          "oracle": 192,
+          "cap": 16,
+          "exact": 192,
+          "strict": 48,
+          "nuisance_unchanged": 96,
+          "causal_changed": 96
+        },
+        "long3": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 256,
+          "strict": 64,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long6": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 256,
+          "strict": 64,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long12": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 256,
+          "strict": 64,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        },
+        "long32": {
+          "n": 256,
+          "quads": 64,
+          "oracle": 256,
+          "cap": 64,
+          "exact": 256,
+          "strict": 64,
+          "nuisance_unchanged": 128,
+          "causal_changed": 128
+        }
+      },
+      "terminal_anchor": false
+    }
+  ],
+  "evidence_sha256": "f4783480859a874f35a7ea07280ea5ae4ec29ca37f27f172fd035905448b5312"
+}

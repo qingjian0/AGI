@@ -2,12 +2,16 @@
 Finite program induction. No byte labels, pointer labels or prior weights.
 Given: lexical classes, alternating bindings, infix grammar, integer primitives.
 """
-import itertools, random, re, json
+import itertools
+import json
+import random
+import re
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
-from .run import build, score
+
 from .byte_roles import layout
+from .run import build, score
 
 GLYPHS=(b'+',b'-',b'*')
 # All 13 weak orders over three operators. Equal priority associates left.
@@ -83,7 +87,7 @@ def acquire(bank,pool,active):
     history=[len(bank)]
     for _ in range(4):
         if active:
-            def diversity(case):
+            def diversity(case, bank=bank):
                 t=lex(case[0])
                 return -sum(v*v for v in Counter(run(t,h) for h in bank).values())
             case=max(left,key=diversity)
@@ -127,8 +131,8 @@ def worker(seed):
             pred=[run(t,survivors[0]) for t in tokens]
             correct=sum(a==b for a,b in zip(pred,expected))
             worst=min(sum(run(t,h)==y for t,y in zip(tokens,expected)) for h in survivors)
-            record[mode]=dict(worst=worst,history=history,correct=correct,chosen=survivors[0],
-                              remaining=[h[-1] for h in survivors])
+            record[mode]={'worst': worst,'history': history,'correct': correct,'chosen': survivors[0],
+                              'remaining': [h[-1] for h in survivors]}
         out[regime]=record
         if regime=='plain':
             # Independent old-task regression with unseen names and layouts.

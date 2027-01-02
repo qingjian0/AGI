@@ -2,16 +2,18 @@
 Supervised byte roles, learned transition support, previous ranker and executor.
 No delimiters or expression identifiers supplied to decoding.
 """
+import json
+import random
 from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from itertools import groupby
-import random
-import json
 from pathlib import Path
+
 import numpy as np
-from .byte_rank import train, execute, rename
-from .run import signed_cell, build, Quad, score
+
+from .byte_rank import execute, rename, train
+from .run import Quad, build, score, signed_cell
 
 
 def examples(seed, varied):
@@ -139,14 +141,14 @@ def worker(seed):
                     s=score(q,preds)
                     counts[m]+=[s['strict'],s['exact'],s['terminated']]
             out[f+'/'+panel]=counts.tolist()
-    return dict(seed=seed,counts=out)
+    return {'seed': seed,'counts': out}
 
 
 if __name__=='__main__':
     with ProcessPoolExecutor(8) as pool:
         runs=list(pool.map(worker,range(3201,3217)))
     totals={k:np.sum([r['counts'][k] for r in runs],0).tolist() for k in runs[0]['counts']}
-    report=dict(models=['fixed','varied_exact','varied_nearest','local_first','repeat_space','repeat_tab'],
-                metrics=['strict','exact','terminated'],totals=totals,runs=runs)
+    report={'models': ['fixed','varied_exact','varied_nearest','local_first','repeat_space','repeat_tab'],
+                'metrics': ['strict','exact','terminated'],'totals': totals,'runs': runs}
     print({k:[a[0] for a in v] for k,v in totals.items()})
     Path(__file__).with_suffix('.json').write_text(json.dumps(report))

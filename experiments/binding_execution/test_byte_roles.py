@@ -1,6 +1,7 @@
 """Independent mixed-layout and missing-key checks."""
 import random
-from .byte_roles import learn, infer, train, signed_cell
+
+from .byte_roles import infer, learn, signed_cell, train
 
 
 def test_mixed():

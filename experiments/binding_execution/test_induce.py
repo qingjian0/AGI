@@ -1,7 +1,9 @@
 """Generalization audit with fresh hidden piecewise functions."""
+import json
+import random
 from pathlib import Path
-import json,random
-from .induce import induce,routine,TRAIN,TEST
+
+from .induce import TEST, TRAIN, induce, routine
 
 
 def audit():
@@ -20,7 +22,7 @@ def audit():
         extra=[(x,y) for x in range(-10,11) for y in range(-10,11)]
         outside=[(x,y) for x,y in TEST if max(abs(x),abs(y))>10]
         for a,b,k,d,slope in cases:
-            def target(x,y):
+            def target(x,y, a=a, b=b, d=d, family=family, k=k, slope=slope):
                 z=a*x+b*y-k
                 if family=='period':
                     return z//d

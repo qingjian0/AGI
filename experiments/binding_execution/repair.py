@@ -3,11 +3,13 @@ Frozen adaptive base. Learn probe order and a residual gate, not the base.
 One stationary, constant-amplitude change per episode. No change location labels
 at test time. Boundary search assumes contiguous axis slices.
 """
-from concurrent.futures import ProcessPoolExecutor
 import json
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
+
 import numpy as np
-from .adaptive import learn,predict,POOL,HELD
+
+from .adaptive import HELD, POOL, learn, predict
 
 OUTER={p:i+len(POOL) for i,p in enumerate(HELD)}
 P=np.array(POOL)
@@ -204,7 +206,7 @@ def worker(seed):
                 truth=np.zeros(len(ALL),int)
             else:
                 truth=mask(box,ALL)*amp
-            def observe(x,y):
+            def observe(x,y, truth=truth):
                 idx=(x+10)*21+y+10 if max(abs(x),abs(y))<=10 else OUTER[x,y]
                 return original(x,y)+int(truth[idx])-predict(base,(x,y))
             random_order=r.choice(len(P),BUDGET,replace=False).tolist()
@@ -222,7 +224,7 @@ def worker(seed):
                      (~ok[:len(P)]&unseen).sum(),unseen.sum(),sum(p in OUTER for p in cache)]
                 key=kind+'/'+mode
                 stats[key]=stats.get(key,np.zeros(len(row),int))+np.array(row,int)
-    return dict(seed=seed,base_queries=n,order=prefix,stats={k:v.tolist() for k,v in stats.items()})
+    return {'seed': seed,'base_queries': n,'order': prefix,'stats': {k:v.tolist() for k,v in stats.items()}}
 
 
 if __name__=='__main__':
@@ -231,6 +233,6 @@ if __name__=='__main__':
     totals={k:np.sum([r['stats'][k] for r in rows],axis=0).tolist() for k in rows[0]['stats']}
     for k,v in totals.items():
         print(k,v[:7])
-    Path(__file__).with_suffix('.json').write_text(json.dumps(dict(
-        fields=['detected','pool_exact','outer_exact','all_exact','damaged_points','queries','rejected',
-                'unqueried_errors','unqueried_points','halo_queries'],totals=totals,runs=[dict(seed=r["seed"],base_queries=r["base_queries"],stats={k:v for k,v in r["stats"].items() if k.endswith("/verify")}) for r in rows])))
+    Path(__file__).with_suffix('.json').write_text(json.dumps({
+        'fields': ['detected','pool_exact','outer_exact','all_exact','damaged_points','queries','rejected',
+                'unqueried_errors','unqueried_points','halo_queries'],'totals': totals,'runs': [{'seed': r["seed"],'base_queries': r["base_queries"],'stats': {k:v for k,v in r["stats"].items() if k.endswith("/verify")}} for r in rows]}))

@@ -1,0 +1,2981 @@
+[
+  {
+    "seed": 1511,
+    "mode": "joint",
+    "test_sha256": "c8c4496253656e03efbe6e29a100a66e8da0530fba3cf831a13b69389eb73d81",
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 230,
+            "distinct_mean_tv": 0.024125205352902412,
+            "distinct_same_argmax": 187,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 230,
+            "distinct_mean_tv": 0.019651753827929497,
+            "distinct_same_argmax": 187,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 230,
+            "distinct_mean_tv": 0.019651753827929497,
+            "distinct_same_argmax": 187,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 156,
+            "distinct_mean_tv": 0.0024979670997709036,
+            "distinct_same_argmax": 153,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 156,
+            "distinct_mean_tv": 0.0017595698591321707,
+            "distinct_same_argmax": 156,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 156,
+            "distinct_mean_tv": 0.11936567723751068,
+            "distinct_same_argmax": 136,
+            "zero_target_probability": 131,
+            "wrong_accept": 131
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 110,
+            "distinct_mean_tv": 0.00018435304809827358,
+            "distinct_same_argmax": 110,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 110,
+            "distinct_mean_tv": 0.00013826550275553018,
+            "distinct_same_argmax": 110,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 110,
+            "distinct_mean_tv": 0.04147592559456825,
+            "distinct_same_argmax": 106,
+            "zero_target_probability": 114,
+            "wrong_accept": 114
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 107,
+            "distinct_mean_tv": 3.514317995723104e-06,
+            "distinct_same_argmax": 107,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 107,
+            "distinct_mean_tv": 3.844205821224023e-06,
+            "distinct_same_argmax": 107,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 107,
+            "distinct_mean_tv": 0.02637811377644539,
+            "distinct_same_argmax": 104,
+            "zero_target_probability": 149,
+            "wrong_accept": 149
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 206,
+            "distinct_mean_tv": 0.029915958642959595,
+            "distinct_same_argmax": 170,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 206,
+            "distinct_mean_tv": 0.025759462267160416,
+            "distinct_same_argmax": 171,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 206,
+            "distinct_mean_tv": 0.025759462267160416,
+            "distinct_same_argmax": 171,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.0028553118463605642,
+            "distinct_same_argmax": 97,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.002239490393549204,
+            "distinct_same_argmax": 96,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.02889169007539749,
+            "distinct_same_argmax": 94,
+            "zero_target_probability": 101,
+            "wrong_accept": 101
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 60,
+            "distinct_mean_tv": 0.0004266217292752117,
+            "distinct_same_argmax": 60,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 60,
+            "distinct_mean_tv": 0.0003969922545365989,
+            "distinct_same_argmax": 60,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 60,
+            "distinct_mean_tv": 0.032083332538604736,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 112,
+            "wrong_accept": 112
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 26,
+            "distinct_mean_tv": 3.7062322917336132e-06,
+            "distinct_same_argmax": 26,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 26,
+            "distinct_mean_tv": 3.428772743063746e-06,
+            "distinct_same_argmax": 26,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 26,
+            "distinct_mean_tv": 0.0,
+            "distinct_same_argmax": 26,
+            "zero_target_probability": 105,
+            "wrong_accept": 105
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.029268799349665642,
+            "distinct_same_argmax": 166,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.02303358167409897,
+            "distinct_same_argmax": 160,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.02303358167409897,
+            "distinct_same_argmax": 160,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 154,
+            "distinct_mean_tv": 0.0020629391074180603,
+            "distinct_same_argmax": 154,
+            "zero_target_probability": 0,
+            "wrong_accept": 2
+          },
+          "factorized": {
+            "distinct_count": 154,
+            "distinct_mean_tv": 0.0015894235111773014,
+            "distinct_same_argmax": 153,
+            "zero_target_probability": 0,
+            "wrong_accept": 2
+          },
+          "path": {
+            "distinct_count": 154,
+            "distinct_mean_tv": 0.05620585381984711,
+            "distinct_same_argmax": 142,
+            "zero_target_probability": 134,
+            "wrong_accept": 134
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 0.00026417174376547337,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "factorized": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 0.00022841848840471357,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 0.011035294272005558,
+            "distinct_same_argmax": 88,
+            "zero_target_probability": 144,
+            "wrong_accept": 144
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 62,
+            "distinct_mean_tv": 6.173601377668092e-06,
+            "distinct_same_argmax": 62,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "factorized": {
+            "distinct_count": 62,
+            "distinct_mean_tv": 1.969641971300007e-06,
+            "distinct_same_argmax": 62,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "path": {
+            "distinct_count": 62,
+            "distinct_mean_tv": 0.015312667936086655,
+            "distinct_same_argmax": 61,
+            "zero_target_probability": 149,
+            "wrong_accept": 149
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 1511,
+    "mode": "factorized",
+    "test_sha256": "c8c4496253656e03efbe6e29a100a66e8da0530fba3cf831a13b69389eb73d81",
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 230,
+            "distinct_mean_tv": 0.027524253353476524,
+            "distinct_same_argmax": 181,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 230,
+            "distinct_mean_tv": 0.022955212742090225,
+            "distinct_same_argmax": 173,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 230,
+            "distinct_mean_tv": 0.022955212742090225,
+            "distinct_same_argmax": 173,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 156,
+            "distinct_mean_tv": 0.0028854862321168184,
+            "distinct_same_argmax": 153,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 156,
+            "distinct_mean_tv": 0.0023906980641186237,
+            "distinct_same_argmax": 153,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 156,
+            "distinct_mean_tv": 0.10153979808092117,
+            "distinct_same_argmax": 139,
+            "zero_target_probability": 125,
+            "wrong_accept": 125
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 110,
+            "distinct_mean_tv": 0.0002897928934544325,
+            "distinct_same_argmax": 110,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 110,
+            "distinct_mean_tv": 0.00024689052952453494,
+            "distinct_same_argmax": 110,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 110,
+            "distinct_mean_tv": 0.07804527878761292,
+            "distinct_same_argmax": 99,
+            "zero_target_probability": 128,
+            "wrong_accept": 128
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 107,
+            "distinct_mean_tv": 9.30793903535232e-05,
+            "distinct_same_argmax": 107,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 107,
+            "distinct_mean_tv": 4.879827247350477e-05,
+            "distinct_same_argmax": 107,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 107,
+            "distinct_mean_tv": 0.026062602177262306,
+            "distinct_same_argmax": 102,
+            "zero_target_probability": 146,
+            "wrong_accept": 146
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 206,
+            "distinct_mean_tv": 0.02831573784351349,
+            "distinct_same_argmax": 160,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 206,
+            "distinct_mean_tv": 0.0237147007137537,
+            "distinct_same_argmax": 153,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 206,
+            "distinct_mean_tv": 0.0237147007137537,
+            "distinct_same_argmax": 153,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.0028295316733419895,
+            "distinct_same_argmax": 98,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.002466090489178896,
+            "distinct_same_argmax": 96,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.05721769109368324,
+            "distinct_same_argmax": 90,
+            "zero_target_probability": 103,
+            "wrong_accept": 103
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 60,
+            "distinct_mean_tv": 0.0009387639001943171,
+            "distinct_same_argmax": 60,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 60,
+            "distinct_mean_tv": 0.0006715811905451119,
+            "distinct_same_argmax": 60,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 60,
+            "distinct_mean_tv": 0.09339408576488495,
+            "distinct_same_argmax": 54,
+            "zero_target_probability": 95,
+            "wrong_accept": 95
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 26,
+            "distinct_mean_tv": 2.0789821064681746e-06,
+            "distinct_same_argmax": 26,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 26,
+            "distinct_mean_tv": 2.735447651502909e-06,
+            "distinct_same_argmax": 26,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 26,
+            "distinct_mean_tv": 0.0,
+            "distinct_same_argmax": 26,
+            "zero_target_probability": 91,
+            "wrong_accept": 91
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.032823558896780014,
+            "distinct_same_argmax": 185,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.02931520901620388,
+            "distinct_same_argmax": 170,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.02931520901620388,
+            "distinct_same_argmax": 170,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 154,
+            "distinct_mean_tv": 0.0024964120239019394,
+            "distinct_same_argmax": 151,
+            "zero_target_probability": 0,
+            "wrong_accept": 2
+          },
+          "factorized": {
+            "distinct_count": 154,
+            "distinct_mean_tv": 0.002114381641149521,
+            "distinct_same_argmax": 151,
+            "zero_target_probability": 0,
+            "wrong_accept": 2
+          },
+          "path": {
+            "distinct_count": 154,
+            "distinct_mean_tv": 0.07549335062503815,
+            "distinct_same_argmax": 136,
+            "zero_target_probability": 135,
+            "wrong_accept": 135
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 0.0002709984837565571,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 0,
+            "wrong_accept": 2
+          },
+          "factorized": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 0.00028053196729160845,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 0,
+            "wrong_accept": 2
+          },
+          "path": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 0.04187038168311119,
+            "distinct_same_argmax": 85,
+            "zero_target_probability": 111,
+            "wrong_accept": 111
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 62,
+            "distinct_mean_tv": 1.2343385833446519e-06,
+            "distinct_same_argmax": 62,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "factorized": {
+            "distinct_count": 62,
+            "distinct_mean_tv": 2.0363022485980764e-06,
+            "distinct_same_argmax": 62,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "path": {
+            "distinct_count": 62,
+            "distinct_mean_tv": 0.0014655684353783727,
+            "distinct_same_argmax": 60,
+            "zero_target_probability": 149,
+            "wrong_accept": 149
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 1511,
+    "mode": "path",
+    "test_sha256": "c8c4496253656e03efbe6e29a100a66e8da0530fba3cf831a13b69389eb73d81",
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 230,
+            "distinct_mean_tv": 0.02294028177857399,
+            "distinct_same_argmax": 200,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 230,
+            "distinct_mean_tv": 0.019577082246541977,
+            "distinct_same_argmax": 185,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 230,
+            "distinct_mean_tv": 0.019577082246541977,
+            "distinct_same_argmax": 185,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 156,
+            "distinct_mean_tv": 0.002301085740327835,
+            "distinct_same_argmax": 155,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 156,
+            "distinct_mean_tv": 0.001931061502546072,
+            "distinct_same_argmax": 154,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 156,
+            "distinct_mean_tv": 0.06003647670149803,
+            "distinct_same_argmax": 147,
+            "zero_target_probability": 101,
+            "wrong_accept": 101
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 110,
+            "distinct_mean_tv": 0.00021984949125908315,
+            "distinct_same_argmax": 110,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 110,
+            "distinct_mean_tv": 0.0002120894641848281,
+            "distinct_same_argmax": 110,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 110,
+            "distinct_mean_tv": 0.01720057986676693,
+            "distinct_same_argmax": 108,
+            "zero_target_probability": 117,
+            "wrong_accept": 117
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 107,
+            "distinct_mean_tv": 1.2100024832761846e-05,
+            "distinct_same_argmax": 107,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 107,
+            "distinct_mean_tv": 1.091944614017848e-05,
+            "distinct_same_argmax": 107,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 107,
+            "distinct_mean_tv": 0.0258216243237257,
+            "distinct_same_argmax": 103,
+            "zero_target_probability": 151,
+            "wrong_accept": 151
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 206,
+            "distinct_mean_tv": 0.026493359357118607,
+            "distinct_same_argmax": 190,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 206,
+            "distinct_mean_tv": 0.021120605990290642,
+            "distinct_same_argmax": 175,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 206,
+            "distinct_mean_tv": 0.021120605990290642,
+            "distinct_same_argmax": 175,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.00259417318738997,
+            "distinct_same_argmax": 98,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.0022313601803034544,
+            "distinct_same_argmax": 97,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.0686950758099556,
+            "distinct_same_argmax": 91,
+            "zero_target_probability": 100,
+            "wrong_accept": 100
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 60,
+            "distinct_mean_tv": 0.00047418236499652267,
+            "distinct_same_argmax": 60,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 60,
+            "distinct_mean_tv": 0.0002693916030693799,
+            "distinct_same_argmax": 60,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 60,
+            "distinct_mean_tv": 0.0004282608861103654,
+            "distinct_same_argmax": 58,
+            "zero_target_probability": 96,
+            "wrong_accept": 96
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 26,
+            "distinct_mean_tv": 8.632349818071816e-06,
+            "distinct_same_argmax": 26,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 26,
+            "distinct_mean_tv": 5.327814506017603e-06,
+            "distinct_same_argmax": 26,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 26,
+            "distinct_mean_tv": 0.0,
+            "distinct_same_argmax": 26,
+            "zero_target_probability": 111,
+            "wrong_accept": 111
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.0305476076900959,
+            "distinct_same_argmax": 165,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.027352482080459595,
+            "distinct_same_argmax": 161,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.027352482080459595,
+            "distinct_same_argmax": 161,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 154,
+            "distinct_mean_tv": 0.0027356273494660854,
+            "distinct_same_argmax": 153,
+            "zero_target_probability": 0,
+            "wrong_accept": 2
+          },
+          "factorized": {
+            "distinct_count": 154,
+            "distinct_mean_tv": 0.0025016788858920336,
+            "distinct_same_argmax": 154,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "path": {
+            "distinct_count": 154,
+            "distinct_mean_tv": 0.06189298629760742,
+            "distinct_same_argmax": 136,
+            "zero_target_probability": 133,
+            "wrong_accept": 133
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 0.00023602310102432966,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 0.00020069956372026354,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 0.06240424886345863,
+            "distinct_same_argmax": 85,
+            "zero_target_probability": 126,
+            "wrong_accept": 126
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 62,
+            "distinct_mean_tv": 8.107613211905118e-06,
+            "distinct_same_argmax": 62,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "factorized": {
+            "distinct_count": 62,
+            "distinct_mean_tv": 8.79305116541218e-06,
+            "distinct_same_argmax": 62,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "path": {
+            "distinct_count": 62,
+            "distinct_mean_tv": 0.015191090293228626,
+            "distinct_same_argmax": 61,
+            "zero_target_probability": 129,
+            "wrong_accept": 129
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 1523,
+    "mode": "joint",
+    "test_sha256": "f759cea98a3d703eea034e02e111336932e7badb981d4c9dab6325333c4b2b3e",
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 231,
+            "distinct_mean_tv": 0.03602500259876251,
+            "distinct_same_argmax": 179,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 231,
+            "distinct_mean_tv": 0.028006160631775856,
+            "distinct_same_argmax": 184,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 231,
+            "distinct_mean_tv": 0.028006160631775856,
+            "distinct_same_argmax": 184,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 151,
+            "distinct_mean_tv": 0.0036007824819535017,
+            "distinct_same_argmax": 148,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 151,
+            "distinct_mean_tv": 0.002791396342217922,
+            "distinct_same_argmax": 148,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 151,
+            "distinct_mean_tv": 0.07702972739934921,
+            "distinct_same_argmax": 135,
+            "zero_target_probability": 149,
+            "wrong_accept": 149
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 115,
+            "distinct_mean_tv": 0.00035051090526394546,
+            "distinct_same_argmax": 115,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 115,
+            "distinct_mean_tv": 0.0002840430533979088,
+            "distinct_same_argmax": 115,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 115,
+            "distinct_mean_tv": 0.03230058401823044,
+            "distinct_same_argmax": 110,
+            "zero_target_probability": 150,
+            "wrong_accept": 150
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 85,
+            "distinct_mean_tv": 2.3553084247396328e-05,
+            "distinct_same_argmax": 85,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 85,
+            "distinct_mean_tv": 1.7009057046379894e-05,
+            "distinct_same_argmax": 85,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 85,
+            "distinct_mean_tv": 0.01225620973855257,
+            "distinct_same_argmax": 82,
+            "zero_target_probability": 124,
+            "wrong_accept": 124
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.04310796037316322,
+            "distinct_same_argmax": 175,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.03798330947756767,
+            "distinct_same_argmax": 184,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.03798330947756767,
+            "distinct_same_argmax": 184,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 100,
+            "distinct_mean_tv": 0.0047602872364223,
+            "distinct_same_argmax": 99,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 100,
+            "distinct_mean_tv": 0.0039778403006494045,
+            "distinct_same_argmax": 100,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 100,
+            "distinct_mean_tv": 0.038227010518312454,
+            "distinct_same_argmax": 95,
+            "zero_target_probability": 107,
+            "wrong_accept": 107
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 0.0005238854791969061,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 0.00029856080072931945,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 0.015805048868060112,
+            "distinct_same_argmax": 56,
+            "zero_target_probability": 105,
+            "wrong_accept": 105
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 33,
+            "distinct_mean_tv": 3.814535739365965e-05,
+            "distinct_same_argmax": 33,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 33,
+            "distinct_mean_tv": 2.2423862901632674e-05,
+            "distinct_same_argmax": 33,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 33,
+            "distinct_mean_tv": 0.0,
+            "distinct_same_argmax": 33,
+            "zero_target_probability": 99,
+            "wrong_accept": 99
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.039904892444610596,
+            "distinct_same_argmax": 173,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.03219764679670334,
+            "distinct_same_argmax": 174,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.03219764679670334,
+            "distinct_same_argmax": 174,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.004227135330438614,
+            "distinct_same_argmax": 157,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.003591604297980666,
+            "distinct_same_argmax": 158,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "path": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.04325161874294281,
+            "distinct_same_argmax": 148,
+            "zero_target_probability": 145,
+            "wrong_accept": 145
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 99,
+            "distinct_mean_tv": 0.0004907918046228588,
+            "distinct_same_argmax": 99,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 99,
+            "distinct_mean_tv": 0.00046103601926006377,
+            "distinct_same_argmax": 99,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 99,
+            "distinct_mean_tv": 0.01901886612176895,
+            "distinct_same_argmax": 95,
+            "zero_target_probability": 129,
+            "wrong_accept": 129
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 54,
+            "distinct_mean_tv": 0.00020799327467102557,
+            "distinct_same_argmax": 54,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 54,
+            "distinct_mean_tv": 9.787272574612871e-05,
+            "distinct_same_argmax": 54,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 54,
+            "distinct_mean_tv": 0.016795434057712555,
+            "distinct_same_argmax": 52,
+            "zero_target_probability": 109,
+            "wrong_accept": 109
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 1523,
+    "mode": "factorized",
+    "test_sha256": "f759cea98a3d703eea034e02e111336932e7badb981d4c9dab6325333c4b2b3e",
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 231,
+            "distinct_mean_tv": 0.020865287631750107,
+            "distinct_same_argmax": 196,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 231,
+            "distinct_mean_tv": 0.01675504446029663,
+            "distinct_same_argmax": 186,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 231,
+            "distinct_mean_tv": 0.01675504446029663,
+            "distinct_same_argmax": 186,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 151,
+            "distinct_mean_tv": 0.00199198629707098,
+            "distinct_same_argmax": 151,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 151,
+            "distinct_mean_tv": 0.001531073241494596,
+            "distinct_same_argmax": 150,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 151,
+            "distinct_mean_tv": 0.08682221174240112,
+            "distinct_same_argmax": 137,
+            "zero_target_probability": 143,
+            "wrong_accept": 143
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 115,
+            "distinct_mean_tv": 0.0002264515933347866,
+            "distinct_same_argmax": 115,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 115,
+            "distinct_mean_tv": 0.00019248027820140123,
+            "distinct_same_argmax": 115,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 115,
+            "distinct_mean_tv": 0.025373801589012146,
+            "distinct_same_argmax": 108,
+            "zero_target_probability": 139,
+            "wrong_accept": 139
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 85,
+            "distinct_mean_tv": 1.1267535228398629e-05,
+            "distinct_same_argmax": 85,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 85,
+            "distinct_mean_tv": 6.814214884798275e-06,
+            "distinct_same_argmax": 85,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 85,
+            "distinct_mean_tv": 0.02284281887114048,
+            "distinct_same_argmax": 82,
+            "zero_target_probability": 129,
+            "wrong_accept": 129
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.027365610003471375,
+            "distinct_same_argmax": 196,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.022418811917304993,
+            "distinct_same_argmax": 186,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.022418811917304993,
+            "distinct_same_argmax": 186,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 100,
+            "distinct_mean_tv": 0.003169737523421645,
+            "distinct_same_argmax": 100,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 100,
+            "distinct_mean_tv": 0.0020637852139770985,
+            "distinct_same_argmax": 100,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 100,
+            "distinct_mean_tv": 0.018411800265312195,
+            "distinct_same_argmax": 96,
+            "zero_target_probability": 103,
+            "wrong_accept": 103
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 0.00013594760093837976,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 9.471250086789951e-05,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 0.016959229484200478,
+            "distinct_same_argmax": 55,
+            "zero_target_probability": 110,
+            "wrong_accept": 110
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 33,
+            "distinct_mean_tv": 9.008771485241596e-06,
+            "distinct_same_argmax": 33,
+            "zero_target_probability": 0,
+            "wrong_accept": 2
+          },
+          "factorized": {
+            "distinct_count": 33,
+            "distinct_mean_tv": 1.7840480722952634e-05,
+            "distinct_same_argmax": 33,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 33,
+            "distinct_mean_tv": 0.03030303120613098,
+            "distinct_same_argmax": 32,
+            "zero_target_probability": 104,
+            "wrong_accept": 104
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.027402138337492943,
+            "distinct_same_argmax": 176,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.023866403847932816,
+            "distinct_same_argmax": 162,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.023866403847932816,
+            "distinct_same_argmax": 162,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.002843584166839719,
+            "distinct_same_argmax": 157,
+            "zero_target_probability": 0,
+            "wrong_accept": 2
+          },
+          "factorized": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.0023753857240080833,
+            "distinct_same_argmax": 157,
+            "zero_target_probability": 0,
+            "wrong_accept": 2
+          },
+          "path": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.11728009581565857,
+            "distinct_same_argmax": 135,
+            "zero_target_probability": 129,
+            "wrong_accept": 129
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 99,
+            "distinct_mean_tv": 0.00030615265131928027,
+            "distinct_same_argmax": 99,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 99,
+            "distinct_mean_tv": 0.00024034087255131453,
+            "distinct_same_argmax": 99,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 99,
+            "distinct_mean_tv": 0.0563117191195488,
+            "distinct_same_argmax": 94,
+            "zero_target_probability": 130,
+            "wrong_accept": 130
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 54,
+            "distinct_mean_tv": 0.00021946649940218776,
+            "distinct_same_argmax": 54,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 54,
+            "distinct_mean_tv": 0.00013979092182125896,
+            "distinct_same_argmax": 54,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 54,
+            "distinct_mean_tv": 0.0,
+            "distinct_same_argmax": 54,
+            "zero_target_probability": 146,
+            "wrong_accept": 146
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 1523,
+    "mode": "path",
+    "test_sha256": "f759cea98a3d703eea034e02e111336932e7badb981d4c9dab6325333c4b2b3e",
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 231,
+            "distinct_mean_tv": 0.020061207935214043,
+            "distinct_same_argmax": 174,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 231,
+            "distinct_mean_tv": 0.01647213287651539,
+            "distinct_same_argmax": 171,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 231,
+            "distinct_mean_tv": 0.01647213287651539,
+            "distinct_same_argmax": 171,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 151,
+            "distinct_mean_tv": 0.0017981890123337507,
+            "distinct_same_argmax": 151,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 151,
+            "distinct_mean_tv": 0.001224320032633841,
+            "distinct_same_argmax": 149,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 151,
+            "distinct_mean_tv": 0.05020568519830704,
+            "distinct_same_argmax": 144,
+            "zero_target_probability": 151,
+            "wrong_accept": 151
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 115,
+            "distinct_mean_tv": 0.00018344089039601386,
+            "distinct_same_argmax": 115,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 115,
+            "distinct_mean_tv": 0.00015842313587199897,
+            "distinct_same_argmax": 115,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 115,
+            "distinct_mean_tv": 0.0886659026145935,
+            "distinct_same_argmax": 105,
+            "zero_target_probability": 152,
+            "wrong_accept": 152
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 85,
+            "distinct_mean_tv": 8.76908416103106e-06,
+            "distinct_same_argmax": 85,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 85,
+            "distinct_mean_tv": 8.857660759531427e-06,
+            "distinct_same_argmax": 85,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 85,
+            "distinct_mean_tv": 0.05391690880060196,
+            "distinct_same_argmax": 80,
+            "zero_target_probability": 126,
+            "wrong_accept": 126
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.027332007884979248,
+            "distinct_same_argmax": 170,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.022121816873550415,
+            "distinct_same_argmax": 167,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.022121816873550415,
+            "distinct_same_argmax": 167,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 100,
+            "distinct_mean_tv": 0.002701714402064681,
+            "distinct_same_argmax": 98,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 100,
+            "distinct_mean_tv": 0.0021649913396686316,
+            "distinct_same_argmax": 100,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 100,
+            "distinct_mean_tv": 0.053822506219148636,
+            "distinct_same_argmax": 93,
+            "zero_target_probability": 118,
+            "wrong_accept": 118
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 0.0001562892139190808,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 0.00018869443738367409,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 0.00030055767274461687,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 116,
+            "wrong_accept": 116
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 33,
+            "distinct_mean_tv": 2.642437357280869e-05,
+            "distinct_same_argmax": 33,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 33,
+            "distinct_mean_tv": 1.322266962233698e-05,
+            "distinct_same_argmax": 33,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 33,
+            "distinct_mean_tv": 0.0,
+            "distinct_same_argmax": 33,
+            "zero_target_probability": 117,
+            "wrong_accept": 117
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.02711521089076996,
+            "distinct_same_argmax": 159,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.023828880861401558,
+            "distinct_same_argmax": 149,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 223,
+            "distinct_mean_tv": 0.023828880861401558,
+            "distinct_same_argmax": 149,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.0027740842197090387,
+            "distinct_same_argmax": 155,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.0024791734758764505,
+            "distinct_same_argmax": 156,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.11941605061292648,
+            "distinct_same_argmax": 135,
+            "zero_target_probability": 134,
+            "wrong_accept": 134
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 99,
+            "distinct_mean_tv": 0.00032829857082106173,
+            "distinct_same_argmax": 99,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 99,
+            "distinct_mean_tv": 0.000315651559503749,
+            "distinct_same_argmax": 99,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 99,
+            "distinct_mean_tv": 0.04780963808298111,
+            "distinct_same_argmax": 91,
+            "zero_target_probability": 126,
+            "wrong_accept": 126
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 54,
+            "distinct_mean_tv": 0.00014720701437909156,
+            "distinct_same_argmax": 54,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 54,
+            "distinct_mean_tv": 0.00018060942238662392,
+            "distinct_same_argmax": 54,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 54,
+            "distinct_mean_tv": 0.01811905764043331,
+            "distinct_same_argmax": 52,
+            "zero_target_probability": 153,
+            "wrong_accept": 153
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 1531,
+    "mode": "joint",
+    "test_sha256": "c6df81c886bbaadb655e0554614939a36ecbef75d44157d1034df15c2c05e2d5",
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 227,
+            "distinct_mean_tv": 0.022087808698415756,
+            "distinct_same_argmax": 167,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 227,
+            "distinct_mean_tv": 0.018574336543679237,
+            "distinct_same_argmax": 185,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 227,
+            "distinct_mean_tv": 0.018574336543679237,
+            "distinct_same_argmax": 185,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 164,
+            "distinct_mean_tv": 0.001875275163911283,
+            "distinct_same_argmax": 163,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 164,
+            "distinct_mean_tv": 0.0015417548129335046,
+            "distinct_same_argmax": 162,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 164,
+            "distinct_mean_tv": 0.0587359182536602,
+            "distinct_same_argmax": 152,
+            "zero_target_probability": 117,
+            "wrong_accept": 117
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 114,
+            "distinct_mean_tv": 0.000263429043116048,
+            "distinct_same_argmax": 114,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 114,
+            "distinct_mean_tv": 0.0001875207817647606,
+            "distinct_same_argmax": 114,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 114,
+            "distinct_mean_tv": 0.04154475778341293,
+            "distinct_same_argmax": 106,
+            "zero_target_probability": 128,
+            "wrong_accept": 128
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 2.0434697489690734e-06,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 1.4311290215118788e-06,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 0.0,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 111,
+            "wrong_accept": 111
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 219,
+            "distinct_mean_tv": 0.028920268639922142,
+            "distinct_same_argmax": 166,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 219,
+            "distinct_mean_tv": 0.02498774416744709,
+            "distinct_same_argmax": 167,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 219,
+            "distinct_mean_tv": 0.02498774416744709,
+            "distinct_same_argmax": 167,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 111,
+            "distinct_mean_tv": 0.0024581707548350096,
+            "distinct_same_argmax": 110,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 111,
+            "distinct_mean_tv": 0.0023389458656311035,
+            "distinct_same_argmax": 111,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 111,
+            "distinct_mean_tv": 0.027292722836136818,
+            "distinct_same_argmax": 105,
+            "zero_target_probability": 106,
+            "wrong_accept": 106
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 49,
+            "distinct_mean_tv": 0.00022317972616292536,
+            "distinct_same_argmax": 49,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 49,
+            "distinct_mean_tv": 0.00020908135047648102,
+            "distinct_same_argmax": 49,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 49,
+            "distinct_mean_tv": 0.05446414649486542,
+            "distinct_same_argmax": 45,
+            "zero_target_probability": 103,
+            "wrong_accept": 103
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 42,
+            "distinct_mean_tv": 2.5964978703996167e-05,
+            "distinct_same_argmax": 42,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 42,
+            "distinct_mean_tv": 3.6386612919159234e-05,
+            "distinct_same_argmax": 42,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 42,
+            "distinct_mean_tv": 0.09102052450180054,
+            "distinct_same_argmax": 38,
+            "zero_target_probability": 109,
+            "wrong_accept": 109
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 233,
+            "distinct_mean_tv": 0.02050112932920456,
+            "distinct_same_argmax": 186,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 233,
+            "distinct_mean_tv": 0.01674037054181099,
+            "distinct_same_argmax": 187,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 233,
+            "distinct_mean_tv": 0.01674037054181099,
+            "distinct_same_argmax": 187,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.0020137312822043896,
+            "distinct_same_argmax": 159,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.0016948457341641188,
+            "distinct_same_argmax": 159,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.1009896919131279,
+            "distinct_same_argmax": 139,
+            "zero_target_probability": 140,
+            "wrong_accept": 140
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.0002455722715239972,
+            "distinct_same_argmax": 98,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.00018688247655518353,
+            "distinct_same_argmax": 98,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.03011923097074032,
+            "distinct_same_argmax": 95,
+            "zero_target_probability": 158,
+            "wrong_accept": 158
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 3.0970935767982155e-05,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "factorized": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 2.0574576410581358e-05,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "path": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 0.018073102459311485,
+            "distinct_same_argmax": 55,
+            "zero_target_probability": 146,
+            "wrong_accept": 146
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 1531,
+    "mode": "factorized",
+    "test_sha256": "c6df81c886bbaadb655e0554614939a36ecbef75d44157d1034df15c2c05e2d5",
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 227,
+            "distinct_mean_tv": 0.02937980741262436,
+            "distinct_same_argmax": 171,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 227,
+            "distinct_mean_tv": 0.02594190463423729,
+            "distinct_same_argmax": 164,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 227,
+            "distinct_mean_tv": 0.02594190463423729,
+            "distinct_same_argmax": 164,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 164,
+            "distinct_mean_tv": 0.0027087011840194464,
+            "distinct_same_argmax": 161,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 164,
+            "distinct_mean_tv": 0.0024564038030803204,
+            "distinct_same_argmax": 163,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 164,
+            "distinct_mean_tv": 0.08877444267272949,
+            "distinct_same_argmax": 143,
+            "zero_target_probability": 128,
+            "wrong_accept": 128
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 114,
+            "distinct_mean_tv": 0.0002296487073181197,
+            "distinct_same_argmax": 114,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 114,
+            "distinct_mean_tv": 0.00021200621267780662,
+            "distinct_same_argmax": 114,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 114,
+            "distinct_mean_tv": 0.032395798712968826,
+            "distinct_same_argmax": 110,
+            "zero_target_probability": 132,
+            "wrong_accept": 132
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 1.398797940055374e-05,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 1.2906364190712338e-06,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 0.030560830608010292,
+            "distinct_same_argmax": 89,
+            "zero_target_probability": 120,
+            "wrong_accept": 120
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 219,
+            "distinct_mean_tv": 0.0344228632748127,
+            "distinct_same_argmax": 176,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 219,
+            "distinct_mean_tv": 0.029555195942521095,
+            "distinct_same_argmax": 161,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 219,
+            "distinct_mean_tv": 0.029555195942521095,
+            "distinct_same_argmax": 161,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 111,
+            "distinct_mean_tv": 0.0038235478568822145,
+            "distinct_same_argmax": 111,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 111,
+            "distinct_mean_tv": 0.0034816875122487545,
+            "distinct_same_argmax": 110,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 111,
+            "distinct_mean_tv": 0.0768696665763855,
+            "distinct_same_argmax": 101,
+            "zero_target_probability": 79,
+            "wrong_accept": 79
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 49,
+            "distinct_mean_tv": 0.0002045836445176974,
+            "distinct_same_argmax": 49,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 49,
+            "distinct_mean_tv": 0.00020989235781598836,
+            "distinct_same_argmax": 49,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 49,
+            "distinct_mean_tv": 0.03947051614522934,
+            "distinct_same_argmax": 46,
+            "zero_target_probability": 109,
+            "wrong_accept": 109
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 42,
+            "distinct_mean_tv": 9.534986702419701e-07,
+            "distinct_same_argmax": 42,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 42,
+            "distinct_mean_tv": 3.1165061500360025e-06,
+            "distinct_same_argmax": 42,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 42,
+            "distinct_mean_tv": 0.0,
+            "distinct_same_argmax": 42,
+            "zero_target_probability": 91,
+            "wrong_accept": 91
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 233,
+            "distinct_mean_tv": 0.03071483224630356,
+            "distinct_same_argmax": 188,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 233,
+            "distinct_mean_tv": 0.027232034131884575,
+            "distinct_same_argmax": 152,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 233,
+            "distinct_mean_tv": 0.027232034131884575,
+            "distinct_same_argmax": 152,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.0036605799105018377,
+            "distinct_same_argmax": 156,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.003059071023017168,
+            "distinct_same_argmax": 154,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.1146441176533699,
+            "distinct_same_argmax": 136,
+            "zero_target_probability": 121,
+            "wrong_accept": 121
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.0004989748122170568,
+            "distinct_same_argmax": 98,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.0005139211425557733,
+            "distinct_same_argmax": 98,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.05682734400033951,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 144,
+            "wrong_accept": 144
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 3.8709047657903284e-05,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "factorized": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 1.8722756067290902e-05,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "path": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 0.00024333455075975507,
+            "distinct_same_argmax": 56,
+            "zero_target_probability": 136,
+            "wrong_accept": 136
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 1531,
+    "mode": "path",
+    "test_sha256": "c6df81c886bbaadb655e0554614939a36ecbef75d44157d1034df15c2c05e2d5",
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 227,
+            "distinct_mean_tv": 0.024097710847854614,
+            "distinct_same_argmax": 163,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 227,
+            "distinct_mean_tv": 0.021429697051644325,
+            "distinct_same_argmax": 145,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 227,
+            "distinct_mean_tv": 0.021429697051644325,
+            "distinct_same_argmax": 145,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 164,
+            "distinct_mean_tv": 0.0017892306204885244,
+            "distinct_same_argmax": 159,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 164,
+            "distinct_mean_tv": 0.0016777691198512912,
+            "distinct_same_argmax": 162,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 164,
+            "distinct_mean_tv": 0.09825921803712845,
+            "distinct_same_argmax": 141,
+            "zero_target_probability": 109,
+            "wrong_accept": 109
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 114,
+            "distinct_mean_tv": 0.00016867164231371135,
+            "distinct_same_argmax": 114,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 114,
+            "distinct_mean_tv": 0.00018892963998951018,
+            "distinct_same_argmax": 114,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 114,
+            "distinct_mean_tv": 0.05585697293281555,
+            "distinct_same_argmax": 106,
+            "zero_target_probability": 107,
+            "wrong_accept": 107
+          }
+        }
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 1.446572150598513e-05,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 8.784363672020845e-06,
+            "distinct_same_argmax": 92,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 92,
+            "distinct_mean_tv": 0.04081790894269943,
+            "distinct_same_argmax": 87,
+            "zero_target_probability": 117,
+            "wrong_accept": 117
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 219,
+            "distinct_mean_tv": 0.03273741155862808,
+            "distinct_same_argmax": 167,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 219,
+            "distinct_mean_tv": 0.028705362230539322,
+            "distinct_same_argmax": 167,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 219,
+            "distinct_mean_tv": 0.028705362230539322,
+            "distinct_same_argmax": 167,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 111,
+            "distinct_mean_tv": 0.0026293639093637466,
+            "distinct_same_argmax": 110,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 111,
+            "distinct_mean_tv": 0.0022099025081843138,
+            "distinct_same_argmax": 110,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 111,
+            "distinct_mean_tv": 0.05292068049311638,
+            "distinct_same_argmax": 104,
+            "zero_target_probability": 103,
+            "wrong_accept": 103
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 49,
+            "distinct_mean_tv": 0.00021100224694237113,
+            "distinct_same_argmax": 49,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 49,
+            "distinct_mean_tv": 0.0001600276882527396,
+            "distinct_same_argmax": 49,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 49,
+            "distinct_mean_tv": 0.03847651556134224,
+            "distinct_same_argmax": 47,
+            "zero_target_probability": 100,
+            "wrong_accept": 100
+          }
+        }
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 42,
+            "distinct_mean_tv": 1.5410119885927998e-05,
+            "distinct_same_argmax": 42,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 42,
+            "distinct_mean_tv": 1.247151340066921e-05,
+            "distinct_same_argmax": 42,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 42,
+            "distinct_mean_tv": 0.0002984235470648855,
+            "distinct_same_argmax": 41,
+            "zero_target_probability": 112,
+            "wrong_accept": 112
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "arms": {
+          "joint": {
+            "distinct_count": 233,
+            "distinct_mean_tv": 0.03205586224794388,
+            "distinct_same_argmax": 171,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 233,
+            "distinct_mean_tv": 0.029670773074030876,
+            "distinct_same_argmax": 149,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 233,
+            "distinct_mean_tv": 0.029670773074030876,
+            "distinct_same_argmax": 149,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "arms": {
+          "joint": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.0029251177329570055,
+            "distinct_same_argmax": 155,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.0026085141580551863,
+            "distinct_same_argmax": 155,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 159,
+            "distinct_mean_tv": 0.12039398401975632,
+            "distinct_same_argmax": 130,
+            "zero_target_probability": 137,
+            "wrong_accept": 137
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "arms": {
+          "joint": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.00048353313468396664,
+            "distinct_same_argmax": 98,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "factorized": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.00042972341179847717,
+            "distinct_same_argmax": 98,
+            "zero_target_probability": 0,
+            "wrong_accept": 0
+          },
+          "path": {
+            "distinct_count": 98,
+            "distinct_mean_tv": 0.049508050084114075,
+            "distinct_same_argmax": 89,
+            "zero_target_probability": 141,
+            "wrong_accept": 141
+          }
+        }
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "arms": {
+          "joint": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 3.951488542952575e-05,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "factorized": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 2.906105510191992e-05,
+            "distinct_same_argmax": 57,
+            "zero_target_probability": 0,
+            "wrong_accept": 1
+          },
+          "path": {
+            "distinct_count": 57,
+            "distinct_mean_tv": 0.00017141687567345798,
+            "distinct_same_argmax": 56,
+            "zero_target_probability": 141,
+            "wrong_accept": 141
+          }
+        }
+      }
+    ]
+  }
+]

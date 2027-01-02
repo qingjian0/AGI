@@ -2,12 +2,13 @@
 Bottom-up expression growth with observational merging and active examples.
 Only final scalar outputs of binary calls are supplied. The grid is public.
 """
+import json
+import random
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from itertools import product
-import json
-import random
 from pathlib import Path
+
 from .answer_only import lex
 
 GRID=list(product(range(-2,3),repeat=2))
@@ -28,7 +29,7 @@ def grow(absolute=0,budget=4,grid=GRID):
     seen={}
     for size in range(budget+1):
         layer=[]
-        def add(values,tree):
+        def add(values,tree, layer=layer):
             if values not in seen:
                 seen[values]=tree
                 layer.append((values,tree))
@@ -92,7 +93,7 @@ def fit(layers,answer,order,active,steps,grid=GRID):
         if step:
             unused=[i for i in order if i not in indices]
             if active:
-                def impurity(i):
+                def impurity(i, alive=alive):
                     return -sum(v*v for v in Counter(sig[i] for sig,_ in alive).values())
                 i=max(unused,key=impurity)
             else:
@@ -126,7 +127,7 @@ def worker(extended):
                 exact=transfer=0
                 if t is not None:
                     exact=sum(apply(t,x,y)==fn(x,y) for x,y in held)
-                    transfer=sum(chain(p,lambda a,b:apply(t,a,b))==y for p,y in cases)
+                    transfer=sum(chain(p,lambda a,b, t=t:apply(t,a,b))==y for p,y in cases)
                 results.append([seed,name,mode,indices,trace[0][0],trace[-1][0],t,exact,transfer])
     return [list(map(len,layers)),results]
 
@@ -138,7 +139,7 @@ def summarize(result):
         subset=[r for r in rows if r[1:3]==[name,mode]]
         summary[name+'/'+mode]=[sum(r[7]==200 for r in subset),sum(r[8] for r in subset),
                                 sum(r[6] is None for r in subset),sum(len(r[3]) for r in subset)]
-    return dict(layers=layers,summary=summary,rows=rows)
+    return {'layers': layers,'summary': summary,'rows': rows}
 
 
 if __name__=='__main__':
@@ -147,7 +148,7 @@ if __name__=='__main__':
     for report in reports:
         print(report['layers'],{k:v for k,v in report['summary'].items() if k.endswith('active')})
         report['examples']=report.pop('rows')[:28]
-    Path(__file__).with_suffix('.json').write_text(json.dumps(dict(
-        fields=['seed','task','mode','grid_indices','initial_count','final_count','tree','held_hits','chain_hits'],
-        summary_fields=['perfect_seeds','chain_hits','empty_seeds','labels_used'],
-        polynomial=reports[0],with_abs=reports[1],with_abs_and_half=reports[2])))
+    Path(__file__).with_suffix('.json').write_text(json.dumps({
+        'fields': ['seed','task','mode','grid_indices','initial_count','final_count','tree','held_hits','chain_hits'],
+        'summary_fields': ['perfect_seeds','chain_hits','empty_seeds','labels_used'],
+        'polynomial': reports[0],'with_abs': reports[1],'with_abs_and_half': reports[2]}))

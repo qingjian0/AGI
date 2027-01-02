@@ -1,7 +1,9 @@
 """Fresh random expressions, independent reference and finite-grid collision audit."""
-import json,random
+import json
+import random
 from pathlib import Path
-from .grow import grow,apply,GRID,fit
+
+from .grow import GRID, apply, fit, grow
 
 
 def expression(r,n):
@@ -31,7 +33,7 @@ def audit():
         if r.randrange(2):
             source='('+source+')//2'
         code=compile(source,'<generated>','eval')
-        def ref(x,y):
+        def ref(x,y, code=code):
             return eval(code,{'__builtins__':{},'abs':abs},{'x':x,'y':y})
         expected=tuple(ref(*p) for p in held)
         if expected in used or len(set(expected))<5:
@@ -40,7 +42,7 @@ def audit():
         order=r.sample(range(25),25)
         row=[source]
         for active,steps in [(False,1),(False,6),(True,6),(False,23)]:
-            idx,trace=fit(layers,ref,order,active,steps)
+            _idx,trace=fit(layers,ref,order,active,steps)
             t=trace[-1][1]
             assert t is not None
             row.append(sum(apply(t,*p)==v for p,v in zip(held,expected)))
@@ -51,7 +53,7 @@ def audit():
         row.append(sum(apply(t,*p)==v for p,v in zip(held,expected)))
         results.append(row)
     print([sum(row[i]==len(held) for row in results) for i in range(1,6)])
-    return dict(held=len(held),fields=['formula','initial3','random8','active8','full25','wide_active8'],rows=results)
+    return {'held': len(held),'fields': ['formula','initial3','random8','active8','full25','wide_active8'],'rows': results}
 
 
 if __name__=='__main__':

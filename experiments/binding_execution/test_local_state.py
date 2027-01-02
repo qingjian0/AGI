@@ -1,10 +1,12 @@
 """Fresh environments and same-budget baseline. Evaluate only the 441-point pool."""
-from concurrent.futures import ProcessPoolExecutor
 import json
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
+
 import numpy as np
-from .local_state import fit,infer,P,draw,mask,BUDGET,LATTICE
-from .repair import train,spaced,repair
+
+from .local_state import BUDGET, LATTICE, P, draw, fit, infer, mask
+from .repair import repair, spaced, train
 
 
 def worker(seed):
@@ -30,7 +32,7 @@ def worker(seed):
             target=change*int(r.choice([-8,-1,2,9]))
             for mode in ('old','lattice','memory','resume','joint','cautious'):
                 used=set()
-                def read(i):
+                def read(i, target=target, used=used):
                     assert i not in used and 0<=i<len(P)
                     used.add(i)
                     return target[i]
@@ -61,5 +63,5 @@ if __name__=='__main__':
     totals={k:np.sum([row[k] for row in rows],0).tolist() for k in rows[0]}
     for k,v in totals.items():
         print(k,v)
-    Path(__file__).with_suffix('.json').write_text(json.dumps(dict(
-        fields=['detected','exact','errors','false_positive','queries'],totals=totals,rows=rows)))
+    Path(__file__).with_suffix('.json').write_text(json.dumps({
+        'fields': ['detected','exact','errors','false_positive','queries'],'totals': totals,'rows': rows}))

@@ -1,0 +1,70 @@
+[
+  {
+    "seed": 1531,
+    "mode": "static",
+    "old_code_all": {
+      "mean": 0.8136071562767029,
+      "std": 5.961192073300481e-08,
+      "min": 0.8136070966720581,
+      "max": 0.8136070966720581
+    },
+    "new_prompt_final": {
+      "mean": 0.8136071562767029,
+      "std": 6.055837786789198e-08,
+      "min": 0.8136070966720581,
+      "max": 0.8136070966720581
+    },
+    "interpretation": "Measured gate probabilities, not evidence of causal selection."
+  },
+  {
+    "seed": 1531,
+    "mode": "dynamic",
+    "old_code_all": {
+      "mean": 0.3263542652130127,
+      "std": 0.0692252665758133,
+      "min": 0.14379028975963593,
+      "max": 0.6530439257621765
+    },
+    "new_prompt_final": {
+      "mean": 0.7538814544677734,
+      "std": 0.019440803676843643,
+      "min": 0.7066969871520996,
+      "max": 0.7801646590232849
+    },
+    "interpretation": "Measured gate probabilities, not evidence of causal selection."
+  },
+  {
+    "seed": 1537,
+    "mode": "static",
+    "old_code_all": {
+      "mean": 0.7782326340675354,
+      "std": 1.1922384146600962e-07,
+      "min": 0.778232753276825,
+      "max": 0.778232753276825
+    },
+    "new_prompt_final": {
+      "mean": 0.7782326936721802,
+      "std": 6.055837786789198e-08,
+      "min": 0.778232753276825,
+      "max": 0.778232753276825
+    },
+    "interpretation": "Measured gate probabilities, not evidence of causal selection."
+  },
+  {
+    "seed": 1537,
+    "mode": "dynamic",
+    "old_code_all": {
+      "mean": 0.31994229555130005,
+      "std": 0.06477822363376617,
+      "min": 0.15354134142398834,
+      "max": 0.6507251262664795
+    },
+    "new_prompt_final": {
+      "mean": 0.7589759826660156,
+      "std": 0.015283787623047829,
+      "min": 0.7216897010803223,
+      "max": 0.7795951962471008
+    },
+    "interpretation": "Measured gate probabilities, not evidence of causal selection."
+  }
+]

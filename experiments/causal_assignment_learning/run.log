@@ -1,0 +1,20 @@
+1511 False 100 1.8662073612213135
+1511 False 200 1.6401574611663818
+1511 False 300 1.6688367128372192
+1511 False 400 1.632927656173706
+1511 False {'binding_seen': (2, 0, 24), 'binding_renamed': (2, 0, 24), 'binding_overwritten': (0, 0, 24), 'binding_long': (0, 0, 24), 'noncopy_sub': (2, 0, 48), 'noncopy_square_add': (0, 0, 48)}
+1511 True 100 1.7660828828811646
+1511 True 200 1.6257238388061523
+1511 True 300 1.6475324630737305
+1511 True 400 1.6220462322235107
+1511 True {'binding_seen': (0, 0, 24), 'binding_renamed': (0, 0, 24), 'binding_overwritten': (2, 0, 24), 'binding_long': (0, 0, 24), 'noncopy_sub': (2, 0, 48), 'noncopy_square_add': (0, 0, 48)}
+1517 False 100 1.9531290531158447
+1517 False 200 1.7914193868637085
+1517 False 300 1.5592362880706787
+1517 False 400 1.5719647407531738
+1517 False {'binding_seen': (0, 0, 24), 'binding_renamed': (0, 0, 24), 'binding_overwritten': (3, 0, 24), 'binding_long': (0, 0, 24), 'noncopy_sub': (4, 0, 48), 'noncopy_square_add': (0, 0, 48)}
+1517 True 100 1.8401488065719604
+1517 True 200 1.665846586227417
+1517 True 300 1.5363805294036865
+1517 True 400 1.5930544137954712
+1517 True {'binding_seen': (1, 0, 24), 'binding_renamed': (0, 0, 24), 'binding_overwritten': (0, 0, 24), 'binding_long': (0, 0, 24), 'noncopy_sub': (8, 0, 48), 'noncopy_square_add': (0, 0, 48)}

@@ -4,10 +4,12 @@ aligned comparison, chronology and the previous decimal executor are supplied.
 """
 import json
 import re
-from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
 import numpy as np
-from .run import build, Quad, score, decimal, signed_cell
+
+from .run import Quad, build, decimal, score, signed_cell
 
 
 def train(seed):
@@ -145,14 +147,14 @@ def worker(seed):
         lines=[b"q = 11",b"y = 12"]+[b"z = 13"]*(length-3)+[b"s = 14"]
         reads=retrieve(b"\n".join(lines+[b"q-y => "]),models)
         stress[str(length)]=[int(list(v)==[0,1]) for v in reads]
-    return dict(seed=seed,weights=w,counts=out,stress=stress)
+    return {'seed': seed,'weights': w,'counts': out,'stress': stress}
 
 
 if __name__=='__main__':
     with ProcessPoolExecutor(8) as pool:
         runs=list(pool.map(worker,range(2101,2117)))
     totals={k:np.sum([r['counts'][k] for r in runs],0).tolist() for k in runs[0]['counts']}
-    report=dict(models=['endpoint_margin','shared_hard','random_margin','hard_negative','bit_distance','byte_pairs','no_order','explicit'],
-                metrics=['both_addresses','strict','exact'],totals=totals,runs=runs)
+    report={'models': ['endpoint_margin','shared_hard','random_margin','hard_negative','bit_distance','byte_pairs','no_order','explicit'],
+                'metrics': ['both_addresses','strict','exact'],'totals': totals,'runs': runs}
     print({k:[a[1] for a in v] for k,v in totals.items()})
     Path(__file__).with_name('byte_rank.json').write_text(json.dumps(report))

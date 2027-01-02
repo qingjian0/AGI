@@ -1,8 +1,10 @@
 """New seeds. Score unqueried outer points, contrasting two access radii."""
 import json
 from pathlib import Path
+
 import numpy as np
-from .repair import ALL,train,repair,spaced,BUDGET
+
+from .repair import ALL, BUDGET, repair, spaced, train
 
 
 def audit():
@@ -19,10 +21,10 @@ def audit():
             amp=int(r.choice([-3,2]))
             for label,end in [('stop',10),('continue',16),('partial',13),('wide_partial',13)]:
                 wide=label.startswith("wide")
-                def truth(x,y):
+                def truth(x,y, a=a, amp=amp, b=b, end=end, start=start):
                     return amp*int(a<=x<=b and start<=y<=end)
                 used=set()
-                def observe(x,y):
+                def observe(x,y, used=used, wide=wide):
                     assert max(abs(x),abs(y))<=(16 if wide else 11) and (x,y) not in used
                     used.add((x,y))
                     return truth(x,y)
@@ -35,7 +37,7 @@ def audit():
                 row[0]+=int(ok.all())
                 row[1]+=int((~ok).sum())
                 row[2]+=len(used)
-    return dict(points=len(outer),episodes=256,fields=['perfect','errors','queries','scored'],results=out)
+    return {'points': len(outer),'episodes': 256,'fields': ['perfect','errors','queries','scored'],'results': out}
 
 
 if __name__=='__main__':

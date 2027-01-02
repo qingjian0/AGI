@@ -1,5 +1,6 @@
 """Exhaustive bounded check for the two remaining precedence conventions."""
 from itertools import product
+
 from .answer_only import BANK, lex, run, worker
 
 

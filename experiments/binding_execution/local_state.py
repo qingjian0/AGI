@@ -2,11 +2,13 @@
 Learn a shared conditional probability table over ternary local memory.
 Assume a frozen accurate base and a single nonzero residual amplitude.
 """
+import json
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
-import json
+
 import numpy as np
-from .repair import P,BUDGET,draw,mask,spaced
+
+from .repair import BUDGET, P, draw, mask, spaced
 
 D=np.array([(i,j) for i in (-1,0,1) for j in (-1,0,1) if i or j])
 OFF=D@np.array([21,1])
@@ -106,7 +108,7 @@ def worker(seed):
                 row=[np.any(truth[used]),not error.any(),error.sum(),
                      (error&(truth==0)).sum(),np.count_nonzero(truth),used.sum()]
                 stats[key]=stats.get(key,np.zeros(6,int))+np.array(row,int)
-    return dict(seed=seed,stats={k:v.tolist() for k,v in stats.items()})
+    return {'seed': seed,'stats': {k:v.tolist() for k,v in stats.items()}}
 
 
 if __name__=='__main__':
@@ -116,5 +118,5 @@ if __name__=='__main__':
     for k,v in totals.items():
         if k.split('/')[0] in ('tiny','rect','diamond','cross'):
             print(k,v[:4])
-    Path(__file__).with_suffix('.json').write_text(json.dumps(dict(
-        fields=['detected','pool_exact','errors','false_positive','changed','queries'],totals=totals,runs=rows)))
+    Path(__file__).with_suffix('.json').write_text(json.dumps({
+        'fields': ['detected','pool_exact','errors','false_positive','changed','queries'],'totals': totals,'runs': rows}))

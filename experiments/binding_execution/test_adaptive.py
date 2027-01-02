@@ -1,7 +1,8 @@
 """Independent parameter draws and deliberately hidden interior changes."""
-from .adaptive import HELD,POOL,cases,learn,predict
 import json
 from pathlib import Path
+
+from .adaptive import HELD, POOL, cases, learn, predict
 
 
 def evaluate():
@@ -9,14 +10,14 @@ def evaluate():
     for name in ('combined','mixed','blind','blind_checked'):
         counts=[0,0,0]
         for (a,b),k,d,s in cases(61571):
-            def target(x,y):
+            def target(x,y, a=a, b=b, d=d, k=k, name=name, s=s):
                 if name=='combined':
                     return s*abs(a*x+b*y-k)//d
                 if name=='mixed':
                     return a*x*x*y+b*y*y+k*x+s*x*y*y*y+d
                 return x*x+y*y+k+int(3<=x<=7 and y>=0)
             seen=set()
-            def observe(x,y):
+            def observe(x,y, seen=seen):
                 assert (x,y) in POOL and (x,y) not in seen
                 seen.add((x,y))
                 return target(x,y)
@@ -39,5 +40,5 @@ def evaluate():
 if __name__=='__main__':
     report=evaluate()
     print(report)
-    Path(__file__).with_suffix('.json').write_text(json.dumps(dict(
-        fields=['perfect','wrong','no_model'],results=report)))
+    Path(__file__).with_suffix('.json').write_text(json.dumps({
+        'fields': ['perfect','wrong','no_model'],'results': report}))

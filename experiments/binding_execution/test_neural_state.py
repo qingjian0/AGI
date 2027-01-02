@@ -1,5 +1,5 @@
 """Replay a saved scorer, check incremental encoding and fixed-budget behavior."""
-from .neural_state import ROOT,compile_scores,batch,NEAR,LINE,POW,np,json,BUDGET,source_cases
+from .neural_state import BUDGET, LINE, NEAR, ROOT, batch, compile_scores, json, np, source_cases
 
 
 def verify():

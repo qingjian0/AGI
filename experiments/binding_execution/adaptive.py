@@ -2,13 +2,15 @@
 Exact integer projection discovery. Compete Newton differences and
 piecewise-periodic increments. All queries inside [-10,10]^2.
 """
-from itertools import product
+import json
+import random
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
-from math import gcd, comb
+from itertools import pairwise, product
+from math import comb, gcd
 from pathlib import Path
-import random,json
-from .induce import induce,routine,TRAIN,TEST
+
+from .induce import TEST, TRAIN, induce, routine
 
 POOL=list(product(range(-10,11),repeat=2))
 HELD=[p for p in TEST if max(map(abs,p))>10]
@@ -61,7 +63,7 @@ def candidates(rows,axes):
                 if all(poly(z)==v for z,v in vals.items()):
                     bank.append((degree+1,(a,b),'degree'+str(degree),poly))
                 break
-            seq=[y-x for x,y in zip(seq,seq[1:])]
+            seq=[y-x for x,y in pairwise(seq)]
         # Reuse the old periodic solver on one projected contiguous interval.
         spec=induce([(z,0,vals[z]) for z in range(lo,hi+1)])
         if spec:
@@ -174,7 +176,7 @@ def cases(seed):
 def worker(family):
     rows=[]
     for i,((a,b),k,d,s) in enumerate(cases(9347)):
-        def target(x,y):
+        def target(x,y, a=a, b=b, d=d, k=k, s=s):
             z=a*x+b*y-k
             if family=='period': return z//d
             if family=='bend': return s*abs(z)
@@ -186,7 +188,7 @@ def worker(family):
             if family=="seventh": return z**7
             return z**5
         truth=[target(*p) for p in HELD]
-        def check(h):
+        def check(h, truth=truth):
             return -1 if h is None else int(all(predict(h,p)==v for p,v in zip(HELD,truth)))
         baseline=induce([(x,y,target(x,y)) for x,y in TRAIN])
         old=check((0,baseline[1:3],'old',routine(baseline)) if baseline else None)
@@ -201,9 +203,9 @@ def worker(family):
         if not first and (m:=tensor(initial)): first=[m]
         rows.append([old,check(first[0] if first else None),check(random_bank[0] if random_bank else None),
                      check(h),n,rev,split])
-    return dict(counts=[[col.count(1),col.count(0),col.count(-1)] for col in list(zip(*rows))[:4]],
-                observations=sum(r[4] for r in rows),revisions=sum(r[5] for r in rows),
-                splits=sum(r[6] for r in rows),rows=rows)
+    return {'counts': [[col.count(1),col.count(0),col.count(-1)] for col in list(zip(*rows))[:4]],
+                'observations': sum(r[4] for r in rows),'revisions': sum(r[5] for r in rows),
+                'splits': sum(r[6] for r in rows),'rows': rows}
 
 
 if __name__=='__main__':
@@ -212,6 +214,6 @@ if __name__=='__main__':
         data=dict(zip(names,pool.map(worker,names)))
     for k,v in data.items():
         print(k,v['counts'],v['observations'],v['revisions'],v['splits'])
-    Path(__file__).with_suffix('.json').write_text(json.dumps(dict(
-        fields=['old169','initial25','random_matched','adaptive','queries','revisions','splits'],
-        counts=['perfect','wrong','no_model'],held=len(HELD),data=data)))
+    Path(__file__).with_suffix('.json').write_text(json.dumps({
+        'fields': ['old169','initial25','random_matched','adaptive','queries','revisions','splits'],
+        'counts': ['perfect','wrong','no_model'],'held': len(HELD),'data': data}))

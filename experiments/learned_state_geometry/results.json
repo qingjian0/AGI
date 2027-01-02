@@ -1,0 +1,4772 @@
+[
+  {
+    "seed": 1511,
+    "mode": "joint",
+    "updates": 360,
+    "episodes": 17280,
+    "endpoint_queries": 34560,
+    "parameters": 17440,
+    "train_sha256": "980987a957db8073da3f716ba48267bea87cb89648eb824a031bdb0b06d908bb",
+    "test_sha256": "c8c4496253656e03efbe6e29a100a66e8da0530fba3cf831a13b69389eb73d81",
+    "loss_first": 2.573115833600362,
+    "loss_last": 2.2564234336217246,
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 78,
+            "pairs": 6,
+            "distinct_pairs": 2,
+            "distinct_total": 230,
+            "novel_correct": 78,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.3270654678344727
+          },
+          "factorized": {
+            "correct": 74,
+            "pairs": 8,
+            "distinct_pairs": 0,
+            "distinct_total": 230,
+            "novel_correct": 74,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.4361629486083984
+          },
+          "path": {
+            "correct": 74,
+            "pairs": 8,
+            "distinct_pairs": 0,
+            "distinct_total": 230,
+            "novel_correct": 74,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.4361629486083984
+          }
+        },
+        "analytic_correct": 488,
+        "analytic_coverage": 488
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 155,
+            "pairs": 47,
+            "distinct_pairs": 1,
+            "distinct_total": 156,
+            "novel_correct": 26,
+            "novel_total": 144,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.1781818866729736
+          },
+          "factorized": {
+            "correct": 144,
+            "pairs": 43,
+            "distinct_pairs": 0,
+            "distinct_total": 156,
+            "novel_correct": 22,
+            "novel_total": 144,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.248525857925415
+          },
+          "path": {
+            "correct": 78,
+            "pairs": 16,
+            "distinct_pairs": 0,
+            "distinct_total": 156,
+            "novel_correct": 13,
+            "novel_total": 144,
+            "accepted": 177,
+            "wrong_accepted": 131,
+            "nll": 6.938563346862793
+          }
+        },
+        "analytic_correct": 474,
+        "analytic_coverage": 474
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 150,
+            "pairs": 59,
+            "distinct_pairs": 0,
+            "distinct_total": 110,
+            "novel_correct": 8,
+            "novel_total": 41,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2130658626556396
+          },
+          "factorized": {
+            "correct": 146,
+            "pairs": 57,
+            "distinct_pairs": 0,
+            "distinct_total": 110,
+            "novel_correct": 8,
+            "novel_total": 41,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.252526044845581
+          },
+          "path": {
+            "correct": 78,
+            "pairs": 27,
+            "distinct_pairs": 0,
+            "distinct_total": 110,
+            "novel_correct": 2,
+            "novel_total": 41,
+            "accepted": 164,
+            "wrong_accepted": 114,
+            "nll": 6.3300275802612305
+          }
+        },
+        "analytic_correct": 472,
+        "analytic_coverage": 472
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 135,
+            "pairs": 57,
+            "distinct_pairs": 0,
+            "distinct_total": 107,
+            "novel_correct": 1,
+            "novel_total": 13,
+            "accepted": 6,
+            "wrong_accepted": 0,
+            "nll": 2.1846232414245605
+          },
+          "factorized": {
+            "correct": 136,
+            "pairs": 57,
+            "distinct_pairs": 0,
+            "distinct_total": 107,
+            "novel_correct": 1,
+            "novel_total": 13,
+            "accepted": 6,
+            "wrong_accepted": 0,
+            "nll": 2.244534492492676
+          },
+          "path": {
+            "correct": 97,
+            "pairs": 39,
+            "distinct_pairs": 1,
+            "distinct_total": 107,
+            "novel_correct": 2,
+            "novel_total": 13,
+            "accepted": 204,
+            "wrong_accepted": 149,
+            "nll": 7.491575241088867
+          }
+        },
+        "analytic_correct": 486,
+        "analytic_coverage": 486
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 95,
+            "pairs": 12,
+            "distinct_pairs": 1,
+            "distinct_total": 206,
+            "novel_correct": 95,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.1100564002990723
+          },
+          "factorized": {
+            "correct": 91,
+            "pairs": 13,
+            "distinct_pairs": 1,
+            "distinct_total": 206,
+            "novel_correct": 91,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.3008458614349365
+          },
+          "path": {
+            "correct": 91,
+            "pairs": 13,
+            "distinct_pairs": 1,
+            "distinct_total": 206,
+            "novel_correct": 91,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.3008458614349365
+          }
+        },
+        "analytic_correct": 486,
+        "analytic_coverage": 486
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 216,
+            "pairs": 81,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 35,
+            "novel_total": 159,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 1.745553970336914
+          },
+          "factorized": {
+            "correct": 212,
+            "pairs": 81,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 37,
+            "novel_total": 159,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 1.8339992761611938
+          },
+          "path": {
+            "correct": 147,
+            "pairs": 53,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 40,
+            "novel_total": 159,
+            "accepted": 176,
+            "wrong_accepted": 101,
+            "nll": 5.601414680480957
+          }
+        },
+        "analytic_correct": 466,
+        "analytic_coverage": 466
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 220,
+            "pairs": 95,
+            "distinct_pairs": 0,
+            "distinct_total": 60,
+            "novel_correct": 5,
+            "novel_total": 42,
+            "accepted": 6,
+            "wrong_accepted": 0,
+            "nll": 1.7046692371368408
+          },
+          "factorized": {
+            "correct": 218,
+            "pairs": 94,
+            "distinct_pairs": 0,
+            "distinct_total": 60,
+            "novel_correct": 7,
+            "novel_total": 42,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 1.8082915544509888
+          },
+          "path": {
+            "correct": 142,
+            "pairs": 62,
+            "distinct_pairs": 1,
+            "distinct_total": 60,
+            "novel_correct": 10,
+            "novel_total": 42,
+            "accepted": 196,
+            "wrong_accepted": 112,
+            "nll": 5.932171821594238
+          }
+        },
+        "analytic_correct": 472,
+        "analytic_coverage": 472
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 226,
+            "pairs": 107,
+            "distinct_pairs": 0,
+            "distinct_total": 26,
+            "novel_correct": 4,
+            "novel_total": 23,
+            "accepted": 8,
+            "wrong_accepted": 0,
+            "nll": 1.652086853981018
+          },
+          "factorized": {
+            "correct": 227,
+            "pairs": 108,
+            "distinct_pairs": 0,
+            "distinct_total": 26,
+            "novel_correct": 4,
+            "novel_total": 23,
+            "accepted": 8,
+            "wrong_accepted": 0,
+            "nll": 1.7834141254425049
+          },
+          "path": {
+            "correct": 117,
+            "pairs": 54,
+            "distinct_pairs": 0,
+            "distinct_total": 26,
+            "novel_correct": 1,
+            "novel_total": 23,
+            "accepted": 187,
+            "wrong_accepted": 105,
+            "nll": 5.77892541885376
+          }
+        },
+        "analytic_correct": 464,
+        "analytic_coverage": 464
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 31,
+            "pairs": 3,
+            "distinct_pairs": 1,
+            "distinct_total": 223,
+            "novel_correct": 31,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.762146472930908
+          },
+          "factorized": {
+            "correct": 33,
+            "pairs": 2,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 33,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.873771905899048
+          },
+          "path": {
+            "correct": 33,
+            "pairs": 2,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 33,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.873771905899048
+          }
+        },
+        "analytic_correct": 278,
+        "analytic_coverage": 278
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 145,
+            "pairs": 44,
+            "distinct_pairs": 0,
+            "distinct_total": 154,
+            "novel_correct": 19,
+            "novel_total": 129,
+            "accepted": 4,
+            "wrong_accepted": 2,
+            "nll": 2.4050300121307373
+          },
+          "factorized": {
+            "correct": 136,
+            "pairs": 40,
+            "distinct_pairs": 0,
+            "distinct_total": 154,
+            "novel_correct": 15,
+            "novel_total": 129,
+            "accepted": 6,
+            "wrong_accepted": 2,
+            "nll": 2.4866838455200195
+          },
+          "path": {
+            "correct": 73,
+            "pairs": 18,
+            "distinct_pairs": 1,
+            "distinct_total": 154,
+            "novel_correct": 12,
+            "novel_total": 129,
+            "accepted": 175,
+            "wrong_accepted": 134,
+            "nll": 7.278743743896484
+          }
+        },
+        "analytic_correct": 158,
+        "analytic_coverage": 158
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 134,
+            "pairs": 50,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 3,
+            "novel_total": 31,
+            "accepted": 4,
+            "wrong_accepted": 1,
+            "nll": 2.4431118965148926
+          },
+          "factorized": {
+            "correct": 133,
+            "pairs": 49,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 3,
+            "novel_total": 31,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.495537042617798
+          },
+          "path": {
+            "correct": 49,
+            "pairs": 16,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 4,
+            "novel_total": 31,
+            "accepted": 173,
+            "wrong_accepted": 144,
+            "nll": 7.72900390625
+          }
+        },
+        "analytic_correct": 144,
+        "analytic_coverage": 144
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 167,
+            "pairs": 68,
+            "distinct_pairs": 0,
+            "distinct_total": 62,
+            "novel_correct": 1,
+            "novel_total": 15,
+            "accepted": 4,
+            "wrong_accepted": 1,
+            "nll": 2.2779388427734375
+          },
+          "factorized": {
+            "correct": 163,
+            "pairs": 67,
+            "distinct_pairs": 0,
+            "distinct_total": 62,
+            "novel_correct": 2,
+            "novel_total": 15,
+            "accepted": 4,
+            "wrong_accepted": 1,
+            "nll": 2.3186535835266113
+          },
+          "path": {
+            "correct": 54,
+            "pairs": 21,
+            "distinct_pairs": 0,
+            "distinct_total": 62,
+            "novel_correct": 0,
+            "novel_total": 15,
+            "accepted": 189,
+            "wrong_accepted": 149,
+            "nll": 7.770496368408203
+          }
+        },
+        "analytic_correct": 136,
+        "analytic_coverage": 136
+      }
+    ]
+  },
+  {
+    "seed": 1511,
+    "mode": "factorized",
+    "updates": 360,
+    "episodes": 17280,
+    "endpoint_queries": 34560,
+    "parameters": 17440,
+    "train_sha256": "980987a957db8073da3f716ba48267bea87cb89648eb824a031bdb0b06d908bb",
+    "test_sha256": "c8c4496253656e03efbe6e29a100a66e8da0530fba3cf831a13b69389eb73d81",
+    "loss_first": 2.5590742429097495,
+    "loss_last": 2.324822282791138,
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 60,
+            "pairs": 5,
+            "distinct_pairs": 1,
+            "distinct_total": 230,
+            "novel_correct": 60,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.43442702293396
+          },
+          "factorized": {
+            "correct": 79,
+            "pairs": 7,
+            "distinct_pairs": 2,
+            "distinct_total": 230,
+            "novel_correct": 79,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.406165838241577
+          },
+          "path": {
+            "correct": 79,
+            "pairs": 7,
+            "distinct_pairs": 2,
+            "distinct_total": 230,
+            "novel_correct": 79,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.406165838241577
+          }
+        },
+        "analytic_correct": 488,
+        "analytic_coverage": 488
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 149,
+            "pairs": 43,
+            "distinct_pairs": 0,
+            "distinct_total": 156,
+            "novel_correct": 21,
+            "novel_total": 144,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.280919313430786
+          },
+          "factorized": {
+            "correct": 155,
+            "pairs": 47,
+            "distinct_pairs": 1,
+            "distinct_total": 156,
+            "novel_correct": 27,
+            "novel_total": 144,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.2564070224761963
+          },
+          "path": {
+            "correct": 82,
+            "pairs": 27,
+            "distinct_pairs": 1,
+            "distinct_total": 156,
+            "novel_correct": 19,
+            "novel_total": 144,
+            "accepted": 172,
+            "wrong_accepted": 125,
+            "nll": 6.739999294281006
+          }
+        },
+        "analytic_correct": 474,
+        "analytic_coverage": 474
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 142,
+            "pairs": 55,
+            "distinct_pairs": 0,
+            "distinct_total": 110,
+            "novel_correct": 6,
+            "novel_total": 41,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.3002190589904785
+          },
+          "factorized": {
+            "correct": 143,
+            "pairs": 55,
+            "distinct_pairs": 0,
+            "distinct_total": 110,
+            "novel_correct": 6,
+            "novel_total": 41,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.2754297256469727
+          },
+          "path": {
+            "correct": 87,
+            "pairs": 31,
+            "distinct_pairs": 0,
+            "distinct_total": 110,
+            "novel_correct": 4,
+            "novel_total": 41,
+            "accepted": 185,
+            "wrong_accepted": 128,
+            "nll": 6.812896251678467
+          }
+        },
+        "analytic_correct": 472,
+        "analytic_coverage": 472
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 134,
+            "pairs": 56,
+            "distinct_pairs": 0,
+            "distinct_total": 107,
+            "novel_correct": 1,
+            "novel_total": 13,
+            "accepted": 8,
+            "wrong_accepted": 0,
+            "nll": 2.265726327896118
+          },
+          "factorized": {
+            "correct": 132,
+            "pairs": 54,
+            "distinct_pairs": 0,
+            "distinct_total": 107,
+            "novel_correct": 1,
+            "novel_total": 13,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.2432100772857666
+          },
+          "path": {
+            "correct": 78,
+            "pairs": 26,
+            "distinct_pairs": 0,
+            "distinct_total": 107,
+            "novel_correct": 0,
+            "novel_total": 13,
+            "accepted": 195,
+            "wrong_accepted": 146,
+            "nll": 7.423854827880859
+          }
+        },
+        "analytic_correct": 486,
+        "analytic_coverage": 486
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 65,
+            "pairs": 9,
+            "distinct_pairs": 0,
+            "distinct_total": 206,
+            "novel_correct": 65,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.322444200515747
+          },
+          "factorized": {
+            "correct": 73,
+            "pairs": 12,
+            "distinct_pairs": 1,
+            "distinct_total": 206,
+            "novel_correct": 73,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2805607318878174
+          },
+          "path": {
+            "correct": 73,
+            "pairs": 12,
+            "distinct_pairs": 1,
+            "distinct_total": 206,
+            "novel_correct": 73,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2805607318878174
+          }
+        },
+        "analytic_correct": 486,
+        "analytic_coverage": 486
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 202,
+            "pairs": 79,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 36,
+            "novel_total": 159,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 1.8382633924484253
+          },
+          "factorized": {
+            "correct": 217,
+            "pairs": 84,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 41,
+            "novel_total": 159,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 1.8204270601272583
+          },
+          "path": {
+            "correct": 135,
+            "pairs": 44,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 39,
+            "novel_total": 159,
+            "accepted": 179,
+            "wrong_accepted": 103,
+            "nll": 5.644157409667969
+          }
+        },
+        "analytic_correct": 466,
+        "analytic_coverage": 466
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 220,
+            "pairs": 94,
+            "distinct_pairs": 0,
+            "distinct_total": 60,
+            "novel_correct": 6,
+            "novel_total": 42,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 1.8073761463165283
+          },
+          "factorized": {
+            "correct": 212,
+            "pairs": 91,
+            "distinct_pairs": 0,
+            "distinct_total": 60,
+            "novel_correct": 4,
+            "novel_total": 42,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 1.795957326889038
+          },
+          "path": {
+            "correct": 135,
+            "pairs": 59,
+            "distinct_pairs": 0,
+            "distinct_total": 60,
+            "novel_correct": 8,
+            "novel_total": 42,
+            "accepted": 176,
+            "wrong_accepted": 95,
+            "nll": 5.343042373657227
+          }
+        },
+        "analytic_correct": 472,
+        "analytic_coverage": 472
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 230,
+            "pairs": 109,
+            "distinct_pairs": 0,
+            "distinct_total": 26,
+            "novel_correct": 3,
+            "novel_total": 23,
+            "accepted": 8,
+            "wrong_accepted": 0,
+            "nll": 1.8113329410552979
+          },
+          "factorized": {
+            "correct": 233,
+            "pairs": 111,
+            "distinct_pairs": 0,
+            "distinct_total": 26,
+            "novel_correct": 3,
+            "novel_total": 23,
+            "accepted": 8,
+            "wrong_accepted": 0,
+            "nll": 1.7714563608169556
+          },
+          "path": {
+            "correct": 139,
+            "pairs": 67,
+            "distinct_pairs": 0,
+            "distinct_total": 26,
+            "novel_correct": 2,
+            "novel_total": 23,
+            "accepted": 186,
+            "wrong_accepted": 91,
+            "nll": 5.169364929199219
+          }
+        },
+        "analytic_correct": 464,
+        "analytic_coverage": 464
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 37,
+            "pairs": 2,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 37,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.914243459701538
+          },
+          "factorized": {
+            "correct": 42,
+            "pairs": 4,
+            "distinct_pairs": 1,
+            "distinct_total": 223,
+            "novel_correct": 42,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.8920559883117676
+          },
+          "path": {
+            "correct": 42,
+            "pairs": 4,
+            "distinct_pairs": 1,
+            "distinct_total": 223,
+            "novel_correct": 42,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.8920559883117676
+          }
+        },
+        "analytic_correct": 278,
+        "analytic_coverage": 278
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 130,
+            "pairs": 38,
+            "distinct_pairs": 0,
+            "distinct_total": 154,
+            "novel_correct": 17,
+            "novel_total": 129,
+            "accepted": 6,
+            "wrong_accepted": 2,
+            "nll": 2.5313243865966797
+          },
+          "factorized": {
+            "correct": 125,
+            "pairs": 35,
+            "distinct_pairs": 0,
+            "distinct_total": 154,
+            "novel_correct": 14,
+            "novel_total": 129,
+            "accepted": 6,
+            "wrong_accepted": 2,
+            "nll": 2.5196495056152344
+          },
+          "path": {
+            "correct": 62,
+            "pairs": 16,
+            "distinct_pairs": 1,
+            "distinct_total": 154,
+            "novel_correct": 8,
+            "novel_total": 129,
+            "accepted": 174,
+            "wrong_accepted": 135,
+            "nll": 7.369976043701172
+          }
+        },
+        "analytic_correct": 158,
+        "analytic_coverage": 158
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 138,
+            "pairs": 52,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 2,
+            "novel_total": 31,
+            "accepted": 4,
+            "wrong_accepted": 2,
+            "nll": 2.5153117179870605
+          },
+          "factorized": {
+            "correct": 129,
+            "pairs": 48,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 2,
+            "novel_total": 31,
+            "accepted": 4,
+            "wrong_accepted": 2,
+            "nll": 2.5163753032684326
+          },
+          "path": {
+            "correct": 65,
+            "pairs": 22,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 1,
+            "novel_total": 31,
+            "accepted": 152,
+            "wrong_accepted": 111,
+            "nll": 6.517010688781738
+          }
+        },
+        "analytic_correct": 144,
+        "analytic_coverage": 144
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 164,
+            "pairs": 68,
+            "distinct_pairs": 0,
+            "distinct_total": 62,
+            "novel_correct": 2,
+            "novel_total": 15,
+            "accepted": 8,
+            "wrong_accepted": 1,
+            "nll": 2.3461809158325195
+          },
+          "factorized": {
+            "correct": 172,
+            "pairs": 72,
+            "distinct_pairs": 0,
+            "distinct_total": 62,
+            "novel_correct": 2,
+            "novel_total": 15,
+            "accepted": 6,
+            "wrong_accepted": 1,
+            "nll": 2.3439972400665283
+          },
+          "path": {
+            "correct": 73,
+            "pairs": 28,
+            "distinct_pairs": 0,
+            "distinct_total": 62,
+            "novel_correct": 1,
+            "novel_total": 15,
+            "accepted": 187,
+            "wrong_accepted": 149,
+            "nll": 7.759767055511475
+          }
+        },
+        "analytic_correct": 136,
+        "analytic_coverage": 136
+      }
+    ]
+  },
+  {
+    "seed": 1511,
+    "mode": "path",
+    "updates": 360,
+    "episodes": 17280,
+    "endpoint_queries": 34560,
+    "parameters": 17440,
+    "train_sha256": "980987a957db8073da3f716ba48267bea87cb89648eb824a031bdb0b06d908bb",
+    "test_sha256": "c8c4496253656e03efbe6e29a100a66e8da0530fba3cf831a13b69389eb73d81",
+    "loss_first": 6.300329192479452,
+    "loss_last": 5.327380728721619,
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 68,
+            "pairs": 5,
+            "distinct_pairs": 0,
+            "distinct_total": 230,
+            "novel_correct": 68,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.4132742881774902
+          },
+          "factorized": {
+            "correct": 74,
+            "pairs": 9,
+            "distinct_pairs": 1,
+            "distinct_total": 230,
+            "novel_correct": 74,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.40828013420105
+          },
+          "path": {
+            "correct": 74,
+            "pairs": 9,
+            "distinct_pairs": 1,
+            "distinct_total": 230,
+            "novel_correct": 74,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.40828013420105
+          }
+        },
+        "analytic_correct": 488,
+        "analytic_coverage": 488
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 147,
+            "pairs": 45,
+            "distinct_pairs": 0,
+            "distinct_total": 156,
+            "novel_correct": 30,
+            "novel_total": 144,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.2337262630462646
+          },
+          "factorized": {
+            "correct": 146,
+            "pairs": 44,
+            "distinct_pairs": 0,
+            "distinct_total": 156,
+            "novel_correct": 27,
+            "novel_total": 144,
+            "accepted": 3,
+            "wrong_accepted": 0,
+            "nll": 2.230447769165039
+          },
+          "path": {
+            "correct": 97,
+            "pairs": 30,
+            "distinct_pairs": 0,
+            "distinct_total": 156,
+            "novel_correct": 24,
+            "novel_total": 144,
+            "accepted": 159,
+            "wrong_accepted": 101,
+            "nll": 5.821816444396973
+          }
+        },
+        "analytic_correct": 474,
+        "analytic_coverage": 474
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 138,
+            "pairs": 55,
+            "distinct_pairs": 0,
+            "distinct_total": 110,
+            "novel_correct": 6,
+            "novel_total": 41,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.255615472793579
+          },
+          "factorized": {
+            "correct": 138,
+            "pairs": 53,
+            "distinct_pairs": 0,
+            "distinct_total": 110,
+            "novel_correct": 5,
+            "novel_total": 41,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2407376766204834
+          },
+          "path": {
+            "correct": 75,
+            "pairs": 26,
+            "distinct_pairs": 0,
+            "distinct_total": 110,
+            "novel_correct": 6,
+            "novel_total": 41,
+            "accepted": 168,
+            "wrong_accepted": 117,
+            "nll": 6.41313362121582
+          }
+        },
+        "analytic_correct": 472,
+        "analytic_coverage": 472
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 135,
+            "pairs": 57,
+            "distinct_pairs": 0,
+            "distinct_total": 107,
+            "novel_correct": 1,
+            "novel_total": 13,
+            "accepted": 10,
+            "wrong_accepted": 0,
+            "nll": 2.2309491634368896
+          },
+          "factorized": {
+            "correct": 131,
+            "pairs": 55,
+            "distinct_pairs": 0,
+            "distinct_total": 107,
+            "novel_correct": 1,
+            "novel_total": 13,
+            "accepted": 6,
+            "wrong_accepted": 0,
+            "nll": 2.2297866344451904
+          },
+          "path": {
+            "correct": 91,
+            "pairs": 35,
+            "distinct_pairs": 0,
+            "distinct_total": 107,
+            "novel_correct": 4,
+            "novel_total": 13,
+            "accepted": 204,
+            "wrong_accepted": 151,
+            "nll": 7.5547990798950195
+          }
+        },
+        "analytic_correct": 486,
+        "analytic_coverage": 486
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 78,
+            "pairs": 9,
+            "distinct_pairs": 1,
+            "distinct_total": 206,
+            "novel_correct": 78,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.3119049072265625
+          },
+          "factorized": {
+            "correct": 73,
+            "pairs": 8,
+            "distinct_pairs": 0,
+            "distinct_total": 206,
+            "novel_correct": 73,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.29577898979187
+          },
+          "path": {
+            "correct": 73,
+            "pairs": 8,
+            "distinct_pairs": 0,
+            "distinct_total": 206,
+            "novel_correct": 73,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.29577898979187
+          }
+        },
+        "analytic_correct": 486,
+        "analytic_coverage": 486
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 196,
+            "pairs": 77,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 29,
+            "novel_total": 159,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 1.824210286140442
+          },
+          "factorized": {
+            "correct": 199,
+            "pairs": 76,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 29,
+            "novel_total": 159,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 1.818212628364563
+          },
+          "path": {
+            "correct": 121,
+            "pairs": 38,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 32,
+            "novel_total": 159,
+            "accepted": 160,
+            "wrong_accepted": 100,
+            "nll": 5.5861005783081055
+          }
+        },
+        "analytic_correct": 466,
+        "analytic_coverage": 466
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 224,
+            "pairs": 95,
+            "distinct_pairs": 0,
+            "distinct_total": 60,
+            "novel_correct": 7,
+            "novel_total": 42,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 1.801977276802063
+          },
+          "factorized": {
+            "correct": 221,
+            "pairs": 95,
+            "distinct_pairs": 0,
+            "distinct_total": 60,
+            "novel_correct": 5,
+            "novel_total": 42,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 1.7950668334960938
+          },
+          "path": {
+            "correct": 132,
+            "pairs": 55,
+            "distinct_pairs": 0,
+            "distinct_total": 60,
+            "novel_correct": 3,
+            "novel_total": 42,
+            "accepted": 183,
+            "wrong_accepted": 96,
+            "nll": 5.3468017578125
+          }
+        },
+        "analytic_correct": 472,
+        "analytic_coverage": 472
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 227,
+            "pairs": 107,
+            "distinct_pairs": 0,
+            "distinct_total": 26,
+            "novel_correct": 8,
+            "novel_total": 23,
+            "accepted": 8,
+            "wrong_accepted": 0,
+            "nll": 1.7772552967071533
+          },
+          "factorized": {
+            "correct": 230,
+            "pairs": 109,
+            "distinct_pairs": 0,
+            "distinct_total": 26,
+            "novel_correct": 6,
+            "novel_total": 23,
+            "accepted": 8,
+            "wrong_accepted": 0,
+            "nll": 1.7622392177581787
+          },
+          "path": {
+            "correct": 135,
+            "pairs": 63,
+            "distinct_pairs": 0,
+            "distinct_total": 26,
+            "novel_correct": 3,
+            "novel_total": 23,
+            "accepted": 196,
+            "wrong_accepted": 111,
+            "nll": 5.891053199768066
+          }
+        },
+        "analytic_correct": 464,
+        "analytic_coverage": 464
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 29,
+            "pairs": 1,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 29,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.876250982284546
+          },
+          "factorized": {
+            "correct": 35,
+            "pairs": 3,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 35,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.8647241592407227
+          },
+          "path": {
+            "correct": 35,
+            "pairs": 3,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 35,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.8647241592407227
+          }
+        },
+        "analytic_correct": 278,
+        "analytic_coverage": 278
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 123,
+            "pairs": 35,
+            "distinct_pairs": 0,
+            "distinct_total": 154,
+            "novel_correct": 16,
+            "novel_total": 129,
+            "accepted": 6,
+            "wrong_accepted": 2,
+            "nll": 2.482982873916626
+          },
+          "factorized": {
+            "correct": 130,
+            "pairs": 36,
+            "distinct_pairs": 0,
+            "distinct_total": 154,
+            "novel_correct": 18,
+            "novel_total": 129,
+            "accepted": 4,
+            "wrong_accepted": 1,
+            "nll": 2.4892446994781494
+          },
+          "path": {
+            "correct": 71,
+            "pairs": 16,
+            "distinct_pairs": 0,
+            "distinct_total": 154,
+            "novel_correct": 7,
+            "novel_total": 129,
+            "accepted": 170,
+            "wrong_accepted": 133,
+            "nll": 7.257653713226318
+          }
+        },
+        "analytic_correct": 158,
+        "analytic_coverage": 158
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 121,
+            "pairs": 45,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 4,
+            "novel_total": 31,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.544673442840576
+          },
+          "factorized": {
+            "correct": 126,
+            "pairs": 47,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 4,
+            "novel_total": 31,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.5456080436706543
+          },
+          "path": {
+            "correct": 41,
+            "pairs": 14,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 3,
+            "novel_total": 31,
+            "accepted": 153,
+            "wrong_accepted": 126,
+            "nll": 7.1339826583862305
+          }
+        },
+        "analytic_correct": 144,
+        "analytic_coverage": 144
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 167,
+            "pairs": 68,
+            "distinct_pairs": 0,
+            "distinct_total": 62,
+            "novel_correct": 2,
+            "novel_total": 15,
+            "accepted": 6,
+            "wrong_accepted": 1,
+            "nll": 2.3455796241760254
+          },
+          "factorized": {
+            "correct": 176,
+            "pairs": 72,
+            "distinct_pairs": 0,
+            "distinct_total": 62,
+            "novel_correct": 2,
+            "novel_total": 15,
+            "accepted": 6,
+            "wrong_accepted": 1,
+            "nll": 2.334829330444336
+          },
+          "path": {
+            "correct": 65,
+            "pairs": 24,
+            "distinct_pairs": 0,
+            "distinct_total": 62,
+            "novel_correct": 0,
+            "novel_total": 15,
+            "accepted": 175,
+            "wrong_accepted": 129,
+            "nll": 7.0534772872924805
+          }
+        },
+        "analytic_correct": 136,
+        "analytic_coverage": 136
+      }
+    ]
+  },
+  {
+    "seed": 1523,
+    "mode": "joint",
+    "updates": 360,
+    "episodes": 17280,
+    "endpoint_queries": 34560,
+    "parameters": 17440,
+    "train_sha256": "1c208f43a7aaf1a9f823670fda51e6f5766a419d096c14e851a3229bde3e06ac",
+    "test_sha256": "f759cea98a3d703eea034e02e111336932e7badb981d4c9dab6325333c4b2b3e",
+    "loss_first": 2.5671072880427044,
+    "loss_last": 2.293177584807078,
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 60,
+            "pairs": 3,
+            "distinct_pairs": 1,
+            "distinct_total": 231,
+            "novel_correct": 60,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.4667115211486816
+          },
+          "factorized": {
+            "correct": 59,
+            "pairs": 3,
+            "distinct_pairs": 0,
+            "distinct_total": 231,
+            "novel_correct": 59,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.5048229694366455
+          },
+          "path": {
+            "correct": 59,
+            "pairs": 3,
+            "distinct_pairs": 0,
+            "distinct_total": 231,
+            "novel_correct": 59,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.5048229694366455
+          }
+        },
+        "analytic_correct": 490,
+        "analytic_coverage": 490
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 139,
+            "pairs": 43,
+            "distinct_pairs": 0,
+            "distinct_total": 151,
+            "novel_correct": 21,
+            "novel_total": 139,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.184950828552246
+          },
+          "factorized": {
+            "correct": 138,
+            "pairs": 44,
+            "distinct_pairs": 0,
+            "distinct_total": 151,
+            "novel_correct": 23,
+            "novel_total": 139,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.212674140930176
+          },
+          "path": {
+            "correct": 110,
+            "pairs": 36,
+            "distinct_pairs": 1,
+            "distinct_total": 151,
+            "novel_correct": 27,
+            "novel_total": 139,
+            "accepted": 197,
+            "wrong_accepted": 149,
+            "nll": 7.514730453491211
+          }
+        },
+        "analytic_correct": 484,
+        "analytic_coverage": 484
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 122,
+            "pairs": 46,
+            "distinct_pairs": 0,
+            "distinct_total": 115,
+            "novel_correct": 8,
+            "novel_total": 47,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.265214681625366
+          },
+          "factorized": {
+            "correct": 117,
+            "pairs": 45,
+            "distinct_pairs": 0,
+            "distinct_total": 115,
+            "novel_correct": 9,
+            "novel_total": 47,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.297589063644409
+          },
+          "path": {
+            "correct": 72,
+            "pairs": 24,
+            "distinct_pairs": 0,
+            "distinct_total": 115,
+            "novel_correct": 8,
+            "novel_total": 47,
+            "accepted": 181,
+            "wrong_accepted": 150,
+            "nll": 7.682631969451904
+          }
+        },
+        "analytic_correct": 490,
+        "analytic_coverage": 490
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 132,
+            "pairs": 54,
+            "distinct_pairs": 0,
+            "distinct_total": 85,
+            "novel_correct": 1,
+            "novel_total": 9,
+            "accepted": 6,
+            "wrong_accepted": 0,
+            "nll": 2.2301340103149414
+          },
+          "factorized": {
+            "correct": 139,
+            "pairs": 56,
+            "distinct_pairs": 0,
+            "distinct_total": 85,
+            "novel_correct": 1,
+            "novel_total": 9,
+            "accepted": 6,
+            "wrong_accepted": 0,
+            "nll": 2.2460062503814697
+          },
+          "path": {
+            "correct": 104,
+            "pairs": 38,
+            "distinct_pairs": 0,
+            "distinct_total": 85,
+            "novel_correct": 0,
+            "novel_total": 9,
+            "accepted": 184,
+            "wrong_accepted": 124,
+            "nll": 6.595109939575195
+          }
+        },
+        "analytic_correct": 488,
+        "analytic_coverage": 488
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 80,
+            "pairs": 4,
+            "distinct_pairs": 1,
+            "distinct_total": 223,
+            "novel_correct": 80,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2321126461029053
+          },
+          "factorized": {
+            "correct": 68,
+            "pairs": 4,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 68,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.3396880626678467
+          },
+          "path": {
+            "correct": 68,
+            "pairs": 4,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 68,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.3396880626678467
+          }
+        },
+        "analytic_correct": 498,
+        "analytic_coverage": 498
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 211,
+            "pairs": 75,
+            "distinct_pairs": 0,
+            "distinct_total": 100,
+            "novel_correct": 34,
+            "novel_total": 138,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 1.7374013662338257
+          },
+          "factorized": {
+            "correct": 211,
+            "pairs": 73,
+            "distinct_pairs": 0,
+            "distinct_total": 100,
+            "novel_correct": 33,
+            "novel_total": 138,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 1.7920869588851929
+          },
+          "path": {
+            "correct": 147,
+            "pairs": 51,
+            "distinct_pairs": 1,
+            "distinct_total": 100,
+            "novel_correct": 40,
+            "novel_total": 138,
+            "accepted": 198,
+            "wrong_accepted": 107,
+            "nll": 5.750187873840332
+          }
+        },
+        "analytic_correct": 488,
+        "analytic_coverage": 488
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 202,
+            "pairs": 85,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 7,
+            "novel_total": 49,
+            "accepted": 6,
+            "wrong_accepted": 0,
+            "nll": 1.8349543809890747
+          },
+          "factorized": {
+            "correct": 194,
+            "pairs": 82,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 7,
+            "novel_total": 49,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 1.886697769165039
+          },
+          "path": {
+            "correct": 143,
+            "pairs": 59,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 6,
+            "novel_total": 49,
+            "accepted": 196,
+            "wrong_accepted": 105,
+            "nll": 5.7030720710754395
+          }
+        },
+        "analytic_correct": 474,
+        "analytic_coverage": 474
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 236,
+            "pairs": 111,
+            "distinct_pairs": 0,
+            "distinct_total": 33,
+            "novel_correct": 5,
+            "novel_total": 15,
+            "accepted": 14,
+            "wrong_accepted": 0,
+            "nll": 1.6792457103729248
+          },
+          "factorized": {
+            "correct": 232,
+            "pairs": 109,
+            "distinct_pairs": 0,
+            "distinct_total": 33,
+            "novel_correct": 4,
+            "novel_total": 15,
+            "accepted": 12,
+            "wrong_accepted": 0,
+            "nll": 1.737781047821045
+          },
+          "path": {
+            "correct": 127,
+            "pairs": 57,
+            "distinct_pairs": 0,
+            "distinct_total": 33,
+            "novel_correct": 0,
+            "novel_total": 15,
+            "accepted": 175,
+            "wrong_accepted": 99,
+            "nll": 5.467838287353516
+          }
+        },
+        "analytic_correct": 478,
+        "analytic_coverage": 478
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 38,
+            "pairs": 2,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 38,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.9677395820617676
+          },
+          "factorized": {
+            "correct": 37,
+            "pairs": 2,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 37,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.9785079956054688
+          },
+          "path": {
+            "correct": 37,
+            "pairs": 2,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 37,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.9785079956054688
+          }
+        },
+        "analytic_correct": 260,
+        "analytic_coverage": 260
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 133,
+            "pairs": 37,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 12,
+            "novel_total": 120,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.586577892303467
+          },
+          "factorized": {
+            "correct": 133,
+            "pairs": 34,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 11,
+            "novel_total": 120,
+            "accepted": 1,
+            "wrong_accepted": 1,
+            "nll": 2.6135241985321045
+          },
+          "path": {
+            "correct": 82,
+            "pairs": 19,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 8,
+            "novel_total": 120,
+            "accepted": 196,
+            "wrong_accepted": 145,
+            "nll": 7.620530605316162
+          }
+        },
+        "analytic_correct": 170,
+        "analytic_coverage": 170
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 118,
+            "pairs": 39,
+            "distinct_pairs": 0,
+            "distinct_total": 99,
+            "novel_correct": 6,
+            "novel_total": 42,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.5738463401794434
+          },
+          "factorized": {
+            "correct": 113,
+            "pairs": 37,
+            "distinct_pairs": 0,
+            "distinct_total": 99,
+            "novel_correct": 4,
+            "novel_total": 42,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.6126699447631836
+          },
+          "path": {
+            "correct": 65,
+            "pairs": 20,
+            "distinct_pairs": 0,
+            "distinct_total": 99,
+            "novel_correct": 6,
+            "novel_total": 42,
+            "accepted": 170,
+            "wrong_accepted": 129,
+            "nll": 7.174456596374512
+          }
+        },
+        "analytic_correct": 118,
+        "analytic_coverage": 118
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 146,
+            "pairs": 62,
+            "distinct_pairs": 0,
+            "distinct_total": 54,
+            "novel_correct": 2,
+            "novel_total": 13,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.476508855819702
+          },
+          "factorized": {
+            "correct": 150,
+            "pairs": 64,
+            "distinct_pairs": 0,
+            "distinct_total": 54,
+            "novel_correct": 2,
+            "novel_total": 13,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.520521879196167
+          },
+          "path": {
+            "correct": 91,
+            "pairs": 37,
+            "distinct_pairs": 0,
+            "distinct_total": 54,
+            "novel_correct": 2,
+            "novel_total": 13,
+            "accepted": 168,
+            "wrong_accepted": 109,
+            "nll": 6.30202054977417
+          }
+        },
+        "analytic_correct": 156,
+        "analytic_coverage": 156
+      }
+    ]
+  },
+  {
+    "seed": 1523,
+    "mode": "factorized",
+    "updates": 360,
+    "episodes": 17280,
+    "endpoint_queries": 34560,
+    "parameters": 17440,
+    "train_sha256": "1c208f43a7aaf1a9f823670fda51e6f5766a419d096c14e851a3229bde3e06ac",
+    "test_sha256": "f759cea98a3d703eea034e02e111336932e7badb981d4c9dab6325333c4b2b3e",
+    "loss_first": 2.5503450632095337,
+    "loss_last": 2.3051604509353636,
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 69,
+            "pairs": 7,
+            "distinct_pairs": 0,
+            "distinct_total": 231,
+            "novel_correct": 69,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.530771493911743
+          },
+          "factorized": {
+            "correct": 68,
+            "pairs": 6,
+            "distinct_pairs": 0,
+            "distinct_total": 231,
+            "novel_correct": 68,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.4900729656219482
+          },
+          "path": {
+            "correct": 68,
+            "pairs": 6,
+            "distinct_pairs": 0,
+            "distinct_total": 231,
+            "novel_correct": 68,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.4900729656219482
+          }
+        },
+        "analytic_correct": 490,
+        "analytic_coverage": 490
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 140,
+            "pairs": 42,
+            "distinct_pairs": 0,
+            "distinct_total": 151,
+            "novel_correct": 21,
+            "novel_total": 139,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.234792709350586
+          },
+          "factorized": {
+            "correct": 143,
+            "pairs": 46,
+            "distinct_pairs": 0,
+            "distinct_total": 151,
+            "novel_correct": 22,
+            "novel_total": 139,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.207418203353882
+          },
+          "path": {
+            "correct": 117,
+            "pairs": 32,
+            "distinct_pairs": 0,
+            "distinct_total": 151,
+            "novel_correct": 30,
+            "novel_total": 139,
+            "accepted": 198,
+            "wrong_accepted": 143,
+            "nll": 7.257784843444824
+          }
+        },
+        "analytic_correct": 484,
+        "analytic_coverage": 484
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 112,
+            "pairs": 43,
+            "distinct_pairs": 0,
+            "distinct_total": 115,
+            "novel_correct": 3,
+            "novel_total": 47,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.324939250946045
+          },
+          "factorized": {
+            "correct": 121,
+            "pairs": 45,
+            "distinct_pairs": 0,
+            "distinct_total": 115,
+            "novel_correct": 6,
+            "novel_total": 47,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2745258808135986
+          },
+          "path": {
+            "correct": 86,
+            "pairs": 30,
+            "distinct_pairs": 0,
+            "distinct_total": 115,
+            "novel_correct": 10,
+            "novel_total": 47,
+            "accepted": 184,
+            "wrong_accepted": 139,
+            "nll": 7.196317195892334
+          }
+        },
+        "analytic_correct": 490,
+        "analytic_coverage": 490
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 130,
+            "pairs": 54,
+            "distinct_pairs": 0,
+            "distinct_total": 85,
+            "novel_correct": 1,
+            "novel_total": 9,
+            "accepted": 6,
+            "wrong_accepted": 0,
+            "nll": 2.239330291748047
+          },
+          "factorized": {
+            "correct": 143,
+            "pairs": 59,
+            "distinct_pairs": 0,
+            "distinct_total": 85,
+            "novel_correct": 3,
+            "novel_total": 9,
+            "accepted": 8,
+            "wrong_accepted": 0,
+            "nll": 2.217197895050049
+          },
+          "path": {
+            "correct": 105,
+            "pairs": 42,
+            "distinct_pairs": 0,
+            "distinct_total": 85,
+            "novel_correct": 1,
+            "novel_total": 9,
+            "accepted": 187,
+            "wrong_accepted": 129,
+            "nll": 6.787102222442627
+          }
+        },
+        "analytic_correct": 488,
+        "analytic_coverage": 488
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 72,
+            "pairs": 9,
+            "distinct_pairs": 1,
+            "distinct_total": 223,
+            "novel_correct": 72,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.3721275329589844
+          },
+          "factorized": {
+            "correct": 76,
+            "pairs": 12,
+            "distinct_pairs": 1,
+            "distinct_total": 223,
+            "novel_correct": 76,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.305816650390625
+          },
+          "path": {
+            "correct": 76,
+            "pairs": 12,
+            "distinct_pairs": 1,
+            "distinct_total": 223,
+            "novel_correct": 76,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.305816650390625
+          }
+        },
+        "analytic_correct": 498,
+        "analytic_coverage": 498
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 199,
+            "pairs": 72,
+            "distinct_pairs": 0,
+            "distinct_total": 100,
+            "novel_correct": 34,
+            "novel_total": 138,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 1.831439733505249
+          },
+          "factorized": {
+            "correct": 202,
+            "pairs": 72,
+            "distinct_pairs": 0,
+            "distinct_total": 100,
+            "novel_correct": 31,
+            "novel_total": 138,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 1.7825472354888916
+          },
+          "path": {
+            "correct": 116,
+            "pairs": 36,
+            "distinct_pairs": 1,
+            "distinct_total": 100,
+            "novel_correct": 30,
+            "novel_total": 138,
+            "accepted": 181,
+            "wrong_accepted": 103,
+            "nll": 5.662958145141602
+          }
+        },
+        "analytic_correct": 488,
+        "analytic_coverage": 488
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 219,
+            "pairs": 93,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 13,
+            "novel_total": 49,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 1.8824005126953125
+          },
+          "factorized": {
+            "correct": 201,
+            "pairs": 85,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 8,
+            "novel_total": 49,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 1.8509467840194702
+          },
+          "path": {
+            "correct": 143,
+            "pairs": 60,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 13,
+            "novel_total": 49,
+            "accepted": 197,
+            "wrong_accepted": 110,
+            "nll": 5.822756767272949
+          }
+        },
+        "analytic_correct": 474,
+        "analytic_coverage": 474
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 220,
+            "pairs": 102,
+            "distinct_pairs": 0,
+            "distinct_total": 33,
+            "novel_correct": 6,
+            "novel_total": 15,
+            "accepted": 14,
+            "wrong_accepted": 2,
+            "nll": 1.7382140159606934
+          },
+          "factorized": {
+            "correct": 250,
+            "pairs": 118,
+            "distinct_pairs": 0,
+            "distinct_total": 33,
+            "novel_correct": 6,
+            "novel_total": 15,
+            "accepted": 12,
+            "wrong_accepted": 0,
+            "nll": 1.7043894529342651
+          },
+          "path": {
+            "correct": 146,
+            "pairs": 67,
+            "distinct_pairs": 0,
+            "distinct_total": 33,
+            "novel_correct": 1,
+            "novel_total": 15,
+            "accepted": 193,
+            "wrong_accepted": 104,
+            "nll": 5.577878952026367
+          }
+        },
+        "analytic_correct": 478,
+        "analytic_coverage": 478
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 30,
+            "pairs": 3,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 30,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 3.020704507827759
+          },
+          "factorized": {
+            "correct": 25,
+            "pairs": 1,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 25,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.982407808303833
+          },
+          "path": {
+            "correct": 25,
+            "pairs": 1,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 25,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.982407808303833
+          }
+        },
+        "analytic_correct": 260,
+        "analytic_coverage": 260
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 142,
+            "pairs": 38,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 11,
+            "novel_total": 120,
+            "accepted": 4,
+            "wrong_accepted": 2,
+            "nll": 2.663256883621216
+          },
+          "factorized": {
+            "correct": 142,
+            "pairs": 36,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 10,
+            "novel_total": 120,
+            "accepted": 4,
+            "wrong_accepted": 2,
+            "nll": 2.6659421920776367
+          },
+          "path": {
+            "correct": 81,
+            "pairs": 21,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 8,
+            "novel_total": 120,
+            "accepted": 181,
+            "wrong_accepted": 129,
+            "nll": 7.052812099456787
+          }
+        },
+        "analytic_correct": 170,
+        "analytic_coverage": 170
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 112,
+            "pairs": 37,
+            "distinct_pairs": 0,
+            "distinct_total": 99,
+            "novel_correct": 2,
+            "novel_total": 42,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.6739470958709717
+          },
+          "factorized": {
+            "correct": 115,
+            "pairs": 38,
+            "distinct_pairs": 0,
+            "distinct_total": 99,
+            "novel_correct": 4,
+            "novel_total": 42,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.6557981967926025
+          },
+          "path": {
+            "correct": 73,
+            "pairs": 21,
+            "distinct_pairs": 0,
+            "distinct_total": 99,
+            "novel_correct": 4,
+            "novel_total": 42,
+            "accepted": 172,
+            "wrong_accepted": 130,
+            "nll": 7.189875602722168
+          }
+        },
+        "analytic_correct": 118,
+        "analytic_coverage": 118
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 135,
+            "pairs": 58,
+            "distinct_pairs": 0,
+            "distinct_total": 54,
+            "novel_correct": 2,
+            "novel_total": 13,
+            "accepted": 6,
+            "wrong_accepted": 0,
+            "nll": 2.5835068225860596
+          },
+          "factorized": {
+            "correct": 144,
+            "pairs": 62,
+            "distinct_pairs": 0,
+            "distinct_total": 54,
+            "novel_correct": 2,
+            "novel_total": 13,
+            "accepted": 5,
+            "wrong_accepted": 0,
+            "nll": 2.553034543991089
+          },
+          "path": {
+            "correct": 67,
+            "pairs": 26,
+            "distinct_pairs": 0,
+            "distinct_total": 54,
+            "novel_correct": 2,
+            "novel_total": 13,
+            "accepted": 188,
+            "wrong_accepted": 146,
+            "nll": 7.7043046951293945
+          }
+        },
+        "analytic_correct": 156,
+        "analytic_coverage": 156
+      }
+    ]
+  },
+  {
+    "seed": 1523,
+    "mode": "path",
+    "updates": 360,
+    "episodes": 17280,
+    "endpoint_queries": 34560,
+    "parameters": 17440,
+    "train_sha256": "1c208f43a7aaf1a9f823670fda51e6f5766a419d096c14e851a3229bde3e06ac",
+    "test_sha256": "f759cea98a3d703eea034e02e111336932e7badb981d4c9dab6325333c4b2b3e",
+    "loss_first": 5.98913820584615,
+    "loss_last": 5.5562339146931965,
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 62,
+            "pairs": 6,
+            "distinct_pairs": 0,
+            "distinct_total": 231,
+            "novel_correct": 62,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.492276191711426
+          },
+          "factorized": {
+            "correct": 74,
+            "pairs": 8,
+            "distinct_pairs": 2,
+            "distinct_total": 231,
+            "novel_correct": 74,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.482012987136841
+          },
+          "path": {
+            "correct": 74,
+            "pairs": 8,
+            "distinct_pairs": 2,
+            "distinct_total": 231,
+            "novel_correct": 74,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.482012987136841
+          }
+        },
+        "analytic_correct": 490,
+        "analytic_coverage": 490
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 142,
+            "pairs": 45,
+            "distinct_pairs": 0,
+            "distinct_total": 151,
+            "novel_correct": 23,
+            "novel_total": 139,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.2219746112823486
+          },
+          "factorized": {
+            "correct": 141,
+            "pairs": 45,
+            "distinct_pairs": 0,
+            "distinct_total": 151,
+            "novel_correct": 23,
+            "novel_total": 139,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.2154619693756104
+          },
+          "path": {
+            "correct": 93,
+            "pairs": 25,
+            "distinct_pairs": 0,
+            "distinct_total": 151,
+            "novel_correct": 27,
+            "novel_total": 139,
+            "accepted": 205,
+            "wrong_accepted": 151,
+            "nll": 7.570620059967041
+          }
+        },
+        "analytic_correct": 484,
+        "analytic_coverage": 484
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 128,
+            "pairs": 48,
+            "distinct_pairs": 0,
+            "distinct_total": 115,
+            "novel_correct": 7,
+            "novel_total": 47,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2764711380004883
+          },
+          "factorized": {
+            "correct": 132,
+            "pairs": 50,
+            "distinct_pairs": 0,
+            "distinct_total": 115,
+            "novel_correct": 7,
+            "novel_total": 47,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.259821653366089
+          },
+          "path": {
+            "correct": 74,
+            "pairs": 25,
+            "distinct_pairs": 0,
+            "distinct_total": 115,
+            "novel_correct": 8,
+            "novel_total": 47,
+            "accepted": 198,
+            "wrong_accepted": 152,
+            "nll": 7.68431282043457
+          }
+        },
+        "analytic_correct": 490,
+        "analytic_coverage": 490
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 140,
+            "pairs": 59,
+            "distinct_pairs": 0,
+            "distinct_total": 85,
+            "novel_correct": 3,
+            "novel_total": 9,
+            "accepted": 8,
+            "wrong_accepted": 0,
+            "nll": 2.222062110900879
+          },
+          "factorized": {
+            "correct": 144,
+            "pairs": 60,
+            "distinct_pairs": 0,
+            "distinct_total": 85,
+            "novel_correct": 3,
+            "novel_total": 9,
+            "accepted": 8,
+            "wrong_accepted": 0,
+            "nll": 2.213192939758301
+          },
+          "path": {
+            "correct": 114,
+            "pairs": 45,
+            "distinct_pairs": 0,
+            "distinct_total": 85,
+            "novel_correct": 4,
+            "novel_total": 9,
+            "accepted": 193,
+            "wrong_accepted": 126,
+            "nll": 6.64003324508667
+          }
+        },
+        "analytic_correct": 488,
+        "analytic_coverage": 488
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 75,
+            "pairs": 6,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 75,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.320833206176758
+          },
+          "factorized": {
+            "correct": 83,
+            "pairs": 10,
+            "distinct_pairs": 1,
+            "distinct_total": 223,
+            "novel_correct": 83,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.3017029762268066
+          },
+          "path": {
+            "correct": 83,
+            "pairs": 10,
+            "distinct_pairs": 1,
+            "distinct_total": 223,
+            "novel_correct": 83,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.3017029762268066
+          }
+        },
+        "analytic_correct": 498,
+        "analytic_coverage": 498
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 206,
+            "pairs": 72,
+            "distinct_pairs": 0,
+            "distinct_total": 100,
+            "novel_correct": 33,
+            "novel_total": 138,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 1.7824875116348267
+          },
+          "factorized": {
+            "correct": 208,
+            "pairs": 73,
+            "distinct_pairs": 0,
+            "distinct_total": 100,
+            "novel_correct": 33,
+            "novel_total": 138,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 1.773666501045227
+          },
+          "path": {
+            "correct": 114,
+            "pairs": 35,
+            "distinct_pairs": 0,
+            "distinct_total": 100,
+            "novel_correct": 30,
+            "novel_total": 138,
+            "accepted": 191,
+            "wrong_accepted": 118,
+            "nll": 6.1794562339782715
+          }
+        },
+        "analytic_correct": 488,
+        "analytic_coverage": 488
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 196,
+            "pairs": 84,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 6,
+            "novel_total": 49,
+            "accepted": 7,
+            "wrong_accepted": 0,
+            "nll": 1.8667793273925781
+          },
+          "factorized": {
+            "correct": 192,
+            "pairs": 81,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 8,
+            "novel_total": 49,
+            "accepted": 6,
+            "wrong_accepted": 0,
+            "nll": 1.8571053743362427
+          },
+          "path": {
+            "correct": 119,
+            "pairs": 50,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 5,
+            "novel_total": 49,
+            "accepted": 188,
+            "wrong_accepted": 116,
+            "nll": 6.107883930206299
+          }
+        },
+        "analytic_correct": 474,
+        "analytic_coverage": 474
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 229,
+            "pairs": 108,
+            "distinct_pairs": 0,
+            "distinct_total": 33,
+            "novel_correct": 6,
+            "novel_total": 15,
+            "accepted": 12,
+            "wrong_accepted": 0,
+            "nll": 1.7279517650604248
+          },
+          "factorized": {
+            "correct": 232,
+            "pairs": 109,
+            "distinct_pairs": 0,
+            "distinct_total": 33,
+            "novel_correct": 6,
+            "novel_total": 15,
+            "accepted": 14,
+            "wrong_accepted": 0,
+            "nll": 1.717099905014038
+          },
+          "path": {
+            "correct": 118,
+            "pairs": 53,
+            "distinct_pairs": 0,
+            "distinct_total": 33,
+            "novel_correct": 2,
+            "novel_total": 15,
+            "accepted": 187,
+            "wrong_accepted": 117,
+            "nll": 6.1389079093933105
+          }
+        },
+        "analytic_correct": 478,
+        "analytic_coverage": 478
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 27,
+            "pairs": 1,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 27,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.9060559272766113
+          },
+          "factorized": {
+            "correct": 32,
+            "pairs": 3,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 32,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.8949906826019287
+          },
+          "path": {
+            "correct": 32,
+            "pairs": 3,
+            "distinct_pairs": 0,
+            "distinct_total": 223,
+            "novel_correct": 32,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.8949906826019287
+          }
+        },
+        "analytic_correct": 260,
+        "analytic_coverage": 260
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 134,
+            "pairs": 33,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 9,
+            "novel_total": 120,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.6020519733428955
+          },
+          "factorized": {
+            "correct": 136,
+            "pairs": 35,
+            "distinct_pairs": 1,
+            "distinct_total": 159,
+            "novel_correct": 10,
+            "novel_total": 120,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.598621368408203
+          },
+          "path": {
+            "correct": 57,
+            "pairs": 11,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 7,
+            "novel_total": 120,
+            "accepted": 165,
+            "wrong_accepted": 134,
+            "nll": 7.337841987609863
+          }
+        },
+        "analytic_correct": 170,
+        "analytic_coverage": 170
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 117,
+            "pairs": 39,
+            "distinct_pairs": 0,
+            "distinct_total": 99,
+            "novel_correct": 4,
+            "novel_total": 42,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.587723970413208
+          },
+          "factorized": {
+            "correct": 123,
+            "pairs": 42,
+            "distinct_pairs": 0,
+            "distinct_total": 99,
+            "novel_correct": 3,
+            "novel_total": 42,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.5871670246124268
+          },
+          "path": {
+            "correct": 74,
+            "pairs": 25,
+            "distinct_pairs": 0,
+            "distinct_total": 99,
+            "novel_correct": 10,
+            "novel_total": 42,
+            "accepted": 166,
+            "wrong_accepted": 126,
+            "nll": 6.954155921936035
+          }
+        },
+        "analytic_correct": 118,
+        "analytic_coverage": 118
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 141,
+            "pairs": 60,
+            "distinct_pairs": 0,
+            "distinct_total": 54,
+            "novel_correct": 2,
+            "novel_total": 13,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.5437371730804443
+          },
+          "factorized": {
+            "correct": 139,
+            "pairs": 60,
+            "distinct_pairs": 0,
+            "distinct_total": 54,
+            "novel_correct": 2,
+            "novel_total": 13,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.532278299331665
+          },
+          "path": {
+            "correct": 57,
+            "pairs": 24,
+            "distinct_pairs": 0,
+            "distinct_total": 54,
+            "novel_correct": 0,
+            "novel_total": 13,
+            "accepted": 195,
+            "wrong_accepted": 153,
+            "nll": 7.963556289672852
+          }
+        },
+        "analytic_correct": 156,
+        "analytic_coverage": 156
+      }
+    ]
+  },
+  {
+    "seed": 1531,
+    "mode": "joint",
+    "updates": 360,
+    "episodes": 17280,
+    "endpoint_queries": 34560,
+    "parameters": 17440,
+    "train_sha256": "9eb9daeb6822eba4fb2d4c78ca6acee4598b05096a23816a2ca536b124b9e209",
+    "test_sha256": "c6df81c886bbaadb655e0554614939a36ecbef75d44157d1034df15c2c05e2d5",
+    "loss_first": 2.5608065207799275,
+    "loss_last": 2.225860337416331,
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 71,
+            "pairs": 8,
+            "distinct_pairs": 1,
+            "distinct_total": 227,
+            "novel_correct": 71,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.331434488296509
+          },
+          "factorized": {
+            "correct": 68,
+            "pairs": 7,
+            "distinct_pairs": 0,
+            "distinct_total": 227,
+            "novel_correct": 68,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.4350390434265137
+          },
+          "path": {
+            "correct": 68,
+            "pairs": 7,
+            "distinct_pairs": 0,
+            "distinct_total": 227,
+            "novel_correct": 68,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.4350390434265137
+          }
+        },
+        "analytic_correct": 496,
+        "analytic_coverage": 496
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 135,
+            "pairs": 40,
+            "distinct_pairs": 0,
+            "distinct_total": 164,
+            "novel_correct": 17,
+            "novel_total": 146,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.2127010822296143
+          },
+          "factorized": {
+            "correct": 131,
+            "pairs": 40,
+            "distinct_pairs": 0,
+            "distinct_total": 164,
+            "novel_correct": 17,
+            "novel_total": 146,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.2641422748565674
+          },
+          "path": {
+            "correct": 111,
+            "pairs": 28,
+            "distinct_pairs": 1,
+            "distinct_total": 164,
+            "novel_correct": 19,
+            "novel_total": 146,
+            "accepted": 186,
+            "wrong_accepted": 117,
+            "nll": 6.3248724937438965
+          }
+        },
+        "analytic_correct": 480,
+        "analytic_coverage": 480
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 153,
+            "pairs": 59,
+            "distinct_pairs": 0,
+            "distinct_total": 114,
+            "novel_correct": 4,
+            "novel_total": 35,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.141611099243164
+          },
+          "factorized": {
+            "correct": 149,
+            "pairs": 56,
+            "distinct_pairs": 0,
+            "distinct_total": 114,
+            "novel_correct": 4,
+            "novel_total": 35,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.2105953693389893
+          },
+          "path": {
+            "correct": 84,
+            "pairs": 31,
+            "distinct_pairs": 0,
+            "distinct_total": 114,
+            "novel_correct": 0,
+            "novel_total": 35,
+            "accepted": 180,
+            "wrong_accepted": 128,
+            "nll": 6.784572601318359
+          }
+        },
+        "analytic_correct": 470,
+        "analytic_coverage": 470
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 133,
+            "pairs": 55,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 4,
+            "novel_total": 14,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.2084805965423584
+          },
+          "factorized": {
+            "correct": 126,
+            "pairs": 53,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 4,
+            "novel_total": 14,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.2622170448303223
+          },
+          "path": {
+            "correct": 77,
+            "pairs": 29,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 6,
+            "novel_total": 14,
+            "accepted": 146,
+            "wrong_accepted": 111,
+            "nll": 6.243655204772949
+          }
+        },
+        "analytic_correct": 458,
+        "analytic_coverage": 458
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 73,
+            "pairs": 7,
+            "distinct_pairs": 2,
+            "distinct_total": 219,
+            "novel_correct": 73,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.155407428741455
+          },
+          "factorized": {
+            "correct": 79,
+            "pairs": 9,
+            "distinct_pairs": 0,
+            "distinct_total": 219,
+            "novel_correct": 79,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.291965961456299
+          },
+          "path": {
+            "correct": 79,
+            "pairs": 9,
+            "distinct_pairs": 0,
+            "distinct_total": 219,
+            "novel_correct": 79,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.291965961456299
+          }
+        },
+        "analytic_correct": 490,
+        "analytic_coverage": 490
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 199,
+            "pairs": 70,
+            "distinct_pairs": 0,
+            "distinct_total": 111,
+            "novel_correct": 37,
+            "novel_total": 157,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 1.7994309663772583
+          },
+          "factorized": {
+            "correct": 190,
+            "pairs": 65,
+            "distinct_pairs": 0,
+            "distinct_total": 111,
+            "novel_correct": 33,
+            "novel_total": 157,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 1.9112175703048706
+          },
+          "path": {
+            "correct": 105,
+            "pairs": 29,
+            "distinct_pairs": 0,
+            "distinct_total": 111,
+            "novel_correct": 26,
+            "novel_total": 157,
+            "accepted": 167,
+            "wrong_accepted": 106,
+            "nll": 5.884705066680908
+          }
+        },
+        "analytic_correct": 478,
+        "analytic_coverage": 478
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 235,
+            "pairs": 101,
+            "distinct_pairs": 0,
+            "distinct_total": 49,
+            "novel_correct": 7,
+            "novel_total": 42,
+            "accepted": 12,
+            "wrong_accepted": 0,
+            "nll": 1.632188320159912
+          },
+          "factorized": {
+            "correct": 223,
+            "pairs": 96,
+            "distinct_pairs": 0,
+            "distinct_total": 49,
+            "novel_correct": 6,
+            "novel_total": 42,
+            "accepted": 10,
+            "wrong_accepted": 0,
+            "nll": 1.73481023311615
+          },
+          "path": {
+            "correct": 149,
+            "pairs": 63,
+            "distinct_pairs": 0,
+            "distinct_total": 49,
+            "novel_correct": 17,
+            "novel_total": 42,
+            "accepted": 204,
+            "wrong_accepted": 103,
+            "nll": 5.536888122558594
+          }
+        },
+        "analytic_correct": 474,
+        "analytic_coverage": 474
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 210,
+            "pairs": 96,
+            "distinct_pairs": 0,
+            "distinct_total": 42,
+            "novel_correct": 7,
+            "novel_total": 24,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 1.7000274658203125
+          },
+          "factorized": {
+            "correct": 203,
+            "pairs": 92,
+            "distinct_pairs": 0,
+            "distinct_total": 42,
+            "novel_correct": 3,
+            "novel_total": 24,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 1.8179482221603394
+          },
+          "path": {
+            "correct": 132,
+            "pairs": 59,
+            "distinct_pairs": 0,
+            "distinct_total": 42,
+            "novel_correct": 6,
+            "novel_total": 24,
+            "accepted": 189,
+            "wrong_accepted": 109,
+            "nll": 5.86973237991333
+          }
+        },
+        "analytic_correct": 472,
+        "analytic_coverage": 472
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 22,
+            "pairs": 1,
+            "distinct_pairs": 1,
+            "distinct_total": 233,
+            "novel_correct": 22,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.8293333053588867
+          },
+          "factorized": {
+            "correct": 25,
+            "pairs": 0,
+            "distinct_pairs": 0,
+            "distinct_total": 233,
+            "novel_correct": 25,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.881471872329712
+          },
+          "path": {
+            "correct": 25,
+            "pairs": 0,
+            "distinct_pairs": 0,
+            "distinct_total": 233,
+            "novel_correct": 25,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.881471872329712
+          }
+        },
+        "analytic_correct": 270,
+        "analytic_coverage": 270
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 130,
+            "pairs": 35,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 15,
+            "novel_total": 133,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.4467434883117676
+          },
+          "factorized": {
+            "correct": 134,
+            "pairs": 38,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 12,
+            "novel_total": 133,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.461951971054077
+          },
+          "path": {
+            "correct": 56,
+            "pairs": 12,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 10,
+            "novel_total": 133,
+            "accepted": 179,
+            "wrong_accepted": 140,
+            "nll": 7.4897966384887695
+          }
+        },
+        "analytic_correct": 216,
+        "analytic_coverage": 216
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 141,
+            "pairs": 54,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 4,
+            "novel_total": 37,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.3883466720581055
+          },
+          "factorized": {
+            "correct": 138,
+            "pairs": 53,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 4,
+            "novel_total": 37,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.450648546218872
+          },
+          "path": {
+            "correct": 50,
+            "pairs": 17,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 2,
+            "novel_total": 37,
+            "accepted": 187,
+            "wrong_accepted": 158,
+            "nll": 8.177255630493164
+          }
+        },
+        "analytic_correct": 166,
+        "analytic_coverage": 166
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "n": 512,
+        "primary": "joint",
+        "metrics": {
+          "joint": {
+            "correct": 145,
+            "pairs": 60,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 2,
+            "novel_total": 5,
+            "accepted": 2,
+            "wrong_accepted": 1,
+            "nll": 2.3724398612976074
+          },
+          "factorized": {
+            "correct": 135,
+            "pairs": 56,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 2,
+            "novel_total": 5,
+            "accepted": 2,
+            "wrong_accepted": 1,
+            "nll": 2.42372465133667
+          },
+          "path": {
+            "correct": 47,
+            "pairs": 17,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 0,
+            "novel_total": 5,
+            "accepted": 170,
+            "wrong_accepted": 146,
+            "nll": 7.769586563110352
+          }
+        },
+        "analytic_correct": 150,
+        "analytic_coverage": 150
+      }
+    ]
+  },
+  {
+    "seed": 1531,
+    "mode": "factorized",
+    "updates": 360,
+    "episodes": 17280,
+    "endpoint_queries": 34560,
+    "parameters": 17440,
+    "train_sha256": "9eb9daeb6822eba4fb2d4c78ca6acee4598b05096a23816a2ca536b124b9e209",
+    "test_sha256": "c6df81c886bbaadb655e0554614939a36ecbef75d44157d1034df15c2c05e2d5",
+    "loss_first": 2.5456870873769124,
+    "loss_last": 2.3055120706558228,
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 73,
+            "pairs": 8,
+            "distinct_pairs": 2,
+            "distinct_total": 227,
+            "novel_correct": 73,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.472486972808838
+          },
+          "factorized": {
+            "correct": 70,
+            "pairs": 7,
+            "distinct_pairs": 0,
+            "distinct_total": 227,
+            "novel_correct": 70,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.449960947036743
+          },
+          "path": {
+            "correct": 70,
+            "pairs": 7,
+            "distinct_pairs": 0,
+            "distinct_total": 227,
+            "novel_correct": 70,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.449960947036743
+          }
+        },
+        "analytic_correct": 496,
+        "analytic_coverage": 496
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 125,
+            "pairs": 37,
+            "distinct_pairs": 0,
+            "distinct_total": 164,
+            "novel_correct": 15,
+            "novel_total": 146,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.278655767440796
+          },
+          "factorized": {
+            "correct": 127,
+            "pairs": 38,
+            "distinct_pairs": 0,
+            "distinct_total": 164,
+            "novel_correct": 15,
+            "novel_total": 146,
+            "accepted": 1,
+            "wrong_accepted": 0,
+            "nll": 2.262803077697754
+          },
+          "path": {
+            "correct": 93,
+            "pairs": 25,
+            "distinct_pairs": 2,
+            "distinct_total": 164,
+            "novel_correct": 19,
+            "novel_total": 146,
+            "accepted": 185,
+            "wrong_accepted": 128,
+            "nll": 6.7556471824646
+          }
+        },
+        "analytic_correct": 480,
+        "analytic_coverage": 480
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 137,
+            "pairs": 51,
+            "distinct_pairs": 0,
+            "distinct_total": 114,
+            "novel_correct": 6,
+            "novel_total": 35,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.2192060947418213
+          },
+          "factorized": {
+            "correct": 143,
+            "pairs": 52,
+            "distinct_pairs": 0,
+            "distinct_total": 114,
+            "novel_correct": 5,
+            "novel_total": 35,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.207674980163574
+          },
+          "path": {
+            "correct": 95,
+            "pairs": 33,
+            "distinct_pairs": 0,
+            "distinct_total": 114,
+            "novel_correct": 4,
+            "novel_total": 35,
+            "accepted": 185,
+            "wrong_accepted": 132,
+            "nll": 6.888251304626465
+          }
+        },
+        "analytic_correct": 470,
+        "analytic_coverage": 470
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 122,
+            "pairs": 51,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 2,
+            "novel_total": 14,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.2623062133789062
+          },
+          "factorized": {
+            "correct": 129,
+            "pairs": 55,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 4,
+            "novel_total": 14,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.2484045028686523
+          },
+          "path": {
+            "correct": 77,
+            "pairs": 29,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 3,
+            "novel_total": 14,
+            "accepted": 157,
+            "wrong_accepted": 120,
+            "nll": 6.535611152648926
+          }
+        },
+        "analytic_correct": 458,
+        "analytic_coverage": 458
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 64,
+            "pairs": 6,
+            "distinct_pairs": 0,
+            "distinct_total": 219,
+            "novel_correct": 64,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2980990409851074
+          },
+          "factorized": {
+            "correct": 69,
+            "pairs": 8,
+            "distinct_pairs": 1,
+            "distinct_total": 219,
+            "novel_correct": 69,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2698376178741455
+          },
+          "path": {
+            "correct": 69,
+            "pairs": 8,
+            "distinct_pairs": 1,
+            "distinct_total": 219,
+            "novel_correct": 69,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2698376178741455
+          }
+        },
+        "analytic_correct": 490,
+        "analytic_coverage": 490
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 188,
+            "pairs": 63,
+            "distinct_pairs": 0,
+            "distinct_total": 111,
+            "novel_correct": 39,
+            "novel_total": 157,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 1.8953560590744019
+          },
+          "factorized": {
+            "correct": 194,
+            "pairs": 67,
+            "distinct_pairs": 0,
+            "distinct_total": 111,
+            "novel_correct": 37,
+            "novel_total": 157,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 1.8903019428253174
+          },
+          "path": {
+            "correct": 110,
+            "pairs": 37,
+            "distinct_pairs": 0,
+            "distinct_total": 111,
+            "novel_correct": 39,
+            "novel_total": 157,
+            "accepted": 127,
+            "wrong_accepted": 79,
+            "nll": 4.948151588439941
+          }
+        },
+        "analytic_correct": 478,
+        "analytic_coverage": 478
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 213,
+            "pairs": 91,
+            "distinct_pairs": 0,
+            "distinct_total": 49,
+            "novel_correct": 6,
+            "novel_total": 42,
+            "accepted": 10,
+            "wrong_accepted": 0,
+            "nll": 1.7452737092971802
+          },
+          "factorized": {
+            "correct": 208,
+            "pairs": 88,
+            "distinct_pairs": 0,
+            "distinct_total": 49,
+            "novel_correct": 5,
+            "novel_total": 42,
+            "accepted": 8,
+            "wrong_accepted": 0,
+            "nll": 1.7508572340011597
+          },
+          "path": {
+            "correct": 141,
+            "pairs": 62,
+            "distinct_pairs": 0,
+            "distinct_total": 49,
+            "novel_correct": 10,
+            "novel_total": 42,
+            "accepted": 202,
+            "wrong_accepted": 109,
+            "nll": 5.825987339019775
+          }
+        },
+        "analytic_correct": 474,
+        "analytic_coverage": 474
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 201,
+            "pairs": 89,
+            "distinct_pairs": 0,
+            "distinct_total": 42,
+            "novel_correct": 4,
+            "novel_total": 24,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 1.8030786514282227
+          },
+          "factorized": {
+            "correct": 199,
+            "pairs": 89,
+            "distinct_pairs": 0,
+            "distinct_total": 42,
+            "novel_correct": 4,
+            "novel_total": 24,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 1.8155142068862915
+          },
+          "path": {
+            "correct": 135,
+            "pairs": 60,
+            "distinct_pairs": 0,
+            "distinct_total": 42,
+            "novel_correct": 5,
+            "novel_total": 24,
+            "accepted": 160,
+            "wrong_accepted": 91,
+            "nll": 5.270482540130615
+          }
+        },
+        "analytic_correct": 472,
+        "analytic_coverage": 472
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 26,
+            "pairs": 0,
+            "distinct_pairs": 0,
+            "distinct_total": 233,
+            "novel_correct": 26,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.937736749649048
+          },
+          "factorized": {
+            "correct": 21,
+            "pairs": 0,
+            "distinct_pairs": 0,
+            "distinct_total": 233,
+            "novel_correct": 21,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.9183812141418457
+          },
+          "path": {
+            "correct": 21,
+            "pairs": 0,
+            "distinct_pairs": 0,
+            "distinct_total": 233,
+            "novel_correct": 21,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.9183812141418457
+          }
+        },
+        "analytic_correct": 270,
+        "analytic_coverage": 270
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 135,
+            "pairs": 36,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 13,
+            "novel_total": 133,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.521005392074585
+          },
+          "factorized": {
+            "correct": 133,
+            "pairs": 36,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 12,
+            "novel_total": 133,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.5114002227783203
+          },
+          "path": {
+            "correct": 60,
+            "pairs": 14,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 5,
+            "novel_total": 133,
+            "accepted": 162,
+            "wrong_accepted": 121,
+            "nll": 6.893910884857178
+          }
+        },
+        "analytic_correct": 216,
+        "analytic_coverage": 216
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 140,
+            "pairs": 53,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 3,
+            "novel_total": 37,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.5045900344848633
+          },
+          "factorized": {
+            "correct": 141,
+            "pairs": 56,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 4,
+            "novel_total": 37,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.4852774143218994
+          },
+          "path": {
+            "correct": 57,
+            "pairs": 19,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 1,
+            "novel_total": 37,
+            "accepted": 183,
+            "wrong_accepted": 144,
+            "nll": 7.670306205749512
+          }
+        },
+        "analytic_correct": 166,
+        "analytic_coverage": 166
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "n": 512,
+        "primary": "factorized",
+        "metrics": {
+          "joint": {
+            "correct": 129,
+            "pairs": 53,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 2,
+            "novel_total": 5,
+            "accepted": 2,
+            "wrong_accepted": 1,
+            "nll": 2.4890871047973633
+          },
+          "factorized": {
+            "correct": 138,
+            "pairs": 58,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 2,
+            "novel_total": 5,
+            "accepted": 2,
+            "wrong_accepted": 1,
+            "nll": 2.476710796356201
+          },
+          "path": {
+            "correct": 56,
+            "pairs": 23,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 2,
+            "novel_total": 5,
+            "accepted": 167,
+            "wrong_accepted": 136,
+            "nll": 7.385872840881348
+          }
+        },
+        "analytic_correct": 150,
+        "analytic_coverage": 150
+      }
+    ]
+  },
+  {
+    "seed": 1531,
+    "mode": "path",
+    "updates": 360,
+    "episodes": 17280,
+    "endpoint_queries": 34560,
+    "parameters": 17440,
+    "train_sha256": "9eb9daeb6822eba4fb2d4c78ca6acee4598b05096a23816a2ca536b124b9e209",
+    "test_sha256": "c6df81c886bbaadb655e0554614939a36ecbef75d44157d1034df15c2c05e2d5",
+    "loss_first": 6.015960844357808,
+    "loss_last": 5.475887735684712,
+    "panels": [
+      {
+        "family": "seen",
+        "depth": 1,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 68,
+            "pairs": 9,
+            "distinct_pairs": 2,
+            "distinct_total": 227,
+            "novel_correct": 68,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.419869899749756
+          },
+          "factorized": {
+            "correct": 76,
+            "pairs": 6,
+            "distinct_pairs": 1,
+            "distinct_total": 227,
+            "novel_correct": 76,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.411325693130493
+          },
+          "path": {
+            "correct": 76,
+            "pairs": 6,
+            "distinct_pairs": 1,
+            "distinct_total": 227,
+            "novel_correct": 76,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.411325693130493
+          }
+        },
+        "analytic_correct": 496,
+        "analytic_coverage": 496
+      },
+      {
+        "family": "seen",
+        "depth": 4,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 124,
+            "pairs": 38,
+            "distinct_pairs": 0,
+            "distinct_total": 164,
+            "novel_correct": 15,
+            "novel_total": 146,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.2540829181671143
+          },
+          "factorized": {
+            "correct": 127,
+            "pairs": 38,
+            "distinct_pairs": 0,
+            "distinct_total": 164,
+            "novel_correct": 16,
+            "novel_total": 146,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.246859073638916
+          },
+          "path": {
+            "correct": 102,
+            "pairs": 26,
+            "distinct_pairs": 1,
+            "distinct_total": 164,
+            "novel_correct": 28,
+            "novel_total": 146,
+            "accepted": 169,
+            "wrong_accepted": 109,
+            "nll": 6.04915189743042
+          }
+        },
+        "analytic_correct": 480,
+        "analytic_coverage": 480
+      },
+      {
+        "family": "seen",
+        "depth": 8,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 144,
+            "pairs": 54,
+            "distinct_pairs": 0,
+            "distinct_total": 114,
+            "novel_correct": 5,
+            "novel_total": 35,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.209806442260742
+          },
+          "factorized": {
+            "correct": 141,
+            "pairs": 53,
+            "distinct_pairs": 0,
+            "distinct_total": 114,
+            "novel_correct": 4,
+            "novel_total": 35,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.2042794227600098
+          },
+          "path": {
+            "correct": 95,
+            "pairs": 30,
+            "distinct_pairs": 0,
+            "distinct_total": 114,
+            "novel_correct": 1,
+            "novel_total": 35,
+            "accepted": 164,
+            "wrong_accepted": 107,
+            "nll": 5.994237899780273
+          }
+        },
+        "analytic_correct": 470,
+        "analytic_coverage": 470
+      },
+      {
+        "family": "seen",
+        "depth": 16,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 112,
+            "pairs": 46,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 2,
+            "novel_total": 14,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.2496092319488525
+          },
+          "factorized": {
+            "correct": 116,
+            "pairs": 47,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 3,
+            "novel_total": 14,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 2.242157220840454
+          },
+          "path": {
+            "correct": 89,
+            "pairs": 35,
+            "distinct_pairs": 0,
+            "distinct_total": 92,
+            "novel_correct": 2,
+            "novel_total": 14,
+            "accepted": 157,
+            "wrong_accepted": 117,
+            "nll": 6.4044880867004395
+          }
+        },
+        "analytic_correct": 458,
+        "analytic_coverage": 458
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 1,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 79,
+            "pairs": 14,
+            "distinct_pairs": 1,
+            "distinct_total": 219,
+            "novel_correct": 79,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2584280967712402
+          },
+          "factorized": {
+            "correct": 81,
+            "pairs": 12,
+            "distinct_pairs": 0,
+            "distinct_total": 219,
+            "novel_correct": 81,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2327444553375244
+          },
+          "path": {
+            "correct": 81,
+            "pairs": 12,
+            "distinct_pairs": 0,
+            "distinct_total": 219,
+            "novel_correct": 81,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.2327444553375244
+          }
+        },
+        "analytic_correct": 490,
+        "analytic_coverage": 490
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 4,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 191,
+            "pairs": 66,
+            "distinct_pairs": 0,
+            "distinct_total": 111,
+            "novel_correct": 35,
+            "novel_total": 157,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 1.874302864074707
+          },
+          "factorized": {
+            "correct": 193,
+            "pairs": 67,
+            "distinct_pairs": 0,
+            "distinct_total": 111,
+            "novel_correct": 39,
+            "novel_total": 157,
+            "accepted": 2,
+            "wrong_accepted": 0,
+            "nll": 1.870579481124878
+          },
+          "path": {
+            "correct": 115,
+            "pairs": 38,
+            "distinct_pairs": 1,
+            "distinct_total": 111,
+            "novel_correct": 30,
+            "novel_total": 157,
+            "accepted": 160,
+            "wrong_accepted": 103,
+            "nll": 5.734932899475098
+          }
+        },
+        "analytic_correct": 478,
+        "analytic_coverage": 478
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 8,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 220,
+            "pairs": 94,
+            "distinct_pairs": 0,
+            "distinct_total": 49,
+            "novel_correct": 7,
+            "novel_total": 42,
+            "accepted": 10,
+            "wrong_accepted": 0,
+            "nll": 1.7185038328170776
+          },
+          "factorized": {
+            "correct": 212,
+            "pairs": 90,
+            "distinct_pairs": 0,
+            "distinct_total": 49,
+            "novel_correct": 7,
+            "novel_total": 42,
+            "accepted": 14,
+            "wrong_accepted": 0,
+            "nll": 1.7163732051849365
+          },
+          "path": {
+            "correct": 145,
+            "pairs": 62,
+            "distinct_pairs": 0,
+            "distinct_total": 49,
+            "novel_correct": 9,
+            "novel_total": 42,
+            "accepted": 194,
+            "wrong_accepted": 100,
+            "nll": 5.395020484924316
+          }
+        },
+        "analytic_correct": 474,
+        "analytic_coverage": 474
+      },
+      {
+        "family": "held_nonbijective",
+        "depth": 16,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 198,
+            "pairs": 88,
+            "distinct_pairs": 0,
+            "distinct_total": 42,
+            "novel_correct": 4,
+            "novel_total": 24,
+            "accepted": 6,
+            "wrong_accepted": 0,
+            "nll": 1.828056812286377
+          },
+          "factorized": {
+            "correct": 198,
+            "pairs": 88,
+            "distinct_pairs": 0,
+            "distinct_total": 42,
+            "novel_correct": 4,
+            "novel_total": 24,
+            "accepted": 6,
+            "wrong_accepted": 0,
+            "nll": 1.8374689817428589
+          },
+          "path": {
+            "correct": 124,
+            "pairs": 55,
+            "distinct_pairs": 0,
+            "distinct_total": 42,
+            "novel_correct": 8,
+            "novel_total": 24,
+            "accepted": 184,
+            "wrong_accepted": 112,
+            "nll": 6.038618564605713
+          }
+        },
+        "analytic_correct": 472,
+        "analytic_coverage": 472
+      },
+      {
+        "family": "cross",
+        "depth": 1,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 37,
+            "pairs": 0,
+            "distinct_pairs": 0,
+            "distinct_total": 233,
+            "novel_correct": 37,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.8719871044158936
+          },
+          "factorized": {
+            "correct": 37,
+            "pairs": 0,
+            "distinct_pairs": 0,
+            "distinct_total": 233,
+            "novel_correct": 37,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.8640589714050293
+          },
+          "path": {
+            "correct": 37,
+            "pairs": 0,
+            "distinct_pairs": 0,
+            "distinct_total": 233,
+            "novel_correct": 37,
+            "novel_total": 512,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.8640589714050293
+          }
+        },
+        "analytic_correct": 270,
+        "analytic_coverage": 270
+      },
+      {
+        "family": "cross",
+        "depth": 4,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 123,
+            "pairs": 34,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 13,
+            "novel_total": 133,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.5103838443756104
+          },
+          "factorized": {
+            "correct": 127,
+            "pairs": 34,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 12,
+            "novel_total": 133,
+            "accepted": 0,
+            "wrong_accepted": 0,
+            "nll": 2.5081558227539062
+          },
+          "path": {
+            "correct": 62,
+            "pairs": 15,
+            "distinct_pairs": 0,
+            "distinct_total": 159,
+            "novel_correct": 11,
+            "novel_total": 133,
+            "accepted": 173,
+            "wrong_accepted": 137,
+            "nll": 7.404091835021973
+          }
+        },
+        "analytic_correct": 216,
+        "analytic_coverage": 216
+      },
+      {
+        "family": "cross",
+        "depth": 8,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 144,
+            "pairs": 55,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 3,
+            "novel_total": 37,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.469364881515503
+          },
+          "factorized": {
+            "correct": 145,
+            "pairs": 56,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 4,
+            "novel_total": 37,
+            "accepted": 4,
+            "wrong_accepted": 0,
+            "nll": 2.4608399868011475
+          },
+          "path": {
+            "correct": 67,
+            "pairs": 23,
+            "distinct_pairs": 0,
+            "distinct_total": 98,
+            "novel_correct": 8,
+            "novel_total": 37,
+            "accepted": 184,
+            "wrong_accepted": 141,
+            "nll": 7.496548175811768
+          }
+        },
+        "analytic_correct": 166,
+        "analytic_coverage": 166
+      },
+      {
+        "family": "cross",
+        "depth": 16,
+        "n": 512,
+        "primary": "path",
+        "metrics": {
+          "joint": {
+            "correct": 138,
+            "pairs": 57,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 0,
+            "novel_total": 5,
+            "accepted": 2,
+            "wrong_accepted": 1,
+            "nll": 2.415308952331543
+          },
+          "factorized": {
+            "correct": 134,
+            "pairs": 55,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 0,
+            "novel_total": 5,
+            "accepted": 2,
+            "wrong_accepted": 1,
+            "nll": 2.416321277618408
+          },
+          "path": {
+            "correct": 61,
+            "pairs": 23,
+            "distinct_pairs": 0,
+            "distinct_total": 57,
+            "novel_correct": 0,
+            "novel_total": 5,
+            "accepted": 177,
+            "wrong_accepted": 141,
+            "nll": 7.506814002990723
+          }
+        },
+        "analytic_correct": 150,
+        "analytic_coverage": 150
+      }
+    ]
+  }
+]

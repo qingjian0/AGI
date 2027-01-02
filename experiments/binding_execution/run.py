@@ -1,11 +1,18 @@
 """PYTHONPATH=src OPENBLAS_NUM_THREADS=1 python experiments/binding_execution/run.py
 Structured diagnostic. Formatting, traversal, sign and multiplication loop are given.
 """
-import json, random, string, keyword, re
+import json
+import keyword
+import random
+import re
+import string
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
+
 import numpy as np
+
 from agi_ai.causal_quad import Quad, score
+
 
 # Preserve causal_dependency.run.build without requiring its Torch checkpoints.
 def build(seed, family, panel, count=16):
@@ -156,7 +163,7 @@ def worker(seed):
                     s=score(q,pred)
                     counts+=[s['strict'],s['exact'],s['causal_output_changed'],s['nuisance_output_unchanged']]
                 out[f+'/'+panel+'/'+name]=counts.tolist()
-    return dict(seed=seed,rank=w.tolist(),cells=hits,partial_cells=partial_hits,counts=out)
+    return {"seed": seed,"rank": w.tolist(),"cells": hits,"partial_cells": partial_hits,"counts": out}
 
 
 if __name__=='__main__':
@@ -165,5 +172,5 @@ if __name__=='__main__':
     totals={k:np.sum([r['counts'][k] for r in runs],0).tolist() for k in runs[0]['counts']}
     print([r['cells'] for r in runs],sum(r['partial_cells'] for r in runs),{k:v for k,v in totals.items() if 'held' in k})
     assert all(v[:2]==[1024,4096] for k,v in totals.items() if k.endswith('/explicit'))
-    Path(__file__).with_name('results.json').write_text(json.dumps(dict(
-        fields=['strict','exact','causal_changed','nuisance_unchanged'],totals=totals,runs=runs),indent=None))
+    Path(__file__).with_name('results.json').write_text(json.dumps({
+        "fields": ['strict','exact','causal_changed','nuisance_unchanged'],"totals": totals,"runs": runs},indent=None))

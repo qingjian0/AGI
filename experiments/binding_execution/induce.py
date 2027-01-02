@@ -3,11 +3,13 @@ Train two opaque unary routines from labelled binary functions, then freeze.
 Prior: small integer projections and a periodic difference on either side
 of an optional learned breakpoint. No unary value or projection labels.
 """
-import json, random
+import json
+import random
+from concurrent.futures import ProcessPoolExecutor
 from itertools import product
 from pathlib import Path
-from concurrent.futures import ProcessPoolExecutor
-from .grow import OPS, fit, chain, TASKS
+
+from .grow import OPS, TASKS, chain, fit
 
 TRAIN=list(product(range(-6,7),repeat=2))
 PROBES=list(product(range(-4,5),repeat=2))
@@ -49,7 +51,7 @@ def induce(rows,split=True,period=True):
 
 
 def routine(spec):
-    _,a,b,lo,cut,base,left,right=spec
+    _,_a,_b,lo,cut,base,left,right=spec
     def call(z):
         n=z-cut
         seq=right if n>=0 else left
@@ -67,7 +69,7 @@ def search(ops):
     seen=set()
     for size in range(6):
         level=[]
-        def save(sig,t):
+        def save(sig,t, level=level):
             if sig not in seen:
                 seen.add(sig)
                 level.append((sig,t))
@@ -127,7 +129,7 @@ def worker(mode):
             tree=trace[-1][1]
             correct=chains=0
             if tree is not None:
-                def predict(x,y):
+                def predict(x,y, tree=tree):
                     return execute(tree,x,y,ops)
                 correct=sum(predict(*p)==target(*p) for p in TEST)
                 for _ in range(64):
@@ -135,10 +137,10 @@ def worker(mode):
                     p=f'a=1\nb={b}\nc={c}\na={a}\na+b+c+a => '.encode()
                     chains+=chain(p,predict)==target(target(target(a,b),c),a)
             runs.append([tree,correct,chains,len(idx)])
-        results[key]=dict(perfect=sum(r[1]==len(TEST) for r in runs),
-                          chains=sum(r[2] for r in runs),empty=sum(r[0] is None for r in runs),
-                          sample=runs[0],hits=[r[1] for r in runs])
-    return dict(specs=specs,layers=list(map(len,layers)),results=results)
+        results[key]={'perfect': sum(r[1]==len(TEST) for r in runs),
+                          'chains': sum(r[2] for r in runs),'empty': sum(r[0] is None for r in runs),
+                          'sample': runs[0],'hits': [r[1] for r in runs]}
+    return {'specs': specs,'layers': list(map(len,layers)),'results': results}
 
 
 if __name__=='__main__':

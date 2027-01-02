@@ -1,7 +1,9 @@
 """Regression for finite, nonempty lowercase keys and present queries."""
 import json
 from pathlib import Path
+
 import numpy as np
+
 from .byte_rank import retrieve, train
 
 
