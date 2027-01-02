@@ -1,0 +1,633 @@
+{
+  "rows": [
+    {
+      "seed": 461,
+      "mode": "replay",
+      "steps": 240,
+      "queries": 11520,
+      "conflicts": 116,
+      "mean_cosine": -0.000316217926350267,
+      "before": {
+        "language": {
+          "bpb": 3.781593739215833,
+          "correct_bytes": 1432,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.421688048016675,
+          "correct_bytes": 16,
+          "target_bytes": 32,
+          "teacher_exact": 16,
+          "n": 32,
+          "greedy_exact": 16
+        },
+        "memory": {
+          "bpb": 2.717939173765353,
+          "correct_bytes": 9,
+          "target_bytes": 32,
+          "teacher_exact": 9,
+          "n": 32,
+          "greedy_exact": 9
+        },
+        "correction": {
+          "bpb": 2.927969546478541,
+          "correct_bytes": 8,
+          "target_bytes": 32,
+          "teacher_exact": 8,
+          "n": 32,
+          "greedy_exact": 8
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.5331830302054974,
+          "correct_bytes": 1533,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 2.9524842974978274,
+          "correct_bytes": 16,
+          "target_bytes": 32,
+          "teacher_exact": 16,
+          "n": 32,
+          "greedy_exact": 16
+        },
+        "memory": {
+          "bpb": 2.306688411612076,
+          "correct_bytes": 10,
+          "target_bytes": 32,
+          "teacher_exact": 10,
+          "n": 32,
+          "greedy_exact": 10
+        },
+        "correction": {
+          "bpb": 2.524106987023679,
+          "correct_bytes": 11,
+          "target_bytes": 32,
+          "teacher_exact": 11,
+          "n": 32,
+          "greedy_exact": 11
+        }
+      },
+      "held": {
+        "held": {
+          "n": 384,
+          "correct": 384,
+          "both": 384,
+          "informative": 384,
+          "copy": 384,
+          "changed": 384,
+          "actions": [
+            94,
+            93,
+            98,
+            99
+          ]
+        },
+        "novel": {
+          "n": 384,
+          "correct": 384,
+          "both": 384,
+          "informative": 384,
+          "copy": 384,
+          "changed": 384,
+          "actions": [
+            94,
+            93,
+            98,
+            99
+          ]
+        }
+      }
+    },
+    {
+      "seed": 461,
+      "mode": "weighted",
+      "steps": 240,
+      "queries": 11520,
+      "conflicts": 119,
+      "mean_cosine": 0.0001753032459722211,
+      "before": {
+        "language": {
+          "bpb": 3.781593739215833,
+          "correct_bytes": 1432,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.421688048016675,
+          "correct_bytes": 16,
+          "target_bytes": 32,
+          "teacher_exact": 16,
+          "n": 32,
+          "greedy_exact": 16
+        },
+        "memory": {
+          "bpb": 2.717939173765353,
+          "correct_bytes": 9,
+          "target_bytes": 32,
+          "teacher_exact": 9,
+          "n": 32,
+          "greedy_exact": 9
+        },
+        "correction": {
+          "bpb": 2.927969546478541,
+          "correct_bytes": 8,
+          "target_bytes": 32,
+          "teacher_exact": 8,
+          "n": 32,
+          "greedy_exact": 8
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.580020097410871,
+          "correct_bytes": 1509,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 4.077245330695768,
+          "correct_bytes": 15,
+          "target_bytes": 32,
+          "teacher_exact": 15,
+          "n": 32,
+          "greedy_exact": 15
+        },
+        "memory": {
+          "bpb": 2.5650663751531657,
+          "correct_bytes": 10,
+          "target_bytes": 32,
+          "teacher_exact": 10,
+          "n": 32,
+          "greedy_exact": 10
+        },
+        "correction": {
+          "bpb": 2.538364520762857,
+          "correct_bytes": 9,
+          "target_bytes": 32,
+          "teacher_exact": 9,
+          "n": 32,
+          "greedy_exact": 9
+        }
+      },
+      "held": {
+        "held": {
+          "n": 384,
+          "correct": 384,
+          "both": 384,
+          "informative": 384,
+          "copy": 384,
+          "changed": 384,
+          "actions": [
+            94,
+            93,
+            98,
+            99
+          ]
+        },
+        "novel": {
+          "n": 384,
+          "correct": 384,
+          "both": 384,
+          "informative": 384,
+          "copy": 384,
+          "changed": 384,
+          "actions": [
+            94,
+            93,
+            98,
+            99
+          ]
+        }
+      }
+    },
+    {
+      "seed": 461,
+      "mode": "projected",
+      "steps": 240,
+      "queries": 11520,
+      "conflicts": 116,
+      "mean_cosine": 0.0023357164434855806,
+      "before": {
+        "language": {
+          "bpb": 3.781593739215833,
+          "correct_bytes": 1432,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.421688048016675,
+          "correct_bytes": 16,
+          "target_bytes": 32,
+          "teacher_exact": 16,
+          "n": 32,
+          "greedy_exact": 16
+        },
+        "memory": {
+          "bpb": 2.717939173765353,
+          "correct_bytes": 9,
+          "target_bytes": 32,
+          "teacher_exact": 9,
+          "n": 32,
+          "greedy_exact": 9
+        },
+        "correction": {
+          "bpb": 2.927969546478541,
+          "correct_bytes": 8,
+          "target_bytes": 32,
+          "teacher_exact": 8,
+          "n": 32,
+          "greedy_exact": 8
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.535340036612619,
+          "correct_bytes": 1526,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 3.002630310905802,
+          "correct_bytes": 16,
+          "target_bytes": 32,
+          "teacher_exact": 16,
+          "n": 32,
+          "greedy_exact": 16
+        },
+        "memory": {
+          "bpb": 2.301606496261731,
+          "correct_bytes": 11,
+          "target_bytes": 32,
+          "teacher_exact": 11,
+          "n": 32,
+          "greedy_exact": 11
+        },
+        "correction": {
+          "bpb": 2.523717618302126,
+          "correct_bytes": 12,
+          "target_bytes": 32,
+          "teacher_exact": 12,
+          "n": 32,
+          "greedy_exact": 12
+        }
+      },
+      "held": {
+        "held": {
+          "n": 384,
+          "correct": 384,
+          "both": 384,
+          "informative": 384,
+          "copy": 384,
+          "changed": 384,
+          "actions": [
+            94,
+            93,
+            98,
+            99
+          ]
+        },
+        "novel": {
+          "n": 384,
+          "correct": 384,
+          "both": 384,
+          "informative": 384,
+          "copy": 384,
+          "changed": 384,
+          "actions": [
+            94,
+            93,
+            98,
+            99
+          ]
+        }
+      }
+    },
+    {
+      "seed": 467,
+      "mode": "replay",
+      "steps": 240,
+      "queries": 11520,
+      "conflicts": 117,
+      "mean_cosine": -0.0006505501857949033,
+      "before": {
+        "language": {
+          "bpb": 3.9131408611036833,
+          "correct_bytes": 1317,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.4443837385377853,
+          "correct_bytes": 14,
+          "target_bytes": 32,
+          "teacher_exact": 14,
+          "n": 32,
+          "greedy_exact": 14
+        },
+        "memory": {
+          "bpb": 2.6107628534180174,
+          "correct_bytes": 13,
+          "target_bytes": 32,
+          "teacher_exact": 13,
+          "n": 32,
+          "greedy_exact": 13
+        },
+        "correction": {
+          "bpb": 2.8436407773330274,
+          "correct_bytes": 10,
+          "target_bytes": 32,
+          "teacher_exact": 10,
+          "n": 32,
+          "greedy_exact": 10
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.641542075242817,
+          "correct_bytes": 1462,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 3.3563005936196073,
+          "correct_bytes": 13,
+          "target_bytes": 32,
+          "teacher_exact": 13,
+          "n": 32,
+          "greedy_exact": 13
+        },
+        "memory": {
+          "bpb": 2.5706484160522196,
+          "correct_bytes": 8,
+          "target_bytes": 32,
+          "teacher_exact": 8,
+          "n": 32,
+          "greedy_exact": 8
+        },
+        "correction": {
+          "bpb": 2.531048550777804,
+          "correct_bytes": 13,
+          "target_bytes": 32,
+          "teacher_exact": 13,
+          "n": 32,
+          "greedy_exact": 13
+        }
+      },
+      "held": {
+        "held": {
+          "n": 384,
+          "correct": 384,
+          "both": 384,
+          "informative": 384,
+          "copy": 384,
+          "changed": 384,
+          "actions": [
+            108,
+            85,
+            97,
+            94
+          ]
+        },
+        "novel": {
+          "n": 384,
+          "correct": 384,
+          "both": 384,
+          "informative": 384,
+          "copy": 384,
+          "changed": 384,
+          "actions": [
+            107,
+            85,
+            97,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "seed": 467,
+      "mode": "weighted",
+      "steps": 240,
+      "queries": 11520,
+      "conflicts": 129,
+      "mean_cosine": 0.0010503648379047567,
+      "before": {
+        "language": {
+          "bpb": 3.9131408611036833,
+          "correct_bytes": 1317,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.4443837385377853,
+          "correct_bytes": 14,
+          "target_bytes": 32,
+          "teacher_exact": 14,
+          "n": 32,
+          "greedy_exact": 14
+        },
+        "memory": {
+          "bpb": 2.6107628534180174,
+          "correct_bytes": 13,
+          "target_bytes": 32,
+          "teacher_exact": 13,
+          "n": 32,
+          "greedy_exact": 13
+        },
+        "correction": {
+          "bpb": 2.8436407773330274,
+          "correct_bytes": 10,
+          "target_bytes": 32,
+          "teacher_exact": 10,
+          "n": 32,
+          "greedy_exact": 10
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.683956436598603,
+          "correct_bytes": 1434,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 3.6594788338319026,
+          "correct_bytes": 18,
+          "target_bytes": 32,
+          "teacher_exact": 18,
+          "n": 32,
+          "greedy_exact": 18
+        },
+        "memory": {
+          "bpb": 2.5840694261776007,
+          "correct_bytes": 8,
+          "target_bytes": 32,
+          "teacher_exact": 8,
+          "n": 32,
+          "greedy_exact": 8
+        },
+        "correction": {
+          "bpb": 2.5279482195307,
+          "correct_bytes": 9,
+          "target_bytes": 32,
+          "teacher_exact": 9,
+          "n": 32,
+          "greedy_exact": 9
+        }
+      },
+      "held": {
+        "held": {
+          "n": 384,
+          "correct": 384,
+          "both": 384,
+          "informative": 384,
+          "copy": 384,
+          "changed": 384,
+          "actions": [
+            108,
+            85,
+            97,
+            94
+          ]
+        },
+        "novel": {
+          "n": 384,
+          "correct": 384,
+          "both": 384,
+          "informative": 384,
+          "copy": 384,
+          "changed": 384,
+          "actions": [
+            107,
+            85,
+            97,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "seed": 467,
+      "mode": "projected",
+      "steps": 240,
+      "queries": 11520,
+      "conflicts": 120,
+      "mean_cosine": -0.0006909856564258613,
+      "before": {
+        "language": {
+          "bpb": 3.9131408611036833,
+          "correct_bytes": 1317,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 1.4443837385377853,
+          "correct_bytes": 14,
+          "target_bytes": 32,
+          "teacher_exact": 14,
+          "n": 32,
+          "greedy_exact": 14
+        },
+        "memory": {
+          "bpb": 2.6107628534180174,
+          "correct_bytes": 13,
+          "target_bytes": 32,
+          "teacher_exact": 13,
+          "n": 32,
+          "greedy_exact": 13
+        },
+        "correction": {
+          "bpb": 2.8436407773330274,
+          "correct_bytes": 10,
+          "target_bytes": 32,
+          "teacher_exact": 10,
+          "n": 32,
+          "greedy_exact": 10
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.640835226547771,
+          "correct_bytes": 1470,
+          "target_bytes": 4096,
+          "teacher_exact": 0,
+          "n": 32
+        },
+        "semantic": {
+          "bpb": 3.4748155581556777,
+          "correct_bytes": 13,
+          "target_bytes": 32,
+          "teacher_exact": 13,
+          "n": 32,
+          "greedy_exact": 13
+        },
+        "memory": {
+          "bpb": 2.5458325234112724,
+          "correct_bytes": 7,
+          "target_bytes": 32,
+          "teacher_exact": 7,
+          "n": 32,
+          "greedy_exact": 7
+        },
+        "correction": {
+          "bpb": 2.51327362786318,
+          "correct_bytes": 13,
+          "target_bytes": 32,
+          "teacher_exact": 13,
+          "n": 32,
+          "greedy_exact": 13
+        }
+      },
+      "held": {
+        "held": {
+          "n": 384,
+          "correct": 384,
+          "both": 384,
+          "informative": 384,
+          "copy": 384,
+          "changed": 384,
+          "actions": [
+            108,
+            85,
+            97,
+            94
+          ]
+        },
+        "novel": {
+          "n": 384,
+          "correct": 384,
+          "both": 384,
+          "informative": 384,
+          "copy": 384,
+          "changed": 384,
+          "actions": [
+            107,
+            85,
+            97,
+            95
+          ]
+        }
+      }
+    }
+  ],
+  "initial": "experiments/unified_sequence/delta_joint.npz",
+  "projection": "one-sided, global dot product before gradient clipping",
+  "scope": "same initialization and data streams within each seed",
+  "initial_sha256": "d56d3c8af9fe408e3eb57bbbb2028b180b853db3505c3a0ca526130ca732f306",
+  "torch": "2.6.0+cpu"
+}
