@@ -1,0 +1,1 @@
+{"seed": 11001, "n": 128, "fields": ["full_state", "counter", "timeout"], "results": {"raw": [1, 128, 0], "scaled": [128, 128, 0], "relation": [128, 128, 0], "shuffle": [0, 0, 0]}}
