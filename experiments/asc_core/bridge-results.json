@@ -1,0 +1,731 @@
+{
+  "description": "ASC neural byte/operation + verified program search + exact evidence memory",
+  "validation": "8 I/O examples in [-7,7] for selection; 32 distinct I/O examples with absolute values in [16,40] held out",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "device": "cpu",
+    "torch_threads": 1
+  },
+  "limitations": [
+    "closed five-operation grammar",
+    "supervised synthetic aliases",
+    "exact support memory",
+    "template-length byte generation"
+  ],
+  "runs": [
+    {
+      "seed": 0,
+      "trained_state_sha256": "ec13782f94ac431bb71985b7d7d07d657eaeabf3a9efb51ae654359b20cfc607",
+      "steps": 240,
+      "cases_per_length": 40,
+      "report_exact_on_train_aliases": 5,
+      "report_total": 5,
+      "new_aliases": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_cold": {
+        "cases": 120,
+        "exact": 17,
+        "heldout": 17,
+        "candidates": 3518
+      },
+      "hard_supported": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_stale": {
+        "cases": 120,
+        "exact": 0,
+        "heldout": 0,
+        "candidates": 120
+      },
+      "hard_shift_relearned": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_relearned_uniform": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "memory_overwrites": 5,
+      "continual": {
+        "unseen_variants_before": {
+          "action": 0,
+          "report": 0,
+          "total": 10
+        },
+        "unseen_variants_naive": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "unseen_variants_replay": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "old_aliases_before": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "old_aliases_naive": {
+          "action": 14,
+          "report": 14,
+          "total": 15
+        },
+        "old_aliases_replay": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "unseen_composition_before": {
+          "cases": 120,
+          "exact": 0,
+          "heldout": 0,
+          "candidates": 3840
+        },
+        "unseen_composition_replay": {
+          "cases": 120,
+          "exact": 120,
+          "heldout": 120,
+          "candidates": 120
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "trained_state_sha256": "ab63811bf197a309592006cb19720abb8ed44d825da8921541cce6061e78f278",
+      "steps": 240,
+      "cases_per_length": 40,
+      "report_exact_on_train_aliases": 5,
+      "report_total": 5,
+      "new_aliases": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_cold": {
+        "cases": 120,
+        "exact": 10,
+        "heldout": 10,
+        "candidates": 3667
+      },
+      "hard_supported": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_stale": {
+        "cases": 120,
+        "exact": 0,
+        "heldout": 0,
+        "candidates": 120
+      },
+      "hard_shift_relearned": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_relearned_uniform": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "memory_overwrites": 5,
+      "continual": {
+        "unseen_variants_before": {
+          "action": 2,
+          "report": 0,
+          "total": 10
+        },
+        "unseen_variants_naive": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "unseen_variants_replay": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "old_aliases_before": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "old_aliases_naive": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "old_aliases_replay": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "unseen_composition_before": {
+          "cases": 120,
+          "exact": 7,
+          "heldout": 7,
+          "candidates": 3736
+        },
+        "unseen_composition_replay": {
+          "cases": 120,
+          "exact": 120,
+          "heldout": 120,
+          "candidates": 120
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "trained_state_sha256": "807fa53fa54ae285668fa7199fd473e68522f0bb08bdac4199905ecf1b8335c6",
+      "steps": 240,
+      "cases_per_length": 40,
+      "report_exact_on_train_aliases": 5,
+      "report_total": 5,
+      "new_aliases": {
+        "cases": 120,
+        "exact": 92,
+        "heldout": 93,
+        "candidates": 1223
+      },
+      "hard_cold": {
+        "cases": 120,
+        "exact": 17,
+        "heldout": 17,
+        "candidates": 3519
+      },
+      "hard_supported": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_stale": {
+        "cases": 120,
+        "exact": 0,
+        "heldout": 0,
+        "candidates": 120
+      },
+      "hard_shift_relearned": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_relearned_uniform": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "memory_overwrites": 5,
+      "continual": {
+        "unseen_variants_before": {
+          "action": 2,
+          "report": 0,
+          "total": 10
+        },
+        "unseen_variants_naive": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "unseen_variants_replay": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "old_aliases_before": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "old_aliases_naive": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "old_aliases_replay": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "unseen_composition_before": {
+          "cases": 120,
+          "exact": 8,
+          "heldout": 8,
+          "candidates": 3734
+        },
+        "unseen_composition_replay": {
+          "cases": 120,
+          "exact": 120,
+          "heldout": 120,
+          "candidates": 120
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "trained_state_sha256": "027f3bfbbcfb0f74d0ecdb49fdca62a239668ded700b88d5498800b7b7dab7fe",
+      "steps": 240,
+      "cases_per_length": 40,
+      "report_exact_on_train_aliases": 5,
+      "report_total": 5,
+      "new_aliases": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_cold": {
+        "cases": 120,
+        "exact": 16,
+        "heldout": 16,
+        "candidates": 3562
+      },
+      "hard_supported": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_stale": {
+        "cases": 120,
+        "exact": 0,
+        "heldout": 0,
+        "candidates": 120
+      },
+      "hard_shift_relearned": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_relearned_uniform": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "memory_overwrites": 5,
+      "continual": {
+        "unseen_variants_before": {
+          "action": 0,
+          "report": 0,
+          "total": 10
+        },
+        "unseen_variants_naive": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "unseen_variants_replay": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "old_aliases_before": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "old_aliases_naive": {
+          "action": 15,
+          "report": 14,
+          "total": 15
+        },
+        "old_aliases_replay": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "unseen_composition_before": {
+          "cases": 120,
+          "exact": 6,
+          "heldout": 6,
+          "candidates": 3807
+        },
+        "unseen_composition_replay": {
+          "cases": 120,
+          "exact": 120,
+          "heldout": 120,
+          "candidates": 120
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "trained_state_sha256": "e2615084a2b5570c8daa128751ca07d1aca6cba6cd1255853715d313ebd5b8b6",
+      "steps": 240,
+      "cases_per_length": 40,
+      "report_exact_on_train_aliases": 5,
+      "report_total": 5,
+      "new_aliases": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_cold": {
+        "cases": 120,
+        "exact": 7,
+        "heldout": 7,
+        "candidates": 3792
+      },
+      "hard_supported": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_stale": {
+        "cases": 120,
+        "exact": 0,
+        "heldout": 0,
+        "candidates": 120
+      },
+      "hard_shift_relearned": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_relearned_uniform": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "memory_overwrites": 5,
+      "continual": {
+        "unseen_variants_before": {
+          "action": 2,
+          "report": 0,
+          "total": 10
+        },
+        "unseen_variants_naive": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "unseen_variants_replay": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "old_aliases_before": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "old_aliases_naive": {
+          "action": 14,
+          "report": 11,
+          "total": 15
+        },
+        "old_aliases_replay": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "unseen_composition_before": {
+          "cases": 120,
+          "exact": 8,
+          "heldout": 8,
+          "candidates": 3754
+        },
+        "unseen_composition_replay": {
+          "cases": 120,
+          "exact": 120,
+          "heldout": 120,
+          "candidates": 120
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "trained_state_sha256": "913cceca211fe14d13ecb897c217d44f063c4291646ec3a1690a26f5d532f848",
+      "steps": 240,
+      "cases_per_length": 40,
+      "report_exact_on_train_aliases": 5,
+      "report_total": 5,
+      "new_aliases": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_cold": {
+        "cases": 120,
+        "exact": 9,
+        "heldout": 9,
+        "candidates": 3659
+      },
+      "hard_supported": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_stale": {
+        "cases": 120,
+        "exact": 0,
+        "heldout": 0,
+        "candidates": 120
+      },
+      "hard_shift_relearned": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_relearned_uniform": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "memory_overwrites": 5,
+      "continual": {
+        "unseen_variants_before": {
+          "action": 0,
+          "report": 0,
+          "total": 10
+        },
+        "unseen_variants_naive": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "unseen_variants_replay": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "old_aliases_before": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "old_aliases_naive": {
+          "action": 15,
+          "report": 14,
+          "total": 15
+        },
+        "old_aliases_replay": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "unseen_composition_before": {
+          "cases": 120,
+          "exact": 4,
+          "heldout": 4,
+          "candidates": 3823
+        },
+        "unseen_composition_replay": {
+          "cases": 120,
+          "exact": 120,
+          "heldout": 120,
+          "candidates": 120
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "trained_state_sha256": "ee784a3e1d58c31390c0f365ec679d431cbf1cd0427a91d54b21a169426f51b2",
+      "steps": 240,
+      "cases_per_length": 40,
+      "report_exact_on_train_aliases": 5,
+      "report_total": 5,
+      "new_aliases": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_cold": {
+        "cases": 120,
+        "exact": 13,
+        "heldout": 13,
+        "candidates": 3683
+      },
+      "hard_supported": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_stale": {
+        "cases": 120,
+        "exact": 0,
+        "heldout": 0,
+        "candidates": 120
+      },
+      "hard_shift_relearned": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_relearned_uniform": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "memory_overwrites": 5,
+      "continual": {
+        "unseen_variants_before": {
+          "action": 1,
+          "report": 1,
+          "total": 10
+        },
+        "unseen_variants_naive": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "unseen_variants_replay": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "old_aliases_before": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "old_aliases_naive": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "old_aliases_replay": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "unseen_composition_before": {
+          "cases": 120,
+          "exact": 7,
+          "heldout": 7,
+          "candidates": 3774
+        },
+        "unseen_composition_replay": {
+          "cases": 120,
+          "exact": 120,
+          "heldout": 120,
+          "candidates": 120
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "trained_state_sha256": "cfba13f459b0fb8073552b5ef2c12b81d6bd2eb6698272f4c40888f0e0f8cce1",
+      "steps": 240,
+      "cases_per_length": 40,
+      "report_exact_on_train_aliases": 5,
+      "report_total": 5,
+      "new_aliases": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_cold": {
+        "cases": 120,
+        "exact": 15,
+        "heldout": 15,
+        "candidates": 3534
+      },
+      "hard_supported": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_stale": {
+        "cases": 120,
+        "exact": 0,
+        "heldout": 0,
+        "candidates": 120
+      },
+      "hard_shift_relearned": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "hard_shift_relearned_uniform": {
+        "cases": 120,
+        "exact": 120,
+        "heldout": 120,
+        "candidates": 120
+      },
+      "memory_overwrites": 5,
+      "continual": {
+        "unseen_variants_before": {
+          "action": 3,
+          "report": 0,
+          "total": 10
+        },
+        "unseen_variants_naive": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "unseen_variants_replay": {
+          "action": 10,
+          "report": 10,
+          "total": 10
+        },
+        "old_aliases_before": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "old_aliases_naive": {
+          "action": 14,
+          "report": 14,
+          "total": 15
+        },
+        "old_aliases_replay": {
+          "action": 15,
+          "report": 15,
+          "total": 15
+        },
+        "unseen_composition_before": {
+          "cases": 120,
+          "exact": 9,
+          "heldout": 9,
+          "candidates": 3703
+        },
+        "unseen_composition_replay": {
+          "cases": 120,
+          "exact": 120,
+          "heldout": 120,
+          "candidates": 120
+        }
+      }
+    }
+  ]
+}
