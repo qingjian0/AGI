@@ -1,0 +1,83 @@
+{
+  "rows": [
+    {
+      "seed": 1823,
+      "mode": "global",
+      "result": {
+        "prompts": 384,
+        "quads": 96,
+        "exact": 0,
+        "strict": 0,
+        "pair_exact": 0,
+        "prefix_correct": 6528,
+        "lines": 6528
+      }
+    },
+    {
+      "seed": 1823,
+      "mode": "relative",
+      "result": {
+        "prompts": 384,
+        "quads": 96,
+        "exact": 384,
+        "strict": 96,
+        "pair_exact": 384,
+        "prefix_correct": 6528,
+        "lines": 6528
+      }
+    },
+    {
+      "seed": 1823,
+      "mode": "oracle_relative",
+      "result": {
+        "prompts": 384,
+        "quads": 96,
+        "exact": 384,
+        "strict": 96,
+        "pair_exact": 384,
+        "prefix_correct": 6528,
+        "lines": 6528
+      }
+    },
+    {
+      "seed": 1831,
+      "mode": "global",
+      "result": {
+        "prompts": 384,
+        "quads": 96,
+        "exact": 0,
+        "strict": 0,
+        "pair_exact": 0,
+        "prefix_correct": 6528,
+        "lines": 6528
+      }
+    },
+    {
+      "seed": 1831,
+      "mode": "relative",
+      "result": {
+        "prompts": 384,
+        "quads": 96,
+        "exact": 376,
+        "strict": 94,
+        "pair_exact": 376,
+        "prefix_correct": 6528,
+        "lines": 6528
+      }
+    },
+    {
+      "seed": 1831,
+      "mode": "oracle_relative",
+      "result": {
+        "prompts": 384,
+        "quads": 96,
+        "exact": 376,
+        "strict": 94,
+        "pair_exact": 376,
+        "prefix_correct": 6528,
+        "lines": 6528
+      }
+    }
+  ],
+  "evidence_sha256": "71bd5d11119d862d4ec02e91790a563c8ca4a52320bceff8b11967b838ed4c33"
+}

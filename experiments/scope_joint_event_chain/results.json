@@ -1,0 +1,403 @@
+{
+  "seed_data": [
+    19871,
+    19873
+  ],
+  "rows": [
+    {
+      "seed": 1823,
+      "panels": {
+        "2": {
+          "original": {
+            "n": 256,
+            "quads": 64,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0,
+            "error": {
+              "invalid indentation": 256
+            }
+          },
+          "oracle_old": {
+            "n": 256,
+            "quads": 64,
+            "exact": 246,
+            "strict": 61,
+            "pair_exact": 246,
+            "error": {}
+          },
+          "oracle_new": {
+            "n": 256,
+            "quads": 64,
+            "exact": 246,
+            "strict": 61,
+            "pair_exact": 246,
+            "error": {
+              "unrecognized learned event roles": 2
+            }
+          },
+          "joint_learned": {
+            "n": 256,
+            "quads": 64,
+            "exact": 246,
+            "strict": 61,
+            "pair_exact": 246,
+            "error": {
+              "unrecognized learned event roles": 2
+            }
+          },
+          "missing_call": {
+            "n": 256,
+            "quads": 64,
+            "exact": 182,
+            "strict": 45,
+            "pair_exact": 182,
+            "error": {
+              "no reachable learned query": 64
+            }
+          }
+        },
+        "7": {
+          "original": {
+            "n": 256,
+            "quads": 64,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0,
+            "error": {
+              "invalid indentation": 256
+            }
+          },
+          "oracle_old": {
+            "n": 256,
+            "quads": 64,
+            "exact": 246,
+            "strict": 61,
+            "pair_exact": 246,
+            "error": {}
+          },
+          "oracle_new": {
+            "n": 256,
+            "quads": 64,
+            "exact": 246,
+            "strict": 61,
+            "pair_exact": 246,
+            "error": {
+              "unrecognized learned event roles": 2
+            }
+          },
+          "joint_learned": {
+            "n": 256,
+            "quads": 64,
+            "exact": 246,
+            "strict": 61,
+            "pair_exact": 246,
+            "error": {
+              "unrecognized learned event roles": 2
+            }
+          },
+          "missing_call": {
+            "n": 256,
+            "quads": 64,
+            "exact": 182,
+            "strict": 45,
+            "pair_exact": 182,
+            "error": {
+              "no reachable learned query": 64
+            }
+          }
+        },
+        "tabs": {
+          "original": {
+            "n": 256,
+            "quads": 64,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0,
+            "error": {
+              "unrecognized entry event": 256
+            }
+          },
+          "oracle_old": {
+            "n": 256,
+            "quads": 64,
+            "exact": 246,
+            "strict": 61,
+            "pair_exact": 246,
+            "error": {}
+          },
+          "oracle_new": {
+            "n": 256,
+            "quads": 64,
+            "exact": 246,
+            "strict": 61,
+            "pair_exact": 246,
+            "error": {
+              "unrecognized learned event roles": 2
+            }
+          },
+          "joint_learned": {
+            "n": 256,
+            "quads": 64,
+            "exact": 246,
+            "strict": 61,
+            "pair_exact": 246,
+            "error": {
+              "unrecognized learned event roles": 2
+            }
+          },
+          "missing_call": {
+            "n": 256,
+            "quads": 64,
+            "exact": 182,
+            "strict": 45,
+            "pair_exact": 182,
+            "error": {
+              "no reachable learned query": 64
+            }
+          }
+        },
+        "variable": {
+          "original": {
+            "n": 256,
+            "quads": 64,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0,
+            "error": {
+              "invalid indentation": 256
+            }
+          },
+          "oracle_old": {
+            "n": 256,
+            "quads": 64,
+            "exact": 246,
+            "strict": 61,
+            "pair_exact": 246,
+            "error": {}
+          },
+          "oracle_new": {
+            "n": 256,
+            "quads": 64,
+            "exact": 246,
+            "strict": 61,
+            "pair_exact": 246,
+            "error": {
+              "unrecognized learned event roles": 2
+            }
+          },
+          "joint_learned": {
+            "n": 256,
+            "quads": 64,
+            "exact": 246,
+            "strict": 61,
+            "pair_exact": 246,
+            "error": {
+              "unrecognized learned event roles": 2
+            }
+          },
+          "missing_call": {
+            "n": 256,
+            "quads": 64,
+            "exact": 182,
+            "strict": 45,
+            "pair_exact": 182,
+            "error": {
+              "no reachable learned query": 64
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "panels": {
+        "2": {
+          "original": {
+            "n": 256,
+            "quads": 64,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0,
+            "error": {
+              "invalid indentation": 256
+            }
+          },
+          "oracle_old": {
+            "n": 256,
+            "quads": 64,
+            "exact": 248,
+            "strict": 62,
+            "pair_exact": 248,
+            "error": {}
+          },
+          "oracle_new": {
+            "n": 256,
+            "quads": 64,
+            "exact": 248,
+            "strict": 62,
+            "pair_exact": 248,
+            "error": {}
+          },
+          "joint_learned": {
+            "n": 256,
+            "quads": 64,
+            "exact": 248,
+            "strict": 62,
+            "pair_exact": 248,
+            "error": {}
+          },
+          "missing_call": {
+            "n": 256,
+            "quads": 64,
+            "exact": 184,
+            "strict": 46,
+            "pair_exact": 184,
+            "error": {
+              "no reachable learned query": 64
+            }
+          }
+        },
+        "7": {
+          "original": {
+            "n": 256,
+            "quads": 64,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0,
+            "error": {
+              "invalid indentation": 256
+            }
+          },
+          "oracle_old": {
+            "n": 256,
+            "quads": 64,
+            "exact": 248,
+            "strict": 62,
+            "pair_exact": 248,
+            "error": {}
+          },
+          "oracle_new": {
+            "n": 256,
+            "quads": 64,
+            "exact": 248,
+            "strict": 62,
+            "pair_exact": 248,
+            "error": {}
+          },
+          "joint_learned": {
+            "n": 256,
+            "quads": 64,
+            "exact": 248,
+            "strict": 62,
+            "pair_exact": 248,
+            "error": {}
+          },
+          "missing_call": {
+            "n": 256,
+            "quads": 64,
+            "exact": 184,
+            "strict": 46,
+            "pair_exact": 184,
+            "error": {
+              "no reachable learned query": 64
+            }
+          }
+        },
+        "tabs": {
+          "original": {
+            "n": 256,
+            "quads": 64,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0,
+            "error": {
+              "unrecognized entry event": 256
+            }
+          },
+          "oracle_old": {
+            "n": 256,
+            "quads": 64,
+            "exact": 248,
+            "strict": 62,
+            "pair_exact": 248,
+            "error": {}
+          },
+          "oracle_new": {
+            "n": 256,
+            "quads": 64,
+            "exact": 248,
+            "strict": 62,
+            "pair_exact": 248,
+            "error": {}
+          },
+          "joint_learned": {
+            "n": 256,
+            "quads": 64,
+            "exact": 248,
+            "strict": 62,
+            "pair_exact": 248,
+            "error": {}
+          },
+          "missing_call": {
+            "n": 256,
+            "quads": 64,
+            "exact": 184,
+            "strict": 46,
+            "pair_exact": 184,
+            "error": {
+              "no reachable learned query": 64
+            }
+          }
+        },
+        "variable": {
+          "original": {
+            "n": 256,
+            "quads": 64,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0,
+            "error": {
+              "invalid indentation": 256
+            }
+          },
+          "oracle_old": {
+            "n": 256,
+            "quads": 64,
+            "exact": 248,
+            "strict": 62,
+            "pair_exact": 248,
+            "error": {}
+          },
+          "oracle_new": {
+            "n": 256,
+            "quads": 64,
+            "exact": 248,
+            "strict": 62,
+            "pair_exact": 248,
+            "error": {}
+          },
+          "joint_learned": {
+            "n": 256,
+            "quads": 64,
+            "exact": 248,
+            "strict": 62,
+            "pair_exact": 248,
+            "error": {}
+          },
+          "missing_call": {
+            "n": 256,
+            "quads": 64,
+            "exact": 184,
+            "strict": 46,
+            "pair_exact": 184,
+            "error": {
+              "no reachable learned query": 64
+            }
+          }
+        }
+      }
+    }
+  ],
+  "evidence_sha256": "a8a26b363d4f62728a7d372009ac646742889af8c2efe797e612a9960a6431ab"
+}

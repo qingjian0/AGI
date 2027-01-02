@@ -1,0 +1,306 @@
+{
+  "oracle": {
+    "1": {
+      "exact": 384,
+      "strict": 96,
+      "calls": 384
+    },
+    "4": {
+      "exact": 384,
+      "strict": 96,
+      "calls": 384
+    },
+    "8": {
+      "exact": 384,
+      "strict": 96,
+      "calls": 384
+    },
+    "16": {
+      "exact": 384,
+      "strict": 96,
+      "calls": 384
+    }
+  },
+  "rows": [
+    {
+      "seed": 19231,
+      "mode": "nostack",
+      "updates": 250,
+      "params": 229,
+      "trace_rows": 1728,
+      "loss": 0.1662594974040985,
+      "weight_sha": "1d27315b7da0cd140680a7143435cc3f857f911493e43e4abcfa99071c431912",
+      "panels": {
+        "1": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 384
+        },
+        "4": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 384
+        },
+        "8": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 384
+        },
+        "16": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 384
+        }
+      }
+    },
+    {
+      "seed": 19231,
+      "mode": "noflag",
+      "updates": 250,
+      "params": 229,
+      "trace_rows": 1728,
+      "loss": 0.16703340411186218,
+      "weight_sha": "508b80da6c3f56919ec61d20bbc1c7415cb744254bc5a2e4e7b4bcd97b6a6e01",
+      "panels": {
+        "1": {
+          "exact": 192,
+          "strict": 0,
+          "calls": 384
+        },
+        "4": {
+          "exact": 192,
+          "strict": 0,
+          "calls": 384
+        },
+        "8": {
+          "exact": 192,
+          "strict": 0,
+          "calls": 384
+        },
+        "16": {
+          "exact": 192,
+          "strict": 0,
+          "calls": 384
+        }
+      }
+    },
+    {
+      "seed": 19231,
+      "mode": "full",
+      "updates": 250,
+      "params": 229,
+      "trace_rows": 1728,
+      "loss": 0.0019301556749269366,
+      "weight_sha": "aab5fc8583aab9c9065a9c02b70147de5b8fa1e61b21fd3a1fc4dc0ae6bd291b",
+      "panels": {
+        "1": {
+          "exact": 384,
+          "strict": 96,
+          "calls": 384
+        },
+        "4": {
+          "exact": 384,
+          "strict": 96,
+          "calls": 384
+        },
+        "8": {
+          "exact": 384,
+          "strict": 96,
+          "calls": 384
+        },
+        "16": {
+          "exact": 384,
+          "strict": 96,
+          "calls": 384
+        }
+      }
+    },
+    {
+      "seed": 19237,
+      "mode": "nostack",
+      "updates": 250,
+      "params": 229,
+      "trace_rows": 1728,
+      "loss": 0.2092907577753067,
+      "weight_sha": "fae19617655a40e9af81a2a8854ab29ec777f9cb1b58604f27f86a1220e42589",
+      "panels": {
+        "1": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 384
+        },
+        "4": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 384
+        },
+        "8": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 384
+        },
+        "16": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 384
+        }
+      }
+    },
+    {
+      "seed": 19237,
+      "mode": "noflag",
+      "updates": 250,
+      "params": 229,
+      "trace_rows": 1728,
+      "loss": 0.21665886044502258,
+      "weight_sha": "ea22091f99d2114f8e17a418c0c81c1978d436342573c40a9eed18975cf2b486",
+      "panels": {
+        "1": {
+          "exact": 192,
+          "strict": 0,
+          "calls": 384
+        },
+        "4": {
+          "exact": 192,
+          "strict": 0,
+          "calls": 384
+        },
+        "8": {
+          "exact": 192,
+          "strict": 0,
+          "calls": 384
+        },
+        "16": {
+          "exact": 192,
+          "strict": 0,
+          "calls": 384
+        }
+      }
+    },
+    {
+      "seed": 19237,
+      "mode": "full",
+      "updates": 250,
+      "params": 229,
+      "trace_rows": 1728,
+      "loss": 0.0020222109742462635,
+      "weight_sha": "130a8c8d8ccfa8d1cd5291e6b6ec9d431522637eb414d33508486be1106b6fae",
+      "panels": {
+        "1": {
+          "exact": 384,
+          "strict": 96,
+          "calls": 384
+        },
+        "4": {
+          "exact": 384,
+          "strict": 96,
+          "calls": 384
+        },
+        "8": {
+          "exact": 384,
+          "strict": 96,
+          "calls": 384
+        },
+        "16": {
+          "exact": 384,
+          "strict": 96,
+          "calls": 384
+        }
+      }
+    },
+    {
+      "seed": 19241,
+      "mode": "nostack",
+      "updates": 250,
+      "params": 229,
+      "trace_rows": 1728,
+      "loss": 0.24571213126182556,
+      "weight_sha": "acca76ee3b5d0137551cb19dfc582f8acb20ba8ee8d5c4ec438478a1f9e59f3a",
+      "panels": {
+        "1": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 384
+        },
+        "4": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 384
+        },
+        "8": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 384
+        },
+        "16": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 384
+        }
+      }
+    },
+    {
+      "seed": 19241,
+      "mode": "noflag",
+      "updates": 250,
+      "params": 229,
+      "trace_rows": 1728,
+      "loss": 0.21679486334323883,
+      "weight_sha": "b87b88f9d689056334ae875b9a0b845318f2e1b437530e4104c44b4f8b02e5d6",
+      "panels": {
+        "1": {
+          "exact": 192,
+          "strict": 0,
+          "calls": 384
+        },
+        "4": {
+          "exact": 192,
+          "strict": 0,
+          "calls": 384
+        },
+        "8": {
+          "exact": 192,
+          "strict": 0,
+          "calls": 384
+        },
+        "16": {
+          "exact": 192,
+          "strict": 0,
+          "calls": 384
+        }
+      }
+    },
+    {
+      "seed": 19241,
+      "mode": "full",
+      "updates": 250,
+      "params": 229,
+      "trace_rows": 1728,
+      "loss": 0.002076336182653904,
+      "weight_sha": "652424d52d1ae419afe82ebd81f57af8e0bfa99194d2ad09e6d9f19ae764d472",
+      "panels": {
+        "1": {
+          "exact": 384,
+          "strict": 96,
+          "calls": 384
+        },
+        "4": {
+          "exact": 384,
+          "strict": 96,
+          "calls": 384
+        },
+        "8": {
+          "exact": 384,
+          "strict": 96,
+          "calls": 384
+        },
+        "16": {
+          "exact": 384,
+          "strict": 96,
+          "calls": 384
+        }
+      }
+    }
+  ],
+  "evidence_sha256": "233c1452a5e03dcd5bd2967dcbc0a2ba6195b9560c99d1e969fdb5e67c0abe13"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "seed": 19123,
+    "arm": "byte",
+    "exact_metrics_and_outputs": true,
+    "majority_event_correct": {
+      "textwrap": 413,
+      "ast": 1108,
+      "statistics": 447
+    },
+    "no_bridge_code_bpb": {
+      "textwrap": 3.6540772027336037,
+      "ast": 3.167444036950045,
+      "statistics": 4.003284535657519
+    }
+  },
+  {
+    "seed": 19123,
+    "arm": "shuffle",
+    "exact_metrics_and_outputs": true,
+    "majority_event_correct": {
+      "textwrap": 413,
+      "ast": 1108,
+      "statistics": 447
+    },
+    "no_bridge_code_bpb": {
+      "textwrap": 3.650541239431864,
+      "ast": 3.1649626712633965,
+      "statistics": 4.000914958693931
+    }
+  },
+  {
+    "seed": 19123,
+    "arm": "event",
+    "exact_metrics_and_outputs": true,
+    "majority_event_correct": {
+      "textwrap": 413,
+      "ast": 1108,
+      "statistics": 447
+    },
+    "no_bridge_code_bpb": {
+      "textwrap": 3.6583348052383635,
+      "ast": 3.1700973852875567,
+      "statistics": 4.014102588362092
+    }
+  }
+]

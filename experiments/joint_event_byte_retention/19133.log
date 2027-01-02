@@ -1,0 +1,15 @@
+19133 byte 20 5.164205551147461
+19133 byte 40 5.046733856201172
+19133 byte 60 4.33241081237793
+19133 byte 80 4.66222620010376
+19133 byte {'textwrap': {'bpb': 3.634772838104857, 'event_correct': 128, 'n': 3072}, 'ast': {'bpb': 3.16476798690262, 'event_correct': 27, 'n': 3072}, 'statistics': {'bpb': 3.9808521505748797, 'event_correct': 174, 'n': 3072}} {'siblings': (0, 0), 'dispatch': (0, 0), 'shadow': (0, 0), 'deep': (0, 0)}
+19133 shuffle 20 5.877268314361572
+19133 shuffle 40 5.761041164398193
+19133 shuffle 60 4.972336769104004
+19133 shuffle 80 5.2690558433532715
+19133 shuffle {'textwrap': {'bpb': 3.6278257709059045, 'event_correct': 496, 'n': 3072}, 'ast': {'bpb': 3.160967858249155, 'event_correct': 883, 'n': 3072}, 'statistics': {'bpb': 3.973666027491228, 'event_correct': 509, 'n': 3072}} {'siblings': (0, 0), 'dispatch': (0, 0), 'shadow': (0, 0), 'deep': (0, 0)}
+19133 event 20 5.867528915405273
+19133 event 40 5.709803581237793
+19133 event 60 4.895707130432129
+19133 event 80 5.137235641479492
+19133 event {'textwrap': {'bpb': 3.626056413393828, 'event_correct': 729, 'n': 3072}, 'ast': {'bpb': 3.1587778311730683, 'event_correct': 1500, 'n': 3072}, 'statistics': {'bpb': 3.9765460489625766, 'event_correct': 751, 'n': 3072}} {'siblings': (0, 0), 'dispatch': (0, 0), 'shadow': (0, 0), 'deep': (0, 0)}

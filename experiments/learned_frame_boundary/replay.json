@@ -1,0 +1,204 @@
+{
+  "primary_exact_replay_calls": 6144,
+  "rows": [
+    {
+      "seed": 1823,
+      "prefix": false,
+      "panels": {
+        "pass3": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 1600,
+          "lines": 5440
+        },
+        "pass_tab": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 1600,
+          "lines": 5440
+        },
+        "formfeed": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 1664,
+          "lines": 4352
+        }
+      }
+    },
+    {
+      "seed": 1823,
+      "prefix": true,
+      "panels": {
+        "pass3": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 8,
+          "strict": 2,
+          "pair_exact": 8,
+          "prefix_correct": 5440,
+          "lines": 5440
+        },
+        "pass_tab": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 8,
+          "strict": 2,
+          "pair_exact": 8,
+          "prefix_correct": 5440,
+          "lines": 5440
+        },
+        "formfeed": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 0,
+          "lines": 4352
+        }
+      }
+    },
+    {
+      "seed": 1823,
+      "mode": "oracle_prefix",
+      "panels": {
+        "pass3": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 8,
+          "strict": 2,
+          "pair_exact": 8,
+          "prefix_correct": 5440,
+          "lines": 5440
+        },
+        "pass_tab": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 8,
+          "strict": 2,
+          "pair_exact": 8,
+          "prefix_correct": 5440,
+          "lines": 5440
+        },
+        "formfeed": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 256,
+          "strict": 64,
+          "pair_exact": 256,
+          "prefix_correct": 4352,
+          "lines": 4352
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "prefix": false,
+      "panels": {
+        "pass3": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 1600,
+          "lines": 5440
+        },
+        "pass_tab": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 1600,
+          "lines": 5440
+        },
+        "formfeed": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 512,
+          "lines": 4352
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "prefix": true,
+      "panels": {
+        "pass3": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 256,
+          "strict": 64,
+          "pair_exact": 256,
+          "prefix_correct": 5440,
+          "lines": 5440
+        },
+        "pass_tab": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 256,
+          "strict": 64,
+          "pair_exact": 256,
+          "prefix_correct": 5440,
+          "lines": 5440
+        },
+        "formfeed": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 256,
+          "strict": 64,
+          "pair_exact": 256,
+          "prefix_correct": 4352,
+          "lines": 4352
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "mode": "oracle_prefix",
+      "panels": {
+        "pass3": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 256,
+          "strict": 64,
+          "pair_exact": 256,
+          "prefix_correct": 5440,
+          "lines": 5440
+        },
+        "pass_tab": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 256,
+          "strict": 64,
+          "pair_exact": 256,
+          "prefix_correct": 5440,
+          "lines": 5440
+        },
+        "formfeed": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 256,
+          "strict": 64,
+          "pair_exact": 256,
+          "prefix_correct": 4352,
+          "lines": 4352
+        }
+      }
+    }
+  ],
+  "evidence_sha256": "06589f0f583aa921e81ce690b1c606b8d826efd9c9f17e51c0e2824dcaae61d9"
+}

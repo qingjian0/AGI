@@ -1,0 +1,632 @@
+{
+  "rows": [
+    {
+      "seed": 18101,
+      "steps": 200,
+      "exposures": 12800,
+      "trainable": 2000,
+      "loss": 0.013576071709394455,
+      "digit_pairs_correct": 100,
+      "weight_sha256": "dbef5a648c841609de40ae503519a27569a9990abdc62a295ade6278709d9ac8",
+      "source_sha256": "d08ae9d3f26895b7672ec1abf6292377f6c27e74d6589fb213559d60704786ab",
+      "source_frozen_equal": true,
+      "add_retention": {
+        "hard": 128,
+        "soft": 128,
+        "hard_soft_equal": true,
+        "n": 128
+      },
+      "metrics": {
+        "learned_product_learned_add": {
+          "2": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "4": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "8": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "16": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "32": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "64": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          }
+        },
+        "learned_product_random_add": {
+          "2": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "4": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "8": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "16": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "32": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "64": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          }
+        },
+        "learned_product_reset_add": {
+          "2": {
+            "exact": 44,
+            "total": 128,
+            "strict": 4,
+            "quads": 32
+          },
+          "4": {
+            "exact": 14,
+            "total": 128,
+            "strict": 1,
+            "quads": 32
+          },
+          "8": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "16": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "32": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "64": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          }
+        },
+        "untrained_product_learned_add": {
+          "2": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "4": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "8": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "16": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "32": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "64": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          }
+        },
+        "given_digit_table_learned_add": {
+          "2": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "4": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "8": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "16": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "32": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "64": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          }
+        }
+      }
+    },
+    {
+      "seed": 18121,
+      "steps": 200,
+      "exposures": 12800,
+      "trainable": 2000,
+      "loss": 0.013325530104339123,
+      "digit_pairs_correct": 100,
+      "weight_sha256": "10105156cca741050b1d6f09f8c514858a2d101989975ed12fedf4f7f74d52ea",
+      "source_sha256": "793cafe6745a6516f71ed365db03dfb445023872f47829ad2f03ffc75fc68157",
+      "source_frozen_equal": true,
+      "add_retention": {
+        "hard": 128,
+        "soft": 128,
+        "hard_soft_equal": true,
+        "n": 128
+      },
+      "metrics": {
+        "learned_product_learned_add": {
+          "2": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "4": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "8": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "16": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "32": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "64": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          }
+        },
+        "learned_product_random_add": {
+          "2": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "4": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "8": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "16": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "32": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "64": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          }
+        },
+        "learned_product_reset_add": {
+          "2": {
+            "exact": 44,
+            "total": 128,
+            "strict": 4,
+            "quads": 32
+          },
+          "4": {
+            "exact": 14,
+            "total": 128,
+            "strict": 1,
+            "quads": 32
+          },
+          "8": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "16": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "32": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "64": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          }
+        },
+        "untrained_product_learned_add": {
+          "2": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "4": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "8": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "16": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "32": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "64": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          }
+        },
+        "given_digit_table_learned_add": {
+          "2": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "4": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "8": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "16": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "32": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "64": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          }
+        }
+      }
+    },
+    {
+      "seed": 18133,
+      "steps": 200,
+      "exposures": 12800,
+      "trainable": 2000,
+      "loss": 0.013113792985677719,
+      "digit_pairs_correct": 100,
+      "weight_sha256": "0180986e4a7951551ce2e7edb51ce89c915aa932b1468f501fb13d367ca66976",
+      "source_sha256": "08512784b34d09388be0a401173a29fe334c43d3a2fafd5a5c702b71fa7635d5",
+      "source_frozen_equal": true,
+      "add_retention": {
+        "hard": 128,
+        "soft": 128,
+        "hard_soft_equal": true,
+        "n": 128
+      },
+      "metrics": {
+        "learned_product_learned_add": {
+          "2": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "4": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "8": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "16": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "32": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "64": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          }
+        },
+        "learned_product_random_add": {
+          "2": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "4": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "8": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "16": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "32": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "64": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          }
+        },
+        "learned_product_reset_add": {
+          "2": {
+            "exact": 44,
+            "total": 128,
+            "strict": 4,
+            "quads": 32
+          },
+          "4": {
+            "exact": 14,
+            "total": 128,
+            "strict": 1,
+            "quads": 32
+          },
+          "8": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "16": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "32": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "64": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          }
+        },
+        "untrained_product_learned_add": {
+          "2": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "4": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "8": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "16": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "32": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          },
+          "64": {
+            "exact": 0,
+            "total": 128,
+            "strict": 0,
+            "quads": 32
+          }
+        },
+        "given_digit_table_learned_add": {
+          "2": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "4": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "8": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "16": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "32": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          },
+          "64": {
+            "exact": 128,
+            "total": 128,
+            "strict": 32,
+            "quads": 32
+          }
+        }
+      }
+    }
+  ],
+  "raw_sha256": "e7cf5b137a61836e376945f01f955cf24ca9ce75dd63b1ec13f71f9edab1d611"
+}

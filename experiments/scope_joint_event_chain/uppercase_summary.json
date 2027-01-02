@@ -1,0 +1,54 @@
+[
+  {
+    "seed": 1823,
+    "arms": {
+      "oracle_new": {
+        "n": 256,
+        "quads": 64,
+        "exact": 204,
+        "strict": 50,
+        "pair_exact": 204,
+        "error": {
+          "unrecognized learned event roles": 6
+        }
+      },
+      "joint_learned": {
+        "n": 256,
+        "quads": 64,
+        "exact": 16,
+        "strict": 3,
+        "pair_exact": 16,
+        "error": {
+          "unrecognized entry event": 40,
+          "nonlocal event indentation": 160,
+          "unrecognized learned event roles": 38
+        }
+      }
+    }
+  },
+  {
+    "seed": 1831,
+    "arms": {
+      "oracle_new": {
+        "n": 256,
+        "quads": 64,
+        "exact": 256,
+        "strict": 64,
+        "pair_exact": 256,
+        "error": {}
+      },
+      "joint_learned": {
+        "n": 256,
+        "quads": 64,
+        "exact": 8,
+        "strict": 2,
+        "pair_exact": 8,
+        "error": {
+          "unrecognized learned event roles": 36,
+          "nonlocal event indentation": 168,
+          "unrecognized entry event": 44
+        }
+      }
+    }
+  }
+]

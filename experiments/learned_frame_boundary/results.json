@@ -1,0 +1,369 @@
+{
+  "rows": [
+    {
+      "seed": 1823,
+      "prefix": false,
+      "updates": 300,
+      "exposures": 19200,
+      "params": 257,
+      "train_unique_lines": 2253,
+      "train_sha256": "8e75865b446a8ca1b8ff5fe31cc6507104a18ee7f5268ca4cbbf3e9ba5aca9b2",
+      "weight_sha256": "3a6f361e7e3e30d0d89f458f27ed75357df17fb58c9f48a0fc94e2bff936d2a3",
+      "panels": {
+        "2": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 768,
+          "lines": 6528
+        },
+        "7": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 768,
+          "lines": 6528
+        },
+        "tabs": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 768,
+          "lines": 6528
+        },
+        "variable": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 768,
+          "lines": 6528
+        }
+      }
+    },
+    {
+      "seed": 1823,
+      "prefix": true,
+      "updates": 300,
+      "exposures": 19200,
+      "params": 257,
+      "train_unique_lines": 2253,
+      "train_sha256": "8e75865b446a8ca1b8ff5fe31cc6507104a18ee7f5268ca4cbbf3e9ba5aca9b2",
+      "weight_sha256": "d0375e1d4d56e1ee55bfac8303406d6a525bd9d129334026deba7f5a25caef4b",
+      "panels": {
+        "2": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "7": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "tabs": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "variable": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        }
+      }
+    },
+    {
+      "seed": 1823,
+      "mode": "oracle_prefix",
+      "updates": 0,
+      "panels": {
+        "2": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "7": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "tabs": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "variable": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        }
+      }
+    },
+    {
+      "seed": 1823,
+      "mode": "original",
+      "updates": 0,
+      "panels": {
+        "2": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "7": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "tabs": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "variable": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 6528,
+          "lines": 6528
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "prefix": false,
+      "updates": 300,
+      "exposures": 19200,
+      "params": 257,
+      "train_unique_lines": 2256,
+      "train_sha256": "88e3c3503dd5823c1c60aefa2ff734ff45d9d8dd0906c7caa5d29b7d98b0511d",
+      "weight_sha256": "e934e1ec3e025d0068c42c54b9e2e9d02d4191bd452001143ddf9edaec54650c",
+      "panels": {
+        "2": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 768,
+          "lines": 6528
+        },
+        "7": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 768,
+          "lines": 6528
+        },
+        "tabs": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 768,
+          "lines": 6528
+        },
+        "variable": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 768,
+          "lines": 6528
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "prefix": true,
+      "updates": 300,
+      "exposures": 19200,
+      "params": 257,
+      "train_unique_lines": 2256,
+      "train_sha256": "88e3c3503dd5823c1c60aefa2ff734ff45d9d8dd0906c7caa5d29b7d98b0511d",
+      "weight_sha256": "bb49a2d5ac9ee851994e7fdc8dcf47de0ef728b531b56802f10dc6a36c83da06",
+      "panels": {
+        "2": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "7": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "tabs": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "variable": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "mode": "oracle_prefix",
+      "updates": 0,
+      "panels": {
+        "2": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "7": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "tabs": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "variable": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "mode": "original",
+      "updates": 0,
+      "panels": {
+        "2": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "7": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "tabs": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "variable": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 0,
+          "strict": 0,
+          "pair_exact": 0,
+          "prefix_correct": 6528,
+          "lines": 6528
+        }
+      }
+    }
+  ],
+  "evidence_sha256": "88d45e4684174bc900151e19522913cec0f44915ef0b1799441756de64a7c53f"
+}

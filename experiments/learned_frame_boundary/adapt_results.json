@@ -1,0 +1,221 @@
+{
+  "rows": [
+    {
+      "seed": 1823,
+      "sparse": false,
+      "updates": 40,
+      "unchanged": 217,
+      "weight_sha256": "bfddbae4cbe6d6382a4e9b6955054a6ffdd371948e9c36d7ac27622447639e80",
+      "panels": {
+        "2": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "7": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "tabs": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "variable": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "formfeed": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 256,
+          "strict": 64,
+          "pair_exact": 256,
+          "prefix_correct": 4352,
+          "lines": 4352
+        }
+      }
+    },
+    {
+      "seed": 1823,
+      "sparse": true,
+      "updates": 40,
+      "unchanged": 256,
+      "weight_sha256": "5ea20d90964ec692e28d9bd0d6176d9c75a3479480f6dbd6fb359e311baf8c6d",
+      "panels": {
+        "2": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "7": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "tabs": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "variable": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 380,
+          "strict": 95,
+          "pair_exact": 380,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "formfeed": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 256,
+          "strict": 64,
+          "pair_exact": 256,
+          "prefix_correct": 4352,
+          "lines": 4352
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "sparse": false,
+      "updates": 40,
+      "unchanged": 216,
+      "weight_sha256": "744d741773afc0f570c50c3060425280e4573e77e9c93ce9570b969b9b358b3b",
+      "panels": {
+        "2": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "7": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "tabs": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "variable": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "formfeed": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 256,
+          "strict": 64,
+          "pair_exact": 256,
+          "prefix_correct": 4352,
+          "lines": 4352
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "sparse": true,
+      "updates": 40,
+      "unchanged": 256,
+      "weight_sha256": "62d0bfb11c3f3a60448dd62189832c1c816f2f5e093728634aa5efa711043a4e",
+      "panels": {
+        "2": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "7": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "tabs": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "variable": {
+          "prompts": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "prefix_correct": 6528,
+          "lines": 6528
+        },
+        "formfeed": {
+          "prompts": 256,
+          "quads": 64,
+          "exact": 256,
+          "strict": 64,
+          "pair_exact": 256,
+          "prefix_correct": 4352,
+          "lines": 4352
+        }
+      }
+    }
+  ],
+  "evidence_sha256": "df695a41385dc854b3a9c56b3015dc220f9804efa642855442ea5aa57c8aaae5"
+}

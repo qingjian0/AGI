@@ -1,0 +1,150 @@
+{
+  "replay_exact": true,
+  "rows": [
+    {
+      "seed": 19231,
+      "mode": "nostack",
+      "panels": {
+        "3": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 288
+        },
+        "12": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 288
+        }
+      }
+    },
+    {
+      "seed": 19231,
+      "mode": "noflag",
+      "panels": {
+        "3": {
+          "exact": 144,
+          "strict": 0,
+          "calls": 288
+        },
+        "12": {
+          "exact": 144,
+          "strict": 0,
+          "calls": 288
+        }
+      }
+    },
+    {
+      "seed": 19231,
+      "mode": "full",
+      "panels": {
+        "3": {
+          "exact": 288,
+          "strict": 72,
+          "calls": 288
+        },
+        "12": {
+          "exact": 288,
+          "strict": 72,
+          "calls": 288
+        }
+      }
+    },
+    {
+      "seed": 19237,
+      "mode": "nostack",
+      "panels": {
+        "3": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 288
+        },
+        "12": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 288
+        }
+      }
+    },
+    {
+      "seed": 19237,
+      "mode": "noflag",
+      "panels": {
+        "3": {
+          "exact": 144,
+          "strict": 0,
+          "calls": 288
+        },
+        "12": {
+          "exact": 144,
+          "strict": 0,
+          "calls": 288
+        }
+      }
+    },
+    {
+      "seed": 19237,
+      "mode": "full",
+      "panels": {
+        "3": {
+          "exact": 288,
+          "strict": 72,
+          "calls": 288
+        },
+        "12": {
+          "exact": 288,
+          "strict": 72,
+          "calls": 288
+        }
+      }
+    },
+    {
+      "seed": 19241,
+      "mode": "nostack",
+      "panels": {
+        "3": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 288
+        },
+        "12": {
+          "exact": 0,
+          "strict": 0,
+          "calls": 288
+        }
+      }
+    },
+    {
+      "seed": 19241,
+      "mode": "noflag",
+      "panels": {
+        "3": {
+          "exact": 144,
+          "strict": 0,
+          "calls": 288
+        },
+        "12": {
+          "exact": 144,
+          "strict": 0,
+          "calls": 288
+        }
+      }
+    },
+    {
+      "seed": 19241,
+      "mode": "full",
+      "panels": {
+        "3": {
+          "exact": 288,
+          "strict": 72,
+          "calls": 288
+        },
+        "12": {
+          "exact": 288,
+          "strict": 72,
+          "calls": 288
+        }
+      }
+    }
+  ],
+  "evidence_sha256": "d0ed7cab15ab97c5ee7320b1777fb12f839393ac4c2e442ec8a00dc5ab3652ad"
+}

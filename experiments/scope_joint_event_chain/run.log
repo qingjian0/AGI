@@ -1,0 +1,8 @@
+1823 2 {'original': (0, 0), 'oracle_old': (246, 61), 'oracle_new': (246, 61), 'joint_learned': (246, 61), 'missing_call': (182, 45)}
+1823 7 {'original': (0, 0), 'oracle_old': (246, 61), 'oracle_new': (246, 61), 'joint_learned': (246, 61), 'missing_call': (182, 45)}
+1823 tabs {'original': (0, 0), 'oracle_old': (246, 61), 'oracle_new': (246, 61), 'joint_learned': (246, 61), 'missing_call': (182, 45)}
+1823 variable {'original': (0, 0), 'oracle_old': (246, 61), 'oracle_new': (246, 61), 'joint_learned': (246, 61), 'missing_call': (182, 45)}
+1831 2 {'original': (0, 0), 'oracle_old': (248, 62), 'oracle_new': (248, 62), 'joint_learned': (248, 62), 'missing_call': (184, 46)}
+1831 7 {'original': (0, 0), 'oracle_old': (248, 62), 'oracle_new': (248, 62), 'joint_learned': (248, 62), 'missing_call': (184, 46)}
+1831 tabs {'original': (0, 0), 'oracle_old': (248, 62), 'oracle_new': (248, 62), 'joint_learned': (248, 62), 'missing_call': (184, 46)}
+1831 variable {'original': (0, 0), 'oracle_old': (248, 62), 'oracle_new': (248, 62), 'joint_learned': (248, 62), 'missing_call': (184, 46)}

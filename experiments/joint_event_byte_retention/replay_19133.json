@@ -1,0 +1,47 @@
+[
+  {
+    "seed": 19133,
+    "arm": "byte",
+    "exact_metrics_and_outputs": true,
+    "majority_event_correct": {
+      "textwrap": 413,
+      "ast": 1108,
+      "statistics": 447
+    },
+    "no_bridge_code_bpb": {
+      "textwrap": 3.633442724283084,
+      "ast": 3.1643713949097303,
+      "statistics": 3.979479041090391
+    }
+  },
+  {
+    "seed": 19133,
+    "arm": "shuffle",
+    "exact_metrics_and_outputs": true,
+    "majority_event_correct": {
+      "textwrap": 413,
+      "ast": 1108,
+      "statistics": 447
+    },
+    "no_bridge_code_bpb": {
+      "textwrap": 3.62657511306883,
+      "ast": 3.1603318664062647,
+      "statistics": 3.9724948256388526
+    }
+  },
+  {
+    "seed": 19133,
+    "arm": "event",
+    "exact_metrics_and_outputs": true,
+    "majority_event_correct": {
+      "textwrap": 413,
+      "ast": 1108,
+      "statistics": 447
+    },
+    "no_bridge_code_bpb": {
+      "textwrap": 3.624877988270116,
+      "ast": 3.158163853109488,
+      "statistics": 3.9754546470602015
+    }
+  }
+]

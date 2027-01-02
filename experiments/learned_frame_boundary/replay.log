@@ -1,0 +1,7 @@
+1823 False {'pass3': (0, 0, 1600, 5440), 'pass_tab': (0, 0, 1600, 5440), 'formfeed': (0, 0, 1664, 4352)}
+1823 True {'pass3': (8, 2, 5440, 5440), 'pass_tab': (8, 2, 5440, 5440), 'formfeed': (0, 0, 0, 4352)}
+1823 oracle {'pass3': (8, 2), 'pass_tab': (8, 2), 'formfeed': (256, 64)}
+1831 False {'pass3': (0, 0, 1600, 5440), 'pass_tab': (0, 0, 1600, 5440), 'formfeed': (0, 0, 512, 4352)}
+1831 True {'pass3': (256, 64, 5440, 5440), 'pass_tab': (256, 64, 5440, 5440), 'formfeed': (256, 64, 4352, 4352)}
+1831 oracle {'pass3': (256, 64), 'pass_tab': (256, 64), 'formfeed': (256, 64)}
+primary exact replay 6144

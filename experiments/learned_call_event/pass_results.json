@@ -1,0 +1,167 @@
+{
+  "sha256": "a4ef9a03b77bd29200ab70389b434c7003fa27023962eee92aa5472d7c65b480",
+  "rows": [
+    {
+      "seed": 1823,
+      "labels": true,
+      "updates": 240,
+      "exposures": 3840,
+      "params": 24848,
+      "source_sha256": "27af178de4829285c847a7f02d598e397646540cc5d10738d96188dec4576f9c",
+      "schedule_sha256": "e3f3b4c9704438feec72631eddab7deb6b0c3bd992ba1088602002ae8e2640a2",
+      "source_bytes": 597600,
+      "weight_sha256": "80b2ea0082be24f4209bac41d1ad9898ee7671b4602d9f0a5ce7e7f190769a4b",
+      "panels": {
+        "siblings": {
+          "n": 288,
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "pair_exact": 288,
+          "compiled": 288,
+          "errors": {}
+        },
+        "dispatch": {
+          "n": 288,
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "pair_exact": 288,
+          "compiled": 288,
+          "errors": {}
+        },
+        "deep": {
+          "n": 288,
+          "quads": 72,
+          "exact": 234,
+          "strict": 58,
+          "pair_exact": 234,
+          "compiled": 282,
+          "errors": {
+            "unrecognized learned event roles": 6
+          }
+        },
+        "shadow": {
+          "n": 288,
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "pair_exact": 288,
+          "compiled": 288,
+          "errors": {}
+        },
+        "pass_ood": {
+          "n": 384,
+          "quads": 96,
+          "exact": 362,
+          "strict": 90,
+          "pair_exact": 362,
+          "compiled": 382,
+          "errors": {
+            "unrecognized learned event roles": 2
+          }
+        },
+        "space_tail": {
+          "n": 128,
+          "quads": 32,
+          "exact": 128,
+          "strict": 32,
+          "pair_exact": 128,
+          "compiled": 128,
+          "errors": {}
+        },
+        "nested_tail": {
+          "n": 128,
+          "quads": 32,
+          "exact": 80,
+          "strict": 20,
+          "pair_exact": 80,
+          "compiled": 80,
+          "errors": {
+            "unrecognized learned event roles": 48
+          }
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "labels": true,
+      "updates": 240,
+      "exposures": 3840,
+      "params": 24848,
+      "source_sha256": "a859750e04335429ec6291719433c36e8a652a1f48795635dfb3e618cec38338",
+      "schedule_sha256": "96d85d6ada03ddc50320f5a234052ede70acfae2e4ba67b7335bb807d8bfe00b",
+      "source_bytes": 597600,
+      "weight_sha256": "c417cde642901c4bbd230bda14fb518d0deafe5d7f3c0c744e88798b774faf9c",
+      "panels": {
+        "siblings": {
+          "n": 288,
+          "quads": 72,
+          "exact": 284,
+          "strict": 71,
+          "pair_exact": 284,
+          "compiled": 284,
+          "errors": {
+            "unrecognized learned event roles": 4
+          }
+        },
+        "dispatch": {
+          "n": 288,
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "pair_exact": 288,
+          "compiled": 288,
+          "errors": {}
+        },
+        "deep": {
+          "n": 288,
+          "quads": 72,
+          "exact": 268,
+          "strict": 67,
+          "pair_exact": 268,
+          "compiled": 288,
+          "errors": {}
+        },
+        "shadow": {
+          "n": 288,
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "pair_exact": 288,
+          "compiled": 288,
+          "errors": {}
+        },
+        "pass_ood": {
+          "n": 384,
+          "quads": 96,
+          "exact": 376,
+          "strict": 94,
+          "pair_exact": 376,
+          "compiled": 380,
+          "errors": {
+            "unrecognized learned event roles": 4
+          }
+        },
+        "space_tail": {
+          "n": 128,
+          "quads": 32,
+          "exact": 128,
+          "strict": 32,
+          "pair_exact": 128,
+          "compiled": 128,
+          "errors": {}
+        },
+        "nested_tail": {
+          "n": 128,
+          "quads": 32,
+          "exact": 128,
+          "strict": 32,
+          "pair_exact": 128,
+          "compiled": 128,
+          "errors": {}
+        }
+      }
+    }
+  ]
+}
