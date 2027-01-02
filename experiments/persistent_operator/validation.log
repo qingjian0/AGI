@@ -1,0 +1,8 @@
+False 1 fixed {'correct': 144.2, 'pair_correct': 34.4, 'accepted': 0.2, 'wrong_accepted': 0.0, 'nll': 1.81638, 'brier': 0.81563}
+False 1 resampled {'correct': 141.8, 'pair_correct': 41.6, 'accepted': 0.4, 'wrong_accepted': 0.2, 'nll': 1.88377, 'brier': 0.83543}
+False 2 fixed {'correct': 512.0, 'pair_correct': 256.0, 'accepted': 512.0, 'wrong_accepted': 0.0, 'nll': 0.0, 'brier': 0.0}
+False 2 resampled {'correct': 512.0, 'pair_correct': 256.0, 'accepted': 512.0, 'wrong_accepted': 0.0, 'nll': 0.0, 'brier': 0.0}
+True 1 fixed {'correct': 121.4, 'pair_correct': 41.0, 'accepted': 0.0, 'wrong_accepted': 0.0, 'nll': 2.0063, 'brier': 0.85305}
+True 1 resampled {'correct': 132.6, 'pair_correct': 56.6, 'accepted': 0.4, 'wrong_accepted': 0.4, 'nll': 1.89428, 'brier': 0.83859}
+True 2 fixed {'correct': 86.0, 'pair_correct': 14.6, 'accepted': 512.0, 'wrong_accepted': 426.0, 'nll': 22.98987, 'brier': 1.66406}
+True 2 resampled {'correct': 86.0, 'pair_correct': 14.6, 'accepted': 512.0, 'wrong_accepted': 426.0, 'nll': 22.98987, 'brier': 1.66406}

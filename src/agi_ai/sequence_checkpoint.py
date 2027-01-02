@@ -23,13 +23,48 @@ def _optimizer_contract(model, optimizer):
             "groups": groups}
 
 
+def _validate_rngs(data_rngs):
+    if not all(isinstance(r, random.Random) for r in data_rngs.values()):
+        raise TypeError("data streams must use explicit Python Random instances")
+    if len({id(r) for r in data_rngs.values()}) != len(data_rngs):
+        raise ValueError("data RNG streams must be independent objects")
+
+
+def _validate_loaded_moments(optimizer):
+    """Adam(W) accepts malformed moment shapes at load, then fails at step."""
+    if type(optimizer) not in (torch.optim.Adam, torch.optim.AdamW):
+        return
+    for group in optimizer.param_groups:
+        for p in group["params"]:
+            state = optimizer.state.get(p)
+            if not state:
+                continue
+            required = {"step", "exp_avg", "exp_avg_sq"}
+            if group["amsgrad"]:
+                required.add("max_exp_avg_sq")
+            if not required.issubset(state):
+                raise ValueError("missing Adam moment state")
+            step = state["step"]
+            if (not isinstance(step, torch.Tensor) or step.numel() != 1
+                    or not torch.isfinite(step).all() or step.item() < 0
+                    or step.item() != int(step.item())):
+                raise ValueError("invalid Adam step state")
+            for name in required - {"step"}:
+                value = state[name]
+                if (not isinstance(value, torch.Tensor) or value.shape != p.shape
+                        or value.dtype != p.dtype or not torch.isfinite(value).all()):
+                    raise ValueError(f"invalid Adam moment: {name}")
+                if name != "exp_avg" and (value < 0).any():
+                    raise ValueError(f"negative Adam second moment: {name}")
+
+
 def save_checkpoint(path, model, optimizer, data_rngs, next_step):
-    if not isinstance(next_step, int) or next_step < 0:
+    if type(next_step) is not int or next_step < 0:
         raise ValueError("invalid next update cursor")
     if any(p.device.type != "cpu" for p in model.parameters()):
         raise ValueError("this checkpoint contract supports CPU only")
-    if not all(isinstance(r, random.Random) for r in data_rngs.values()):
-        raise TypeError("data streams must use explicit Python Random instances")
+    _validate_rngs(data_rngs)
+    _validate_loaded_moments(optimizer)
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     snapshot = {
@@ -56,9 +91,10 @@ def load_checkpoint(path, model, optimizer, data_rngs):
     """Restore a matching architecture and optimizer, returning next update."""
     if any(p.device.type != "cpu" for p in model.parameters()):
         raise ValueError("this checkpoint contract supports CPU only")
+    _validate_rngs(data_rngs)
     snapshot = torch.load(path, map_location="cpu", weights_only=True)
     if (snapshot.get("version") != 1
-            or not isinstance(snapshot.get("next_step"), int)
+            or type(snapshot.get("next_step")) is not int
             or snapshot["next_step"] < 0
             or set(snapshot["data_rngs"]) != set(data_rngs)
             or snapshot.get("optimizer_contract") != _optimizer_contract(model, optimizer)
@@ -80,6 +116,7 @@ def load_checkpoint(path, model, optimizer, data_rngs):
     try:
         model.load_state_dict(saved, strict=True)
         optimizer.load_state_dict(snapshot["optimizer"])
+        _validate_loaded_moments(optimizer)
     except Exception:
         model.load_state_dict(old_model, strict=True)
         optimizer.load_state_dict(old_opt)

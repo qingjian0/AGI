@@ -1,0 +1,200 @@
+[
+  {
+    "seed": 733,
+    "mode": "final",
+    "panel": "seen",
+    "state_correct": 0,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 5,
+    "both_correct": 0,
+    "state_only": 0
+  },
+  {
+    "seed": 733,
+    "mode": "final",
+    "panel": "composition",
+    "state_correct": 0,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 0,
+    "both_correct": 0,
+    "state_only": 0
+  },
+  {
+    "seed": 733,
+    "mode": "final",
+    "panel": "depth3",
+    "state_correct": 0,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 2,
+    "both_correct": 0,
+    "state_only": 0
+  },
+  {
+    "seed": 733,
+    "mode": "true",
+    "panel": "seen",
+    "state_correct": 9,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 3,
+    "both_correct": 1,
+    "state_only": 8
+  },
+  {
+    "seed": 733,
+    "mode": "true",
+    "panel": "composition",
+    "state_correct": 15,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 2,
+    "both_correct": 1,
+    "state_only": 14
+  },
+  {
+    "seed": 733,
+    "mode": "true",
+    "panel": "depth3",
+    "state_correct": 12,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 1,
+    "both_correct": 1,
+    "state_only": 11
+  },
+  {
+    "seed": 733,
+    "mode": "shuffle",
+    "panel": "seen",
+    "state_correct": 3,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 3,
+    "both_correct": 0,
+    "state_only": 3
+  },
+  {
+    "seed": 733,
+    "mode": "shuffle",
+    "panel": "composition",
+    "state_correct": 2,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 2,
+    "both_correct": 0,
+    "state_only": 2
+  },
+  {
+    "seed": 733,
+    "mode": "shuffle",
+    "panel": "depth3",
+    "state_correct": 8,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 2,
+    "both_correct": 0,
+    "state_only": 8
+  },
+  {
+    "seed": 739,
+    "mode": "final",
+    "panel": "seen",
+    "state_correct": 0,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 5,
+    "both_correct": 0,
+    "state_only": 0
+  },
+  {
+    "seed": 739,
+    "mode": "final",
+    "panel": "composition",
+    "state_correct": 0,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 2,
+    "both_correct": 0,
+    "state_only": 0
+  },
+  {
+    "seed": 739,
+    "mode": "final",
+    "panel": "depth3",
+    "state_correct": 0,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 1,
+    "both_correct": 0,
+    "state_only": 0
+  },
+  {
+    "seed": 739,
+    "mode": "true",
+    "panel": "seen",
+    "state_correct": 4,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 5,
+    "both_correct": 0,
+    "state_only": 4
+  },
+  {
+    "seed": 739,
+    "mode": "true",
+    "panel": "composition",
+    "state_correct": 11,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 2,
+    "both_correct": 1,
+    "state_only": 10
+  },
+  {
+    "seed": 739,
+    "mode": "true",
+    "panel": "depth3",
+    "state_correct": 11,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 1,
+    "both_correct": 0,
+    "state_only": 11
+  },
+  {
+    "seed": 739,
+    "mode": "shuffle",
+    "panel": "seen",
+    "state_correct": 2,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 3,
+    "both_correct": 1,
+    "state_only": 1
+  },
+  {
+    "seed": 739,
+    "mode": "shuffle",
+    "panel": "composition",
+    "state_correct": 2,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 3,
+    "both_correct": 0,
+    "state_only": 2
+  },
+  {
+    "seed": 739,
+    "mode": "shuffle",
+    "panel": "depth3",
+    "state_correct": 3,
+    "seen_prefixes": 48,
+    "unseen_prefix_state_correct": 0,
+    "free_correct": 2,
+    "both_correct": 0,
+    "state_only": 3
+  }
+]

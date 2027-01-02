@@ -80,3 +80,38 @@ def test_compare_rejects_inconsistent_noncopy_metadata_between_arms():
     assert summarize(candidate)["noncopy_n"] == 1
     with pytest.raises(ValueError):
         compare(reference, candidate)
+
+
+def test_compare_requires_equal_generation_cap():
+    def predict(*a, **kw):
+        return [b"x\n", b"y\n"]
+    a = evaluate(cases(), predict, max_bytes=4)
+    b = evaluate(cases(), predict, max_bytes=24)
+    with pytest.raises(ValueError, match="protocol"):
+        compare(a, b)
+    b[0]["max_bytes"] = 1
+    with pytest.raises(ValueError, match="protocol"):
+        summarize(b)
+
+
+def test_legacy_comparison_requires_explicit_opt_in():
+    rows = evaluate(cases(), lambda *a, **kw: [b"x\n", b"y\n"])
+    legacy = [{k: v for k, v in row.items() if k not in ("max_bytes", "stop_byte")}
+              for row in rows]
+    assert summarize(legacy)["exact"] == 2
+    with pytest.raises(ValueError, match="protocol"):
+        compare(legacy, legacy)
+    assert compare(legacy, legacy, allow_legacy=True)["gains"] == 0
+    with pytest.raises(ValueError, match="protocol"):
+        compare(rows, legacy, allow_legacy=True)
+
+
+def test_reject_mixed_protocol_and_stop_tampering():
+    rows = evaluate(cases(), lambda *a, **kw: [b"x\n", b"y\n"])
+    rows[1]["max_bytes"] = 25
+    with pytest.raises(ValueError, match="protocol"):
+        summarize(rows)
+    rows[1]["max_bytes"] = rows[0]["max_bytes"]
+    rows[1]["stop_byte"] = 33
+    with pytest.raises(ValueError, match="protocol"):
+        summarize(rows)

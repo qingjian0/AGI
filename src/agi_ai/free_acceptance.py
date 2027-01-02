@@ -53,6 +53,7 @@ def evaluate(cases, predict, *, max_bytes=24, stop_byte=10):
         rows.append({"family": c.family, "pair": c.pair,
                      "prompt_sha256": sha256(c.prompt).hexdigest(),
                      "answer": c.answer.hex(), "output": o.hex(), "exact": o == c.answer,
+                     "max_bytes": max_bytes, "stop_byte": stop_byte,
                      "terminated": bool(o and o[-1] == stop_byte),
                      "noncopy": bool(new), "noncopy_tokens": len(new),
                      "noncopy_aligned": sum(i < len(o) and o[i] == b for i, b in new)})
@@ -65,11 +66,13 @@ def _validate_rows(rows):
     Exactness and termination are derived from recorded bytes, not accepted
     assertions. The prompt digest does not reveal prompt bytes, so noncopy
     counts cannot be independently reconstructed here; check feasible ranges
-    and internal consistency only. The generation cap was checked by evaluate.
+    and internal consistency only. Validate the generation protocol when
+    recorded; legacy archived rows may lack it.
     """
     if not rows:
         raise ValueError("empty evidence")
     seen = set()
+    protocols = set()
     for r in rows:
         try:
             family, pair, prompt = r["family"], r["pair"], r["prompt_sha256"]
@@ -81,6 +84,16 @@ def _validate_rows(rows):
                     or a.hex() != r["answer"] or o.hex() != r["output"]):
                 raise ValueError("invalid evidence identity or bytes")
             stop = a[-1]
+            if ("max_bytes" in r) != ("stop_byte" in r):
+                raise ValueError("incomplete generation protocol")
+            if "max_bytes" in r:
+                bound, recorded_stop = r["max_bytes"], r["stop_byte"]
+                if (type(bound) is not int or bound < 1 or len(o) > bound
+                        or type(recorded_stop) is not int or recorded_stop != stop):
+                    raise ValueError("invalid recorded generation protocol")
+                protocols.add((bound, recorded_stop))
+            else:
+                protocols.add(None)
             if stop in a[:-1] or stop in o[:-1]:
                 raise ValueError("embedded stop byte")
             if (type(r["exact"]) is not bool or r["exact"] != (a == o)
@@ -97,6 +110,8 @@ def _validate_rows(rows):
             seen.add(prompt)
         except (KeyError, TypeError) as exc:
             raise ValueError("invalid recorded evidence") from exc
+    if len(protocols) != 1:
+        raise ValueError("mixed generation protocols")
 
 
 def _pairs(rows):
@@ -133,8 +148,12 @@ def summarize(rows):
             "noncopy_aligned": sum(r["noncopy_aligned"] for r in rows)}
 
 
-def compare(reference, candidate):
-    """Match exact prompts and labels; paired exact McNemar test at the pair level."""
+def compare(reference, candidate, *, allow_legacy=False):
+    """Compare matched prompts, labels and generation protocols at pair level.
+
+    Legacy rows may be summarized, but comparison requires explicit opt-in
+    if both archived runs lack a recorded budget.
+    """
     reference, candidate = list(reference), list(candidate)
     def evidence(rows):
         out = {(r["family"], r["pair"], r["prompt_sha256"]):
@@ -143,6 +162,10 @@ def compare(reference, candidate):
             raise ValueError("duplicate evidence")
         return out
     a, b = _pairs(reference), _pairs(candidate)
+    def p(rows):
+        return rows[0].get("max_bytes"), rows[0].get("stop_byte")
+    if p(reference) != p(candidate) or (p(reference)[0] is None and not allow_legacy):
+        raise ValueError("generation protocols differ or are unrecorded")
     if evidence(reference) != evidence(candidate):
         raise ValueError("arms do not evaluate identical prompts and target metadata")
     gains = sum(not a[k] and b[k] for k in a)

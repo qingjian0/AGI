@@ -1,0 +1,848 @@
+[
+  {
+    "seed": 1161,
+    "timed": false,
+    "updates": 600,
+    "parameters": 4321,
+    "recency": 0.0,
+    "panels": {
+      "n6_d1_novel0": {
+        "correct": 378,
+        "total": 512,
+        "first_write_table": 245,
+        "last_write_table": 512
+      },
+      "n6_d2_novel0": {
+        "correct": 305,
+        "total": 512,
+        "first_write_table": 164,
+        "last_write_table": 512
+      },
+      "n6_d4_novel0": {
+        "correct": 233,
+        "total": 512,
+        "first_write_table": 141,
+        "last_write_table": 512
+      },
+      "n6_d8_novel0": {
+        "correct": 225,
+        "total": 512,
+        "first_write_table": 130,
+        "last_write_table": 512
+      },
+      "n6_counter_novel0": {
+        "correct": 247,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 283,
+        "both_correct": 156,
+        "table_both": 512
+      },
+      "n10_d1_novel0": {
+        "correct": 378,
+        "total": 512,
+        "first_write_table": 255,
+        "last_write_table": 512
+      },
+      "n10_d2_novel0": {
+        "correct": 271,
+        "total": 512,
+        "first_write_table": 138,
+        "last_write_table": 512
+      },
+      "n10_d4_novel0": {
+        "correct": 181,
+        "total": 512,
+        "first_write_table": 106,
+        "last_write_table": 512
+      },
+      "n10_d8_novel0": {
+        "correct": 142,
+        "total": 512,
+        "first_write_table": 113,
+        "last_write_table": 512
+      },
+      "n10_counter_novel0": {
+        "correct": 247,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 270,
+        "both_correct": 147,
+        "table_both": 512
+      },
+      "n6_d1_novel1": {
+        "correct": 362,
+        "total": 512,
+        "first_write_table": 245,
+        "last_write_table": 512
+      },
+      "n6_d2_novel1": {
+        "correct": 298,
+        "total": 512,
+        "first_write_table": 164,
+        "last_write_table": 512
+      },
+      "n6_d4_novel1": {
+        "correct": 191,
+        "total": 512,
+        "first_write_table": 141,
+        "last_write_table": 512
+      },
+      "n6_d8_novel1": {
+        "correct": 205,
+        "total": 512,
+        "first_write_table": 130,
+        "last_write_table": 512
+      },
+      "n6_counter_novel1": {
+        "correct": 253,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 290,
+        "both_correct": 177,
+        "table_both": 512
+      },
+      "n10_d1_novel1": {
+        "correct": 352,
+        "total": 512,
+        "first_write_table": 255,
+        "last_write_table": 512
+      },
+      "n10_d2_novel1": {
+        "correct": 239,
+        "total": 512,
+        "first_write_table": 138,
+        "last_write_table": 512
+      },
+      "n10_d4_novel1": {
+        "correct": 144,
+        "total": 512,
+        "first_write_table": 106,
+        "last_write_table": 512
+      },
+      "n10_d8_novel1": {
+        "correct": 134,
+        "total": 512,
+        "first_write_table": 113,
+        "last_write_table": 512
+      },
+      "n10_counter_novel1": {
+        "correct": 246,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 264,
+        "both_correct": 159,
+        "table_both": 512
+      }
+    }
+  },
+  {
+    "seed": 1161,
+    "timed": true,
+    "updates": 600,
+    "parameters": 4321,
+    "recency": 0.8735833764076233,
+    "panels": {
+      "n6_d1_novel0": {
+        "correct": 506,
+        "total": 512,
+        "first_write_table": 245,
+        "last_write_table": 512
+      },
+      "n6_d2_novel0": {
+        "correct": 478,
+        "total": 512,
+        "first_write_table": 164,
+        "last_write_table": 512
+      },
+      "n6_d4_novel0": {
+        "correct": 446,
+        "total": 512,
+        "first_write_table": 141,
+        "last_write_table": 512
+      },
+      "n6_d8_novel0": {
+        "correct": 426,
+        "total": 512,
+        "first_write_table": 130,
+        "last_write_table": 512
+      },
+      "n6_counter_novel0": {
+        "correct": 511,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 509,
+        "both_correct": 509,
+        "table_both": 512
+      },
+      "n10_d1_novel0": {
+        "correct": 503,
+        "total": 512,
+        "first_write_table": 255,
+        "last_write_table": 512
+      },
+      "n10_d2_novel0": {
+        "correct": 469,
+        "total": 512,
+        "first_write_table": 138,
+        "last_write_table": 512
+      },
+      "n10_d4_novel0": {
+        "correct": 407,
+        "total": 512,
+        "first_write_table": 106,
+        "last_write_table": 512
+      },
+      "n10_d8_novel0": {
+        "correct": 338,
+        "total": 512,
+        "first_write_table": 113,
+        "last_write_table": 512
+      },
+      "n10_counter_novel0": {
+        "correct": 508,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 511,
+        "both_correct": 508,
+        "table_both": 512
+      },
+      "n6_d1_novel1": {
+        "correct": 463,
+        "total": 512,
+        "first_write_table": 245,
+        "last_write_table": 512
+      },
+      "n6_d2_novel1": {
+        "correct": 430,
+        "total": 512,
+        "first_write_table": 164,
+        "last_write_table": 512
+      },
+      "n6_d4_novel1": {
+        "correct": 345,
+        "total": 512,
+        "first_write_table": 141,
+        "last_write_table": 512
+      },
+      "n6_d8_novel1": {
+        "correct": 351,
+        "total": 512,
+        "first_write_table": 130,
+        "last_write_table": 512
+      },
+      "n6_counter_novel1": {
+        "correct": 479,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 480,
+        "both_correct": 456,
+        "table_both": 512
+      },
+      "n10_d1_novel1": {
+        "correct": 438,
+        "total": 512,
+        "first_write_table": 255,
+        "last_write_table": 512
+      },
+      "n10_d2_novel1": {
+        "correct": 382,
+        "total": 512,
+        "first_write_table": 138,
+        "last_write_table": 512
+      },
+      "n10_d4_novel1": {
+        "correct": 276,
+        "total": 512,
+        "first_write_table": 106,
+        "last_write_table": 512
+      },
+      "n10_d8_novel1": {
+        "correct": 275,
+        "total": 512,
+        "first_write_table": 113,
+        "last_write_table": 512
+      },
+      "n10_counter_novel1": {
+        "correct": 472,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 486,
+        "both_correct": 457,
+        "table_both": 512
+      }
+    }
+  },
+  {
+    "seed": 1163,
+    "timed": false,
+    "updates": 600,
+    "parameters": 4321,
+    "recency": 0.0,
+    "panels": {
+      "n6_d1_novel0": {
+        "correct": 384,
+        "total": 512,
+        "first_write_table": 240,
+        "last_write_table": 512
+      },
+      "n6_d2_novel0": {
+        "correct": 287,
+        "total": 512,
+        "first_write_table": 157,
+        "last_write_table": 512
+      },
+      "n6_d4_novel0": {
+        "correct": 267,
+        "total": 512,
+        "first_write_table": 156,
+        "last_write_table": 512
+      },
+      "n6_d8_novel0": {
+        "correct": 209,
+        "total": 512,
+        "first_write_table": 138,
+        "last_write_table": 512
+      },
+      "n6_counter_novel0": {
+        "correct": 261,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 308,
+        "both_correct": 181,
+        "table_both": 512
+      },
+      "n10_d1_novel0": {
+        "correct": 371,
+        "total": 512,
+        "first_write_table": 254,
+        "last_write_table": 512
+      },
+      "n10_d2_novel0": {
+        "correct": 300,
+        "total": 512,
+        "first_write_table": 184,
+        "last_write_table": 512
+      },
+      "n10_d4_novel0": {
+        "correct": 182,
+        "total": 512,
+        "first_write_table": 107,
+        "last_write_table": 512
+      },
+      "n10_d8_novel0": {
+        "correct": 127,
+        "total": 512,
+        "first_write_table": 91,
+        "last_write_table": 512
+      },
+      "n10_counter_novel0": {
+        "correct": 241,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 272,
+        "both_correct": 159,
+        "table_both": 512
+      },
+      "n6_d1_novel1": {
+        "correct": 366,
+        "total": 512,
+        "first_write_table": 240,
+        "last_write_table": 512
+      },
+      "n6_d2_novel1": {
+        "correct": 270,
+        "total": 512,
+        "first_write_table": 157,
+        "last_write_table": 512
+      },
+      "n6_d4_novel1": {
+        "correct": 217,
+        "total": 512,
+        "first_write_table": 156,
+        "last_write_table": 512
+      },
+      "n6_d8_novel1": {
+        "correct": 210,
+        "total": 512,
+        "first_write_table": 138,
+        "last_write_table": 512
+      },
+      "n6_counter_novel1": {
+        "correct": 245,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 288,
+        "both_correct": 163,
+        "table_both": 512
+      },
+      "n10_d1_novel1": {
+        "correct": 333,
+        "total": 512,
+        "first_write_table": 254,
+        "last_write_table": 512
+      },
+      "n10_d2_novel1": {
+        "correct": 263,
+        "total": 512,
+        "first_write_table": 184,
+        "last_write_table": 512
+      },
+      "n10_d4_novel1": {
+        "correct": 166,
+        "total": 512,
+        "first_write_table": 107,
+        "last_write_table": 512
+      },
+      "n10_d8_novel1": {
+        "correct": 135,
+        "total": 512,
+        "first_write_table": 91,
+        "last_write_table": 512
+      },
+      "n10_counter_novel1": {
+        "correct": 233,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 250,
+        "both_correct": 148,
+        "table_both": 512
+      }
+    }
+  },
+  {
+    "seed": 1163,
+    "timed": true,
+    "updates": 600,
+    "parameters": 4321,
+    "recency": 0.9179102182388306,
+    "panels": {
+      "n6_d1_novel0": {
+        "correct": 500,
+        "total": 512,
+        "first_write_table": 240,
+        "last_write_table": 512
+      },
+      "n6_d2_novel0": {
+        "correct": 475,
+        "total": 512,
+        "first_write_table": 157,
+        "last_write_table": 512
+      },
+      "n6_d4_novel0": {
+        "correct": 459,
+        "total": 512,
+        "first_write_table": 156,
+        "last_write_table": 512
+      },
+      "n6_d8_novel0": {
+        "correct": 418,
+        "total": 512,
+        "first_write_table": 138,
+        "last_write_table": 512
+      },
+      "n6_counter_novel0": {
+        "correct": 507,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 507,
+        "both_correct": 503,
+        "table_both": 512
+      },
+      "n10_d1_novel0": {
+        "correct": 501,
+        "total": 512,
+        "first_write_table": 254,
+        "last_write_table": 512
+      },
+      "n10_d2_novel0": {
+        "correct": 463,
+        "total": 512,
+        "first_write_table": 184,
+        "last_write_table": 512
+      },
+      "n10_d4_novel0": {
+        "correct": 401,
+        "total": 512,
+        "first_write_table": 107,
+        "last_write_table": 512
+      },
+      "n10_d8_novel0": {
+        "correct": 334,
+        "total": 512,
+        "first_write_table": 91,
+        "last_write_table": 512
+      },
+      "n10_counter_novel0": {
+        "correct": 509,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 510,
+        "both_correct": 508,
+        "table_both": 512
+      },
+      "n6_d1_novel1": {
+        "correct": 462,
+        "total": 512,
+        "first_write_table": 240,
+        "last_write_table": 512
+      },
+      "n6_d2_novel1": {
+        "correct": 428,
+        "total": 512,
+        "first_write_table": 157,
+        "last_write_table": 512
+      },
+      "n6_d4_novel1": {
+        "correct": 360,
+        "total": 512,
+        "first_write_table": 156,
+        "last_write_table": 512
+      },
+      "n6_d8_novel1": {
+        "correct": 341,
+        "total": 512,
+        "first_write_table": 138,
+        "last_write_table": 512
+      },
+      "n6_counter_novel1": {
+        "correct": 477,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 475,
+        "both_correct": 451,
+        "table_both": 512
+      },
+      "n10_d1_novel1": {
+        "correct": 443,
+        "total": 512,
+        "first_write_table": 254,
+        "last_write_table": 512
+      },
+      "n10_d2_novel1": {
+        "correct": 383,
+        "total": 512,
+        "first_write_table": 184,
+        "last_write_table": 512
+      },
+      "n10_d4_novel1": {
+        "correct": 298,
+        "total": 512,
+        "first_write_table": 107,
+        "last_write_table": 512
+      },
+      "n10_d8_novel1": {
+        "correct": 250,
+        "total": 512,
+        "first_write_table": 91,
+        "last_write_table": 512
+      },
+      "n10_counter_novel1": {
+        "correct": 464,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 464,
+        "both_correct": 431,
+        "table_both": 512
+      }
+    }
+  },
+  {
+    "seed": 1171,
+    "timed": false,
+    "updates": 600,
+    "parameters": 4321,
+    "recency": 0.0,
+    "panels": {
+      "n6_d1_novel0": {
+        "correct": 394,
+        "total": 512,
+        "first_write_table": 258,
+        "last_write_table": 512
+      },
+      "n6_d2_novel0": {
+        "correct": 298,
+        "total": 512,
+        "first_write_table": 167,
+        "last_write_table": 512
+      },
+      "n6_d4_novel0": {
+        "correct": 265,
+        "total": 512,
+        "first_write_table": 166,
+        "last_write_table": 512
+      },
+      "n6_d8_novel0": {
+        "correct": 211,
+        "total": 512,
+        "first_write_table": 138,
+        "last_write_table": 512
+      },
+      "n6_counter_novel0": {
+        "correct": 250,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 305,
+        "both_correct": 166,
+        "table_both": 512
+      },
+      "n10_d1_novel0": {
+        "correct": 351,
+        "total": 512,
+        "first_write_table": 233,
+        "last_write_table": 512
+      },
+      "n10_d2_novel0": {
+        "correct": 267,
+        "total": 512,
+        "first_write_table": 154,
+        "last_write_table": 512
+      },
+      "n10_d4_novel0": {
+        "correct": 174,
+        "total": 512,
+        "first_write_table": 115,
+        "last_write_table": 512
+      },
+      "n10_d8_novel0": {
+        "correct": 135,
+        "total": 512,
+        "first_write_table": 78,
+        "last_write_table": 512
+      },
+      "n10_counter_novel0": {
+        "correct": 254,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 265,
+        "both_correct": 163,
+        "table_both": 512
+      },
+      "n6_d1_novel1": {
+        "correct": 359,
+        "total": 512,
+        "first_write_table": 258,
+        "last_write_table": 512
+      },
+      "n6_d2_novel1": {
+        "correct": 261,
+        "total": 512,
+        "first_write_table": 167,
+        "last_write_table": 512
+      },
+      "n6_d4_novel1": {
+        "correct": 242,
+        "total": 512,
+        "first_write_table": 166,
+        "last_write_table": 512
+      },
+      "n6_d8_novel1": {
+        "correct": 203,
+        "total": 512,
+        "first_write_table": 138,
+        "last_write_table": 512
+      },
+      "n6_counter_novel1": {
+        "correct": 236,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 295,
+        "both_correct": 168,
+        "table_both": 512
+      },
+      "n10_d1_novel1": {
+        "correct": 339,
+        "total": 512,
+        "first_write_table": 233,
+        "last_write_table": 512
+      },
+      "n10_d2_novel1": {
+        "correct": 223,
+        "total": 512,
+        "first_write_table": 154,
+        "last_write_table": 512
+      },
+      "n10_d4_novel1": {
+        "correct": 169,
+        "total": 512,
+        "first_write_table": 115,
+        "last_write_table": 512
+      },
+      "n10_d8_novel1": {
+        "correct": 117,
+        "total": 512,
+        "first_write_table": 78,
+        "last_write_table": 512
+      },
+      "n10_counter_novel1": {
+        "correct": 231,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 267,
+        "both_correct": 144,
+        "table_both": 512
+      }
+    }
+  },
+  {
+    "seed": 1171,
+    "timed": true,
+    "updates": 600,
+    "parameters": 4321,
+    "recency": 0.8718276619911194,
+    "panels": {
+      "n6_d1_novel0": {
+        "correct": 504,
+        "total": 512,
+        "first_write_table": 258,
+        "last_write_table": 512
+      },
+      "n6_d2_novel0": {
+        "correct": 478,
+        "total": 512,
+        "first_write_table": 167,
+        "last_write_table": 512
+      },
+      "n6_d4_novel0": {
+        "correct": 463,
+        "total": 512,
+        "first_write_table": 166,
+        "last_write_table": 512
+      },
+      "n6_d8_novel0": {
+        "correct": 426,
+        "total": 512,
+        "first_write_table": 138,
+        "last_write_table": 512
+      },
+      "n6_counter_novel0": {
+        "correct": 505,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 509,
+        "both_correct": 503,
+        "table_both": 512
+      },
+      "n10_d1_novel0": {
+        "correct": 494,
+        "total": 512,
+        "first_write_table": 233,
+        "last_write_table": 512
+      },
+      "n10_d2_novel0": {
+        "correct": 463,
+        "total": 512,
+        "first_write_table": 154,
+        "last_write_table": 512
+      },
+      "n10_d4_novel0": {
+        "correct": 398,
+        "total": 512,
+        "first_write_table": 115,
+        "last_write_table": 512
+      },
+      "n10_d8_novel0": {
+        "correct": 355,
+        "total": 512,
+        "first_write_table": 78,
+        "last_write_table": 512
+      },
+      "n10_counter_novel0": {
+        "correct": 509,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 508,
+        "both_correct": 506,
+        "table_both": 512
+      },
+      "n6_d1_novel1": {
+        "correct": 440,
+        "total": 512,
+        "first_write_table": 258,
+        "last_write_table": 512
+      },
+      "n6_d2_novel1": {
+        "correct": 414,
+        "total": 512,
+        "first_write_table": 167,
+        "last_write_table": 512
+      },
+      "n6_d4_novel1": {
+        "correct": 348,
+        "total": 512,
+        "first_write_table": 166,
+        "last_write_table": 512
+      },
+      "n6_d8_novel1": {
+        "correct": 307,
+        "total": 512,
+        "first_write_table": 138,
+        "last_write_table": 512
+      },
+      "n6_counter_novel1": {
+        "correct": 460,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 479,
+        "both_correct": 439,
+        "table_both": 512
+      },
+      "n10_d1_novel1": {
+        "correct": 435,
+        "total": 512,
+        "first_write_table": 233,
+        "last_write_table": 512
+      },
+      "n10_d2_novel1": {
+        "correct": 349,
+        "total": 512,
+        "first_write_table": 154,
+        "last_write_table": 512
+      },
+      "n10_d4_novel1": {
+        "correct": 276,
+        "total": 512,
+        "first_write_table": 115,
+        "last_write_table": 512
+      },
+      "n10_d8_novel1": {
+        "correct": 227,
+        "total": 512,
+        "first_write_table": 78,
+        "last_write_table": 512
+      },
+      "n10_counter_novel1": {
+        "correct": 449,
+        "total": 512,
+        "first_write_table": 0,
+        "last_write_table": 512,
+        "counterfactual_correct": 453,
+        "both_correct": 414,
+        "table_both": 512
+      }
+    }
+  }
+]

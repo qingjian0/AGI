@@ -1,0 +1,4 @@
+541 entropy {'train': 77, 'long': 0, 'many': 13, 'overlap': 64, 'paired': 34} 0
+541 surprise {'train': 94, 'long': 0, 'many': 26, 'overlap': 0, 'paired': 50} 2
+547 entropy {'train': 63, 'long': 0, 'many': 11, 'overlap': 59, 'paired': 25} 0
+547 surprise {'train': 76, 'long': 0, 'many': 8, 'overlap': 0, 'paired': 32} 0
