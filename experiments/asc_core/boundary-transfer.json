@@ -1,0 +1,32 @@
+{
+  "stable": {
+    "tasks": 1024,
+    "queries": 2048,
+    "base": 1024,
+    "repaired": 1024
+  },
+  "x": {
+    "tasks": 1024,
+    "queries": 2048,
+    "base": 0,
+    "repaired": 1024
+  },
+  "y": {
+    "tasks": 1024,
+    "queries": 3072,
+    "base": 0,
+    "repaired": 1024
+  },
+  "interaction": {
+    "tasks": 1024,
+    "queries": 2048,
+    "base": 0,
+    "repaired": 0
+  },
+  "late": {
+    "tasks": 1024,
+    "queries": 2048,
+    "base": 0,
+    "repaired": 0
+  }
+}
