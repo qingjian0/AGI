@@ -1,0 +1,140 @@
+{
+  "legacy": {
+    "recover": {
+      "tasks": 1024,
+      "queries": 3072,
+      "passed": 1024,
+      "rejected": 0,
+      "composed": 1024
+    },
+    "extend": {
+      "tasks": 1024,
+      "queries": 6144,
+      "passed": 1024,
+      "rejected": 0,
+      "composed": 1024
+    },
+    "stacked": {
+      "tasks": 1024,
+      "queries": 6144,
+      "passed": 1024,
+      "rejected": 0,
+      "composed": 1024
+    }
+  },
+  "weighted": {
+    "recover": {
+      "tasks": 1024,
+      "queries": 3072,
+      "passed": 0,
+      "rejected": 1024,
+      "composed": 0
+    },
+    "extend": {
+      "tasks": 1024,
+      "queries": 8192,
+      "passed": 1024,
+      "rejected": 0,
+      "composed": 1024
+    },
+    "stacked": {
+      "tasks": 1024,
+      "queries": 8192,
+      "passed": 1024,
+      "rejected": 0,
+      "composed": 1024
+    }
+  },
+  "opposed": {
+    "recover": {
+      "tasks": 1024,
+      "queries": 1974,
+      "passed": 0,
+      "rejected": 475,
+      "composed": 0
+    },
+    "extend": {
+      "tasks": 1024,
+      "queries": 7094,
+      "passed": 1024,
+      "rejected": 0,
+      "composed": 1024
+    },
+    "stacked": {
+      "tasks": 1024,
+      "queries": 7094,
+      "passed": 1024,
+      "rejected": 0,
+      "composed": 1024
+    }
+  },
+  "two_hinges": {
+    "recover": {
+      "tasks": 1024,
+      "queries": 3072,
+      "passed": 0,
+      "rejected": 1024,
+      "composed": 0
+    },
+    "extend": {
+      "tasks": 1024,
+      "queries": 8192,
+      "passed": 0,
+      "rejected": 1024,
+      "composed": 0
+    },
+    "stacked": {
+      "tasks": 1024,
+      "queries": 10240,
+      "passed": 1024,
+      "rejected": 0,
+      "composed": 1024
+    }
+  },
+  "overlap": {
+    "recover": {
+      "tasks": 1024,
+      "queries": 3072,
+      "passed": 0,
+      "rejected": 1024,
+      "composed": 0
+    },
+    "extend": {
+      "tasks": 1024,
+      "queries": 8192,
+      "passed": 0,
+      "rejected": 549,
+      "composed": 2
+    },
+    "stacked": {
+      "tasks": 1024,
+      "queries": 9290,
+      "passed": 0,
+      "rejected": 549,
+      "composed": 2
+    }
+  },
+  "unseen": {
+    "recover": {
+      "tasks": 1024,
+      "queries": 1024,
+      "passed": 0,
+      "rejected": 0,
+      "composed": 2
+    },
+    "extend": {
+      "tasks": 1024,
+      "queries": 4096,
+      "passed": 0,
+      "rejected": 0,
+      "composed": 2
+    },
+    "stacked": {
+      "tasks": 1024,
+      "queries": 4096,
+      "passed": 0,
+      "rejected": 0,
+      "composed": 2
+    }
+  }
+}
