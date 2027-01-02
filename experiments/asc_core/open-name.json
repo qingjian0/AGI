@@ -1,0 +1,127 @@
+{
+  "versions": {
+    "jinja2": "3.1.6",
+    "packaging": "26.4",
+    "networkx": "3.7"
+  },
+  "greedy": {
+    "threshold": 0,
+    "calibration": {
+      "n": 394,
+      "missing": 74,
+      "copy": 180,
+      "reachable": 3,
+      "first": 3,
+      "switched": 2,
+      "fixed": 1,
+      "broken": 0,
+      "correct": 181
+    },
+    "combined": {
+      "n": 3142,
+      "missing": 560,
+      "copy": 1057,
+      "reachable": 31,
+      "first": 31,
+      "switched": 46,
+      "fixed": 5,
+      "broken": 2,
+      "correct": 1060
+    },
+    "projects": {
+      "jinja2": {
+        "n": 482,
+        "missing": 120,
+        "copy": 170,
+        "reachable": 10,
+        "first": 10,
+        "switched": 15,
+        "fixed": 2,
+        "broken": 0,
+        "correct": 172
+      },
+      "packaging": {
+        "n": 434,
+        "missing": 82,
+        "copy": 171,
+        "reachable": 13,
+        "first": 13,
+        "switched": 8,
+        "fixed": 3,
+        "broken": 0,
+        "correct": 174
+      },
+      "networkx": {
+        "n": 2226,
+        "missing": 358,
+        "copy": 716,
+        "reachable": 8,
+        "first": 8,
+        "switched": 23,
+        "fixed": 0,
+        "broken": 2,
+        "correct": 714
+      }
+    }
+  },
+  "beam5": {
+    "threshold": 0,
+    "calibration": {
+      "n": 394,
+      "missing": 74,
+      "copy": 180,
+      "reachable": 6,
+      "first": 5,
+      "switched": 6,
+      "fixed": 1,
+      "broken": 0,
+      "correct": 181
+    },
+    "combined": {
+      "n": 3142,
+      "missing": 560,
+      "copy": 1057,
+      "reachable": 41,
+      "first": 35,
+      "switched": 65,
+      "fixed": 5,
+      "broken": 4,
+      "correct": 1058
+    },
+    "projects": {
+      "jinja2": {
+        "n": 482,
+        "missing": 120,
+        "copy": 170,
+        "reachable": 14,
+        "first": 13,
+        "switched": 17,
+        "fixed": 2,
+        "broken": 0,
+        "correct": 172
+      },
+      "packaging": {
+        "n": 434,
+        "missing": 82,
+        "copy": 171,
+        "reachable": 13,
+        "first": 13,
+        "switched": 11,
+        "fixed": 3,
+        "broken": 0,
+        "correct": 174
+      },
+      "networkx": {
+        "n": 2226,
+        "missing": 358,
+        "copy": 716,
+        "reachable": 14,
+        "first": 9,
+        "switched": 37,
+        "fixed": 0,
+        "broken": 4,
+        "correct": 712
+      }
+    }
+  }
+}
