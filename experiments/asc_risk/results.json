@@ -1,0 +1,25 @@
+{
+  "temporal": {
+    "collisions": 50,
+    "actions": 617,
+    "solved": 30,
+    "episodes": 32
+  },
+  "unchecked": {
+    "collisions": 102,
+    "actions": 654,
+    "solved": 30,
+    "starts": 69,
+    "skill_steps": 215,
+    "episodes": 32
+  },
+  "risk": {
+    "collisions": 39,
+    "actions": 595,
+    "solved": 31,
+    "starts": 18,
+    "skill_steps": 49,
+    "interrupts": 6,
+    "episodes": 32
+  }
+}
