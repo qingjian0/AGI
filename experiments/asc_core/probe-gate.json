@@ -1,0 +1,234 @@
+{
+  "training_errors_queries": {
+    "0": [
+      0,
+      3834
+    ],
+    "1": [
+      0,
+      3834
+    ],
+    "4": [
+      0,
+      3834
+    ],
+    "16": [
+      0,
+      3834
+    ],
+    "64": [
+      8,
+      3702
+    ]
+  },
+  "threshold": 0,
+  "results": {
+    "legacy": {
+      "full": {
+        "tasks": 1024,
+        "queries": 19456,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "endpoints": {
+        "tasks": 1024,
+        "queries": 10240,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "gated": {
+        "tasks": 1024,
+        "queries": 11264,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      }
+    },
+    "weighted": {
+      "full": {
+        "tasks": 1024,
+        "queries": 30720,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "endpoints": {
+        "tasks": 1024,
+        "queries": 12288,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "gated": {
+        "tasks": 1024,
+        "queries": 14336,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      }
+    },
+    "opposed": {
+      "full": {
+        "tasks": 1024,
+        "queries": 29622,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "endpoints": {
+        "tasks": 1024,
+        "queries": 11190,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "gated": {
+        "tasks": 1024,
+        "queries": 13238,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      }
+    },
+    "two_hinges": {
+      "full": {
+        "tasks": 1024,
+        "queries": 41984,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "endpoints": {
+        "tasks": 1024,
+        "queries": 14336,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "gated": {
+        "tasks": 1024,
+        "queries": 17408,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      }
+    },
+    "overlap": {
+      "full": {
+        "tasks": 1024,
+        "queries": 19961,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "endpoints": {
+        "tasks": 1024,
+        "queries": 19961,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "gated": {
+        "tasks": 1024,
+        "queries": 20436,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      }
+    },
+    "rotated": {
+      "full": {
+        "tasks": 1024,
+        "queries": 30533,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "endpoints": {
+        "tasks": 1024,
+        "queries": 16655,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "gated": {
+        "tasks": 1024,
+        "queries": 18317,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      }
+    },
+    "parallel": {
+      "full": {
+        "tasks": 1024,
+        "queries": 27136,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "endpoints": {
+        "tasks": 1024,
+        "queries": 10240,
+        "passed": 0,
+        "composed": 14,
+        "rejected": 0
+      },
+      "gated": {
+        "tasks": 1024,
+        "queries": 28137,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      }
+    },
+    "unseen": {
+      "full": {
+        "tasks": 1024,
+        "queries": 8192,
+        "passed": 0,
+        "composed": 2,
+        "rejected": 0
+      },
+      "endpoints": {
+        "tasks": 1024,
+        "queries": 8192,
+        "passed": 0,
+        "composed": 2,
+        "rejected": 0
+      },
+      "gated": {
+        "tasks": 1024,
+        "queries": 8192,
+        "passed": 0,
+        "composed": 2,
+        "rejected": 0
+      }
+    },
+    "shift": {
+      "full": {
+        "tasks": 1024,
+        "queries": 26624,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      },
+      "endpoints": {
+        "tasks": 1024,
+        "queries": 10240,
+        "passed": 0,
+        "composed": 21,
+        "rejected": 0
+      },
+      "gated": {
+        "tasks": 1024,
+        "queries": 27526,
+        "passed": 1024,
+        "composed": 1024,
+        "rejected": 0
+      }
+    }
+  }
+}
