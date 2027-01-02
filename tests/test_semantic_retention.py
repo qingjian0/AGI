@@ -1,4 +1,6 @@
-import torch
+import pytest
+
+torch = pytest.importorskip("torch")
 
 from experiments.semantic_retention.run import combine_gradients
 

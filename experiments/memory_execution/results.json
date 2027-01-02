@@ -1,0 +1,4640 @@
+{
+  "actual_optimizer_updates": 800,
+  "rows": [
+    {
+      "seed": 509,
+      "adaptive": false,
+      "hops": 3,
+      "updates": 200,
+      "parameters": 32640,
+      "seconds": 16.68266930300001,
+      "curve": [
+        [
+          40,
+          1.7363386154174805,
+          3.07346773147583,
+          1.145281195640564
+        ],
+        [
+          80,
+          1.3469229936599731,
+          2.2453763484954834,
+          2.303011417388916
+        ],
+        [
+          120,
+          1.340486764907837,
+          3.0267014503479004,
+          2.267174005508423
+        ],
+        [
+          160,
+          1.2057769298553467,
+          2.677874803543091,
+          0.7271300554275513
+        ],
+        [
+          200,
+          1.1719578504562378,
+          2.2508432865142822,
+          2.127243995666504
+        ]
+      ],
+      "unique_train": 360,
+      "behavior_exposures": 2400,
+      "behavior_target_bytes": 7138,
+      "code_target_bytes": 51200,
+      "old_task_targets": {
+        "semantic": 536,
+        "memory": 536,
+        "correction": 528
+      },
+      "panels": {
+        "seen": {
+          "n": 48,
+          "exact": 3,
+          "both": 0,
+          "bpb": 1.674976730963828,
+          "raw": [
+            {
+              "prompt": "-1|xor(4)|mul(3)|result:",
+              "answer": "-15\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|mul(3)|xor(4)|result:",
+              "answer": "-7\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|sub(1)|mul(5)|result:",
+              "answer": "-20\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|mul(5)|sub(1)|result:",
+              "answer": "-16\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|mul(5)|sub(1)|result:",
+              "answer": "-6\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|sub(1)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "7|mul(3)|sub(5)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|sub(5)|mul(3)|result:",
+              "answer": "6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|sub(3)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "1|mul(5)|sub(3)|result:",
+              "answer": "2\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|add(3)|xor(5)|result:",
+              "answer": "14\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "8|xor(5)|add(3)|result:",
+              "answer": "16\n",
+              "generated": "31310a"
+            },
+            {
+              "prompt": "-3|sub(4)|mul(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|mul(2)|sub(4)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|xor(3)|mul(3)|result:",
+              "answer": "-6\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|mul(3)|xor(3)|result:",
+              "answer": "-12\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|xor(5)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|mul(5)|xor(5)|result:",
+              "answer": "-30\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "4|add(5)|xor(3)|result:",
+              "answer": "10\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "4|xor(3)|add(5)|result:",
+              "answer": "12\n",
+              "generated": "31310a"
+            },
+            {
+              "prompt": "9|xor(3)|mul(2)|result:",
+              "answer": "20\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|mul(2)|xor(3)|result:",
+              "answer": "17\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(2)|mul(2)|result:",
+              "answer": "12\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|mul(2)|sub(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|sub(2)|mul(4)|result:",
+              "answer": "8\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|mul(4)|sub(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|mul(2)|sub(2)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|sub(2)|mul(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|xor(3)|add(2)|result:",
+              "answer": "8\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "5|add(2)|xor(3)|result:",
+              "answer": "4\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "5|xor(3)|mul(4)|result:",
+              "answer": "24\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|mul(4)|xor(3)|result:",
+              "answer": "23\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "0|xor(2)|add(3)|result:",
+              "answer": "5\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|add(3)|xor(2)|result:",
+              "answer": "1\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|add(5)|xor(2)|result:",
+              "answer": "14\n",
+              "generated": "31310a"
+            },
+            {
+              "prompt": "7|xor(2)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "31310a"
+            },
+            {
+              "prompt": "6|xor(5)|add(5)|result:",
+              "answer": "8\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|add(5)|xor(5)|result:",
+              "answer": "14\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "-4|xor(2)|mul(4)|result:",
+              "answer": "-8\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-4|mul(4)|xor(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|mul(2)|sub(2)|result:",
+              "answer": "-12\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|sub(2)|mul(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "2|xor(4)|mul(5)|result:",
+              "answer": "30\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|mul(5)|xor(4)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|sub(1)|mul(4)|result:",
+              "answer": "32\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "9|mul(4)|sub(1)|result:",
+              "answer": "35\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|sub(1)|mul(5)|result:",
+              "answer": "25\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|mul(5)|sub(1)|result:",
+              "answer": "29\n",
+              "generated": "31320a"
+            }
+          ]
+        },
+        "composition": {
+          "n": 48,
+          "exact": 0,
+          "both": 0,
+          "bpb": 2.859725952535743,
+          "raw": [
+            {
+              "prompt": "-5|xor(3)|sub(2)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|sub(2)|xor(3)|result:",
+              "answer": "-6\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|sub(5)|xor(5)|result:",
+              "answer": "-4\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|xor(5)|sub(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|mul(5)|add(3)|result:",
+              "answer": "-2\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|add(3)|mul(5)|result:",
+              "answer": "10\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "6|add(2)|mul(5)|result:",
+              "answer": "40\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "6|mul(5)|add(2)|result:",
+              "answer": "32\n",
+              "generated": "31310a"
+            },
+            {
+              "prompt": "3|add(5)|mul(5)|result:",
+              "answer": "40\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "3|mul(5)|add(5)|result:",
+              "answer": "20\n",
+              "generated": "31310a"
+            },
+            {
+              "prompt": "6|xor(2)|sub(1)|result:",
+              "answer": "3\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|sub(1)|xor(2)|result:",
+              "answer": "7\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|xor(3)|sub(1)|result:",
+              "answer": "2\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|sub(1)|xor(3)|result:",
+              "answer": "-4\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-5|add(1)|mul(4)|result:",
+              "answer": "-16\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|mul(4)|add(1)|result:",
+              "answer": "-19\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|add(2)|mul(3)|result:",
+              "answer": "-9\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|mul(3)|add(2)|result:",
+              "answer": "-13\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "3|sub(4)|xor(5)|result:",
+              "answer": "-6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "3|xor(5)|sub(4)|result:",
+              "answer": "2\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(4)|xor(5)|result:",
+              "answer": "1\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|xor(5)|sub(4)|result:",
+              "answer": "9\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|mul(5)|add(4)|result:",
+              "answer": "9\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "1|add(4)|mul(5)|result:",
+              "answer": "25\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "8|xor(5)|sub(3)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(3)|xor(5)|result:",
+              "answer": "0\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-4|mul(4)|add(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-4|add(2)|mul(4)|result:",
+              "answer": "-8\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "8|add(1)|mul(5)|result:",
+              "answer": "45\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "8|mul(5)|add(1)|result:",
+              "answer": "41\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|mul(4)|add(5)|result:",
+              "answer": "37\n",
+              "generated": "31310a"
+            },
+            {
+              "prompt": "8|add(5)|mul(4)|result:",
+              "answer": "52\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "2|mul(5)|add(5)|result:",
+              "answer": "15\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "2|add(5)|mul(5)|result:",
+              "answer": "35\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "7|add(5)|mul(4)|result:",
+              "answer": "48\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "7|mul(4)|add(5)|result:",
+              "answer": "33\n",
+              "generated": "31310a"
+            },
+            {
+              "prompt": "9|mul(3)|add(5)|result:",
+              "answer": "32\n",
+              "generated": "31310a"
+            },
+            {
+              "prompt": "9|add(5)|mul(3)|result:",
+              "answer": "42\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "7|mul(4)|add(2)|result:",
+              "answer": "30\n",
+              "generated": "31310a"
+            },
+            {
+              "prompt": "7|add(2)|mul(4)|result:",
+              "answer": "36\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "2|mul(4)|add(3)|result:",
+              "answer": "11\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "2|add(3)|mul(4)|result:",
+              "answer": "20\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "5|add(1)|mul(5)|result:",
+              "answer": "30\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "5|mul(5)|add(1)|result:",
+              "answer": "26\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|add(3)|mul(3)|result:",
+              "answer": "24\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "5|mul(3)|add(3)|result:",
+              "answer": "18\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "-3|sub(1)|xor(5)|result:",
+              "answer": "-7\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|xor(5)|sub(1)|result:",
+              "answer": "-9\n",
+              "generated": "2d31320a"
+            }
+          ]
+        },
+        "depth3": {
+          "n": 48,
+          "exact": 1,
+          "both": 0,
+          "bpb": 2.108069073351525,
+          "raw": [
+            {
+              "prompt": "5|xor(3)|mul(4)|sub(5)|result:",
+              "answer": "19\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|mul(4)|xor(3)|sub(5)|result:",
+              "answer": "18\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-1|mul(4)|xor(1)|mul(4)|result:",
+              "answer": "-12\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|xor(1)|mul(4)|mul(4)|result:",
+              "answer": "-32\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "0|mul(5)|sub(2)|sub(4)|result:",
+              "answer": "-6\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|sub(2)|mul(5)|sub(4)|result:",
+              "answer": "-14\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-5|mul(2)|xor(4)|mul(5)|result:",
+              "answer": "-70\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|xor(4)|mul(2)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "2|mul(4)|sub(1)|add(2)|result:",
+              "answer": "9\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|sub(1)|mul(4)|add(2)|result:",
+              "answer": "6\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|mul(4)|xor(1)|xor(4)|result:",
+              "answer": "29\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|xor(1)|mul(4)|xor(4)|result:",
+              "answer": "24\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(2)|mul(3)|sub(4)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|mul(3)|xor(2)|sub(4)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-2|sub(2)|mul(3)|add(2)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|mul(3)|sub(2)|add(2)|result:",
+              "answer": "-6\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|add(1)|xor(3)|xor(1)|result:",
+              "answer": "-2\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|xor(3)|add(1)|xor(1)|result:",
+              "answer": "-8\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "2|mul(4)|xor(1)|add(4)|result:",
+              "answer": "13\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|xor(1)|mul(4)|add(4)|result:",
+              "answer": "16\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "1|mul(3)|xor(5)|add(4)|result:",
+              "answer": "10\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "1|xor(5)|mul(3)|add(4)|result:",
+              "answer": "16\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|mul(4)|sub(1)|add(1)|result:",
+              "answer": "28\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|sub(1)|mul(4)|add(1)|result:",
+              "answer": "25\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|xor(2)|mul(4)|sub(2)|result:",
+              "answer": "38\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|mul(4)|xor(2)|sub(2)|result:",
+              "answer": "32\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|xor(4)|mul(3)|xor(5)|result:",
+              "answer": "-8\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|mul(3)|xor(4)|xor(5)|result:",
+              "answer": "-16\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "2|mul(4)|sub(1)|xor(4)|result:",
+              "answer": "3\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|sub(1)|mul(4)|xor(4)|result:",
+              "answer": "0\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-2|add(3)|xor(5)|xor(2)|result:",
+              "answer": "6\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-2|xor(5)|add(3)|xor(2)|result:",
+              "answer": "-4\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "8|mul(3)|sub(3)|xor(1)|result:",
+              "answer": "20\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(3)|mul(3)|xor(1)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|mul(4)|xor(5)|mul(4)|result:",
+              "answer": "84\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(5)|mul(4)|mul(4)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|xor(4)|add(2)|mul(2)|result:",
+              "answer": "10\n",
+              "generated": "31310a"
+            },
+            {
+              "prompt": "7|add(2)|xor(4)|mul(2)|result:",
+              "answer": "26\n",
+              "generated": "31310a"
+            },
+            {
+              "prompt": "2|add(5)|xor(3)|add(5)|result:",
+              "answer": "9\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "2|xor(3)|add(5)|add(5)|result:",
+              "answer": "11\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "6|add(2)|xor(5)|add(2)|result:",
+              "answer": "15\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "6|xor(5)|add(2)|add(2)|result:",
+              "answer": "7\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "0|xor(3)|mul(2)|add(1)|result:",
+              "answer": "7\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|mul(2)|xor(3)|add(1)|result:",
+              "answer": "4\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-3|xor(4)|add(5)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|add(5)|xor(4)|mul(5)|result:",
+              "answer": "30\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "7|mul(5)|xor(2)|add(3)|result:",
+              "answer": "36\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|xor(2)|mul(5)|add(3)|result:",
+              "answer": "28\n",
+              "generated": "31320a"
+            }
+          ]
+        },
+        "api": {
+          "n": 48,
+          "exact": 2,
+          "both": 0,
+          "bpb": 2.8208461321104346,
+          "raw": [
+            {
+              "prompt": "3|gcd(2)|xor(4)|result:",
+              "answer": "5\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "3|xor(4)|gcd(2)|result:",
+              "answer": "1\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|lcm(5)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|add(5)|lcm(5)|result:",
+              "answer": "0\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-3|lcm(3)|sub(1)|result:",
+              "answer": "2\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|sub(1)|lcm(3)|result:",
+              "answer": "12\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|sub(5)|lcm(2)|result:",
+              "answer": "8\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|lcm(2)|sub(5)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|mul(2)|lcm(2)|result:",
+              "answer": "10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|lcm(2)|mul(2)|result:",
+              "answer": "20\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-4|gcd(4)|add(5)|result:",
+              "answer": "9\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-4|add(5)|gcd(4)|result:",
+              "answer": "1\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-3|sub(2)|lcm(3)|result:",
+              "answer": "15\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|lcm(3)|sub(2)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "4|lcm(3)|xor(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(2)|lcm(3)|result:",
+              "answer": "6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-4|xor(2)|lcm(3)|result:",
+              "answer": "6\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-4|lcm(3)|xor(2)|result:",
+              "answer": "14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|sub(5)|gcd(4)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|gcd(4)|sub(5)|result:",
+              "answer": "-3\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|lcm(4)|add(3)|result:",
+              "answer": "15\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|add(3)|lcm(4)|result:",
+              "answer": "0\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "7|lcm(4)|sub(1)|result:",
+              "answer": "27\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|sub(1)|lcm(4)|result:",
+              "answer": "12\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|gcd(3)|xor(5)|result:",
+              "answer": "4\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|xor(5)|gcd(3)|result:",
+              "answer": "1\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-2|gcd(3)|xor(5)|result:",
+              "answer": "4\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|xor(5)|gcd(3)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "4|lcm(4)|xor(3)|result:",
+              "answer": "7\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(3)|lcm(4)|result:",
+              "answer": "28\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|lcm(2)|add(1)|result:",
+              "answer": "15\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|add(1)|lcm(2)|result:",
+              "answer": "8\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|lcm(3)|xor(2)|result:",
+              "answer": "13\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|xor(2)|lcm(3)|result:",
+              "answer": "21\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|add(5)|lcm(1)|result:",
+              "answer": "0\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|lcm(1)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|xor(5)|lcm(4)|result:",
+              "answer": "20\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|lcm(4)|xor(5)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "1|lcm(5)|sub(5)|result:",
+              "answer": "0\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|sub(5)|lcm(5)|result:",
+              "answer": "20\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-5|gcd(3)|add(3)|result:",
+              "answer": "4\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|add(3)|gcd(3)|result:",
+              "answer": "1\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-1|lcm(1)|sub(4)|result:",
+              "answer": "-3\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|sub(4)|lcm(1)|result:",
+              "answer": "5\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "1|lcm(5)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|add(5)|lcm(5)|result:",
+              "answer": "30\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "6|add(2)|gcd(5)|result:",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "6|gcd(5)|add(2)|result:",
+              "answer": "3\n",
+              "generated": "31310a"
+            }
+          ]
+        }
+      },
+      "baselines": {
+        "seen": {
+          "nearest": {
+            "n": 48,
+            "exact": 1,
+            "both": 0
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        },
+        "composition": {
+          "nearest": {
+            "n": 48,
+            "exact": 3,
+            "both": 1
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        },
+        "depth3": {
+          "nearest": {
+            "n": 48,
+            "exact": 4,
+            "both": 1
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        },
+        "api": {
+          "nearest": {
+            "n": 48,
+            "exact": 2,
+            "both": 0
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.8460810419139553,
+          "exact": 658,
+          "n": 2048
+        },
+        "semantic": {
+          "bpb": 1.2622561750658814,
+          "exact": 12,
+          "n": 32
+        },
+        "memory": {
+          "bpb": 3.4525871444969614,
+          "exact": 4,
+          "n": 32
+        },
+        "correction": {
+          "bpb": 3.247543580728191,
+          "exact": 7,
+          "n": 32
+        }
+      },
+      "weight": "seed509_fixed.npz",
+      "weight_sha256": "396afaf29a0ec2ed946b12873ebe1a620e6f348624199b24949a27c0ffacf150"
+    },
+    {
+      "seed": 509,
+      "adaptive": true,
+      "hops": 3,
+      "updates": 200,
+      "parameters": 32640,
+      "seconds": 23.23912855399999,
+      "curve": [
+        [
+          40,
+          1.7366125583648682,
+          3.085002899169922,
+          1.1549514532089233
+        ],
+        [
+          80,
+          1.3522592782974243,
+          2.250084400177002,
+          2.2988665103912354
+        ],
+        [
+          120,
+          1.3674261569976807,
+          3.0260298252105713,
+          2.2635529041290283
+        ],
+        [
+          160,
+          1.184749960899353,
+          2.6901588439941406,
+          0.6900250315666199
+        ],
+        [
+          200,
+          1.1531528234481812,
+          2.2509989738464355,
+          2.146257162094116
+        ]
+      ],
+      "unique_train": 360,
+      "behavior_exposures": 2400,
+      "behavior_target_bytes": 7138,
+      "code_target_bytes": 51200,
+      "old_task_targets": {
+        "semantic": 536,
+        "memory": 536,
+        "correction": 528
+      },
+      "panels": {
+        "seen": {
+          "n": 48,
+          "exact": 4,
+          "both": 0,
+          "bpb": 1.6703328496540002,
+          "raw": [
+            {
+              "prompt": "-1|xor(4)|mul(3)|result:",
+              "answer": "-15\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|mul(3)|xor(4)|result:",
+              "answer": "-7\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|sub(1)|mul(5)|result:",
+              "answer": "-20\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-3|mul(5)|sub(1)|result:",
+              "answer": "-16\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-1|mul(5)|sub(1)|result:",
+              "answer": "-6\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|sub(1)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "7|mul(3)|sub(5)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|sub(5)|mul(3)|result:",
+              "answer": "6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|sub(3)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|mul(5)|sub(3)|result:",
+              "answer": "2\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|add(3)|xor(5)|result:",
+              "answer": "14\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "8|xor(5)|add(3)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-3|sub(4)|mul(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|mul(2)|sub(4)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|xor(3)|mul(3)|result:",
+              "answer": "-6\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-3|mul(3)|xor(3)|result:",
+              "answer": "-12\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-5|xor(5)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-5|mul(5)|xor(5)|result:",
+              "answer": "-30\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "4|add(5)|xor(3)|result:",
+              "answer": "10\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "4|xor(3)|add(5)|result:",
+              "answer": "12\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|xor(3)|mul(2)|result:",
+              "answer": "20\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|mul(2)|xor(3)|result:",
+              "answer": "17\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(2)|mul(2)|result:",
+              "answer": "12\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|mul(2)|sub(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|sub(2)|mul(4)|result:",
+              "answer": "8\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|mul(4)|sub(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|mul(2)|sub(2)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|sub(2)|mul(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|xor(3)|add(2)|result:",
+              "answer": "8\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "5|add(2)|xor(3)|result:",
+              "answer": "4\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "5|xor(3)|mul(4)|result:",
+              "answer": "24\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|mul(4)|xor(3)|result:",
+              "answer": "23\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "0|xor(2)|add(3)|result:",
+              "answer": "5\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|add(3)|xor(2)|result:",
+              "answer": "1\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|add(5)|xor(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|xor(2)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|xor(5)|add(5)|result:",
+              "answer": "8\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|add(5)|xor(5)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-4|xor(2)|mul(4)|result:",
+              "answer": "-8\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-4|mul(4)|xor(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-5|mul(2)|sub(2)|result:",
+              "answer": "-12\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|sub(2)|mul(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "2|xor(4)|mul(5)|result:",
+              "answer": "30\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|mul(5)|xor(4)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|sub(1)|mul(4)|result:",
+              "answer": "32\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "9|mul(4)|sub(1)|result:",
+              "answer": "35\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|sub(1)|mul(5)|result:",
+              "answer": "25\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|mul(5)|sub(1)|result:",
+              "answer": "29\n",
+              "generated": "31320a"
+            }
+          ]
+        },
+        "composition": {
+          "n": 48,
+          "exact": 0,
+          "both": 0,
+          "bpb": 2.8621130232839014,
+          "raw": [
+            {
+              "prompt": "-5|xor(3)|sub(2)|result:",
+              "answer": "-10\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-5|sub(2)|xor(3)|result:",
+              "answer": "-6\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-2|sub(5)|xor(5)|result:",
+              "answer": "-4\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-2|xor(5)|sub(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-1|mul(5)|add(3)|result:",
+              "answer": "-2\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-1|add(3)|mul(5)|result:",
+              "answer": "10\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "6|add(2)|mul(5)|result:",
+              "answer": "40\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "6|mul(5)|add(2)|result:",
+              "answer": "32\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "3|add(5)|mul(5)|result:",
+              "answer": "40\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "3|mul(5)|add(5)|result:",
+              "answer": "20\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|xor(2)|sub(1)|result:",
+              "answer": "3\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|sub(1)|xor(2)|result:",
+              "answer": "7\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "0|xor(3)|sub(1)|result:",
+              "answer": "2\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|sub(1)|xor(3)|result:",
+              "answer": "-4\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-5|add(1)|mul(4)|result:",
+              "answer": "-16\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|mul(4)|add(1)|result:",
+              "answer": "-19\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|add(2)|mul(3)|result:",
+              "answer": "-9\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|mul(3)|add(2)|result:",
+              "answer": "-13\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "3|sub(4)|xor(5)|result:",
+              "answer": "-6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "3|xor(5)|sub(4)|result:",
+              "answer": "2\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(4)|xor(5)|result:",
+              "answer": "1\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|xor(5)|sub(4)|result:",
+              "answer": "9\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|mul(5)|add(4)|result:",
+              "answer": "9\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "1|add(4)|mul(5)|result:",
+              "answer": "25\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "8|xor(5)|sub(3)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(3)|xor(5)|result:",
+              "answer": "0\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-4|mul(4)|add(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-4|add(2)|mul(4)|result:",
+              "answer": "-8\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "8|add(1)|mul(5)|result:",
+              "answer": "45\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|mul(5)|add(1)|result:",
+              "answer": "41\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|mul(4)|add(5)|result:",
+              "answer": "37\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|add(5)|mul(4)|result:",
+              "answer": "52\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|mul(5)|add(5)|result:",
+              "answer": "15\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|add(5)|mul(5)|result:",
+              "answer": "35\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "7|add(5)|mul(4)|result:",
+              "answer": "48\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|mul(4)|add(5)|result:",
+              "answer": "33\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|mul(3)|add(5)|result:",
+              "answer": "32\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|add(5)|mul(3)|result:",
+              "answer": "42\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "7|mul(4)|add(2)|result:",
+              "answer": "30\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|add(2)|mul(4)|result:",
+              "answer": "36\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|mul(4)|add(3)|result:",
+              "answer": "11\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|add(3)|mul(4)|result:",
+              "answer": "20\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "5|add(1)|mul(5)|result:",
+              "answer": "30\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|mul(5)|add(1)|result:",
+              "answer": "26\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|add(3)|mul(3)|result:",
+              "answer": "24\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "5|mul(3)|add(3)|result:",
+              "answer": "18\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-3|sub(1)|xor(5)|result:",
+              "answer": "-7\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-3|xor(5)|sub(1)|result:",
+              "answer": "-9\n",
+              "generated": "2d32300a"
+            }
+          ]
+        },
+        "depth3": {
+          "n": 48,
+          "exact": 1,
+          "both": 0,
+          "bpb": 2.108579534696748,
+          "raw": [
+            {
+              "prompt": "5|xor(3)|mul(4)|sub(5)|result:",
+              "answer": "19\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|mul(4)|xor(3)|sub(5)|result:",
+              "answer": "18\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-1|mul(4)|xor(1)|mul(4)|result:",
+              "answer": "-12\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|xor(1)|mul(4)|mul(4)|result:",
+              "answer": "-32\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "0|mul(5)|sub(2)|sub(4)|result:",
+              "answer": "-6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "0|sub(2)|mul(5)|sub(4)|result:",
+              "answer": "-14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|mul(2)|xor(4)|mul(5)|result:",
+              "answer": "-70\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-5|xor(4)|mul(2)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "2|mul(4)|sub(1)|add(2)|result:",
+              "answer": "9\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|sub(1)|mul(4)|add(2)|result:",
+              "answer": "6\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|mul(4)|xor(1)|xor(4)|result:",
+              "answer": "29\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|xor(1)|mul(4)|xor(4)|result:",
+              "answer": "24\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(2)|mul(3)|sub(4)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|mul(3)|xor(2)|sub(4)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-2|sub(2)|mul(3)|add(2)|result:",
+              "answer": "-10\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-2|mul(3)|sub(2)|add(2)|result:",
+              "answer": "-6\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|add(1)|xor(3)|xor(1)|result:",
+              "answer": "-2\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|xor(3)|add(1)|xor(1)|result:",
+              "answer": "-8\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "2|mul(4)|xor(1)|add(4)|result:",
+              "answer": "13\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|xor(1)|mul(4)|add(4)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|mul(3)|xor(5)|add(4)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|xor(5)|mul(3)|add(4)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|mul(4)|sub(1)|add(1)|result:",
+              "answer": "28\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|sub(1)|mul(4)|add(1)|result:",
+              "answer": "25\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|xor(2)|mul(4)|sub(2)|result:",
+              "answer": "38\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|mul(4)|xor(2)|sub(2)|result:",
+              "answer": "32\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|xor(4)|mul(3)|xor(5)|result:",
+              "answer": "-8\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-5|mul(3)|xor(4)|xor(5)|result:",
+              "answer": "-16\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "2|mul(4)|sub(1)|xor(4)|result:",
+              "answer": "3\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|sub(1)|mul(4)|xor(4)|result:",
+              "answer": "0\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-2|add(3)|xor(5)|xor(2)|result:",
+              "answer": "6\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-2|xor(5)|add(3)|xor(2)|result:",
+              "answer": "-4\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "8|mul(3)|sub(3)|xor(1)|result:",
+              "answer": "20\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(3)|mul(3)|xor(1)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|mul(4)|xor(5)|mul(4)|result:",
+              "answer": "84\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(5)|mul(4)|mul(4)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|xor(4)|add(2)|mul(2)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|add(2)|xor(4)|mul(2)|result:",
+              "answer": "26\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|add(5)|xor(3)|add(5)|result:",
+              "answer": "9\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "2|xor(3)|add(5)|add(5)|result:",
+              "answer": "11\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "6|add(2)|xor(5)|add(2)|result:",
+              "answer": "15\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "6|xor(5)|add(2)|add(2)|result:",
+              "answer": "7\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "0|xor(3)|mul(2)|add(1)|result:",
+              "answer": "7\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|mul(2)|xor(3)|add(1)|result:",
+              "answer": "4\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-3|xor(4)|add(5)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-3|add(5)|xor(4)|mul(5)|result:",
+              "answer": "30\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "7|mul(5)|xor(2)|add(3)|result:",
+              "answer": "36\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|xor(2)|mul(5)|add(3)|result:",
+              "answer": "28\n",
+              "generated": "31320a"
+            }
+          ]
+        },
+        "api": {
+          "n": 48,
+          "exact": 2,
+          "both": 0,
+          "bpb": 2.9013715622596674,
+          "raw": [
+            {
+              "prompt": "3|gcd(2)|xor(4)|result:",
+              "answer": "5\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "3|xor(4)|gcd(2)|result:",
+              "answer": "1\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|lcm(5)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|add(5)|lcm(5)|result:",
+              "answer": "0\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-3|lcm(3)|sub(1)|result:",
+              "answer": "2\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|sub(1)|lcm(3)|result:",
+              "answer": "12\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|sub(5)|lcm(2)|result:",
+              "answer": "8\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-3|lcm(2)|sub(5)|result:",
+              "answer": "1\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-5|mul(2)|lcm(2)|result:",
+              "answer": "10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|lcm(2)|mul(2)|result:",
+              "answer": "20\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-4|gcd(4)|add(5)|result:",
+              "answer": "9\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-4|add(5)|gcd(4)|result:",
+              "answer": "1\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-3|sub(2)|lcm(3)|result:",
+              "answer": "15\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|lcm(3)|sub(2)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "4|lcm(3)|xor(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(2)|lcm(3)|result:",
+              "answer": "6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-4|xor(2)|lcm(3)|result:",
+              "answer": "6\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-4|lcm(3)|xor(2)|result:",
+              "answer": "14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|sub(5)|gcd(4)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|gcd(4)|sub(5)|result:",
+              "answer": "-3\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|lcm(4)|add(3)|result:",
+              "answer": "15\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-3|add(3)|lcm(4)|result:",
+              "answer": "0\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "7|lcm(4)|sub(1)|result:",
+              "answer": "27\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|sub(1)|lcm(4)|result:",
+              "answer": "12\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|gcd(3)|xor(5)|result:",
+              "answer": "4\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|xor(5)|gcd(3)|result:",
+              "answer": "1\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-2|gcd(3)|xor(5)|result:",
+              "answer": "4\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|xor(5)|gcd(3)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "4|lcm(4)|xor(3)|result:",
+              "answer": "7\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(3)|lcm(4)|result:",
+              "answer": "28\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|lcm(2)|add(1)|result:",
+              "answer": "15\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|add(1)|lcm(2)|result:",
+              "answer": "8\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|lcm(3)|xor(2)|result:",
+              "answer": "13\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|xor(2)|lcm(3)|result:",
+              "answer": "21\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|add(5)|lcm(1)|result:",
+              "answer": "0\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|lcm(1)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-2|xor(5)|lcm(4)|result:",
+              "answer": "20\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-2|lcm(4)|xor(5)|result:",
+              "answer": "1\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "1|lcm(5)|sub(5)|result:",
+              "answer": "0\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|sub(5)|lcm(5)|result:",
+              "answer": "20\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|gcd(3)|add(3)|result:",
+              "answer": "4\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-5|add(3)|gcd(3)|result:",
+              "answer": "1\n",
+              "generated": "2d310a"
+            },
+            {
+              "prompt": "-1|lcm(1)|sub(4)|result:",
+              "answer": "-3\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|sub(4)|lcm(1)|result:",
+              "answer": "5\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "1|lcm(5)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|add(5)|lcm(5)|result:",
+              "answer": "30\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "6|add(2)|gcd(5)|result:",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "6|gcd(5)|add(2)|result:",
+              "answer": "3\n",
+              "generated": "31320a"
+            }
+          ]
+        }
+      },
+      "baselines": {
+        "seen": {
+          "nearest": {
+            "n": 48,
+            "exact": 1,
+            "both": 0
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        },
+        "composition": {
+          "nearest": {
+            "n": 48,
+            "exact": 3,
+            "both": 1
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        },
+        "depth3": {
+          "nearest": {
+            "n": 48,
+            "exact": 4,
+            "both": 1
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        },
+        "api": {
+          "nearest": {
+            "n": 48,
+            "exact": 2,
+            "both": 0
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.892555913656612,
+          "exact": 647,
+          "n": 2048
+        },
+        "semantic": {
+          "bpb": 1.2617347236684653,
+          "exact": 15,
+          "n": 32
+        },
+        "memory": {
+          "bpb": 3.3672596720978873,
+          "exact": 3,
+          "n": 32
+        },
+        "correction": {
+          "bpb": 3.1867002464365504,
+          "exact": 7,
+          "n": 32
+        }
+      },
+      "weight": "seed509_adaptive.npz",
+      "weight_sha256": "f4da336bebb0f05364a997050053ee6a394df7b76c99de21f07001ffa4fc79d2"
+    },
+    {
+      "seed": 521,
+      "adaptive": false,
+      "hops": 3,
+      "updates": 200,
+      "parameters": 32640,
+      "seconds": 18.358671766999976,
+      "curve": [
+        [
+          40,
+          1.9945647716522217,
+          3.350600242614746,
+          1.1602813005447388
+        ],
+        [
+          80,
+          1.2902015447616577,
+          2.301482677459717,
+          2.200901508331299
+        ],
+        [
+          120,
+          1.5374394655227661,
+          3.13784122467041,
+          2.3058159351348877
+        ],
+        [
+          160,
+          1.50277578830719,
+          2.4126758575439453,
+          0.6864638924598694
+        ],
+        [
+          200,
+          1.218453288078308,
+          2.096623182296753,
+          2.1931021213531494
+        ]
+      ],
+      "unique_train": 360,
+      "behavior_exposures": 2400,
+      "behavior_target_bytes": 7169,
+      "code_target_bytes": 51200,
+      "old_task_targets": {
+        "semantic": 536,
+        "memory": 536,
+        "correction": 528
+      },
+      "panels": {
+        "seen": {
+          "n": 48,
+          "exact": 5,
+          "both": 0,
+          "bpb": 1.654313690696559,
+          "raw": [
+            {
+              "prompt": "-1|xor(4)|mul(3)|result:",
+              "answer": "-15\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-1|mul(3)|xor(4)|result:",
+              "answer": "-7\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-3|sub(1)|mul(5)|result:",
+              "answer": "-20\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-3|mul(5)|sub(1)|result:",
+              "answer": "-16\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-1|mul(5)|sub(1)|result:",
+              "answer": "-6\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-1|sub(1)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "7|mul(3)|sub(5)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|sub(5)|mul(3)|result:",
+              "answer": "6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|sub(3)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|mul(5)|sub(3)|result:",
+              "answer": "2\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|add(3)|xor(5)|result:",
+              "answer": "14\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|xor(5)|add(3)|result:",
+              "answer": "16\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-3|sub(4)|mul(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|mul(2)|sub(4)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|xor(3)|mul(3)|result:",
+              "answer": "-6\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-3|mul(3)|xor(3)|result:",
+              "answer": "-12\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-5|xor(5)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-5|mul(5)|xor(5)|result:",
+              "answer": "-30\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "4|add(5)|xor(3)|result:",
+              "answer": "10\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "4|xor(3)|add(5)|result:",
+              "answer": "12\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "9|xor(3)|mul(2)|result:",
+              "answer": "20\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|mul(2)|xor(3)|result:",
+              "answer": "17\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(2)|mul(2)|result:",
+              "answer": "12\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|mul(2)|sub(2)|result:",
+              "answer": "14\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "4|sub(2)|mul(4)|result:",
+              "answer": "8\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|mul(4)|sub(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|mul(2)|sub(2)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|sub(2)|mul(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|xor(3)|add(2)|result:",
+              "answer": "8\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|add(2)|xor(3)|result:",
+              "answer": "4\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|xor(3)|mul(4)|result:",
+              "answer": "24\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|mul(4)|xor(3)|result:",
+              "answer": "23\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "0|xor(2)|add(3)|result:",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "0|add(3)|xor(2)|result:",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "7|add(5)|xor(2)|result:",
+              "answer": "14\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|xor(2)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|xor(5)|add(5)|result:",
+              "answer": "8\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|add(5)|xor(5)|result:",
+              "answer": "14\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-4|xor(2)|mul(4)|result:",
+              "answer": "-8\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-4|mul(4)|xor(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-5|mul(2)|sub(2)|result:",
+              "answer": "-12\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|sub(2)|mul(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "2|xor(4)|mul(5)|result:",
+              "answer": "30\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|mul(5)|xor(4)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|sub(1)|mul(4)|result:",
+              "answer": "32\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|mul(4)|sub(1)|result:",
+              "answer": "35\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|sub(1)|mul(5)|result:",
+              "answer": "25\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|mul(5)|sub(1)|result:",
+              "answer": "29\n",
+              "generated": "31320a"
+            }
+          ]
+        },
+        "composition": {
+          "n": 48,
+          "exact": 1,
+          "both": 0,
+          "bpb": 2.3577141974259574,
+          "raw": [
+            {
+              "prompt": "-5|xor(3)|sub(2)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|sub(2)|xor(3)|result:",
+              "answer": "-6\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|sub(5)|xor(5)|result:",
+              "answer": "-4\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-2|xor(5)|sub(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-1|mul(5)|add(3)|result:",
+              "answer": "-2\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-1|add(3)|mul(5)|result:",
+              "answer": "10\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "6|add(2)|mul(5)|result:",
+              "answer": "40\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|mul(5)|add(2)|result:",
+              "answer": "32\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "3|add(5)|mul(5)|result:",
+              "answer": "40\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "3|mul(5)|add(5)|result:",
+              "answer": "20\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|xor(2)|sub(1)|result:",
+              "answer": "3\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|sub(1)|xor(2)|result:",
+              "answer": "7\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|xor(3)|sub(1)|result:",
+              "answer": "2\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|sub(1)|xor(3)|result:",
+              "answer": "-4\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-5|add(1)|mul(4)|result:",
+              "answer": "-16\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-5|mul(4)|add(1)|result:",
+              "answer": "-19\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|add(2)|mul(3)|result:",
+              "answer": "-9\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|mul(3)|add(2)|result:",
+              "answer": "-13\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "3|sub(4)|xor(5)|result:",
+              "answer": "-6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "3|xor(5)|sub(4)|result:",
+              "answer": "2\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(4)|xor(5)|result:",
+              "answer": "1\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|xor(5)|sub(4)|result:",
+              "answer": "9\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|mul(5)|add(4)|result:",
+              "answer": "9\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "1|add(4)|mul(5)|result:",
+              "answer": "25\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|xor(5)|sub(3)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(3)|xor(5)|result:",
+              "answer": "0\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-4|mul(4)|add(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-4|add(2)|mul(4)|result:",
+              "answer": "-8\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "8|add(1)|mul(5)|result:",
+              "answer": "45\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|mul(5)|add(1)|result:",
+              "answer": "41\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|mul(4)|add(5)|result:",
+              "answer": "37\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|add(5)|mul(4)|result:",
+              "answer": "52\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|mul(5)|add(5)|result:",
+              "answer": "15\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|add(5)|mul(5)|result:",
+              "answer": "35\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|add(5)|mul(4)|result:",
+              "answer": "48\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|mul(4)|add(5)|result:",
+              "answer": "33\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "9|mul(3)|add(5)|result:",
+              "answer": "32\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "9|add(5)|mul(3)|result:",
+              "answer": "42\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|mul(4)|add(2)|result:",
+              "answer": "30\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|add(2)|mul(4)|result:",
+              "answer": "36\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|mul(4)|add(3)|result:",
+              "answer": "11\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|add(3)|mul(4)|result:",
+              "answer": "20\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|add(1)|mul(5)|result:",
+              "answer": "30\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "5|mul(5)|add(1)|result:",
+              "answer": "26\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|add(3)|mul(3)|result:",
+              "answer": "24\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|mul(3)|add(3)|result:",
+              "answer": "18\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-3|sub(1)|xor(5)|result:",
+              "answer": "-7\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-3|xor(5)|sub(1)|result:",
+              "answer": "-9\n",
+              "generated": "2d320a"
+            }
+          ]
+        },
+        "depth3": {
+          "n": 48,
+          "exact": 2,
+          "both": 0,
+          "bpb": 2.0038001221223767,
+          "raw": [
+            {
+              "prompt": "5|xor(3)|mul(4)|sub(5)|result:",
+              "answer": "19\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|mul(4)|xor(3)|sub(5)|result:",
+              "answer": "18\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-1|mul(4)|xor(1)|mul(4)|result:",
+              "answer": "-12\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-1|xor(1)|mul(4)|mul(4)|result:",
+              "answer": "-32\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "0|mul(5)|sub(2)|sub(4)|result:",
+              "answer": "-6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "0|sub(2)|mul(5)|sub(4)|result:",
+              "answer": "-14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|mul(2)|xor(4)|mul(5)|result:",
+              "answer": "-70\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-5|xor(4)|mul(2)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "2|mul(4)|sub(1)|add(2)|result:",
+              "answer": "9\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|sub(1)|mul(4)|add(2)|result:",
+              "answer": "6\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|mul(4)|xor(1)|xor(4)|result:",
+              "answer": "29\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|xor(1)|mul(4)|xor(4)|result:",
+              "answer": "24\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(2)|mul(3)|sub(4)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|mul(3)|xor(2)|sub(4)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-2|sub(2)|mul(3)|add(2)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|mul(3)|sub(2)|add(2)|result:",
+              "answer": "-6\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|add(1)|xor(3)|xor(1)|result:",
+              "answer": "-2\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|xor(3)|add(1)|xor(1)|result:",
+              "answer": "-8\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "2|mul(4)|xor(1)|add(4)|result:",
+              "answer": "13\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|xor(1)|mul(4)|add(4)|result:",
+              "answer": "16\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "1|mul(3)|xor(5)|add(4)|result:",
+              "answer": "10\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "1|xor(5)|mul(3)|add(4)|result:",
+              "answer": "16\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|mul(4)|sub(1)|add(1)|result:",
+              "answer": "28\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|sub(1)|mul(4)|add(1)|result:",
+              "answer": "25\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|xor(2)|mul(4)|sub(2)|result:",
+              "answer": "38\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|mul(4)|xor(2)|sub(2)|result:",
+              "answer": "32\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|xor(4)|mul(3)|xor(5)|result:",
+              "answer": "-8\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-5|mul(3)|xor(4)|xor(5)|result:",
+              "answer": "-16\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "2|mul(4)|sub(1)|xor(4)|result:",
+              "answer": "3\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|sub(1)|mul(4)|xor(4)|result:",
+              "answer": "0\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-2|add(3)|xor(5)|xor(2)|result:",
+              "answer": "6\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|xor(5)|add(3)|xor(2)|result:",
+              "answer": "-4\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "8|mul(3)|sub(3)|xor(1)|result:",
+              "answer": "20\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(3)|mul(3)|xor(1)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|mul(4)|xor(5)|mul(4)|result:",
+              "answer": "84\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(5)|mul(4)|mul(4)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|xor(4)|add(2)|mul(2)|result:",
+              "answer": "10\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|add(2)|xor(4)|mul(2)|result:",
+              "answer": "26\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|add(5)|xor(3)|add(5)|result:",
+              "answer": "9\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|xor(3)|add(5)|add(5)|result:",
+              "answer": "11\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|add(2)|xor(5)|add(2)|result:",
+              "answer": "15\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|xor(5)|add(2)|add(2)|result:",
+              "answer": "7\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|xor(3)|mul(2)|add(1)|result:",
+              "answer": "7\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|mul(2)|xor(3)|add(1)|result:",
+              "answer": "4\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-3|xor(4)|add(5)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-3|add(5)|xor(4)|mul(5)|result:",
+              "answer": "30\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "7|mul(5)|xor(2)|add(3)|result:",
+              "answer": "36\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|xor(2)|mul(5)|add(3)|result:",
+              "answer": "28\n",
+              "generated": "31300a"
+            }
+          ]
+        },
+        "api": {
+          "n": 48,
+          "exact": 2,
+          "both": 0,
+          "bpb": 2.4736579563541934,
+          "raw": [
+            {
+              "prompt": "3|gcd(2)|xor(4)|result:",
+              "answer": "5\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "3|xor(4)|gcd(2)|result:",
+              "answer": "1\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-5|lcm(5)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-5|add(5)|lcm(5)|result:",
+              "answer": "0\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-3|lcm(3)|sub(1)|result:",
+              "answer": "2\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|sub(1)|lcm(3)|result:",
+              "answer": "12\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|sub(5)|lcm(2)|result:",
+              "answer": "8\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-3|lcm(2)|sub(5)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|mul(2)|lcm(2)|result:",
+              "answer": "10\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-5|lcm(2)|mul(2)|result:",
+              "answer": "20\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-4|gcd(4)|add(5)|result:",
+              "answer": "9\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-4|add(5)|gcd(4)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|sub(2)|lcm(3)|result:",
+              "answer": "15\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|lcm(3)|sub(2)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "4|lcm(3)|xor(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(2)|lcm(3)|result:",
+              "answer": "6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-4|xor(2)|lcm(3)|result:",
+              "answer": "6\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-4|lcm(3)|xor(2)|result:",
+              "answer": "14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|sub(5)|gcd(4)|result:",
+              "answer": "1\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-2|gcd(4)|sub(5)|result:",
+              "answer": "-3\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|lcm(4)|add(3)|result:",
+              "answer": "15\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|add(3)|lcm(4)|result:",
+              "answer": "0\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "7|lcm(4)|sub(1)|result:",
+              "answer": "27\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|sub(1)|lcm(4)|result:",
+              "answer": "12\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|gcd(3)|xor(5)|result:",
+              "answer": "4\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|xor(5)|gcd(3)|result:",
+              "answer": "1\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-2|gcd(3)|xor(5)|result:",
+              "answer": "4\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-2|xor(5)|gcd(3)|result:",
+              "answer": "1\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "4|lcm(4)|xor(3)|result:",
+              "answer": "7\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(3)|lcm(4)|result:",
+              "answer": "28\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|lcm(2)|add(1)|result:",
+              "answer": "15\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|add(1)|lcm(2)|result:",
+              "answer": "8\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|lcm(3)|xor(2)|result:",
+              "answer": "13\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|xor(2)|lcm(3)|result:",
+              "answer": "21\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|add(5)|lcm(1)|result:",
+              "answer": "0\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|lcm(1)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|xor(5)|lcm(4)|result:",
+              "answer": "20\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-2|lcm(4)|xor(5)|result:",
+              "answer": "1\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "1|lcm(5)|sub(5)|result:",
+              "answer": "0\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|sub(5)|lcm(5)|result:",
+              "answer": "20\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|gcd(3)|add(3)|result:",
+              "answer": "4\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|add(3)|gcd(3)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|lcm(1)|sub(4)|result:",
+              "answer": "-3\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|sub(4)|lcm(1)|result:",
+              "answer": "5\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "1|lcm(5)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "1|add(5)|lcm(5)|result:",
+              "answer": "30\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|add(2)|gcd(5)|result:",
+              "answer": "1\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|gcd(5)|add(2)|result:",
+              "answer": "3\n",
+              "generated": "31300a"
+            }
+          ]
+        }
+      },
+      "baselines": {
+        "seen": {
+          "nearest": {
+            "n": 48,
+            "exact": 1,
+            "both": 0
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        },
+        "composition": {
+          "nearest": {
+            "n": 48,
+            "exact": 3,
+            "both": 0
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        },
+        "depth3": {
+          "nearest": {
+            "n": 48,
+            "exact": 1,
+            "both": 0
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        },
+        "api": {
+          "nearest": {
+            "n": 48,
+            "exact": 6,
+            "both": 1
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.9254493154606327,
+          "exact": 666,
+          "n": 2048
+        },
+        "semantic": {
+          "bpb": 1.1290830432054486,
+          "exact": 12,
+          "n": 32
+        },
+        "memory": {
+          "bpb": 3.50917631593686,
+          "exact": 5,
+          "n": 32
+        },
+        "correction": {
+          "bpb": 3.289094589176646,
+          "exact": 6,
+          "n": 32
+        }
+      },
+      "weight": "seed521_fixed.npz",
+      "weight_sha256": "ba081d0ce09434dec3a5b6ce93f2f173cdf54a27e755c85766cb3cbee41a8daa"
+    },
+    {
+      "seed": 521,
+      "adaptive": true,
+      "hops": 3,
+      "updates": 200,
+      "parameters": 32640,
+      "seconds": 18.103751106000004,
+      "curve": [
+        [
+          40,
+          1.9953442811965942,
+          3.3519656658172607,
+          1.1664317846298218
+        ],
+        [
+          80,
+          1.3729959726333618,
+          2.3028876781463623,
+          2.2015841007232666
+        ],
+        [
+          120,
+          1.523086667060852,
+          3.140197992324829,
+          2.3040730953216553
+        ],
+        [
+          160,
+          1.4969485998153687,
+          2.4123129844665527,
+          0.6707120537757874
+        ],
+        [
+          200,
+          1.2057701349258423,
+          2.1010067462921143,
+          2.216575860977173
+        ]
+      ],
+      "unique_train": 360,
+      "behavior_exposures": 2400,
+      "behavior_target_bytes": 7169,
+      "code_target_bytes": 51200,
+      "old_task_targets": {
+        "semantic": 536,
+        "memory": 536,
+        "correction": 528
+      },
+      "panels": {
+        "seen": {
+          "n": 48,
+          "exact": 4,
+          "both": 0,
+          "bpb": 1.63640790860681,
+          "raw": [
+            {
+              "prompt": "-1|xor(4)|mul(3)|result:",
+              "answer": "-15\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-1|mul(3)|xor(4)|result:",
+              "answer": "-7\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-3|sub(1)|mul(5)|result:",
+              "answer": "-20\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-3|mul(5)|sub(1)|result:",
+              "answer": "-16\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-1|mul(5)|sub(1)|result:",
+              "answer": "-6\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-1|sub(1)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "7|mul(3)|sub(5)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|sub(5)|mul(3)|result:",
+              "answer": "6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|sub(3)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|mul(5)|sub(3)|result:",
+              "answer": "2\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|add(3)|xor(5)|result:",
+              "answer": "14\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "8|xor(5)|add(3)|result:",
+              "answer": "16\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-3|sub(4)|mul(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-3|mul(2)|sub(4)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|xor(3)|mul(3)|result:",
+              "answer": "-6\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-3|mul(3)|xor(3)|result:",
+              "answer": "-12\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-5|xor(5)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "-5|mul(5)|xor(5)|result:",
+              "answer": "-30\n",
+              "generated": "2d32340a"
+            },
+            {
+              "prompt": "4|add(5)|xor(3)|result:",
+              "answer": "10\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "4|xor(3)|add(5)|result:",
+              "answer": "12\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "9|xor(3)|mul(2)|result:",
+              "answer": "20\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|mul(2)|xor(3)|result:",
+              "answer": "17\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(2)|mul(2)|result:",
+              "answer": "12\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|mul(2)|sub(2)|result:",
+              "answer": "14\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "4|sub(2)|mul(4)|result:",
+              "answer": "8\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|mul(4)|sub(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|mul(2)|sub(2)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|sub(2)|mul(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|xor(3)|add(2)|result:",
+              "answer": "8\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|add(2)|xor(3)|result:",
+              "answer": "4\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|xor(3)|mul(4)|result:",
+              "answer": "24\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|mul(4)|xor(3)|result:",
+              "answer": "23\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "0|xor(2)|add(3)|result:",
+              "answer": "5\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "0|add(3)|xor(2)|result:",
+              "answer": "1\n",
+              "generated": "310a"
+            },
+            {
+              "prompt": "7|add(5)|xor(2)|result:",
+              "answer": "14\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|xor(2)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|xor(5)|add(5)|result:",
+              "answer": "8\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "6|add(5)|xor(5)|result:",
+              "answer": "14\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "-4|xor(2)|mul(4)|result:",
+              "answer": "-8\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-4|mul(4)|xor(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-5|mul(2)|sub(2)|result:",
+              "answer": "-12\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-5|sub(2)|mul(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "2|xor(4)|mul(5)|result:",
+              "answer": "30\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|mul(5)|xor(4)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|sub(1)|mul(4)|result:",
+              "answer": "32\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "9|mul(4)|sub(1)|result:",
+              "answer": "35\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|sub(1)|mul(5)|result:",
+              "answer": "25\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|mul(5)|sub(1)|result:",
+              "answer": "29\n",
+              "generated": "31320a"
+            }
+          ]
+        },
+        "composition": {
+          "n": 48,
+          "exact": 1,
+          "both": 0,
+          "bpb": 2.278977608889026,
+          "raw": [
+            {
+              "prompt": "-5|xor(3)|sub(2)|result:",
+              "answer": "-10\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-5|sub(2)|xor(3)|result:",
+              "answer": "-6\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-2|sub(5)|xor(5)|result:",
+              "answer": "-4\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-2|xor(5)|sub(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-1|mul(5)|add(3)|result:",
+              "answer": "-2\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|add(3)|mul(5)|result:",
+              "answer": "10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "6|add(2)|mul(5)|result:",
+              "answer": "40\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|mul(5)|add(2)|result:",
+              "answer": "32\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "3|add(5)|mul(5)|result:",
+              "answer": "40\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "3|mul(5)|add(5)|result:",
+              "answer": "20\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "6|xor(2)|sub(1)|result:",
+              "answer": "3\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|sub(1)|xor(2)|result:",
+              "answer": "7\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|xor(3)|sub(1)|result:",
+              "answer": "2\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|sub(1)|xor(3)|result:",
+              "answer": "-4\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-5|add(1)|mul(4)|result:",
+              "answer": "-16\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|mul(4)|add(1)|result:",
+              "answer": "-19\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|add(2)|mul(3)|result:",
+              "answer": "-9\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|mul(3)|add(2)|result:",
+              "answer": "-13\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "3|sub(4)|xor(5)|result:",
+              "answer": "-6\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "3|xor(5)|sub(4)|result:",
+              "answer": "2\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "8|sub(4)|xor(5)|result:",
+              "answer": "1\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|xor(5)|sub(4)|result:",
+              "answer": "9\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "1|mul(5)|add(4)|result:",
+              "answer": "9\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "1|add(4)|mul(5)|result:",
+              "answer": "25\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "8|xor(5)|sub(3)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(3)|xor(5)|result:",
+              "answer": "0\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-4|mul(4)|add(2)|result:",
+              "answer": "-14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-4|add(2)|mul(4)|result:",
+              "answer": "-8\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "8|add(1)|mul(5)|result:",
+              "answer": "45\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "8|mul(5)|add(1)|result:",
+              "answer": "41\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|mul(4)|add(5)|result:",
+              "answer": "37\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|add(5)|mul(4)|result:",
+              "answer": "52\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|mul(5)|add(5)|result:",
+              "answer": "15\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "2|add(5)|mul(5)|result:",
+              "answer": "35\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "7|add(5)|mul(4)|result:",
+              "answer": "48\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|mul(4)|add(5)|result:",
+              "answer": "33\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "9|mul(3)|add(5)|result:",
+              "answer": "32\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "9|add(5)|mul(3)|result:",
+              "answer": "42\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|mul(4)|add(2)|result:",
+              "answer": "30\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|add(2)|mul(4)|result:",
+              "answer": "36\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|mul(4)|add(3)|result:",
+              "answer": "11\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|add(3)|mul(4)|result:",
+              "answer": "20\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|add(1)|mul(5)|result:",
+              "answer": "30\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "5|mul(5)|add(1)|result:",
+              "answer": "26\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "5|add(3)|mul(3)|result:",
+              "answer": "24\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|mul(3)|add(3)|result:",
+              "answer": "18\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-3|sub(1)|xor(5)|result:",
+              "answer": "-7\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-3|xor(5)|sub(1)|result:",
+              "answer": "-9\n",
+              "generated": "2d320a"
+            }
+          ]
+        },
+        "depth3": {
+          "n": 48,
+          "exact": 2,
+          "both": 0,
+          "bpb": 1.9625293696262478,
+          "raw": [
+            {
+              "prompt": "5|xor(3)|mul(4)|sub(5)|result:",
+              "answer": "19\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|mul(4)|xor(3)|sub(5)|result:",
+              "answer": "18\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-1|mul(4)|xor(1)|mul(4)|result:",
+              "answer": "-12\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-1|xor(1)|mul(4)|mul(4)|result:",
+              "answer": "-32\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "0|mul(5)|sub(2)|sub(4)|result:",
+              "answer": "-6\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "0|sub(2)|mul(5)|sub(4)|result:",
+              "answer": "-14\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "-5|mul(2)|xor(4)|mul(5)|result:",
+              "answer": "-70\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-5|xor(4)|mul(2)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "2|mul(4)|sub(1)|add(2)|result:",
+              "answer": "9\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|sub(1)|mul(4)|add(2)|result:",
+              "answer": "6\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|mul(4)|xor(1)|xor(4)|result:",
+              "answer": "29\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "6|xor(1)|mul(4)|xor(4)|result:",
+              "answer": "24\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(2)|mul(3)|sub(4)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|mul(3)|xor(2)|sub(4)|result:",
+              "answer": "10\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-2|sub(2)|mul(3)|add(2)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|mul(3)|sub(2)|add(2)|result:",
+              "answer": "-6\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|add(1)|xor(3)|xor(1)|result:",
+              "answer": "-2\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|xor(3)|add(1)|xor(1)|result:",
+              "answer": "-8\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "2|mul(4)|xor(1)|add(4)|result:",
+              "answer": "13\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|xor(1)|mul(4)|add(4)|result:",
+              "answer": "16\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "1|mul(3)|xor(5)|add(4)|result:",
+              "answer": "10\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "1|xor(5)|mul(3)|add(4)|result:",
+              "answer": "16\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|mul(4)|sub(1)|add(1)|result:",
+              "answer": "28\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|sub(1)|mul(4)|add(1)|result:",
+              "answer": "25\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "8|xor(2)|mul(4)|sub(2)|result:",
+              "answer": "38\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|mul(4)|xor(2)|sub(2)|result:",
+              "answer": "32\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|xor(4)|mul(3)|xor(5)|result:",
+              "answer": "-8\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-5|mul(3)|xor(4)|xor(5)|result:",
+              "answer": "-16\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "2|mul(4)|sub(1)|xor(4)|result:",
+              "answer": "3\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "2|sub(1)|mul(4)|xor(4)|result:",
+              "answer": "0\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-2|add(3)|xor(5)|xor(2)|result:",
+              "answer": "6\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|xor(5)|add(3)|xor(2)|result:",
+              "answer": "-4\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "8|mul(3)|sub(3)|xor(1)|result:",
+              "answer": "20\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "8|sub(3)|mul(3)|xor(1)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|mul(4)|xor(5)|mul(4)|result:",
+              "answer": "84\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(5)|mul(4)|mul(4)|result:",
+              "answer": "16\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|xor(4)|add(2)|mul(2)|result:",
+              "answer": "10\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|add(2)|xor(4)|mul(2)|result:",
+              "answer": "26\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|add(5)|xor(3)|add(5)|result:",
+              "answer": "9\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "2|xor(3)|add(5)|add(5)|result:",
+              "answer": "11\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|add(2)|xor(5)|add(2)|result:",
+              "answer": "15\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|xor(5)|add(2)|add(2)|result:",
+              "answer": "7\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|xor(3)|mul(2)|add(1)|result:",
+              "answer": "7\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "0|mul(2)|xor(3)|add(1)|result:",
+              "answer": "4\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-3|xor(4)|add(5)|mul(5)|result:",
+              "answer": "-10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|add(5)|xor(4)|mul(5)|result:",
+              "answer": "30\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "7|mul(5)|xor(2)|add(3)|result:",
+              "answer": "36\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|xor(2)|mul(5)|add(3)|result:",
+              "answer": "28\n",
+              "generated": "31300a"
+            }
+          ]
+        },
+        "api": {
+          "n": 48,
+          "exact": 1,
+          "both": 0,
+          "bpb": 2.6678116609868128,
+          "raw": [
+            {
+              "prompt": "3|gcd(2)|xor(4)|result:",
+              "answer": "5\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "3|xor(4)|gcd(2)|result:",
+              "answer": "1\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "-5|lcm(5)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|add(5)|lcm(5)|result:",
+              "answer": "0\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|lcm(3)|sub(1)|result:",
+              "answer": "2\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|sub(1)|lcm(3)|result:",
+              "answer": "12\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-3|sub(5)|lcm(2)|result:",
+              "answer": "8\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "-3|lcm(2)|sub(5)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|mul(2)|lcm(2)|result:",
+              "answer": "10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|lcm(2)|mul(2)|result:",
+              "answer": "20\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-4|gcd(4)|add(5)|result:",
+              "answer": "9\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-4|add(5)|gcd(4)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|sub(2)|lcm(3)|result:",
+              "answer": "15\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|lcm(3)|sub(2)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "4|lcm(3)|xor(2)|result:",
+              "answer": "14\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(2)|lcm(3)|result:",
+              "answer": "6\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-4|xor(2)|lcm(3)|result:",
+              "answer": "6\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-4|lcm(3)|xor(2)|result:",
+              "answer": "14\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|sub(5)|gcd(4)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|gcd(4)|sub(5)|result:",
+              "answer": "-3\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|lcm(4)|add(3)|result:",
+              "answer": "15\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-3|add(3)|lcm(4)|result:",
+              "answer": "0\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "7|lcm(4)|sub(1)|result:",
+              "answer": "27\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|sub(1)|lcm(4)|result:",
+              "answer": "12\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|gcd(3)|xor(5)|result:",
+              "answer": "4\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "7|xor(5)|gcd(3)|result:",
+              "answer": "1\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "-2|gcd(3)|xor(5)|result:",
+              "answer": "4\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|xor(5)|gcd(3)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "4|lcm(4)|xor(3)|result:",
+              "answer": "7\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "4|xor(3)|lcm(4)|result:",
+              "answer": "28\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "7|lcm(2)|add(1)|result:",
+              "answer": "15\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "7|add(1)|lcm(2)|result:",
+              "answer": "8\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "5|lcm(3)|xor(2)|result:",
+              "answer": "13\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "5|xor(2)|lcm(3)|result:",
+              "answer": "21\n",
+              "generated": "31320a"
+            },
+            {
+              "prompt": "-5|add(5)|lcm(1)|result:",
+              "answer": "0\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|lcm(1)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-2|xor(5)|lcm(4)|result:",
+              "answer": "20\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "-2|lcm(4)|xor(5)|result:",
+              "answer": "1\n",
+              "generated": "2d32300a"
+            },
+            {
+              "prompt": "1|lcm(5)|sub(5)|result:",
+              "answer": "0\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "1|sub(5)|lcm(5)|result:",
+              "answer": "20\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "-5|gcd(3)|add(3)|result:",
+              "answer": "4\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-5|add(3)|gcd(3)|result:",
+              "answer": "1\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|lcm(1)|sub(4)|result:",
+              "answer": "-3\n",
+              "generated": "2d31320a"
+            },
+            {
+              "prompt": "-1|sub(4)|lcm(1)|result:",
+              "answer": "5\n",
+              "generated": "2d320a"
+            },
+            {
+              "prompt": "1|lcm(5)|add(5)|result:",
+              "answer": "10\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "1|add(5)|lcm(5)|result:",
+              "answer": "30\n",
+              "generated": "31350a"
+            },
+            {
+              "prompt": "6|add(2)|gcd(5)|result:",
+              "answer": "1\n",
+              "generated": "31300a"
+            },
+            {
+              "prompt": "6|gcd(5)|add(2)|result:",
+              "answer": "3\n",
+              "generated": "31300a"
+            }
+          ]
+        }
+      },
+      "baselines": {
+        "seen": {
+          "nearest": {
+            "n": 48,
+            "exact": 1,
+            "both": 0
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        },
+        "composition": {
+          "nearest": {
+            "n": 48,
+            "exact": 3,
+            "both": 0
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        },
+        "depth3": {
+          "nearest": {
+            "n": 48,
+            "exact": 1,
+            "both": 0
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        },
+        "api": {
+          "nearest": {
+            "n": 48,
+            "exact": 6,
+            "both": 1
+          },
+          "byte_copy_bound": {
+            "n": 48,
+            "exact": 0,
+            "both": 0
+          },
+          "executed_oracle": {
+            "n": 48,
+            "exact": 48,
+            "both": 24
+          }
+        }
+      },
+      "old": {
+        "language": {
+          "bpb": 3.962209231221351,
+          "exact": 668,
+          "n": 2048
+        },
+        "semantic": {
+          "bpb": 1.144219752255837,
+          "exact": 12,
+          "n": 32
+        },
+        "memory": {
+          "bpb": 3.5250737042520144,
+          "exact": 5,
+          "n": 32
+        },
+        "correction": {
+          "bpb": 3.295688747976028,
+          "exact": 7,
+          "n": 32
+        }
+      },
+      "weight": "seed521_adaptive.npz",
+      "weight_sha256": "82ba4fdd0d92c954913cb0e81fcf3ef7a66f98565d9c13f531b149bee002dd49"
+    }
+  ],
+  "manifest": {
+    "context": 64,
+    "train_modules": [
+      "collections/__init__",
+      "copy",
+      "enum",
+      "fractions",
+      "heapq",
+      "inspect",
+      "shlex"
+    ],
+    "held_modules": [
+      "dis",
+      "weakref",
+      "dataclasses"
+    ],
+    "sources": {
+      "collections/__init__": {
+        "sha256": "7fdb04dd248ab37909f46d2085bfee56b32d7e91e49ad3a2fad99c453295659b",
+        "bytes": 52378
+      },
+      "copy": {
+        "sha256": "cbd25547933176fcf6bb05c2adc9f4796d15ac20b9b82dcf890daea7203daeab",
+        "bytes": 8412
+      },
+      "enum": {
+        "sha256": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+        "bytes": 81540
+      },
+      "fractions": {
+        "sha256": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+        "bytes": 38147
+      },
+      "heapq": {
+        "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+        "bytes": 23024
+      },
+      "inspect": {
+        "sha256": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+        "bytes": 127125
+      },
+      "shlex": {
+        "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+        "bytes": 13353
+      },
+      "dis": {
+        "sha256": "44c0b389c96124d8fb5cb0bc41c7a2aa7a6848ef4001b4000dcbd858efa4a1a2",
+        "bytes": 30227
+      },
+      "weakref": {
+        "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+        "bytes": 21513
+      },
+      "dataclasses": {
+        "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+        "bytes": 62085
+      }
+    },
+    "train_windows": 343531,
+    "held_windows": {
+      "dis": 27724,
+      "weakref": 16640,
+      "dataclasses": 56854
+    },
+    "overlap_screen_bytes": 32,
+    "semantic_train": [
+      "isalpha",
+      "isdigit",
+      "islower",
+      "isupper",
+      "startswith",
+      "isleap"
+    ],
+    "semantic_held": [
+      "isalnum",
+      "isspace",
+      "endswith",
+      "isabs"
+    ],
+    "semantic_scope": "generated calls to trusted real CPython functions, Boolean labels",
+    "synthetic_tasks": [
+      "memory",
+      "correction"
+    ]
+  },
+  "generation_limit": 12,
+  "scope": "bounded CPython calls, noncopy paired, no parser or oracle at inference"
+}

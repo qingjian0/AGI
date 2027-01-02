@@ -1,0 +1,92 @@
+[
+  {
+    "seed": 601,
+    "depth": 1,
+    "worlds": 256,
+    "mean_one_step_coefficient": 0.1856335997581482,
+    "mean_product_bound": 0.1856335997581482,
+    "mean_actual_total_variation": 0.12201477587223053,
+    "mean_final_entropy_nats": 2.35075306892395
+  },
+  {
+    "seed": 601,
+    "depth": 3,
+    "worlds": 256,
+    "mean_one_step_coefficient": 0.18648169934749603,
+    "mean_product_bound": 0.006862646900117397,
+    "mean_actual_total_variation": 0.0005709759425371885,
+    "mean_final_entropy_nats": 2.3732268810272217
+  },
+  {
+    "seed": 601,
+    "depth": 4,
+    "worlds": 256,
+    "mean_one_step_coefficient": 0.1856290102005005,
+    "mean_product_bound": 0.001323470612987876,
+    "mean_actual_total_variation": 3.649471182143316e-05,
+    "mean_final_entropy_nats": 2.374265670776367
+  },
+  {
+    "seed": 601,
+    "depth": 8,
+    "worlds": 256,
+    "mean_one_step_coefficient": 0.18861830234527588,
+    "mean_product_bound": 2.8422437026165426e-06,
+    "mean_actual_total_variation": 4.20113792642951e-08,
+    "mean_final_entropy_nats": 2.3724069595336914
+  },
+  {
+    "seed": 601,
+    "depth": 16,
+    "worlds": 256,
+    "mean_one_step_coefficient": 0.1880960464477539,
+    "mean_product_bound": 1.4696683106607544e-11,
+    "mean_actual_total_variation": 4.298635758459568e-08,
+    "mean_final_entropy_nats": 2.372063398361206
+  },
+  {
+    "seed": 607,
+    "depth": 1,
+    "worlds": 256,
+    "mean_one_step_coefficient": 0.1837540864944458,
+    "mean_product_bound": 0.1837540864944458,
+    "mean_actual_total_variation": 0.12321946769952774,
+    "mean_final_entropy_nats": 2.35477614402771
+  },
+  {
+    "seed": 607,
+    "depth": 3,
+    "worlds": 256,
+    "mean_one_step_coefficient": 0.18497323989868164,
+    "mean_product_bound": 0.006591909099370241,
+    "mean_actual_total_variation": 0.0005468669696711004,
+    "mean_final_entropy_nats": 2.375847339630127
+  },
+  {
+    "seed": 607,
+    "depth": 4,
+    "worlds": 256,
+    "mean_one_step_coefficient": 0.18536707758903503,
+    "mean_product_bound": 0.0012476366246119142,
+    "mean_actual_total_variation": 3.3800562960095704e-05,
+    "mean_final_entropy_nats": 2.3761489391326904
+  },
+  {
+    "seed": 607,
+    "depth": 8,
+    "worlds": 256,
+    "mean_one_step_coefficient": 0.1874416470527649,
+    "mean_product_bound": 2.1444730009534396e-06,
+    "mean_actual_total_variation": 4.253524821251631e-08,
+    "mean_final_entropy_nats": 2.375661611557007
+  },
+  {
+    "seed": 607,
+    "depth": 16,
+    "worlds": 256,
+    "mean_one_step_coefficient": 0.18733760714530945,
+    "mean_product_bound": 1.468312797736626e-11,
+    "mean_actual_total_variation": 3.81915015168488e-08,
+    "mean_final_entropy_nats": 2.375702381134033
+  }
+]

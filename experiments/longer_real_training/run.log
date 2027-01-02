@@ -1,0 +1,4 @@
+809 constant 150.17 {'numeric': 12622, 'language': 245760, 'semantic': 960, 'memory': 960, 'correction': 960} final code BPB 3.5133843874381707
+{'same_add': (0, 0, 2.186), 'long_add': (0, 0, 2.44), 'same_sub': (1, 0, 2.218), 'long_sub': (0, 0, 2.517), 'same_mul': (0, 0, 2.441), 'long_mul': (0, 0, 2.801), 'same_floordiv': (1, 0, 2.203), 'long_floordiv': (0, 0, 2.488), 'same_mod': (2, 0, 1.323), 'long_mod': (2, 0, 1.572), 'unseen_comb': (0, 0, 7.587), 'unseen_perm': (0, 0, 5.931)}
+809 cooldown 118.18 {'numeric': 12622, 'language': 245760, 'semantic': 960, 'memory': 960, 'correction': 960} final code BPB 3.5408727184908755
+{'same_add': (0, 0, 2.265), 'long_add': (0, 0, 2.437), 'same_sub': (0, 0, 2.177), 'long_sub': (0, 0, 2.584), 'same_mul': (0, 0, 2.411), 'long_mul': (0, 0, 2.739), 'same_floordiv': (1, 0, 2.061), 'long_floordiv': (0, 0, 2.432), 'same_mod': (4, 0, 1.358), 'long_mod': (3, 0, 1.592), 'unseen_comb': (0, 0, 7.091), 'unseen_perm': (0, 0, 5.482)}

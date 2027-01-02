@@ -1,7 +1,8 @@
 import random
 
 import pytest
-import torch
+
+torch = pytest.importorskip("torch")
 
 from agi_ai.active_structure import Episode, layouts, sample
 from agi_ai.unified_sequence import UnifiedSequence

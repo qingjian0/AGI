@@ -1,0 +1,206 @@
+[
+  {
+    "seed": 541,
+    "content": false,
+    "train_unique": 4000,
+    "held_prompt_overlap": {
+      "train": 0,
+      "long": 0,
+      "many": 0,
+      "overlap": 0,
+      "paired": 0
+    },
+    "held_prompt_unique": {
+      "train": 128,
+      "long": 128,
+      "many": 128,
+      "overlap": 128,
+      "paired": 128
+    },
+    "scores": {
+      "train": {
+        "surprise_auc": 0.9998199819981998,
+        "prior_entropy_auc": 0.6525063617472858,
+        "gate_auc": 0.6473558466957807,
+        "n_positions": 1812
+      },
+      "long": {
+        "surprise_auc": 0.9998404528774619,
+        "prior_entropy_auc": 0.650546498137632,
+        "gate_auc": 0.49520078315970273,
+        "n_positions": 3595
+      },
+      "many": {
+        "surprise_auc": 0.9999513005310992,
+        "prior_entropy_auc": 0.6010335284061253,
+        "gate_auc": 0.531765014065899,
+        "n_positions": 4010
+      },
+      "overlap": {
+        "surprise_auc": 0.49775775160632885,
+        "prior_entropy_auc": 0.5026632776887534,
+        "gate_auc": 0.6106023538746363,
+        "n_positions": 1915
+      },
+      "paired": {
+        "surprise_auc": 0.9999593820158337,
+        "prior_entropy_auc": 0.6476556038047974,
+        "gate_auc": 0.5827812980030722,
+        "n_positions": 1828
+      }
+    }
+  },
+  {
+    "seed": 541,
+    "content": true,
+    "train_unique": 4000,
+    "held_prompt_overlap": {
+      "train": 0,
+      "long": 0,
+      "many": 0,
+      "overlap": 0,
+      "paired": 0
+    },
+    "held_prompt_unique": {
+      "train": 128,
+      "long": 128,
+      "many": 128,
+      "overlap": 128,
+      "paired": 128
+    },
+    "scores": {
+      "train": {
+        "surprise_auc": 0.9999111022213333,
+        "prior_entropy_auc": 0.6463457456856797,
+        "gate_auc": 0.46745341200786744,
+        "n_positions": 1812
+      },
+      "long": {
+        "surprise_auc": 0.9994110544489025,
+        "prior_entropy_auc": 0.6286974060789423,
+        "gate_auc": 0.47675339333093025,
+        "n_positions": 3595
+      },
+      "many": {
+        "surprise_auc": 0.9999300926978681,
+        "prior_entropy_auc": 0.5944541908838522,
+        "gate_auc": 0.44887616157069926,
+        "n_positions": 4010
+      },
+      "overlap": {
+        "surprise_auc": 0.4979405541640089,
+        "prior_entropy_auc": 0.5053528089363225,
+        "gate_auc": 0.5305076076979324,
+        "n_positions": 1915
+      },
+      "paired": {
+        "surprise_auc": 0.9999889223679547,
+        "prior_entropy_auc": 0.6437396608767576,
+        "gate_auc": 0.4922622740163063,
+        "n_positions": 1828
+      }
+    }
+  },
+  {
+    "seed": 547,
+    "content": false,
+    "train_unique": 4000,
+    "held_prompt_overlap": {
+      "train": 0,
+      "long": 0,
+      "many": 0,
+      "overlap": 0,
+      "paired": 0
+    },
+    "held_prompt_unique": {
+      "train": 128,
+      "long": 128,
+      "many": 128,
+      "overlap": 128,
+      "paired": 128
+    },
+    "scores": {
+      "train": {
+        "surprise_auc": 0.9998987416346782,
+        "prior_entropy_auc": 0.6736063166809348,
+        "gate_auc": 0.5246138374158865,
+        "n_positions": 1772
+      },
+      "long": {
+        "surprise_auc": 0.9996156640789323,
+        "prior_entropy_auc": 0.6131104439940341,
+        "gate_auc": 0.3872772381353015,
+        "n_positions": 3626
+      },
+      "many": {
+        "surprise_auc": 0.9999778174052033,
+        "prior_entropy_auc": 0.628198760978844,
+        "gate_auc": 0.5302552107531361,
+        "n_positions": 3910
+      },
+      "overlap": {
+        "surprise_auc": 0.49365610880484395,
+        "prior_entropy_auc": 0.5265750785532441,
+        "gate_auc": 0.5513554734983143,
+        "n_positions": 1773
+      },
+      "paired": {
+        "surprise_auc": 0.9999540365737549,
+        "prior_entropy_auc": 0.6649758692012213,
+        "gate_auc": 0.5417019600118191,
+        "n_positions": 1952
+      }
+    }
+  },
+  {
+    "seed": 547,
+    "content": true,
+    "train_unique": 4000,
+    "held_prompt_overlap": {
+      "train": 0,
+      "long": 0,
+      "many": 0,
+      "overlap": 0,
+      "paired": 0
+    },
+    "held_prompt_unique": {
+      "train": 128,
+      "long": 128,
+      "many": 128,
+      "overlap": 128,
+      "paired": 128
+    },
+    "scores": {
+      "train": {
+        "surprise_auc": 0.9999424668378853,
+        "prior_entropy_auc": 0.6530451152044038,
+        "gate_auc": 0.4715924258742739,
+        "n_positions": 1772
+      },
+      "long": {
+        "surprise_auc": 0.9991835251826073,
+        "prior_entropy_auc": 0.5736643848713144,
+        "gate_auc": 0.46367547516157404,
+        "n_positions": 3626
+      },
+      "many": {
+        "surprise_auc": 0.9999001783234148,
+        "prior_entropy_auc": 0.5774899654567704,
+        "gate_auc": 0.45651122829546065,
+        "n_positions": 3910
+      },
+      "overlap": {
+        "surprise_auc": 0.49634641407307173,
+        "prior_entropy_auc": 0.5164422834338662,
+        "gate_auc": 0.542796036788147,
+        "n_positions": 1773
+      },
+      "paired": {
+        "surprise_auc": 0.9999458288190682,
+        "prior_entropy_auc": 0.6397994024754589,
+        "gate_auc": 0.46888276043205623,
+        "n_positions": 1952
+      }
+    }
+  }
+]

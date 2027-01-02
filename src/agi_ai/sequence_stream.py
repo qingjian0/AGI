@@ -76,20 +76,49 @@ def advance(model, ids, previous=None, mask=None):
     if previous is None:
         previous = SequenceState(p.new_zeros(1, batch, w),
                                  p.new_zeros(batch, w, w) if model.memory else p.new_zeros(1, batch, w))
-    outputs, hs, cs = [], [], []
+    outputs, hs, cs, order = [], [], [], []
     dim = 0 if model.memory else 1
-    # Compact each row independently because the number of observed tokens
-    # differs by row; the last true position, not padded length, determines state.
-    for n in range(batch):
-        active = mask[n]
-        old = SequenceState(previous.recurrent[:, n:n+1], previous.context.narrow(dim, n, 1))
-        row = p.new_zeros(ids.shape[1], 256)
-        if active.any():
-            logits, new = _dense(model, ids[n, active][None], old)
-            row[active] = logits[0]
+    # Each equal-length group can share a dense recurrent pass; compaction
+    # preserves observation order, and no padding enters the returned state.
+    # In one-byte generation, all unfinished rows share a single dense call.
+    lengths = mask.sum(dim=1)
+    unique = lengths.unique(sorted=True)
+    # A highly heterogeneous batch offers little grouping opportunity. Keep
+    # the inexpensive row-slicing path when fewer than half of the dense
+    # row calls could be saved. This is a CPU-oriented dispatch heuristic,
+    # not a mathematical change to the recurrence.
+    if unique.numel() * 2 > batch and unique.numel() > 1:
+        for n in range(batch):
+            active = mask[n]
+            old = SequenceState(previous.recurrent[:, n:n+1],
+                                previous.context.narrow(dim, n, 1))
+            row = p.new_zeros(ids.shape[1], 256)
+            if active.any():
+                logits, new = _dense(model, ids[n, active][None], old)
+                row[active] = logits[0]
+            else:
+                new = old
+            outputs.append(row)
+            hs.append(new.recurrent)
+            cs.append(new.context)
+        return torch.stack(outputs), SequenceState(torch.cat(hs, 1), torch.cat(cs, dim))
+    for length in unique.tolist():
+        rows = (lengths == length).nonzero(as_tuple=True)[0]
+        active = mask.index_select(0, rows)
+        old = SequenceState(previous.recurrent.index_select(1, rows),
+                            previous.context.index_select(dim, rows))
+        row = p.new_zeros(rows.numel(), ids.shape[1], 256)
+        if length:
+            current = ids.index_select(0, rows)[active].reshape(rows.numel(), length)
+            logits, new = _dense(model, current, old)
+            row[active] = logits.reshape(-1, 256)
         else:
             new = old
         outputs.append(row)
         hs.append(new.recurrent)
         cs.append(new.context)
-    return torch.stack(outputs), SequenceState(torch.cat(hs, 1), torch.cat(cs, dim))
+        order.append(rows)
+    inverse = torch.cat(order).argsort()
+    return (torch.cat(outputs).index_select(0, inverse),
+            SequenceState(torch.cat(hs, 1).index_select(1, inverse),
+                          torch.cat(cs, dim).index_select(dim, inverse)))

@@ -1,0 +1,62 @@
+{
+  "nearest": {
+    "n": 48,
+    "exact": 0,
+    "pairs": 24,
+    "strict_pairs": 0,
+    "strict_pair_wilson95": [
+      0.0,
+      0.13797620467498017
+    ],
+    "terminated": 48,
+    "noncopy_n": 48,
+    "noncopy_exact": 0,
+    "noncopy_tokens": 93,
+    "noncopy_aligned": 0
+  },
+  "edit_projection": {
+    "n": 48,
+    "exact": 0,
+    "pairs": 24,
+    "strict_pairs": 0,
+    "strict_pair_wilson95": [
+      0.0,
+      0.13797620467498017
+    ],
+    "terminated": 48,
+    "noncopy_n": 48,
+    "noncopy_exact": 0,
+    "noncopy_tokens": 93,
+    "noncopy_aligned": 0
+  },
+  "delta32": {
+    "n": 48,
+    "exact": 0,
+    "pairs": 24,
+    "strict_pairs": 0,
+    "strict_pair_wilson95": [
+      0.0,
+      0.13797620467498017
+    ],
+    "terminated": 28,
+    "noncopy_n": 48,
+    "noncopy_exact": 0,
+    "noncopy_tokens": 93,
+    "noncopy_aligned": 0
+  },
+  "copy31": {
+    "n": 48,
+    "exact": 0,
+    "pairs": 24,
+    "strict_pairs": 0,
+    "strict_pair_wilson95": [
+      0.0,
+      0.13797620467498017
+    ],
+    "terminated": 30,
+    "noncopy_n": 48,
+    "noncopy_exact": 0,
+    "noncopy_tokens": 93,
+    "noncopy_aligned": 0
+  }
+}

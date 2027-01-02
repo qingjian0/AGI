@@ -1,0 +1,4 @@
+541 False {'train': 0, 'long': 0, 'many': 0, 'overlap': 0, 'paired': 0} {'train': 1.0, 'long': 1.0, 'many': 1.0, 'overlap': 0.498, 'paired': 1.0}
+541 True {'train': 0, 'long': 0, 'many': 0, 'overlap': 0, 'paired': 0} {'train': 1.0, 'long': 0.999, 'many': 1.0, 'overlap': 0.498, 'paired': 1.0}
+547 False {'train': 0, 'long': 0, 'many': 0, 'overlap': 0, 'paired': 0} {'train': 1.0, 'long': 1.0, 'many': 1.0, 'overlap': 0.494, 'paired': 1.0}
+547 True {'train': 0, 'long': 0, 'many': 0, 'overlap': 0, 'paired': 0} {'train': 1.0, 'long': 0.999, 'many': 1.0, 'overlap': 0.496, 'paired': 1.0}
