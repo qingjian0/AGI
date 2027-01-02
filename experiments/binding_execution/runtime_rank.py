@@ -1,13 +1,15 @@
 """OPENBLAS_NUM_THREADS=1 PYTHONPATH=.:src python -m experiments.binding_execution.runtime_rank
 CPython 3.12. Train a 16-way pointer on real opcode histories, test held modules.
 """
+import json
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
-import json
 from pathlib import Path
+
 import numpy as np
+
+from .neural_state import LINE, ROOT, batch, compile_scores, measure, source_cases
 from .runtime_data import collect
-from .neural_state import ROOT,source_cases,batch,LINE,compile_scores,measure
 
 BASE=[np.asarray(x) for x in json.loads((ROOT/'neural_weights.json').read_text())['params']]
 
@@ -51,8 +53,8 @@ def data():
     PROBE=np.linspace(0,440,72,dtype=int)
     from .neural_state import encode as local_encode
     TEACH=np.vstack([local_encode(np.arange(6561),i) for i in range(2)])
-    INFO=dict(files=files,train={k:len(v) for (s,k),v in small.items() if not s},
-              test={k:len(y) for k,(x,y) in TEST.items()})
+    INFO={'files': files,'train': {k:len(v) for (s,k),v in small.items() if not s},
+              'test': {k:len(y) for k,(x,y) in TEST.items()}}
 
 
 def forward(x,params):
@@ -144,8 +146,8 @@ def evaluate(p,mode):
 def worker(job):
     seed,mode=job
     p=train(seed,mode)
-    return dict(seed=seed,mode=mode,scores=evaluate(p,mode),
-                weights=[a.tolist() for a in p] if seed==4501 else None)
+    return {'seed': seed,'mode': mode,'scores': evaluate(p,mode),
+                'weights': [a.tolist() for a in p] if seed==4501 else None}
 
 
 if __name__=='__main__':
@@ -161,6 +163,6 @@ if __name__=='__main__':
         scores=[baselines[mode]] if mode in baselines else [r['scores'] for r in runs if r['mode']==mode]
         print(mode,[np.sum([v for row in scores for k,v in row.items() if k.startswith(n)],axis=0).tolist() for n in ['16/','64/']],np.mean([r['source'] for r in scores],0))
     (ROOT/'runtime_weights.json').write_text(json.dumps(weights))
-    Path(__file__).with_suffix('.json').write_text(json.dumps(dict(info=INFO,
-        pointer_fields=['correct','count','repeated_correct','repeated_count'],
-        source_fields=['cases','exact','hits','positive','detected'],baselines=baselines,runs=runs)))
+    Path(__file__).with_suffix('.json').write_text(json.dumps({'info': INFO,
+        'pointer_fields': ['correct','count','repeated_correct','repeated_count'],
+        'source_fields': ['cases','exact','hits','positive','detected'],'baselines': baselines,'runs': runs}))

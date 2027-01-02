@@ -2,12 +2,21 @@
 Extract straight-line AST fragments. Learn only the edges; operations, inputs
 and output routing are supplied. Distractor assignments are synthetic.
 """
-import ast,calendar,colorsys,inspect,operator,json,random,hashlib
-from concurrent.futures import ProcessPoolExecutor
+import ast
+import calendar
+import colorsys
+import hashlib
+import inspect
+import json
 import multiprocessing as mp
+import operator
+import random
+from concurrent.futures import ProcessPoolExecutor
+
 import numpy as np
+
 from . import runtime_rank as rr
-from .neural_state import ROOT,compile_scores,batch,LINE,measure
+from .neural_state import LINE, ROOT, batch, compile_scores, measure
 
 START=[np.asarray(t) for t in json.loads((ROOT/'runtime_weights.json').read_text())['margin']]
 FUNCS=[calendar.timegm,colorsys.rgb_to_yiq,colorsys.hsv_to_rgb]
@@ -26,11 +35,11 @@ def cases(f,r):
         day=r.randint(1,26)
         minute=r.randrange(58)
         def make(d,m):
-            return dict(days=d-1,hour=7,minute=m,second=5),calendar.timegm((1970,1,d,7,m,5))
+            return {'days': d-1,'hour': 7,'minute': m,'second': 5},calendar.timegm((1970,1,d,7,m,5))
         return [make(d,m) for d,m in [(day,minute),(day+1,minute),(day,minute+1)]]
     a,b,c=r.uniform(.1,.6),r.uniform(.1,.6),r.uniform(.1,.6)
     def make(x,y):
-        env=dict(r=x,g=y,b=c) if f is colorsys.rgb_to_yiq else dict(h=x,s=y,v=c,i=int(x*6))
+        env={'r': x,'g': y,'b': c} if f is colorsys.rgb_to_yiq else {'h': x,'s': y,'v': c,'i': int(x*6)}
         return env,f(x,y,c)
     return [make(a,b),make(a+.25,b),make(a,b+.25)]
 
@@ -152,8 +161,8 @@ def evaluate(p):
 def worker(job):
     seed,mode=job
     p=train(seed,mode)
-    return dict(seed=seed,mode=mode,stats=evaluate(p),
-                weights=[a.tolist() for a in p] if seed==8411 else None)
+    return {'seed': seed,'mode': mode,'stats': evaluate(p),
+                'weights': [a.tolist() for a in p] if seed==8411 else None}
 
 
 def setup():
@@ -176,7 +185,7 @@ if __name__=='__main__':
               [sum(s['runtime']) for s in group],[s['source'][2] for s in group])
     weights={r['mode']:r.pop('weights') for r in runs if r['seed']==8411}
     (ROOT/'graph_weights.json').write_text(json.dumps(weights))
-    (ROOT/'graph_transfer.json').write_text(json.dumps(dict(
-        hashes={f.__name__:hashlib.sha256(inspect.getsource(f).encode()).hexdigest() for f in FUNCS},
-        fields=['edges','correct_edges','exact_graph','strict_four','baseline_output','nuisance_stable'],
-        runtime_order=list(rr.TEST),base=base,runs=runs)))
+    (ROOT/'graph_transfer.json').write_text(json.dumps({
+        'hashes': {f.__name__:hashlib.sha256(inspect.getsource(f).encode()).hexdigest() for f in FUNCS},
+        'fields': ['edges','correct_edges','exact_graph','strict_four','baseline_output','nuisance_stable'],
+        'runtime_order': list(rr.TEST),'base': base,'runs': runs}))

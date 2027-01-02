@@ -3,30 +3,46 @@ Only trace the named modules while running internal deterministic workloads.
 A label denotes the most recent successful local assignment, not influence
 on the final return value. No source is executed from input data.
 """
-import ast,dis,sys,statistics,textwrap,tokenize,io,random,inspect
-import fractions,ipaddress,calendar,difflib,heapq,functools
+import ast
+import calendar
+import difflib
+import dis
+import fractions
+import functools
+import hashlib
+import heapq
+import inspect
+import io
+import ipaddress
+import pprint
+import random
+import re._parser
+import statistics
+import sys
+import textwrap
+import tokenize
 from collections import defaultdict
 from pathlib import Path
-import hashlib,pprint,re._parser
 
 
 def workloads():
+    # Bind each case when emitted, so deferred calls do not see the final loop state.
     r=random.Random(84481)
     for n in range(8,40):
         x=r.choices(range(31),k=n)
         s=' '.join('a'*i for i in x)
-        yield 0,statistics,lambda: (statistics.mean(x),statistics.quantiles(x),statistics.variance(x))
-        yield 0,textwrap,lambda: textwrap.wrap(s,width=n+3,break_long_words=True)
-        yield 0,heapq,lambda: heapq.nlargest(n//2,x)
-        yield 0,calendar,lambda: calendar.TextCalendar().formatmonth(2000+n,n%12+1)
-        yield 0,fractions,lambda: fractions.Fraction(n*331,70+n).limit_denominator(17)
-        yield 0,re._parser,lambda: re._parser.parse("([a-z]+|[0-9]{1,3})"*n,0)
-        yield 1,pprint,lambda: pprint.pformat([x,x[::-1]],width=n)
-        yield 1,difflib,lambda: difflib.SequenceMatcher(None,x,x[::-1]).get_opcodes()
-        yield 1,ipaddress,lambda: list(ipaddress.ip_network('10.0.0.0/24').subnets(prefixlen_diff=n%5))
-        yield 1,inspect,lambda: inspect.signature(textwrap.TextWrapper.__init__).bind_partial(None,n)
-        yield 1,ast,lambda: ast.unparse(ast.parse('a='+'+'.join(map(str,x))))
-        yield 1,tokenize,lambda: list(tokenize.generate_tokens(io.StringIO('a='+str(x)).readline))
+        yield 0,statistics,lambda x=x: (statistics.mean(x),statistics.quantiles(x),statistics.variance(x))
+        yield 0,textwrap,lambda s=s,n=n: textwrap.wrap(s,width=n+3,break_long_words=True)
+        yield 0,heapq,lambda n=n,x=x: heapq.nlargest(n//2,x)
+        yield 0,calendar,lambda n=n: calendar.TextCalendar().formatmonth(2000+n,n%12+1)
+        yield 0,fractions,lambda n=n: fractions.Fraction(n*331,70+n).limit_denominator(17)
+        yield 0,re._parser,lambda n=n: re._parser.parse("([a-z]+|[0-9]{1,3})"*n,0)
+        yield 1,pprint,lambda n=n,x=x: pprint.pformat([x,x[::-1]],width=n)
+        yield 1,difflib,lambda x=x: difflib.SequenceMatcher(None,x,x[::-1]).get_opcodes()
+        yield 1,ipaddress,lambda n=n: list(ipaddress.ip_network('10.0.0.0/24').subnets(prefixlen_diff=n%5))
+        yield 1,inspect,lambda n=n: inspect.signature(textwrap.TextWrapper.__init__).bind_partial(None,n)
+        yield 1,ast,lambda x=x: ast.unparse(ast.parse('a='+'+'.join(map(str,x))))
+        yield 1,tokenize,lambda x=x: list(tokenize.generate_tokens(io.StringIO('a='+str(x)).readline))
 
 
 @functools.lru_cache(None)

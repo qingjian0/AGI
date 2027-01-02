@@ -1,11 +1,28 @@
 """New-file transfer and old spatial retention; frozen seed 8411, no selection."""
-from collections import defaultdict
-import io,tokenize,keyword,hashlib,sysconfig,random
-from pathlib import Path
-import numpy as np
+import hashlib
+import io
 import json
-from .graph_transfer import ROOT,START,FUNCS,compile_graph,rr,compile_scores,batch,LINE,measure
-from .local_state import fit,P,NEAR,draw,mask
+import keyword
+import random
+import sysconfig
+import tokenize
+from collections import defaultdict
+from pathlib import Path
+
+import numpy as np
+
+from .graph_transfer import (
+    FUNCS,
+    LINE,
+    ROOT,
+    START,
+    batch,
+    compile_graph,
+    compile_scores,
+    measure,
+    rr,
+)
+from .local_state import NEAR, P, draw, fit, mask
 
 
 def fresh():
@@ -64,9 +81,9 @@ def audit():
                 logits=rr.forward(x,p)[1]
                 edges=[int(np.argmax(logits[a:b])) for a,b in zip([0,*ends[:-1]],ends)]
                 results.append(int(np.array_equal(gold,edges) and run(edges)[0]))
-        report[name]=dict(total=measure(data,use),by_file=by_file,grid=grid,extra_graphs=sum(results))
+        report[name]={'total': measure(data,use),'by_file': by_file,'grid': grid,'extra_graphs': sum(results)}
         print(name,report[name]['total'],{k:v[1] for k,v in grid.items()},sum(results))
-    return dict(seed=8411,hashes=hashes,results=report)
+    return {'seed': 8411,'hashes': hashes,'results': report}
 
 
 if __name__=='__main__':

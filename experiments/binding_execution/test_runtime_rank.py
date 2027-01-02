@@ -1,10 +1,12 @@
 """Replay saved weights and test generated counterfactuals at unseen distances."""
-from . import runtime_rank as rr
-from .run import Quad,score,signed_cell
-from .byte_rank import execute
-import numpy as np
 import json
 import random
+
+import numpy as np
+
+from . import runtime_rank as rr
+from .byte_rank import execute
+from .run import Quad, score, signed_cell
 
 
 def generate(size,n=128):
