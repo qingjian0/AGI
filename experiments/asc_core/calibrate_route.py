@@ -8,7 +8,7 @@ import hybrid_name as h
 
 
 @torch.no_grad()
-def extract(local):
+def load_model(local):
     h.LOCAL = local
     prefix = 'window' if local else 'hybrid'
     model = h.Hybrid().eval()
@@ -18,9 +18,22 @@ def extract(local):
                             dtype=torch.float32).view_as(v)
         for k,v in model.state_dict().items()
     })
+    return model, prefix
+
+
+def extract(local):
+    return checked_features(*load_model(local))
+
+
+def checked_features(model, prefix):
     h.DATA = h.prepare()
     assert h.evaluate(model) == json.loads(Path(prefix+'-name.json').read_text())['runs'][0]
-    rows, sizes, c, x, _, labels = h.DATA
+    return features_for(model, h.DATA)
+
+
+@torch.no_grad()
+def features_for(model, data):
+    rows, sizes, c, x, _, labels = data
     n = sizes[0]
     hidden, s = model(c[n:], x[n:])
     state = hidden[None]
