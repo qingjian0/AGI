@@ -1,0 +1,1 @@
+{"points": 560, "episodes": 256, "fields": ["perfect", "errors", "queries", "scored"], "results": {"stop": [256, 0, 6798, 143360], "continue": [256, 0, 6798, 143360], "partial": [0, 3837, 6798, 143360], "wide_partial": [256, 0, 7566, 142592]}}
