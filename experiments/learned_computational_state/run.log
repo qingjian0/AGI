@@ -1,0 +1,4 @@
+1423 False {'same': (0, 0), 'long': (0, 0), 'format': (0, 0), 'new_expression': (1, 0)}
+1423 True {'same': (0, 0), 'long': (0, 0), 'format': (0, 0), 'new_expression': (2, 0)}
+1427 False {'same': (2, 0), 'long': (0, 0), 'format': (0, 0), 'new_expression': (1, 0)}
+1427 True {'same': (3, 0), 'long': (0, 0), 'format': (0, 0), 'new_expression': (2, 0)}

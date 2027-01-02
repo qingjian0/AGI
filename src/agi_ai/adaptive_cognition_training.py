@@ -22,7 +22,7 @@ class CopySequence(nn.Module):
         self.copy_gate = nn.Linear(width, 1)
         self.width = width
 
-    def forward(self, ids, mask=None, *, disable_copy=False):
+    def forward(self, ids, mask=None, *, disable_copy=False, pointer_block_size=None, recompute_pointer=False):
         if mask is None:
             mask = torch.ones_like(ids, dtype=torch.bool)
         states = []
@@ -40,6 +40,20 @@ class CopySequence(nn.Module):
         rows, cols = mask.nonzero(as_tuple=True)
         packed = torch.zeros_like(ids)
         packed[rows, pos[rows, cols]] = ids[rows, cols]
+        if recompute_pointer and pointer_block_size is None:
+            raise ValueError("pointer recomputation requires a block size")
+        if pointer_block_size is not None:
+            from .blocked_pointer import blocked_mix
+
+            gen = base.new_zeros(base.shape)
+            gen[rows, pos[rows, cols]] = base[rows, cols]
+            combined = blocked_mix(
+                self.query(state), self.key(state), self.copy_gate(state),
+                gen, packed, self.width, block_size=pointer_block_size,
+                recompute=recompute_pointer)
+            out = base.new_zeros(base.shape)
+            out[rows, cols] = combined[rows, pos[rows, cols]]
+            return out
         n = ids.shape[1]
         score = self.query(state).bmm(self.key(state).transpose(1, 2)) / self.width**.5
         causal = torch.ones(n, n, dtype=torch.bool, device=ids.device).tril()

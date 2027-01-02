@@ -1,0 +1,126 @@
+[
+  {
+    "seed": 1301,
+    "constant_gate": false,
+    "scores": {
+      "same": {
+        "exact": 36,
+        "n": 96,
+        "both": null
+      },
+      "novel_names": {
+        "exact": 30,
+        "n": 96,
+        "both": null
+      },
+      "long": {
+        "exact": 21,
+        "n": 96,
+        "both": null
+      },
+      "new_format": {
+        "exact": 8,
+        "n": 96,
+        "both": null
+      },
+      "counter": {
+        "exact": 40,
+        "n": 96,
+        "both": 8
+      }
+    }
+  },
+  {
+    "seed": 1301,
+    "constant_gate": true,
+    "scores": {
+      "same": {
+        "exact": 27,
+        "n": 96,
+        "both": null
+      },
+      "novel_names": {
+        "exact": 20,
+        "n": 96,
+        "both": null
+      },
+      "long": {
+        "exact": 13,
+        "n": 96,
+        "both": null
+      },
+      "new_format": {
+        "exact": 3,
+        "n": 96,
+        "both": null
+      },
+      "counter": {
+        "exact": 29,
+        "n": 96,
+        "both": 6
+      }
+    }
+  },
+  {
+    "seed": 1303,
+    "constant_gate": false,
+    "scores": {
+      "same": {
+        "exact": 31,
+        "n": 96,
+        "both": null
+      },
+      "novel_names": {
+        "exact": 27,
+        "n": 96,
+        "both": null
+      },
+      "long": {
+        "exact": 15,
+        "n": 96,
+        "both": null
+      },
+      "new_format": {
+        "exact": 7,
+        "n": 96,
+        "both": null
+      },
+      "counter": {
+        "exact": 38,
+        "n": 96,
+        "both": 9
+      }
+    }
+  },
+  {
+    "seed": 1303,
+    "constant_gate": true,
+    "scores": {
+      "same": {
+        "exact": 13,
+        "n": 96,
+        "both": null
+      },
+      "novel_names": {
+        "exact": 15,
+        "n": 96,
+        "both": null
+      },
+      "long": {
+        "exact": 4,
+        "n": 96,
+        "both": null
+      },
+      "new_format": {
+        "exact": 4,
+        "n": 96,
+        "both": null
+      },
+      "counter": {
+        "exact": 17,
+        "n": 96,
+        "both": 1
+      }
+    }
+  }
+]

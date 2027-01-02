@@ -1,0 +1,4 @@
+1301 False {'same': (31, None), 'novel_names': (33, None), 'long': (18, None), 'new_format': (8, None), 'counter': (38, 5)}
+1301 True {'same': (36, None), 'novel_names': (30, None), 'long': (21, None), 'new_format': (8, None), 'counter': (40, 8)}
+1303 False {'same': (28, None), 'novel_names': (28, None), 'long': (17, None), 'new_format': (3, None), 'counter': (36, 7)}
+1303 True {'same': (31, None), 'novel_names': (27, None), 'long': (15, None), 'new_format': (7, None), 'counter': (38, 9)}

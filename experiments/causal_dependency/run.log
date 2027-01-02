@@ -1,0 +1,12 @@
+delta32 0
+copy31 0
+long809 0
+delta32 short 96 0 0 {'relevant_tv': 0.04967, 'nuisance_tv': 0.05739, 'directed': 0.00053}
+delta32 renamed 96 0 0 {'relevant_tv': 0.04067, 'nuisance_tv': 0.04364, 'directed': 0.00032}
+delta32 overwritten 96 0 0 {'relevant_tv': 0.02756, 'nuisance_tv': 0.02754, 'directed': 0.00012}
+copy31 short 96 0 0 {'relevant_tv': 0.03823, 'nuisance_tv': 0.03102, 'directed': -0.0001}
+copy31 renamed 96 0 0 {'relevant_tv': 0.03875, 'nuisance_tv': 0.03603, 'directed': -1e-05}
+copy31 overwritten 96 0 0 {'relevant_tv': 0.03157, 'nuisance_tv': 0.03441, 'directed': -0.00017}
+long809 short 96 0 0 {'relevant_tv': 0.01682, 'nuisance_tv': 0.01312, 'directed': -0.00061}
+long809 renamed 96 0 0 {'relevant_tv': 0.0112, 'nuisance_tv': 0.01365, 'directed': 0.00069}
+long809 overwritten 96 0 0 {'relevant_tv': 0.01013, 'nuisance_tv': 0.01277, 'directed': -0.00075}

@@ -1,0 +1,16 @@
+{
+  "n": 32,
+  "bytes": 384,
+  "lookup": {
+    "causal": {
+      "exact": 0,
+      "correct": 81,
+      "abstain": 0
+    },
+    "ordered": {
+      "exact": 1,
+      "correct": 106,
+      "abstain": 0
+    }
+  }
+}

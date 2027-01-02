@@ -1,0 +1,106 @@
+[
+  {
+    "seed": 1301,
+    "pooled": false,
+    "panels": {
+      "same": {
+        "n": 96,
+        "correct": 96
+      },
+      "novel_names": {
+        "n": 96,
+        "correct": 96
+      },
+      "long": {
+        "n": 96,
+        "correct": 96
+      },
+      "new_format": {
+        "n": 96,
+        "correct": 96
+      },
+      "counter": {
+        "n": 96,
+        "correct": 96
+      }
+    }
+  },
+  {
+    "seed": 1301,
+    "pooled": true,
+    "panels": {
+      "same": {
+        "n": 96,
+        "correct": 96
+      },
+      "novel_names": {
+        "n": 96,
+        "correct": 96
+      },
+      "long": {
+        "n": 96,
+        "correct": 96
+      },
+      "new_format": {
+        "n": 96,
+        "correct": 96
+      },
+      "counter": {
+        "n": 96,
+        "correct": 96
+      }
+    }
+  },
+  {
+    "seed": 1303,
+    "pooled": false,
+    "panels": {
+      "same": {
+        "n": 96,
+        "correct": 96
+      },
+      "novel_names": {
+        "n": 96,
+        "correct": 96
+      },
+      "long": {
+        "n": 96,
+        "correct": 96
+      },
+      "new_format": {
+        "n": 96,
+        "correct": 96
+      },
+      "counter": {
+        "n": 96,
+        "correct": 96
+      }
+    }
+  },
+  {
+    "seed": 1303,
+    "pooled": true,
+    "panels": {
+      "same": {
+        "n": 96,
+        "correct": 96
+      },
+      "novel_names": {
+        "n": 96,
+        "correct": 96
+      },
+      "long": {
+        "n": 96,
+        "correct": 96
+      },
+      "new_format": {
+        "n": 96,
+        "correct": 96
+      },
+      "counter": {
+        "n": 96,
+        "correct": 96
+      }
+    }
+  }
+]
