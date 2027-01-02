@@ -1,0 +1,35 @@
+{
+  "calibration": {
+    "probes": 744,
+    "checks": 4096,
+    "blocked": 3320
+  },
+  "primitive": {
+    "episodes": 256,
+    "planned_calls": 3144,
+    "planned_steps": 3144,
+    "composed": 0,
+    "solved": 256
+  },
+  "delta_only": {
+    "episodes": 256,
+    "planned_calls": 782,
+    "planned_steps": 2846,
+    "composed": 251,
+    "solved": 17
+  },
+  "contracts": {
+    "episodes": 256,
+    "planned_calls": 1139,
+    "planned_steps": 3208,
+    "composed": 256,
+    "solved": 256
+  },
+  "shortest": {
+    "episodes": 256,
+    "planned_calls": 1158,
+    "planned_steps": 3144,
+    "composed": 249,
+    "solved": 256
+  }
+}
