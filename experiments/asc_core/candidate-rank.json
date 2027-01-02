@@ -1,0 +1,461 @@
+{
+  "fields": [
+    "correct",
+    "changed",
+    "fixed",
+    "broken"
+  ],
+  "modules": {
+    "gui": [
+      "tkinter",
+      "tkinter/ttk",
+      "tkinter/dialog",
+      "tkinter/commondialog",
+      "tkinter/filedialog",
+      "tkinter/messagebox",
+      "tkinter/simpledialog",
+      "tkinter/colorchooser",
+      "tkinter/scrolledtext",
+      "tkinter/dnd",
+      "tkinter/tix",
+      "idlelib/editor",
+      "idlelib/pyshell",
+      "idlelib/config",
+      "idlelib/autocomplete",
+      "idlelib/debugger",
+      "idlelib/tree",
+      "idlelib/pyparse",
+      "idlelib/hyperparser",
+      "idlelib/rpc",
+      "idlelib/redirector"
+    ],
+    "other": [
+      "_collections_abc",
+      "_strptime",
+      "_pyio",
+      "_compat_pickle",
+      "_compression",
+      "_pydatetime",
+      "_threading_local",
+      "_weakrefset",
+      "_sitebuiltins",
+      "_aix_support",
+      "asyncio/selector_events",
+      "asyncio/unix_events",
+      "asyncio/sslproto",
+      "asyncio/timeouts",
+      "ctypes/util",
+      "ctypes/wintypes",
+      "dbm/dumb",
+      "email/_policybase",
+      "email/_encoded_words",
+      "email/contentmanager",
+      "email/headerregistry",
+      "email/feedparser",
+      "email/charset",
+      "importlib/abc",
+      "importlib/util",
+      "importlib/_bootstrap",
+      "importlib/_bootstrap_external",
+      "importlib/resources/_common",
+      "json/scanner",
+      "multiprocessing/context",
+      "multiprocessing/spawn",
+      "multiprocessing/shared_memory",
+      "multiprocessing/synchronize",
+      "multiprocessing/reduction",
+      "multiprocessing/util",
+      "sqlite3/dbapi2",
+      "sysconfig",
+      "site",
+      "rlcompleter",
+      "pty",
+      "tty",
+      "xml/dom/minicompat",
+      "xml/dom/pulldom",
+      "xml/etree/ElementPath",
+      "xml/sax/expatreader",
+      "zoneinfo/_zoneinfo",
+      "zoneinfo/_common"
+    ]
+  },
+  "selected": "copy_mean_0.3",
+  "calibration": {
+    "n": 394,
+    "top8": 383,
+    "copy": [
+      224,
+      0,
+      0,
+      0
+    ],
+    "sum": [
+      104,
+      299,
+      38,
+      158
+    ],
+    "mean": [
+      110,
+      289,
+      39,
+      153
+    ],
+    "copy_sum_0.01": [
+      228,
+      14,
+      7,
+      3
+    ],
+    "copy_mean_0.01": [
+      225,
+      4,
+      2,
+      1
+    ],
+    "copy_sum_0.03": [
+      224,
+      28,
+      10,
+      10
+    ],
+    "copy_mean_0.03": [
+      225,
+      8,
+      2,
+      1
+    ],
+    "copy_sum_0.1": [
+      233,
+      74,
+      29,
+      20
+    ],
+    "copy_mean_0.1": [
+      229,
+      19,
+      8,
+      3
+    ],
+    "copy_sum_0.3": [
+      217,
+      134,
+      43,
+      50
+    ],
+    "copy_mean_0.3": [
+      240,
+      49,
+      23,
+      7
+    ],
+    "copy_sum_1": [
+      158,
+      230,
+      46,
+      112
+    ],
+    "copy_mean_1": [
+      236,
+      99,
+      40,
+      28
+    ],
+    "copy_sum_3": [
+      124,
+      273,
+      44,
+      144
+    ],
+    "copy_mean_3": [
+      178,
+      197,
+      45,
+      91
+    ]
+  },
+  "results": {
+    "gui": {
+      "n": 1049,
+      "top8": 1037,
+      "copy": [
+        818,
+        0,
+        0,
+        0
+      ],
+      "sum": [
+        533,
+        549,
+        76,
+        361
+      ],
+      "mean": [
+        525,
+        565,
+        76,
+        369
+      ],
+      "copy_sum_0.01": [
+        818,
+        24,
+        7,
+        7
+      ],
+      "copy_mean_0.01": [
+        820,
+        2,
+        2,
+        0
+      ],
+      "copy_sum_0.03": [
+        829,
+        58,
+        24,
+        13
+      ],
+      "copy_mean_0.03": [
+        818,
+        9,
+        3,
+        3
+      ],
+      "copy_sum_0.1": [
+        832,
+        116,
+        46,
+        32
+      ],
+      "copy_mean_0.1": [
+        827,
+        30,
+        15,
+        6
+      ],
+      "copy_sum_0.3": [
+        800,
+        238,
+        82,
+        100
+      ],
+      "copy_mean_0.3": [
+        841,
+        72,
+        36,
+        13
+      ],
+      "copy_sum_1": [
+        651,
+        432,
+        87,
+        254
+      ],
+      "copy_mean_1": [
+        836,
+        154,
+        63,
+        45
+      ],
+      "copy_sum_3": [
+        567,
+        515,
+        80,
+        331
+      ],
+      "copy_mean_3": [
+        700,
+        375,
+        85,
+        203
+      ]
+    },
+    "other": {
+      "n": 849,
+      "top8": 829,
+      "copy": [
+        529,
+        0,
+        0,
+        0
+      ],
+      "sum": [
+        242,
+        602,
+        65,
+        352
+      ],
+      "mean": [
+        261,
+        595,
+        79,
+        347
+      ],
+      "copy_sum_0.01": [
+        531,
+        24,
+        8,
+        6
+      ],
+      "copy_mean_0.01": [
+        529,
+        2,
+        1,
+        1
+      ],
+      "copy_sum_0.03": [
+        530,
+        57,
+        16,
+        15
+      ],
+      "copy_mean_0.03": [
+        526,
+        8,
+        2,
+        5
+      ],
+      "copy_sum_0.1": [
+        516,
+        140,
+        35,
+        48
+      ],
+      "copy_mean_0.1": [
+        531,
+        24,
+        9,
+        7
+      ],
+      "copy_sum_0.3": [
+        466,
+        293,
+        68,
+        131
+      ],
+      "copy_mean_0.3": [
+        527,
+        67,
+        20,
+        22
+      ],
+      "copy_sum_1": [
+        333,
+        480,
+        74,
+        270
+      ],
+      "copy_mean_1": [
+        514,
+        175,
+        51,
+        66
+      ],
+      "copy_sum_3": [
+        277,
+        553,
+        70,
+        322
+      ],
+      "copy_mean_3": [
+        421,
+        369,
+        81,
+        189
+      ]
+    },
+    "combined": {
+      "n": 1898,
+      "top8": 1866,
+      "copy": [
+        1347,
+        0,
+        0,
+        0
+      ],
+      "sum": [
+        775,
+        1151,
+        141,
+        713
+      ],
+      "mean": [
+        786,
+        1160,
+        155,
+        716
+      ],
+      "copy_sum_0.01": [
+        1349,
+        48,
+        15,
+        13
+      ],
+      "copy_mean_0.01": [
+        1349,
+        4,
+        3,
+        1
+      ],
+      "copy_sum_0.03": [
+        1359,
+        115,
+        40,
+        28
+      ],
+      "copy_mean_0.03": [
+        1344,
+        17,
+        5,
+        8
+      ],
+      "copy_sum_0.1": [
+        1348,
+        256,
+        81,
+        80
+      ],
+      "copy_mean_0.1": [
+        1358,
+        54,
+        24,
+        13
+      ],
+      "copy_sum_0.3": [
+        1266,
+        531,
+        150,
+        231
+      ],
+      "copy_mean_0.3": [
+        1368,
+        139,
+        56,
+        35
+      ],
+      "copy_sum_1": [
+        984,
+        912,
+        161,
+        524
+      ],
+      "copy_mean_1": [
+        1350,
+        329,
+        114,
+        111
+      ],
+      "copy_sum_3": [
+        844,
+        1068,
+        150,
+        653
+      ],
+      "copy_mean_3": [
+        1121,
+        744,
+        166,
+        392
+      ]
+    }
+  }
+}
