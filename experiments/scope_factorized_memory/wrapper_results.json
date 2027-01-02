@@ -1,0 +1,189 @@
+{
+  "sha256": "b7f04a2402ca4176a72cf3ed7d1be6803fb02fd8b0b4a17f04070c1ce8dbf828",
+  "rows": [
+    {
+      "seed": 1823,
+      "params": 24848,
+      "steps": 240,
+      "exposures": 3840,
+      "wrapped_training_sources": 800,
+      "train_source_sha": "866b2fefd44484c2a212bf941034e51974165da4a46f802eafdd71da2dfc8d08",
+      "ordered_indices_sha": "e3f3b4c9704438feec72631eddab7deb6b0c3bd992ba1088602002ae8e2640a2",
+      "weight_sha": "86e1f74b3914f211cddad504bc49a04436775985bb0c5c14c8edb65accf814cd",
+      "panels": {
+        "siblings": {
+          "prompts": 288,
+          "quads": 72,
+          "metrics": {
+            "exact": 288,
+            "strict": 72,
+            "causal_pair_correct": 144,
+            "nuisance_pair_correct": 144,
+            "causal_output_changed": 144,
+            "nuisance_output_unchanged": 144,
+            "terminated": 288,
+            "pair_correct": 288,
+            "pair_strict": 72,
+            "valid_pair": 288
+          }
+        },
+        "dispatch": {
+          "prompts": 288,
+          "quads": 72,
+          "metrics": {
+            "exact": 288,
+            "strict": 72,
+            "causal_pair_correct": 144,
+            "nuisance_pair_correct": 144,
+            "causal_output_changed": 144,
+            "nuisance_output_unchanged": 144,
+            "terminated": 288,
+            "pair_correct": 288,
+            "pair_strict": 72,
+            "valid_pair": 288
+          }
+        },
+        "deep": {
+          "prompts": 288,
+          "quads": 72,
+          "metrics": {
+            "exact": 288,
+            "strict": 72,
+            "causal_pair_correct": 144,
+            "nuisance_pair_correct": 144,
+            "causal_output_changed": 144,
+            "nuisance_output_unchanged": 144,
+            "terminated": 288,
+            "pair_correct": 288,
+            "pair_strict": 72,
+            "valid_pair": 288
+          }
+        },
+        "shadow": {
+          "prompts": 288,
+          "quads": 72,
+          "metrics": {
+            "exact": 288,
+            "strict": 72,
+            "causal_pair_correct": 144,
+            "nuisance_pair_correct": 144,
+            "causal_output_changed": 144,
+            "nuisance_output_unchanged": 144,
+            "terminated": 288,
+            "pair_correct": 288,
+            "pair_strict": 72,
+            "valid_pair": 288
+          }
+        },
+        "pass_ood": {
+          "prompts": 384,
+          "quads": 96,
+          "metrics": {
+            "exact": 384,
+            "strict": 96,
+            "causal_pair_correct": 192,
+            "nuisance_pair_correct": 192,
+            "causal_output_changed": 192,
+            "nuisance_output_unchanged": 192,
+            "terminated": 384,
+            "pair_correct": 384,
+            "pair_strict": 96,
+            "valid_pair": 384
+          }
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "params": 24848,
+      "steps": 240,
+      "exposures": 3840,
+      "wrapped_training_sources": 800,
+      "train_source_sha": "6c7e528a3de7488c1deb3c08295aa5c4334f16f99a89b433abf7c0b5f945f080",
+      "ordered_indices_sha": "96d85d6ada03ddc50320f5a234052ede70acfae2e4ba67b7335bb807d8bfe00b",
+      "weight_sha": "072ee72f6e09c798b30c69dc9380593a97a390b9e4c7a572c7725eb64002d5ec",
+      "panels": {
+        "siblings": {
+          "prompts": 288,
+          "quads": 72,
+          "metrics": {
+            "exact": 288,
+            "strict": 72,
+            "causal_pair_correct": 144,
+            "nuisance_pair_correct": 144,
+            "causal_output_changed": 144,
+            "nuisance_output_unchanged": 144,
+            "terminated": 288,
+            "pair_correct": 288,
+            "pair_strict": 72,
+            "valid_pair": 288
+          }
+        },
+        "dispatch": {
+          "prompts": 288,
+          "quads": 72,
+          "metrics": {
+            "exact": 288,
+            "strict": 72,
+            "causal_pair_correct": 144,
+            "nuisance_pair_correct": 144,
+            "causal_output_changed": 144,
+            "nuisance_output_unchanged": 144,
+            "terminated": 288,
+            "pair_correct": 288,
+            "pair_strict": 72,
+            "valid_pair": 288
+          }
+        },
+        "deep": {
+          "prompts": 288,
+          "quads": 72,
+          "metrics": {
+            "exact": 288,
+            "strict": 72,
+            "causal_pair_correct": 144,
+            "nuisance_pair_correct": 144,
+            "causal_output_changed": 144,
+            "nuisance_output_unchanged": 144,
+            "terminated": 288,
+            "pair_correct": 288,
+            "pair_strict": 72,
+            "valid_pair": 288
+          }
+        },
+        "shadow": {
+          "prompts": 288,
+          "quads": 72,
+          "metrics": {
+            "exact": 288,
+            "strict": 72,
+            "causal_pair_correct": 144,
+            "nuisance_pair_correct": 144,
+            "causal_output_changed": 144,
+            "nuisance_output_unchanged": 144,
+            "terminated": 288,
+            "pair_correct": 288,
+            "pair_strict": 72,
+            "valid_pair": 288
+          }
+        },
+        "pass_ood": {
+          "prompts": 384,
+          "quads": 96,
+          "metrics": {
+            "exact": 384,
+            "strict": 96,
+            "causal_pair_correct": 192,
+            "nuisance_pair_correct": 192,
+            "causal_output_changed": 192,
+            "nuisance_output_unchanged": 192,
+            "terminated": 384,
+            "pair_correct": 384,
+            "pair_strict": 96,
+            "valid_pair": 384
+          }
+        }
+      }
+    }
+  ]
+}

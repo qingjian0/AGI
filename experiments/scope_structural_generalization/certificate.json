@@ -1,0 +1,104 @@
+[
+  {
+    "seed": 1811,
+    "depth_bound": 256,
+    "float32_margins": {
+      "local_top_declared": 4.389717102050781,
+      "up_nearest_age": 9.5367431640625e-06,
+      "up_declared_beats_other": 3.9173197746276855,
+      "read_top_when_declared": 3.046143054962158,
+      "read_nearest_age": 3.0040740966796875e-05,
+      "read_declared_when_top_absent": 2.984877109527588
+    },
+    "real_sufficient_conditions": {
+      "local_declared_top": true,
+      "up_nearest_declared": true,
+      "read_nearest_declared": true
+    },
+    "weights": [
+      [
+        -3.682569980621338,
+        3.7372922897338867,
+        -1.1888601779937744
+      ],
+      [
+        -0.6310736536979675,
+        -4.545938014984131,
+        4.677824020385742
+      ],
+      [
+        -1.9688209295272827,
+        2.061732769012451,
+        7.00777006149292
+      ]
+    ]
+  },
+  {
+    "seed": 1823,
+    "depth_bound": 256,
+    "float32_margins": {
+      "local_top_declared": 4.505417346954346,
+      "up_nearest_age": 1.2874603271484375e-05,
+      "up_declared_beats_other": 3.8842382431030273,
+      "read_top_when_declared": 3.137693405151367,
+      "read_nearest_age": 3.0517578125e-05,
+      "read_declared_when_top_absent": 2.9386672973632812
+    },
+    "real_sufficient_conditions": {
+      "local_declared_top": true,
+      "up_nearest_declared": true,
+      "read_nearest_declared": true
+    },
+    "weights": [
+      [
+        -3.836865186691284,
+        3.691012144088745,
+        -1.1040276288986206
+      ],
+      [
+        -0.8467022776603699,
+        -4.7276458740234375,
+        4.716428756713867
+      ],
+      [
+        -2.0205488204956055,
+        2.1274189949035645,
+        7.078773021697998
+      ]
+    ]
+  },
+  {
+    "seed": 1831,
+    "depth_bound": 256,
+    "float32_margins": {
+      "local_top_declared": 4.6013946533203125,
+      "up_nearest_age": 1.0728836059570312e-05,
+      "up_declared_beats_other": 3.8852462768554688,
+      "read_top_when_declared": 3.0456719398498535,
+      "read_nearest_age": 2.956390380859375e-05,
+      "read_declared_when_top_absent": 2.947442054748535
+    },
+    "real_sufficient_conditions": {
+      "local_declared_top": true,
+      "up_nearest_declared": true,
+      "read_nearest_declared": true
+    },
+    "weights": [
+      [
+        -3.736534595489502,
+        3.8450722694396973,
+        -1.1119446754455566
+      ],
+      [
+        -0.7166582345962524,
+        -4.59911584854126,
+        4.5909528732299805
+      ],
+      [
+        -1.9619953632354736,
+        2.0646743774414062,
+        6.966477394104004
+      ]
+    ]
+  }
+]

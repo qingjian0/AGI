@@ -1,0 +1,16 @@
+1823 80 0.007373798172920942
+1823 160 0.0009217871120199561
+1823 240 0.0005428710719570518
+1823 siblings {'exact': 288, 'strict': 72, 'causal_pair_correct': 144, 'nuisance_pair_correct': 144, 'causal_output_changed': 144, 'nuisance_output_unchanged': 144, 'terminated': 288, 'pair_correct': 288, 'pair_strict': 72, 'valid_pair': 288}
+1823 dispatch {'exact': 288, 'strict': 72, 'causal_pair_correct': 144, 'nuisance_pair_correct': 144, 'causal_output_changed': 144, 'nuisance_output_unchanged': 144, 'terminated': 288, 'pair_correct': 288, 'pair_strict': 72, 'valid_pair': 288}
+1823 deep {'exact': 288, 'strict': 72, 'causal_pair_correct': 144, 'nuisance_pair_correct': 144, 'causal_output_changed': 144, 'nuisance_output_unchanged': 144, 'terminated': 288, 'pair_correct': 288, 'pair_strict': 72, 'valid_pair': 288}
+1823 shadow {'exact': 288, 'strict': 72, 'causal_pair_correct': 144, 'nuisance_pair_correct': 144, 'causal_output_changed': 144, 'nuisance_output_unchanged': 144, 'terminated': 288, 'pair_correct': 288, 'pair_strict': 72, 'valid_pair': 288}
+1823 pass_ood {'exact': 384, 'strict': 96, 'causal_pair_correct': 192, 'nuisance_pair_correct': 192, 'causal_output_changed': 192, 'nuisance_output_unchanged': 192, 'terminated': 384, 'pair_correct': 384, 'pair_strict': 96, 'valid_pair': 384}
+1831 80 0.002350533613935113
+1831 160 0.0007976498454809189
+1831 240 0.0003986240772064775
+1831 siblings {'exact': 288, 'strict': 72, 'causal_pair_correct': 144, 'nuisance_pair_correct': 144, 'causal_output_changed': 144, 'nuisance_output_unchanged': 144, 'terminated': 288, 'pair_correct': 288, 'pair_strict': 72, 'valid_pair': 288}
+1831 dispatch {'exact': 288, 'strict': 72, 'causal_pair_correct': 144, 'nuisance_pair_correct': 144, 'causal_output_changed': 144, 'nuisance_output_unchanged': 144, 'terminated': 288, 'pair_correct': 288, 'pair_strict': 72, 'valid_pair': 288}
+1831 deep {'exact': 288, 'strict': 72, 'causal_pair_correct': 144, 'nuisance_pair_correct': 144, 'causal_output_changed': 144, 'nuisance_output_unchanged': 144, 'terminated': 288, 'pair_correct': 288, 'pair_strict': 72, 'valid_pair': 288}
+1831 shadow {'exact': 288, 'strict': 72, 'causal_pair_correct': 144, 'nuisance_pair_correct': 144, 'causal_output_changed': 144, 'nuisance_output_unchanged': 144, 'terminated': 288, 'pair_correct': 288, 'pair_strict': 72, 'valid_pair': 288}
+1831 pass_ood {'exact': 384, 'strict': 96, 'causal_pair_correct': 192, 'nuisance_pair_correct': 192, 'causal_output_changed': 192, 'nuisance_output_unchanged': 192, 'terminated': 384, 'pair_correct': 384, 'pair_strict': 96, 'valid_pair': 384}

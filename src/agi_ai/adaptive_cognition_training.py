@@ -76,12 +76,17 @@ class CopySequence(nn.Module):
         """Expose the shared byte embedding to the causal session interface."""
         return self.base.embedding
 
-    def advance(self, ids, state=None, mask=None, *, grouped=False):
+    def advance(self, ids, state=None, mask=None, *, grouped=False,
+                pointer_block_size=None, recompute_pointer=False, key_tile_size=None):
         """Carry exact prefix-copy history across chunks, without reference bytes.
 
         grouped=True batches equal current observation lengths while preserving
-        distinct unbounded histories. The original row path remains default.
+        distinct unbounded histories. Optional exact query blocking and key tiling
+        reduce pointer activation size; recomputation preserves gradients.
+        The original row path remains default.
         """
         from .copy_stream import advance
 
-        return advance(self, ids, state, mask, grouped=grouped)
+        return advance(self, ids, state, mask, grouped=grouped,
+                       pointer_block_size=pointer_block_size,
+                       recompute_pointer=recompute_pointer, key_tile_size=key_tile_size)

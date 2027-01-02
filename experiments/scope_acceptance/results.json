@@ -1,0 +1,741 @@
+{
+  "scope": "Generated-only CPython fixtures; explicit parser/route controls, no learning",
+  "held_seeds": [
+    1733,
+    1741,
+    1747
+  ],
+  "models": [
+    1583,
+    1597,
+    1601
+  ],
+  "actual_held_prompts": 1152,
+  "actual_quads": 288,
+  "output_cap": 16,
+  "actual_model_prompt_calls": 20736,
+  "rows": [
+    {
+      "model_seed": 1583,
+      "mode": "raw_unadapted",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 0,
+      "strict": 0,
+      "operand_exact": null,
+      "terminated": 0,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": null,
+          "terminated": 0
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": null,
+          "terminated": 0
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": null,
+          "terminated": 0
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": null,
+          "terminated": 0
+        }
+      }
+    },
+    {
+      "model_seed": 1583,
+      "mode": "oracle_operands",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 1152,
+      "strict": 288,
+      "operand_exact": 1152,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1583,
+      "mode": "latest_name",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 0,
+      "strict": 0,
+      "operand_exact": 0,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1583,
+      "mode": "outer_first",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 0,
+      "strict": 0,
+      "operand_exact": 0,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1583,
+      "mode": "first_decl",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 288,
+      "strict": 72,
+      "operand_exact": 288,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 96,
+          "strict": 24,
+          "operand_exact": 96,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 96,
+          "strict": 24,
+          "operand_exact": 96,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 96,
+          "strict": 24,
+          "operand_exact": 96,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1583,
+      "mode": "called_decl",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 1152,
+      "strict": 288,
+      "operand_exact": 1152,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1597,
+      "mode": "raw_unadapted",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 0,
+      "strict": 0,
+      "operand_exact": null,
+      "terminated": 0,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": null,
+          "terminated": 0
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": null,
+          "terminated": 0
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": null,
+          "terminated": 0
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": null,
+          "terminated": 0
+        }
+      }
+    },
+    {
+      "model_seed": 1597,
+      "mode": "oracle_operands",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 1152,
+      "strict": 288,
+      "operand_exact": 1152,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1597,
+      "mode": "latest_name",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 0,
+      "strict": 0,
+      "operand_exact": 0,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1597,
+      "mode": "outer_first",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 0,
+      "strict": 0,
+      "operand_exact": 0,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1597,
+      "mode": "first_decl",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 288,
+      "strict": 72,
+      "operand_exact": 288,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 96,
+          "strict": 24,
+          "operand_exact": 96,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 96,
+          "strict": 24,
+          "operand_exact": 96,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 96,
+          "strict": 24,
+          "operand_exact": 96,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1597,
+      "mode": "called_decl",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 1152,
+      "strict": 288,
+      "operand_exact": 1152,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1601,
+      "mode": "raw_unadapted",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 0,
+      "strict": 0,
+      "operand_exact": null,
+      "terminated": 0,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": null,
+          "terminated": 0
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": null,
+          "terminated": 0
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": null,
+          "terminated": 0
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": null,
+          "terminated": 0
+        }
+      }
+    },
+    {
+      "model_seed": 1601,
+      "mode": "oracle_operands",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 1152,
+      "strict": 288,
+      "operand_exact": 1152,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1601,
+      "mode": "latest_name",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 0,
+      "strict": 0,
+      "operand_exact": 0,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1601,
+      "mode": "outer_first",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 0,
+      "strict": 0,
+      "operand_exact": 0,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1601,
+      "mode": "first_decl",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 288,
+      "strict": 72,
+      "operand_exact": 288,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 96,
+          "strict": 24,
+          "operand_exact": 96,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 96,
+          "strict": 24,
+          "operand_exact": 96,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 96,
+          "strict": 24,
+          "operand_exact": 96,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 0,
+          "strict": 0,
+          "operand_exact": 0,
+          "terminated": 288
+        }
+      }
+    },
+    {
+      "model_seed": 1601,
+      "mode": "called_decl",
+      "parameters": 4004,
+      "calls": 1152,
+      "exact": 1152,
+      "strict": 288,
+      "operand_exact": 1152,
+      "terminated": 1152,
+      "per_family": {
+        "siblings": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "dispatch": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "deep": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        },
+        "shadow": {
+          "quads": 72,
+          "exact": 288,
+          "strict": 72,
+          "operand_exact": 288,
+          "terminated": 288
+        }
+      }
+    }
+  ],
+  "evidence_sha256": "2307327b056a3d4c4bc5af5e06d2926d33a1a0062c22960cfa205b461b2255af",
+  "sampling_attempts": 1719
+}

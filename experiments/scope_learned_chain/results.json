@@ -1,0 +1,286 @@
+{
+  "frozen": true,
+  "rows": [
+    {
+      "seed": 1823,
+      "lexical_sha256": "b28aa7841cdc06ccab81690d45c57f835e6567ff4235dad3a99478d4aecbbc79",
+      "panels": {
+        "siblings": {
+          "n": 288,
+          "quads": 72,
+          "compiled": 288,
+          "errors": {},
+          "arms": {
+            "explicit_stack": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            },
+            "learned_0": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            },
+            "learned_1": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            }
+          }
+        },
+        "dispatch": {
+          "n": 288,
+          "quads": 72,
+          "compiled": 288,
+          "errors": {},
+          "arms": {
+            "explicit_stack": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            },
+            "learned_0": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            },
+            "learned_1": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            }
+          }
+        },
+        "deep": {
+          "n": 288,
+          "quads": 72,
+          "compiled": 288,
+          "errors": {},
+          "arms": {
+            "explicit_stack": {
+              "exact": 280,
+              "strict": 70,
+              "pair_exact": 280,
+              "nonempty": 288
+            },
+            "learned_0": {
+              "exact": 280,
+              "strict": 70,
+              "pair_exact": 280,
+              "nonempty": 288
+            },
+            "learned_1": {
+              "exact": 280,
+              "strict": 70,
+              "pair_exact": 280,
+              "nonempty": 288
+            }
+          }
+        },
+        "shadow": {
+          "n": 288,
+          "quads": 72,
+          "compiled": 32,
+          "errors": {
+            "unrecognized learned event roles": 256
+          },
+          "arms": {
+            "explicit_stack": {
+              "exact": 0,
+              "strict": 0,
+              "pair_exact": 0,
+              "nonempty": 0
+            },
+            "learned_0": {
+              "exact": 0,
+              "strict": 0,
+              "pair_exact": 0,
+              "nonempty": 0
+            },
+            "learned_1": {
+              "exact": 0,
+              "strict": 0,
+              "pair_exact": 0,
+              "nonempty": 0
+            }
+          }
+        },
+        "pass_ood": {
+          "n": 384,
+          "quads": 96,
+          "compiled": 0,
+          "errors": {
+            "unrecognized learned event roles": 384
+          },
+          "arms": {
+            "explicit_stack": {
+              "exact": 0,
+              "strict": 0,
+              "pair_exact": 0,
+              "nonempty": 0
+            },
+            "learned_0": {
+              "exact": 0,
+              "strict": 0,
+              "pair_exact": 0,
+              "nonempty": 0
+            },
+            "learned_1": {
+              "exact": 0,
+              "strict": 0,
+              "pair_exact": 0,
+              "nonempty": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "lexical_sha256": "259b34a0a97f17c05c5136f079f4d581e25dae5ceefa1392d8086d8fab3870b7",
+      "panels": {
+        "siblings": {
+          "n": 288,
+          "quads": 72,
+          "compiled": 288,
+          "errors": {},
+          "arms": {
+            "explicit_stack": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            },
+            "learned_0": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            },
+            "learned_1": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            }
+          }
+        },
+        "dispatch": {
+          "n": 288,
+          "quads": 72,
+          "compiled": 288,
+          "errors": {},
+          "arms": {
+            "explicit_stack": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            },
+            "learned_0": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            },
+            "learned_1": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            }
+          }
+        },
+        "deep": {
+          "n": 288,
+          "quads": 72,
+          "compiled": 288,
+          "errors": {},
+          "arms": {
+            "explicit_stack": {
+              "exact": 272,
+              "strict": 68,
+              "pair_exact": 272,
+              "nonempty": 288
+            },
+            "learned_0": {
+              "exact": 272,
+              "strict": 68,
+              "pair_exact": 272,
+              "nonempty": 288
+            },
+            "learned_1": {
+              "exact": 272,
+              "strict": 68,
+              "pair_exact": 272,
+              "nonempty": 288
+            }
+          }
+        },
+        "shadow": {
+          "n": 288,
+          "quads": 72,
+          "compiled": 276,
+          "errors": {
+            "unrecognized learned event roles": 12
+          },
+          "arms": {
+            "explicit_stack": {
+              "exact": 0,
+              "strict": 0,
+              "pair_exact": 0,
+              "nonempty": 0
+            },
+            "learned_0": {
+              "exact": 0,
+              "strict": 0,
+              "pair_exact": 0,
+              "nonempty": 0
+            },
+            "learned_1": {
+              "exact": 0,
+              "strict": 0,
+              "pair_exact": 0,
+              "nonempty": 0
+            }
+          }
+        },
+        "pass_ood": {
+          "n": 384,
+          "quads": 96,
+          "compiled": 376,
+          "errors": {
+            "unrecognized learned event roles": 8
+          },
+          "arms": {
+            "explicit_stack": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            },
+            "learned_0": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            },
+            "learned_1": {
+              "exact": 288,
+              "strict": 72,
+              "pair_exact": 288,
+              "nonempty": 288
+            }
+          }
+        }
+      }
+    }
+  ],
+  "evidence_sha256": "29ccb4c493ff6b8437ec6c1be7efe70ca5f7f207e521d013bb7623374c1b7289"
+}

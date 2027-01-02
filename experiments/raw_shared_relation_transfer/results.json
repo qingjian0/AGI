@@ -1,0 +1,1443 @@
+{
+  "seeds": [
+    17491,
+    17497,
+    17509
+  ],
+  "arms": [
+    "fresh60",
+    "related",
+    "shuffled",
+    "target240"
+  ],
+  "source_hashes": {
+    "argparse": "7cc582dcb3b76e2c957f78a3f74e9809d6c311d6aab7bcaa2c9954d0cbff5f30",
+    "dataclasses": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9",
+    "pathlib": "10ba48ae8063cfe7589436041d0d4628c05f427c7709cf8e75e486f8930cc32c",
+    "tarfile": "46f35ef6fc129a6968dd113c2c3c06208a9b559897eb8a28c992112dd79a67a7",
+    "statistics": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6",
+    "textwrap": "62867e40cdea6669b361f72af4d7daf0359f207c92cbeddfc7c7506397c1f31c"
+  },
+  "held_source_hashes": {
+    "ast": "b515c23dbbc459329d3b802a3aac742cc456d7472e66f7ed6e9dc97e40596d7d",
+    "decimal": "c3e37c55ef72b3dd6cb7b466a907b966467b6a9c58d85302193e64cbb5fd53d0",
+    "enum": "f35e542d8c4c1d2b5e910138d726fa48774925f3c4dc5462793ebcb66aa55501",
+    "functools": "de4a1d37c795e2a065124b5c49357893433bc6bb111b41277ccc9930ef08d4c9",
+    "logging/__init__": "43f86bbc08fdd5c7b6e697abffe1381f534a92bb32e1f1aee8360d6a142592a1",
+    "pprint": "1585c8d74d7f485590db2af46680ae0a73737ca9fb66022b2bcbbc4c4925e203"
+  },
+  "runtime_hashes": {
+    "statistics": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6",
+    "textwrap": "62867e40cdea6669b361f72af4d7daf0359f207c92cbeddfc7c7506397c1f31c",
+    "heapq": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+    "calendar": "0010004d32c694e4afa554db2434952040819c09c438e88d465dcf6d9fb63718",
+    "fractions": "d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0",
+    "re._parser": "a51a85b37cf3f44ba7ff25754da5f31306e4ccfa6eb3c017f9d37bdf4e770840",
+    "pprint": "1585c8d74d7f485590db2af46680ae0a73737ca9fb66022b2bcbbc4c4925e203",
+    "difflib": "3eb2d371b4a171b063921de6bbf115108bc39de8bf72866315868ce2599213b7",
+    "ipaddress": "ba8d3389ff084fcb232b48204ec04f2b3ea4bd0eadf7b18c814947d185de2c64",
+    "inspect": "5c54ebf0bfdc25397750e5d0f63800751650ee50e65325ff3ea4069c9bfa5f75",
+    "ast": "b515c23dbbc459329d3b802a3aac742cc456d7472e66f7ed6e9dc97e40596d7d",
+    "tokenize": "026f566ac63e60d69c8185a3880831b657accc5eac984fadf271fc99a5e5825d"
+  },
+  "source_train": 8236,
+  "target_train": 1549,
+  "source_train_sha256": "7f4c254d037f62f80b0ef4598eab5cc2319f00f7cd6219610ba24a3178a73813",
+  "target_train_sha256": "641f9245217f563533281afc3a944cb4a26548051b25e92b29343bb13084a185",
+  "panels": {
+    "source/ast": {
+      "count": 500,
+      "sha256": "79f667f234b0395877f7625eb1ed978e15bd58fb93ecda20f671bb5783944ca5",
+      "exact_symbolic": 500,
+      "recent": 23
+    },
+    "source/enum": {
+      "count": 500,
+      "sha256": "4aeadf9c42b55d4244035564d4a35aef2b9eea0ffdd3fd4f75e9f0bce37082ee",
+      "exact_symbolic": 500,
+      "recent": 51
+    },
+    "source/functools": {
+      "count": 500,
+      "sha256": "52fae69121297ae7e3bff98c023b20221c7917288d3e34c0821173f3da5c43ce",
+      "exact_symbolic": 500,
+      "recent": 43
+    },
+    "source/logging/__init__": {
+      "count": 500,
+      "sha256": "24b1f7c658fb3340dcd5a3379a3e550f1ae3bb220561e6ddb89055b87dc00ae4",
+      "exact_symbolic": 500,
+      "recent": 39
+    },
+    "source/pprint": {
+      "count": 500,
+      "sha256": "2329e09877af53e639cd1975295e38c4581118836097138425a7e73af382c187",
+      "exact_symbolic": 500,
+      "recent": 21
+    },
+    "runtime16/pprint": {
+      "count": 43,
+      "sha256": "07b66d7eebd04ce411bd5bbd483712e4ca3b0e31c9faeba2c39724f867b68244",
+      "exact_symbolic": 43,
+      "recent": 6
+    },
+    "runtime16/difflib": {
+      "count": 800,
+      "sha256": "b7703a12aad94d4b60c31c6d632f91fe63ed4b9b75f72732220b3838d4016c1a",
+      "exact_symbolic": 800,
+      "recent": 258
+    },
+    "runtime16/inspect": {
+      "count": 54,
+      "sha256": "1d5c6182e20dfe53c645c9f5eb45d3e3493f49814ca785be111f59575a3ddf1a",
+      "exact_symbolic": 54,
+      "recent": 7
+    },
+    "runtime64/inspect": {
+      "count": 16,
+      "sha256": "d4762beb73caa21aefaa5f89071eb7c54f3add247d77ccabb9024833e3c7a550",
+      "exact_symbolic": 16,
+      "recent": 2
+    },
+    "runtime64/difflib": {
+      "count": 800,
+      "sha256": "9749b467b781349c395b131bb10e92049c8cd6c5c806d60b2bc2e5fc99677b78",
+      "exact_symbolic": 800,
+      "recent": 342
+    },
+    "runtime64/pprint": {
+      "count": 45,
+      "sha256": "afb6703c5b8ff2a214cc43333a41ff162590259cdfe07556af4813d6afc4113c",
+      "exact_symbolic": 45,
+      "recent": 6
+    },
+    "runtime16/renamed": {
+      "count": 897,
+      "sha256": "21ba5241d3ed3a792532559ce0495e7b631ac289195199058076fbf0ddfb90ad",
+      "exact_symbolic": 897,
+      "recent": 271
+    }
+  },
+  "rows": [
+    {
+      "seed": 17491,
+      "arm": "fresh60",
+      "updates": 60,
+      "exposures": 1920,
+      "parameters": 3733,
+      "pretraining": null,
+      "initial": {
+        "source/ast": [
+          132,
+          500
+        ],
+        "source/enum": [
+          186,
+          500
+        ],
+        "source/functools": [
+          163,
+          500
+        ],
+        "source/logging/__init__": [
+          147,
+          500
+        ],
+        "source/pprint": [
+          220,
+          500
+        ],
+        "runtime16/pprint": [
+          17,
+          43
+        ],
+        "runtime16/difflib": [
+          206,
+          800
+        ],
+        "runtime16/inspect": [
+          23,
+          54
+        ],
+        "runtime64/inspect": [
+          8,
+          16
+        ],
+        "runtime64/difflib": [
+          166,
+          800
+        ],
+        "runtime64/pprint": [
+          18,
+          45
+        ],
+        "runtime16/renamed": [
+          207,
+          897
+        ]
+      },
+      "scores": {
+        "source/ast": [
+          500,
+          500
+        ],
+        "source/enum": [
+          500,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          500,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          54,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "weight_sha256": "9e162f388237ab55c08f7db6e0c1e04ea23315a06f19a89c4b9cadb998a92acc",
+      "loss": 0.8189433217048645
+    },
+    {
+      "seed": 17491,
+      "arm": "related",
+      "updates": 240,
+      "exposures": 7680,
+      "parameters": 3733,
+      "pretraining": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          498,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          499,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          53,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "initial": null,
+      "scores": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          498,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          498,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          53,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          44,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "weight_sha256": "e5679667e35f017984315b7f2df78f5482dcc7ed26a2ebcb607edf8e57d87304",
+      "loss": 0.11859673261642456
+    },
+    {
+      "seed": 17491,
+      "arm": "shuffled",
+      "updates": 240,
+      "exposures": 7680,
+      "parameters": 3733,
+      "pretraining": {
+        "source/ast": [
+          0,
+          500
+        ],
+        "source/enum": [
+          0,
+          500
+        ],
+        "source/functools": [
+          0,
+          500
+        ],
+        "source/logging/__init__": [
+          0,
+          500
+        ],
+        "source/pprint": [
+          0,
+          500
+        ],
+        "runtime16/pprint": [
+          0,
+          43
+        ],
+        "runtime16/difflib": [
+          0,
+          800
+        ],
+        "runtime16/inspect": [
+          0,
+          54
+        ],
+        "runtime64/inspect": [
+          0,
+          16
+        ],
+        "runtime64/difflib": [
+          0,
+          800
+        ],
+        "runtime64/pprint": [
+          0,
+          45
+        ],
+        "runtime16/renamed": [
+          0,
+          897
+        ]
+      },
+      "initial": null,
+      "scores": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          500,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          500,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          54,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "weight_sha256": "6b6752116386caab7df92ad239ef42759b2aa01666fadf87a1699c47c27f118a",
+      "loss": 0.7081158757209778
+    },
+    {
+      "seed": 17491,
+      "arm": "target240",
+      "updates": 240,
+      "exposures": 7680,
+      "parameters": 3733,
+      "pretraining": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          498,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          498,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          53,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "initial": null,
+      "scores": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          498,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          499,
+          500
+        ],
+        "source/pprint": [
+          498,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          53,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          44,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "weight_sha256": "016096dbcddc0415b16db7fbd141d91e63f7d37b3d97f29f060eef24a3c70215",
+      "loss": 0.10233782231807709
+    },
+    {
+      "seed": 17497,
+      "arm": "fresh60",
+      "updates": 60,
+      "exposures": 1920,
+      "parameters": 3733,
+      "pretraining": null,
+      "initial": {
+        "source/ast": [
+          314,
+          500
+        ],
+        "source/enum": [
+          306,
+          500
+        ],
+        "source/functools": [
+          279,
+          500
+        ],
+        "source/logging/__init__": [
+          252,
+          500
+        ],
+        "source/pprint": [
+          380,
+          500
+        ],
+        "runtime16/pprint": [
+          35,
+          43
+        ],
+        "runtime16/difflib": [
+          370,
+          800
+        ],
+        "runtime16/inspect": [
+          39,
+          54
+        ],
+        "runtime64/inspect": [
+          12,
+          16
+        ],
+        "runtime64/difflib": [
+          301,
+          800
+        ],
+        "runtime64/pprint": [
+          37,
+          45
+        ],
+        "runtime16/renamed": [
+          756,
+          897
+        ]
+      },
+      "scores": {
+        "source/ast": [
+          500,
+          500
+        ],
+        "source/enum": [
+          500,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          500,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          54,
+          54
+        ],
+        "runtime64/inspect": [
+          16,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "weight_sha256": "813f911c2d5f61c3e6e3f02002c7f36146ae282f5f12100d916df373a92eb854",
+      "loss": 0.900250256061554
+    },
+    {
+      "seed": 17497,
+      "arm": "related",
+      "updates": 240,
+      "exposures": 7680,
+      "parameters": 3733,
+      "pretraining": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          500,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          497,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          54,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "initial": null,
+      "scores": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          500,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          497,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          54,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          44,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "weight_sha256": "70a9fae1154d5dacb3df319e71fe8c59d21434fbc1628e538cc8f2fe5099b8fb",
+      "loss": 0.16081073880195618
+    },
+    {
+      "seed": 17497,
+      "arm": "shuffled",
+      "updates": 240,
+      "exposures": 7680,
+      "parameters": 3733,
+      "pretraining": {
+        "source/ast": [
+          0,
+          500
+        ],
+        "source/enum": [
+          0,
+          500
+        ],
+        "source/functools": [
+          0,
+          500
+        ],
+        "source/logging/__init__": [
+          0,
+          500
+        ],
+        "source/pprint": [
+          0,
+          500
+        ],
+        "runtime16/pprint": [
+          0,
+          43
+        ],
+        "runtime16/difflib": [
+          0,
+          800
+        ],
+        "runtime16/inspect": [
+          0,
+          54
+        ],
+        "runtime64/inspect": [
+          0,
+          16
+        ],
+        "runtime64/difflib": [
+          0,
+          800
+        ],
+        "runtime64/pprint": [
+          0,
+          45
+        ],
+        "runtime16/renamed": [
+          0,
+          897
+        ]
+      },
+      "initial": null,
+      "scores": {
+        "source/ast": [
+          500,
+          500
+        ],
+        "source/enum": [
+          500,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          500,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          54,
+          54
+        ],
+        "runtime64/inspect": [
+          15,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "weight_sha256": "516a9cba45ee6f2393415f53ded99d12caf08d3420abc7be7bc358f826c19778",
+      "loss": 0.7225161790847778
+    },
+    {
+      "seed": 17497,
+      "arm": "target240",
+      "updates": 240,
+      "exposures": 7680,
+      "parameters": 3733,
+      "pretraining": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          500,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          497,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          54,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "initial": null,
+      "scores": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          499,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          497,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          53,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          44,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "weight_sha256": "50354d668a5b954aedcaa7c4a426b5525e3c9f772651c293f4c183eaf489cf2a",
+      "loss": 0.13176140189170837
+    },
+    {
+      "seed": 17509,
+      "arm": "fresh60",
+      "updates": 60,
+      "exposures": 1920,
+      "parameters": 3733,
+      "pretraining": null,
+      "initial": {
+        "source/ast": [
+          280,
+          500
+        ],
+        "source/enum": [
+          216,
+          500
+        ],
+        "source/functools": [
+          210,
+          500
+        ],
+        "source/logging/__init__": [
+          195,
+          500
+        ],
+        "source/pprint": [
+          212,
+          500
+        ],
+        "runtime16/pprint": [
+          15,
+          43
+        ],
+        "runtime16/difflib": [
+          139,
+          800
+        ],
+        "runtime16/inspect": [
+          44,
+          54
+        ],
+        "runtime64/inspect": [
+          9,
+          16
+        ],
+        "runtime64/difflib": [
+          161,
+          800
+        ],
+        "runtime64/pprint": [
+          18,
+          45
+        ],
+        "runtime16/renamed": [
+          290,
+          897
+        ]
+      },
+      "scores": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          500,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          498,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          54,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "weight_sha256": "051f70a357046b5f7a8711544392df30b9fc90f47d2899114a5d4a5c4b18fd5c",
+      "loss": 0.8733980059623718
+    },
+    {
+      "seed": 17509,
+      "arm": "related",
+      "updates": 240,
+      "exposures": 7680,
+      "parameters": 3733,
+      "pretraining": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          499,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          497,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          54,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "initial": null,
+      "scores": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          498,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          497,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          53,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "weight_sha256": "d1b784f3205d317c0ac67a68096642cfae6a177844e493881fbbf9dbcfba05fb",
+      "loss": 0.12947063148021698
+    },
+    {
+      "seed": 17509,
+      "arm": "shuffled",
+      "updates": 240,
+      "exposures": 7680,
+      "parameters": 3733,
+      "pretraining": {
+        "source/ast": [
+          0,
+          500
+        ],
+        "source/enum": [
+          0,
+          500
+        ],
+        "source/functools": [
+          0,
+          500
+        ],
+        "source/logging/__init__": [
+          0,
+          500
+        ],
+        "source/pprint": [
+          0,
+          500
+        ],
+        "runtime16/pprint": [
+          0,
+          43
+        ],
+        "runtime16/difflib": [
+          0,
+          800
+        ],
+        "runtime16/inspect": [
+          0,
+          54
+        ],
+        "runtime64/inspect": [
+          0,
+          16
+        ],
+        "runtime64/difflib": [
+          0,
+          800
+        ],
+        "runtime64/pprint": [
+          0,
+          45
+        ],
+        "runtime16/renamed": [
+          0,
+          897
+        ]
+      },
+      "initial": null,
+      "scores": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          500,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          498,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          54,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "weight_sha256": "891d2a7fdcc28b80a47f7a828d442228ec64b0351744b97e8c82d02e9bd35632",
+      "loss": 0.7026237845420837
+    },
+    {
+      "seed": 17509,
+      "arm": "target240",
+      "updates": 240,
+      "exposures": 7680,
+      "parameters": 3733,
+      "pretraining": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          498,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          497,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          53,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "initial": null,
+      "scores": {
+        "source/ast": [
+          499,
+          500
+        ],
+        "source/enum": [
+          498,
+          500
+        ],
+        "source/functools": [
+          500,
+          500
+        ],
+        "source/logging/__init__": [
+          500,
+          500
+        ],
+        "source/pprint": [
+          497,
+          500
+        ],
+        "runtime16/pprint": [
+          43,
+          43
+        ],
+        "runtime16/difflib": [
+          800,
+          800
+        ],
+        "runtime16/inspect": [
+          53,
+          54
+        ],
+        "runtime64/inspect": [
+          14,
+          16
+        ],
+        "runtime64/difflib": [
+          800,
+          800
+        ],
+        "runtime64/pprint": [
+          45,
+          45
+        ],
+        "runtime16/renamed": [
+          897,
+          897
+        ]
+      },
+      "weight_sha256": "190eb29b76aeb9cf8253b91b37a67506c9d7363b77f8987123a04e4c2d8bfc1c",
+      "loss": 0.11017319560050964
+    }
+  ]
+}

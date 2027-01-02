@@ -1,0 +1,151 @@
+[
+  {
+    "seed": 1823,
+    "declared_state": "density",
+    "params": 9,
+    "steps": 300,
+    "batch": 16,
+    "train_sha256": "0ff5ebe05c7c3b264ba54f99d9b6cdfe0d030b6e2a2c617fad86883a2f42918f",
+    "weight_sha256": "bdfb3ef7f8560c27d899d4c17bb5eada8ce933bc063e7b9b2dbbe1b8dfcf26eb",
+    "frozen_cell_sha256": "284d1a67a8bef3787201af3488b5d32607b65e00556e09859ec74dfb3f2e8bc1",
+    "learned_score": [
+      [
+        -3.008258104324341,
+        2.3261053562164307,
+        11.71355152130127
+      ],
+      [
+        4.4825968742370605,
+        -3.230510950088501,
+        7.074481964111328
+      ],
+      [
+        1.1107711791992188,
+        -1.0039043426513672,
+        1.0077526569366455
+      ]
+    ],
+    "panels": {
+      "1/4/0": {
+        "quads": 64,
+        "metrics": {
+          "exact": 256,
+          "strict": 64,
+          "causal_pair_correct": 128,
+          "nuisance_pair_correct": 128,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 256,
+          "pointer_exact": 256
+        }
+      },
+      "1/4/1": {
+        "quads": 64,
+        "metrics": {
+          "exact": 256,
+          "strict": 64,
+          "causal_pair_correct": 128,
+          "nuisance_pair_correct": 128,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 256,
+          "pointer_exact": 256
+        }
+      },
+      "2/4/0": {
+        "quads": 64,
+        "metrics": {
+          "exact": 196,
+          "strict": 34,
+          "causal_pair_correct": 68,
+          "nuisance_pair_correct": 98,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 196,
+          "pointer_exact": 196
+        }
+      },
+      "2/4/1": {
+        "quads": 64,
+        "metrics": {
+          "exact": 196,
+          "strict": 34,
+          "causal_pair_correct": 68,
+          "nuisance_pair_correct": 98,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 196,
+          "pointer_exact": 196
+        }
+      },
+      "4/8/0": {
+        "quads": 64,
+        "metrics": {
+          "exact": 0,
+          "strict": 0,
+          "causal_pair_correct": 0,
+          "nuisance_pair_correct": 0,
+          "causal_output_changed": 0,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 0,
+          "pointer_exact": 0
+        }
+      },
+      "4/8/1": {
+        "quads": 64,
+        "metrics": {
+          "exact": 0,
+          "strict": 0,
+          "causal_pair_correct": 0,
+          "nuisance_pair_correct": 0,
+          "causal_output_changed": 0,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 0,
+          "pointer_exact": 0
+        }
+      },
+      "8/16/0": {
+        "quads": 64,
+        "metrics": {
+          "exact": 0,
+          "strict": 0,
+          "causal_pair_correct": 0,
+          "nuisance_pair_correct": 0,
+          "causal_output_changed": 0,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 0,
+          "pointer_exact": 0
+        }
+      },
+      "8/16/1": {
+        "quads": 64,
+        "metrics": {
+          "exact": 0,
+          "strict": 0,
+          "causal_pair_correct": 0,
+          "nuisance_pair_correct": 0,
+          "causal_output_changed": 0,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 0,
+          "pointer_exact": 0
+        }
+      }
+    }
+  }
+]

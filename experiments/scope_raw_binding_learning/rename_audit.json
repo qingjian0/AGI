@@ -1,0 +1,6895 @@
+[
+  {
+    "seed": 17441,
+    "content_attention": false,
+    "panels": {
+      "siblings": {
+        "prompts": 96,
+        "quadruples": 24,
+        "metrics": {
+          "pair_exact": 6,
+          "pair_strict": 0,
+          "valid_pairs": 19,
+          "start_end_exact": 6,
+          "exact": 6,
+          "strict": 0,
+          "causal_pair_correct": 0,
+          "nuisance_pair_correct": 3,
+          "causal_output_changed": 3,
+          "nuisance_output_unchanged": 47,
+          "terminated": 19
+        },
+        "records": [
+          {
+            "seed": 1733,
+            "index": 0,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 1,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 1,
+              "nuisance_output_unchanged": 1,
+              "terminated": 1
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              [
+                "61",
+                "22"
+              ]
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              "39\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 1,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 2,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 3,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 4,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 2,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 2,
+              "exact": 2,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 1,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "44",
+                "96"
+              ],
+              [
+                "44",
+                "96"
+              ],
+              [
+                "44",
+                "96"
+              ],
+              [
+                "44",
+                "96"
+              ]
+            ],
+            "outputs": [
+              "-52\n",
+              "-52\n",
+              "-52\n",
+              "-52\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 5,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 6,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 7,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 2,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 2,
+              "exact": 2,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 1,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "994425429454",
+                "594599925225"
+              ],
+              [
+                "994425429454",
+                "594599925225"
+              ],
+              [
+                "994425429454",
+                "594599925225"
+              ],
+              [
+                "994425429454",
+                "594599925225"
+              ]
+            ],
+            "outputs": [
+              "399825504229\n",
+              "399825504229\n",
+              "399825504229\n",
+              "399825504229\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 0,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 1,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 2,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 3,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 4,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 5,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 6,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 7,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 2,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 2,
+              "exact": 2,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 1,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "289822699699",
+                "928988898926"
+              ],
+              [
+                "289822699699",
+                "928988898926"
+              ],
+              [
+                "289822699699",
+                "928988898926"
+              ],
+              [
+                "289822699699",
+                "928988898926"
+              ]
+            ],
+            "outputs": [
+              "-639166199227\n",
+              "-639166199227\n",
+              "-639166199227\n",
+              "-639166199227\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 0,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 1,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 2,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 3,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 4,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 2,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 2,
+              "nuisance_output_unchanged": 2,
+              "terminated": 2
+            },
+            "predicted_pairs": [
+              null,
+              [
+                "62",
+                "22"
+              ],
+              null,
+              [
+                "62",
+                "22"
+              ]
+            ],
+            "outputs": [
+              "",
+              "40\n",
+              "",
+              "40\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 5,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "161",
+                "633"
+              ],
+              [
+                "161",
+                "633"
+              ],
+              [
+                "161",
+                "633"
+              ],
+              [
+                "161",
+                "633"
+              ]
+            ],
+            "outputs": [
+              "-472\n",
+              "-472\n",
+              "-472\n",
+              "-472\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 6,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 7,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          }
+        ]
+      },
+      "deep": {
+        "prompts": 96,
+        "quadruples": 24,
+        "metrics": {
+          "pair_exact": 0,
+          "pair_strict": 0,
+          "valid_pairs": 58,
+          "start_end_exact": 0,
+          "exact": 0,
+          "strict": 0,
+          "causal_pair_correct": 0,
+          "nuisance_pair_correct": 0,
+          "causal_output_changed": 2,
+          "nuisance_output_unchanged": 48,
+          "terminated": 58
+        },
+        "records": [
+          {
+            "seed": 1733,
+            "index": 0,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "41",
+                "43"
+              ],
+              [
+                "41",
+                "43"
+              ],
+              [
+                "41",
+                "43"
+              ],
+              [
+                "41",
+                "43"
+              ]
+            ],
+            "outputs": [
+              "-2\n",
+              "-2\n",
+              "-2\n",
+              "-2\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 1,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "388",
+                "228"
+              ],
+              [
+                "388",
+                "228"
+              ],
+              [
+                "388",
+                "228"
+              ],
+              [
+                "388",
+                "228"
+              ]
+            ],
+            "outputs": [
+              "160\n",
+              "160\n",
+              "160\n",
+              "160\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 2,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "2122",
+                "2820"
+              ],
+              [
+                "2122",
+                "2820"
+              ],
+              [
+                "2122",
+                "2820"
+              ],
+              [
+                "2122",
+                "2820"
+              ]
+            ],
+            "outputs": [
+              "-698\n",
+              "-698\n",
+              "-698\n",
+              "-698\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 3,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "333286622223",
+                "663882323388"
+              ],
+              [
+                "333286622223",
+                "663882323388"
+              ],
+              [
+                "333286622223",
+                "663882323388"
+              ],
+              [
+                "333286622223",
+                "663882323388"
+              ]
+            ],
+            "outputs": [
+              "-330595701165\n",
+              "-330595701165\n",
+              "-330595701165\n",
+              "-330595701165\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 4,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 5,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 6,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 7,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "777525759797",
+                "572795577999"
+              ],
+              [
+                "777525759797",
+                "572795577999"
+              ],
+              [
+                "777525759797",
+                "572795577999"
+              ],
+              [
+                "777525759797",
+                "572795577999"
+              ]
+            ],
+            "outputs": [
+              "204730181798\n",
+              "204730181798\n",
+              "204730181798\n",
+              "204730181798\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 0,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "34",
+                "35"
+              ],
+              [
+                "34",
+                "35"
+              ],
+              [
+                "34",
+                "35"
+              ],
+              [
+                "34",
+                "35"
+              ]
+            ],
+            "outputs": [
+              "-1\n",
+              "-1\n",
+              "-1\n",
+              "-1\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 1,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 2,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "8331",
+                "8188"
+              ],
+              [
+                "8331",
+                "8188"
+              ],
+              [
+                "8331",
+                "8188"
+              ],
+              [
+                "8331",
+                "8188"
+              ]
+            ],
+            "outputs": [
+              "143\n",
+              "143\n",
+              "143\n",
+              "143\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 3,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "646104460166",
+                "646046446611"
+              ],
+              [
+                "646104460166",
+                "646046446611"
+              ],
+              [
+                "646104460166",
+                "646046446611"
+              ],
+              [
+                "646104460166",
+                "646046446611"
+              ]
+            ],
+            "outputs": [
+              "58013555\n",
+              "58013555\n",
+              "58013555\n",
+              "58013555\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 4,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 5,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "287",
+                "227"
+              ],
+              [
+                "287",
+                "227"
+              ],
+              [
+                "287",
+                "227"
+              ],
+              [
+                "287",
+                "227"
+              ]
+            ],
+            "outputs": [
+              "60\n",
+              "60\n",
+              "60\n",
+              "60\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 6,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 2,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 2,
+              "nuisance_output_unchanged": 2,
+              "terminated": 2
+            },
+            "predicted_pairs": [
+              [
+                "7822",
+                "2448"
+              ],
+              null,
+              [
+                "7822",
+                "2448"
+              ],
+              null
+            ],
+            "outputs": [
+              "5374\n",
+              "",
+              "5374\n",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 7,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "377833037700",
+                "378088033883"
+              ],
+              [
+                "377833037700",
+                "378088033883"
+              ],
+              [
+                "377833037700",
+                "378088033883"
+              ],
+              [
+                "377833037700",
+                "378088033883"
+              ]
+            ],
+            "outputs": [
+              "-254996183\n",
+              "-254996183\n",
+              "-254996183\n",
+              "-254996183\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 0,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "43",
+                "98"
+              ],
+              [
+                "43",
+                "98"
+              ],
+              [
+                "43",
+                "98"
+              ],
+              [
+                "43",
+                "98"
+              ]
+            ],
+            "outputs": [
+              "-55\n",
+              "-55\n",
+              "-55\n",
+              "-55\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 1,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 2,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "9262",
+                "9629"
+              ],
+              [
+                "9262",
+                "9629"
+              ],
+              [
+                "9262",
+                "9629"
+              ],
+              [
+                "9262",
+                "9629"
+              ]
+            ],
+            "outputs": [
+              "-367\n",
+              "-367\n",
+              "-367\n",
+              "-367\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 3,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "458888445995",
+                "995458888498"
+              ],
+              [
+                "458888445995",
+                "995458888498"
+              ],
+              [
+                "458888445995",
+                "995458888498"
+              ],
+              [
+                "458888445995",
+                "995458888498"
+              ]
+            ],
+            "outputs": [
+              "-536570442503\n",
+              "-536570442503\n",
+              "-536570442503\n",
+              "-536570442503\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 4,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 5,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 6,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 7,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "638334388386",
+                "886344433443"
+              ],
+              [
+                "638334388386",
+                "886344433443"
+              ],
+              [
+                "638334388386",
+                "886344433443"
+              ],
+              [
+                "638334388386",
+                "886344433443"
+              ]
+            ],
+            "outputs": [
+              "-248010045057\n",
+              "-248010045057\n",
+              "-248010045057\n",
+              "-248010045057\n"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "seed": 17441,
+    "content_attention": true,
+    "panels": {
+      "siblings": {
+        "prompts": 96,
+        "quadruples": 24,
+        "metrics": {
+          "pair_exact": 8,
+          "pair_strict": 0,
+          "valid_pairs": 36,
+          "start_end_exact": 8,
+          "exact": 8,
+          "strict": 0,
+          "causal_pair_correct": 0,
+          "nuisance_pair_correct": 4,
+          "causal_output_changed": 0,
+          "nuisance_output_unchanged": 48,
+          "terminated": 36
+        },
+        "records": [
+          {
+            "seed": 1733,
+            "index": 0,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 1,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 2,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 2,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 2,
+              "exact": 2,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 1,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "6161",
+                "5644"
+              ],
+              [
+                "6161",
+                "5644"
+              ],
+              [
+                "6161",
+                "5644"
+              ],
+              [
+                "6161",
+                "5644"
+              ]
+            ],
+            "outputs": [
+              "517\n",
+              "517\n",
+              "517\n",
+              "517\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 3,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 4,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 2,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 2,
+              "exact": 2,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 1,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "44",
+                "96"
+              ],
+              [
+                "44",
+                "96"
+              ],
+              [
+                "44",
+                "96"
+              ],
+              [
+                "44",
+                "96"
+              ]
+            ],
+            "outputs": [
+              "-52\n",
+              "-52\n",
+              "-52\n",
+              "-52\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 5,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 6,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 7,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 0,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 2,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 2,
+              "exact": 2,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 1,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "21",
+                "25"
+              ],
+              [
+                "21",
+                "25"
+              ],
+              [
+                "21",
+                "25"
+              ],
+              [
+                "21",
+                "25"
+              ]
+            ],
+            "outputs": [
+              "-4\n",
+              "-4\n",
+              "-4\n",
+              "-4\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 1,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "522",
+                "232"
+              ],
+              [
+                "522",
+                "232"
+              ],
+              [
+                "522",
+                "232"
+              ],
+              [
+                "522",
+                "232"
+              ]
+            ],
+            "outputs": [
+              "290\n",
+              "290\n",
+              "290\n",
+              "290\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 2,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 3,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 4,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "60",
+                "56"
+              ],
+              [
+                "60",
+                "56"
+              ],
+              [
+                "60",
+                "56"
+              ],
+              [
+                "60",
+                "56"
+              ]
+            ],
+            "outputs": [
+              "4\n",
+              "4\n",
+              "4\n",
+              "4\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 5,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "235",
+                "275"
+              ],
+              [
+                "235",
+                "275"
+              ],
+              [
+                "235",
+                "275"
+              ],
+              [
+                "235",
+                "275"
+              ]
+            ],
+            "outputs": [
+              "-40\n",
+              "-40\n",
+              "-40\n",
+              "-40\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 6,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 7,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 0,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 1,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "898",
+                "585"
+              ],
+              [
+                "898",
+                "585"
+              ],
+              [
+                "898",
+                "585"
+              ],
+              [
+                "898",
+                "585"
+              ]
+            ],
+            "outputs": [
+              "313\n",
+              "313\n",
+              "313\n",
+              "313\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 2,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 3,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 4,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 5,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "191",
+                "636"
+              ],
+              [
+                "191",
+                "636"
+              ],
+              [
+                "191",
+                "636"
+              ],
+              [
+                "191",
+                "636"
+              ]
+            ],
+            "outputs": [
+              "-445\n",
+              "-445\n",
+              "-445\n",
+              "-445\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 6,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 7,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 2,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 2,
+              "exact": 2,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 1,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "282283843224",
+                "848323224332"
+              ],
+              [
+                "282283843224",
+                "848323224332"
+              ],
+              [
+                "282283843224",
+                "848323224332"
+              ],
+              [
+                "282283843224",
+                "848323224332"
+              ]
+            ],
+            "outputs": [
+              "-566039381108\n",
+              "-566039381108\n",
+              "-566039381108\n",
+              "-566039381108\n"
+            ]
+          }
+        ]
+      },
+      "deep": {
+        "prompts": 96,
+        "quadruples": 24,
+        "metrics": {
+          "pair_exact": 0,
+          "pair_strict": 0,
+          "valid_pairs": 70,
+          "start_end_exact": 0,
+          "exact": 0,
+          "strict": 0,
+          "causal_pair_correct": 0,
+          "nuisance_pair_correct": 0,
+          "causal_output_changed": 0,
+          "nuisance_output_unchanged": 46,
+          "terminated": 70
+        },
+        "records": [
+          {
+            "seed": 1733,
+            "index": 0,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "41",
+                "53"
+              ],
+              [
+                "41",
+                "53"
+              ],
+              [
+                "41",
+                "53"
+              ],
+              [
+                "41",
+                "53"
+              ]
+            ],
+            "outputs": [
+              "-12\n",
+              "-12\n",
+              "-12\n",
+              "-12\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 1,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 2,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "2122",
+                "2820"
+              ],
+              [
+                "2122",
+                "2820"
+              ],
+              [
+                "2122",
+                "2820"
+              ],
+              [
+                "2122",
+                "2820"
+              ]
+            ],
+            "outputs": [
+              "-698\n",
+              "-698\n",
+              "-698\n",
+              "-698\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 3,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "333286622223",
+                "663882323388"
+              ],
+              [
+                "333286622223",
+                "663882323388"
+              ],
+              [
+                "333286622223",
+                "663882323388"
+              ],
+              [
+                "333286622223",
+                "663882323388"
+              ]
+            ],
+            "outputs": [
+              "-330595701165\n",
+              "-330595701165\n",
+              "-330595701165\n",
+              "-330595701165\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 4,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "63",
+                "41"
+              ],
+              [
+                "63",
+                "41"
+              ],
+              [
+                "63",
+                "41"
+              ],
+              [
+                "63",
+                "41"
+              ]
+            ],
+            "outputs": [
+              "22\n",
+              "22\n",
+              "22\n",
+              "22\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 5,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 6,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "9049",
+                "2999"
+              ],
+              [
+                "9049",
+                "2999"
+              ],
+              [
+                "9049",
+                "2999"
+              ],
+              [
+                "9049",
+                "2999"
+              ]
+            ],
+            "outputs": [
+              "6050\n",
+              "6050\n",
+              "6050\n",
+              "6050\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 7,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "777525759797",
+                "572795577999"
+              ],
+              [
+                "777525759797",
+                "572795577999"
+              ],
+              [
+                "777525759797",
+                "572795577999"
+              ],
+              [
+                "777525759797",
+                "572795577999"
+              ]
+            ],
+            "outputs": [
+              "204730181798\n",
+              "204730181798\n",
+              "204730181798\n",
+              "204730181798\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 0,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "34",
+                "55"
+              ],
+              [
+                "34",
+                "55"
+              ],
+              [
+                "34",
+                "55"
+              ],
+              [
+                "34",
+                "55"
+              ]
+            ],
+            "outputs": [
+              "-21\n",
+              "-21\n",
+              "-21\n",
+              "-21\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 1,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 2,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "8331",
+                "8188"
+              ],
+              [
+                "8331",
+                "8188"
+              ],
+              [
+                "8331",
+                "8188"
+              ],
+              [
+                "8331",
+                "8188"
+              ]
+            ],
+            "outputs": [
+              "143\n",
+              "143\n",
+              "143\n",
+              "143\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 3,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "646104460166",
+                "646046446611"
+              ],
+              [
+                "646104460166",
+                "646046446611"
+              ],
+              [
+                "646104460166",
+                "646046446611"
+              ],
+              [
+                "646104460166",
+                "646046446611"
+              ]
+            ],
+            "outputs": [
+              "58013555\n",
+              "58013555\n",
+              "58013555\n",
+              "58013555\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 4,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "11",
+                "28"
+              ],
+              [
+                "11",
+                "28"
+              ],
+              [
+                "11",
+                "28"
+              ],
+              [
+                "11",
+                "28"
+              ]
+            ],
+            "outputs": [
+              "-17\n",
+              "-17\n",
+              "-17\n",
+              "-17\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 5,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 6,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "7822",
+                "2448"
+              ],
+              [
+                "7822",
+                "2448"
+              ],
+              [
+                "7822",
+                "2448"
+              ],
+              [
+                "7822",
+                "2448"
+              ]
+            ],
+            "outputs": [
+              "5374\n",
+              "5374\n",
+              "5374\n",
+              "5374\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 7,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 2,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 0,
+              "terminated": 2
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              [
+                "377833037700",
+                "378088033883"
+              ],
+              [
+                "377833037700",
+                "378088033883"
+              ]
+            ],
+            "outputs": [
+              "",
+              "",
+              "-254996183\n",
+              "-254996183\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 0,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "43",
+                "39"
+              ],
+              [
+                "43",
+                "39"
+              ],
+              [
+                "43",
+                "39"
+              ],
+              [
+                "43",
+                "39"
+              ]
+            ],
+            "outputs": [
+              "4\n",
+              "4\n",
+              "4\n",
+              "4\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 1,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 2,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "9262",
+                "9629"
+              ],
+              [
+                "9262",
+                "9629"
+              ],
+              [
+                "9262",
+                "9629"
+              ],
+              [
+                "9262",
+                "9629"
+              ]
+            ],
+            "outputs": [
+              "-367\n",
+              "-367\n",
+              "-367\n",
+              "-367\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 3,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "458888445995",
+                "995458888498"
+              ],
+              [
+                "458888445995",
+                "995458888498"
+              ],
+              [
+                "458888445995",
+                "995458888498"
+              ],
+              [
+                "458888445995",
+                "995458888498"
+              ]
+            ],
+            "outputs": [
+              "-536570442503\n",
+              "-536570442503\n",
+              "-536570442503\n",
+              "-536570442503\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 4,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "67",
+                "96"
+              ],
+              [
+                "67",
+                "96"
+              ],
+              [
+                "67",
+                "96"
+              ],
+              [
+                "67",
+                "96"
+              ]
+            ],
+            "outputs": [
+              "-29\n",
+              "-29\n",
+              "-29\n",
+              "-29\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 5,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "771",
+                "787"
+              ],
+              [
+                "771",
+                "787"
+              ],
+              [
+                "771",
+                "787"
+              ],
+              [
+                "771",
+                "787"
+              ]
+            ],
+            "outputs": [
+              "-16\n",
+              "-16\n",
+              "-16\n",
+              "-16\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 6,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "7776",
+                "6656"
+              ],
+              [
+                "7776",
+                "6656"
+              ],
+              [
+                "7776",
+                "6656"
+              ],
+              [
+                "7776",
+                "6656"
+              ]
+            ],
+            "outputs": [
+              "1120\n",
+              "1120\n",
+              "1120\n",
+              "1120\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 7,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "seed": 17449,
+    "content_attention": false,
+    "panels": {
+      "siblings": {
+        "prompts": 96,
+        "quadruples": 24,
+        "metrics": {
+          "pair_exact": 8,
+          "pair_strict": 0,
+          "valid_pairs": 30,
+          "start_end_exact": 8,
+          "exact": 8,
+          "strict": 0,
+          "causal_pair_correct": 0,
+          "nuisance_pair_correct": 4,
+          "causal_output_changed": 2,
+          "nuisance_output_unchanged": 48,
+          "terminated": 30
+        },
+        "records": [
+          {
+            "seed": 1733,
+            "index": 0,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 2,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 2,
+              "exact": 2,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 1,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "12",
+                "22"
+              ],
+              [
+                "12",
+                "22"
+              ],
+              [
+                "12",
+                "22"
+              ],
+              [
+                "12",
+                "22"
+              ]
+            ],
+            "outputs": [
+              "-10\n",
+              "-10\n",
+              "-10\n",
+              "-10\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 1,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 2,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 3,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 4,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 5,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "667",
+                "722"
+              ],
+              [
+                "667",
+                "722"
+              ],
+              [
+                "667",
+                "722"
+              ],
+              [
+                "667",
+                "722"
+              ]
+            ],
+            "outputs": [
+              "-55\n",
+              "-55\n",
+              "-55\n",
+              "-55\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 6,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 7,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 0,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 2,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 2,
+              "exact": 2,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 1,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "21",
+                "25"
+              ],
+              [
+                "21",
+                "25"
+              ],
+              [
+                "21",
+                "25"
+              ],
+              [
+                "21",
+                "25"
+              ]
+            ],
+            "outputs": [
+              "-4\n",
+              "-4\n",
+              "-4\n",
+              "-4\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 1,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 2,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 2,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 2,
+              "exact": 2,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 1,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "5465",
+                "6054"
+              ],
+              [
+                "5465",
+                "6054"
+              ],
+              [
+                "5465",
+                "6054"
+              ],
+              [
+                "5465",
+                "6054"
+              ]
+            ],
+            "outputs": [
+              "-589\n",
+              "-589\n",
+              "-589\n",
+              "-589\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 3,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 2,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 2,
+              "nuisance_output_unchanged": 2,
+              "terminated": 2
+            },
+            "predicted_pairs": [
+              [
+                "786881181778",
+                "776767876767"
+              ],
+              null,
+              [
+                "786881181778",
+                "776767876767"
+              ],
+              null
+            ],
+            "outputs": [
+              "10113305011\n",
+              "",
+              "10113305011\n",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 4,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 2,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 2,
+              "exact": 2,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 1,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "60",
+                "77"
+              ],
+              [
+                "60",
+                "77"
+              ],
+              [
+                "60",
+                "77"
+              ],
+              [
+                "60",
+                "77"
+              ]
+            ],
+            "outputs": [
+              "-17\n",
+              "-17\n",
+              "-17\n",
+              "-17\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 5,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 6,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 7,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 0,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 1,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 2,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "8777",
+                "7464"
+              ],
+              [
+                "8777",
+                "7464"
+              ],
+              [
+                "8777",
+                "7464"
+              ],
+              [
+                "8777",
+                "7464"
+              ]
+            ],
+            "outputs": [
+              "1313\n",
+              "1313\n",
+              "1313\n",
+              "1313\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 3,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "990966262226",
+                "929222929009"
+              ],
+              [
+                "990966262226",
+                "929222929009"
+              ],
+              [
+                "990966262226",
+                "929222929009"
+              ],
+              [
+                "990966262226",
+                "929222929009"
+              ]
+            ],
+            "outputs": [
+              "61743333217\n",
+              "61743333217\n",
+              "61743333217\n",
+              "61743333217\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 4,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 5,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 6,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 7,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          }
+        ]
+      },
+      "deep": {
+        "prompts": 96,
+        "quadruples": 24,
+        "metrics": {
+          "pair_exact": 0,
+          "pair_strict": 0,
+          "valid_pairs": 36,
+          "start_end_exact": 0,
+          "exact": 0,
+          "strict": 0,
+          "causal_pair_correct": 0,
+          "nuisance_pair_correct": 0,
+          "causal_output_changed": 0,
+          "nuisance_output_unchanged": 44,
+          "terminated": 36
+        },
+        "records": [
+          {
+            "seed": 1733,
+            "index": 0,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "41",
+                "53"
+              ],
+              [
+                "41",
+                "53"
+              ],
+              [
+                "41",
+                "53"
+              ],
+              [
+                "41",
+                "53"
+              ]
+            ],
+            "outputs": [
+              "-12\n",
+              "-12\n",
+              "-12\n",
+              "-12\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 1,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 2,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 3,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 4,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 5,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 2,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 0,
+              "terminated": 2
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              [
+                "737",
+                "737"
+              ],
+              [
+                "737",
+                "737"
+              ]
+            ],
+            "outputs": [
+              "",
+              "",
+              "0\n",
+              "0\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 6,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 7,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 2,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 0,
+              "terminated": 2
+            },
+            "predicted_pairs": [
+              [
+                "777525759797",
+                "777525759797"
+              ],
+              [
+                "777525759797",
+                "777525759797"
+              ],
+              null,
+              null
+            ],
+            "outputs": [
+              "0\n",
+              "0\n",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 0,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 1,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "555",
+                "555"
+              ],
+              [
+                "555",
+                "555"
+              ],
+              [
+                "555",
+                "555"
+              ],
+              [
+                "555",
+                "555"
+              ]
+            ],
+            "outputs": [
+              "0\n",
+              "0\n",
+              "0\n",
+              "0\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 2,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 3,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "646104460166",
+                "646104460166"
+              ],
+              [
+                "646104460166",
+                "646104460166"
+              ],
+              [
+                "646104460166",
+                "646104460166"
+              ],
+              [
+                "646104460166",
+                "646104460166"
+              ]
+            ],
+            "outputs": [
+              "0\n",
+              "0\n",
+              "0\n",
+              "0\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 4,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "11",
+                "28"
+              ],
+              [
+                "11",
+                "28"
+              ],
+              [
+                "11",
+                "28"
+              ],
+              [
+                "11",
+                "28"
+              ]
+            ],
+            "outputs": [
+              "-17\n",
+              "-17\n",
+              "-17\n",
+              "-17\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 5,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 6,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 7,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "377833037700",
+                "377833037700"
+              ],
+              [
+                "377833037700",
+                "377833037700"
+              ],
+              [
+                "377833037700",
+                "377833037700"
+              ],
+              [
+                "377833037700",
+                "377833037700"
+              ]
+            ],
+            "outputs": [
+              "0\n",
+              "0\n",
+              "0\n",
+              "0\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 0,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 1,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 2,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "9",
+                "9629"
+              ],
+              [
+                "9",
+                "9629"
+              ],
+              [
+                "9",
+                "9629"
+              ],
+              [
+                "9",
+                "9629"
+              ]
+            ],
+            "outputs": [
+              "-9620\n",
+              "-9620\n",
+              "-9620\n",
+              "-9620\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 3,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 4,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "67",
+                "96"
+              ],
+              [
+                "67",
+                "96"
+              ],
+              [
+                "67",
+                "96"
+              ],
+              [
+                "67",
+                "96"
+              ]
+            ],
+            "outputs": [
+              "-29\n",
+              "-29\n",
+              "-29\n",
+              "-29\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 5,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "771",
+                "771"
+              ],
+              [
+                "771",
+                "771"
+              ],
+              [
+                "771",
+                "771"
+              ],
+              [
+                "771",
+                "771"
+              ]
+            ],
+            "outputs": [
+              "0\n",
+              "0\n",
+              "0\n",
+              "0\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 6,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 7,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "seed": 17449,
+    "content_attention": true,
+    "panels": {
+      "siblings": {
+        "prompts": 96,
+        "quadruples": 24,
+        "metrics": {
+          "pair_exact": 2,
+          "pair_strict": 0,
+          "valid_pairs": 20,
+          "start_end_exact": 2,
+          "exact": 2,
+          "strict": 0,
+          "causal_pair_correct": 0,
+          "nuisance_pair_correct": 1,
+          "causal_output_changed": 0,
+          "nuisance_output_unchanged": 48,
+          "terminated": 20
+        },
+        "records": [
+          {
+            "seed": 1733,
+            "index": 0,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "61",
+                "22"
+              ],
+              [
+                "61",
+                "22"
+              ],
+              [
+                "61",
+                "22"
+              ],
+              [
+                "61",
+                "22"
+              ]
+            ],
+            "outputs": [
+              "39\n",
+              "39\n",
+              "39\n",
+              "39\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 1,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 2,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 3,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 4,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 2,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 2,
+              "exact": 2,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 1,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "34",
+                "69"
+              ],
+              [
+                "34",
+                "69"
+              ],
+              [
+                "34",
+                "69"
+              ],
+              [
+                "34",
+                "69"
+              ]
+            ],
+            "outputs": [
+              "-35\n",
+              "-35\n",
+              "-35\n",
+              "-35\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 5,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 6,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 7,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 0,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 1,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "522",
+                "232"
+              ],
+              [
+                "522",
+                "232"
+              ],
+              [
+                "522",
+                "232"
+              ],
+              [
+                "522",
+                "232"
+              ]
+            ],
+            "outputs": [
+              "290\n",
+              "290\n",
+              "290\n",
+              "290\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 2,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 3,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 4,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "60",
+                "56"
+              ],
+              [
+                "60",
+                "56"
+              ],
+              [
+                "60",
+                "56"
+              ],
+              [
+                "60",
+                "56"
+              ]
+            ],
+            "outputs": [
+              "4\n",
+              "4\n",
+              "4\n",
+              "4\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 5,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 6,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 7,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 0,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 1,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 2,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 3,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 4,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 5,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "191",
+                "636"
+              ],
+              [
+                "191",
+                "636"
+              ],
+              [
+                "191",
+                "636"
+              ],
+              [
+                "191",
+                "636"
+              ]
+            ],
+            "outputs": [
+              "-445\n",
+              "-445\n",
+              "-445\n",
+              "-445\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 6,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 7,
+            "family": "siblings",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          }
+        ]
+      },
+      "deep": {
+        "prompts": 96,
+        "quadruples": 24,
+        "metrics": {
+          "pair_exact": 0,
+          "pair_strict": 0,
+          "valid_pairs": 50,
+          "start_end_exact": 0,
+          "exact": 0,
+          "strict": 0,
+          "causal_pair_correct": 0,
+          "nuisance_pair_correct": 0,
+          "causal_output_changed": 0,
+          "nuisance_output_unchanged": 46,
+          "terminated": 50
+        },
+        "records": [
+          {
+            "seed": 1733,
+            "index": 0,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "41",
+                "53"
+              ],
+              [
+                "41",
+                "53"
+              ],
+              [
+                "41",
+                "53"
+              ],
+              [
+                "41",
+                "53"
+              ]
+            ],
+            "outputs": [
+              "-12\n",
+              "-12\n",
+              "-12\n",
+              "-12\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 1,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 2,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "2122",
+                "2820"
+              ],
+              [
+                "2122",
+                "2820"
+              ],
+              [
+                "2122",
+                "2820"
+              ],
+              [
+                "2122",
+                "2820"
+              ]
+            ],
+            "outputs": [
+              "-698\n",
+              "-698\n",
+              "-698\n",
+              "-698\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 3,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 4,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "63",
+                "41"
+              ],
+              [
+                "63",
+                "41"
+              ],
+              [
+                "63",
+                "41"
+              ],
+              [
+                "63",
+                "41"
+              ]
+            ],
+            "outputs": [
+              "22\n",
+              "22\n",
+              "22\n",
+              "22\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 5,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 6,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "9049",
+                "2999"
+              ],
+              [
+                "9049",
+                "2999"
+              ],
+              [
+                "9049",
+                "2999"
+              ],
+              [
+                "9049",
+                "2999"
+              ]
+            ],
+            "outputs": [
+              "6050\n",
+              "6050\n",
+              "6050\n",
+              "6050\n"
+            ]
+          },
+          {
+            "seed": 1733,
+            "index": 7,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 0,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "34",
+                "55"
+              ],
+              [
+                "34",
+                "55"
+              ],
+              [
+                "34",
+                "55"
+              ],
+              [
+                "34",
+                "55"
+              ]
+            ],
+            "outputs": [
+              "-21\n",
+              "-21\n",
+              "-21\n",
+              "-21\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 1,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 2,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "8331",
+                "8188"
+              ],
+              [
+                "8331",
+                "8188"
+              ],
+              [
+                "8331",
+                "8188"
+              ],
+              [
+                "8331",
+                "8188"
+              ]
+            ],
+            "outputs": [
+              "143\n",
+              "143\n",
+              "143\n",
+              "143\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 3,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 4,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "11",
+                "28"
+              ],
+              [
+                "11",
+                "28"
+              ],
+              [
+                "11",
+                "28"
+              ],
+              [
+                "11",
+                "28"
+              ]
+            ],
+            "outputs": [
+              "-17\n",
+              "-17\n",
+              "-17\n",
+              "-17\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 5,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 6,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "7822",
+                "2448"
+              ],
+              [
+                "7822",
+                "2448"
+              ],
+              [
+                "7822",
+                "2448"
+              ],
+              [
+                "7822",
+                "2448"
+              ]
+            ],
+            "outputs": [
+              "5374\n",
+              "5374\n",
+              "5374\n",
+              "5374\n"
+            ]
+          },
+          {
+            "seed": 1741,
+            "index": 7,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 0,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "43",
+                "39"
+              ],
+              [
+                "43",
+                "39"
+              ],
+              [
+                "43",
+                "39"
+              ],
+              [
+                "43",
+                "39"
+              ]
+            ],
+            "outputs": [
+              "4\n",
+              "4\n",
+              "4\n",
+              "4\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 1,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 2,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "9262",
+                "9629"
+              ],
+              [
+                "9262",
+                "9629"
+              ],
+              [
+                "9262",
+                "9629"
+              ],
+              [
+                "9262",
+                "9629"
+              ]
+            ],
+            "outputs": [
+              "-367\n",
+              "-367\n",
+              "-367\n",
+              "-367\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 3,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 2,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 0,
+              "terminated": 2
+            },
+            "predicted_pairs": [
+              [
+                "458888445995",
+                "995458888498"
+              ],
+              [
+                "458888445995",
+                "995458888498"
+              ],
+              null,
+              null
+            ],
+            "outputs": [
+              "-536570442503\n",
+              "-536570442503\n",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 4,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "67",
+                "96"
+              ],
+              [
+                "67",
+                "96"
+              ],
+              [
+                "67",
+                "96"
+              ],
+              [
+                "67",
+                "96"
+              ]
+            ],
+            "outputs": [
+              "-29\n",
+              "-29\n",
+              "-29\n",
+              "-29\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 5,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 6,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 4,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 4
+            },
+            "predicted_pairs": [
+              [
+                "7776",
+                "6656"
+              ],
+              [
+                "7776",
+                "6656"
+              ],
+              [
+                "7776",
+                "6656"
+              ],
+              [
+                "7776",
+                "6656"
+              ]
+            ],
+            "outputs": [
+              "1120\n",
+              "1120\n",
+              "1120\n",
+              "1120\n"
+            ]
+          },
+          {
+            "seed": 1747,
+            "index": 7,
+            "family": "deep",
+            "metrics": {
+              "pair_exact": 0,
+              "pair_strict": false,
+              "valid_pairs": 0,
+              "start_end_exact": 0,
+              "exact": 0,
+              "strict": false,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 2,
+              "terminated": 0
+            },
+            "predicted_pairs": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "outputs": [
+              "",
+              "",
+              "",
+              ""
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

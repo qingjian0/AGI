@@ -1,0 +1,12 @@
+17491 fresh60 {'mean': 1814, 'max': 2874} 2874
+17491 related {'mean': 1248, 'max': 2869} 2874
+17491 shuffled {'mean': 1684, 'max': 2874} 2874
+17491 target240 {'mean': 1259, 'max': 2871} 2874
+17497 fresh60 {'mean': 1813, 'max': 2874} 2874
+17497 related {'mean': 1275, 'max': 2867} 2874
+17497 shuffled {'mean': 1725, 'max': 2874} 2874
+17497 target240 {'mean': 1286, 'max': 2870} 2874
+17509 fresh60 {'mean': 1590, 'max': 2874} 2874
+17509 related {'mean': 1230, 'max': 2872} 2874
+17509 shuffled {'mean': 1551, 'max': 2874} 2874
+17509 target240 {'mean': 1229, 'max': 2873} 2874

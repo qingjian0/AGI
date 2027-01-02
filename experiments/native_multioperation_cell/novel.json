@@ -1,0 +1,1166 @@
+[
+  {
+    "seed": 18101,
+    "mode": "source_add",
+    "steps": 600,
+    "params": 4220,
+    "training_pairs": 76800,
+    "data_sha256": "809070248c7abd8b3ebeb2e28c9d7ebfb3c4fae7e63196d1b2fe050222370c53",
+    "weight_sha256": "d08ae9d3f26895b7672ec1abf6292377f6c27e74d6589fb213559d60704786ab",
+    "loss": 0.01389995962381363,
+    "results": {
+      "2/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "2/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 2,
+        "strict": 0
+      },
+      "4/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "4/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "16/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "16/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "64/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "64/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "stress/2/0": {
+        "n": 13,
+        "exact": 13
+      },
+      "stress/2/1": {
+        "n": 11,
+        "exact": 0
+      },
+      "stress/4/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/4/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/16/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/16/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/64/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/64/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "chain/1": {
+        "n": 12,
+        "exact": 8
+      },
+      "chain/8": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/32": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/64": {
+        "n": 12,
+        "exact": 0
+      }
+    }
+  },
+  {
+    "seed": 18101,
+    "mode": "novel_random_kernel",
+    "steps": 300,
+    "params": 4220,
+    "effective_trainable": 110,
+    "training_pairs": 38400,
+    "data_sha256": "e0e4fe418cddae68966b42b850273e509b1c0210a0309a3a9450123a2c777113",
+    "weight_sha256": "29958bd41dc9aa91c776bbfcd331c6ff55bae8492712c5127d6ba246804e82f0",
+    "loss": 2.97776460647583,
+    "source_weight_sha256": "d08ae9d3f26895b7672ec1abf6292377f6c27e74d6589fb213559d60704786ab",
+    "coordinates": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        8,
+        2,
+        3,
+        9,
+        1,
+        4,
+        1,
+        8,
+        0,
+        3
+      ]
+    ],
+    "initial": [
+      0,
+      1
+    ],
+    "results": {
+      "2/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "2/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "4/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "4/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "16/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "16/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "64/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "64/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "stress/2/0": {
+        "n": 13,
+        "exact": 0
+      },
+      "stress/2/1": {
+        "n": 11,
+        "exact": 0
+      },
+      "stress/4/0": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/4/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/16/0": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/16/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/64/0": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/64/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "chain/1": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/8": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/32": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/64": {
+        "n": 12,
+        "exact": 0
+      }
+    }
+  },
+  {
+    "seed": 18101,
+    "mode": "novel_learned_kernel",
+    "steps": 300,
+    "params": 4220,
+    "effective_trainable": 110,
+    "training_pairs": 38400,
+    "data_sha256": "e0e4fe418cddae68966b42b850273e509b1c0210a0309a3a9450123a2c777113",
+    "weight_sha256": "d266cd9844f366081f5eab907e8f1978540431976d294f28f7128ea7709e8783",
+    "loss": 0.032993949949741364,
+    "source_weight_sha256": "d08ae9d3f26895b7672ec1abf6292377f6c27e74d6589fb213559d60704786ab",
+    "coordinates": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "initial": [
+      0,
+      1
+    ],
+    "results": {
+      "2/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "2/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "4/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "4/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "16/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "16/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "64/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "64/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "stress/2/0": {
+        "n": 13,
+        "exact": 13
+      },
+      "stress/2/1": {
+        "n": 11,
+        "exact": 11
+      },
+      "stress/4/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/4/1": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/16/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/16/1": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/64/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/64/1": {
+        "n": 54,
+        "exact": 54
+      },
+      "chain/1": {
+        "n": 12,
+        "exact": 12
+      },
+      "chain/8": {
+        "n": 12,
+        "exact": 12
+      },
+      "chain/32": {
+        "n": 12,
+        "exact": 12
+      },
+      "chain/64": {
+        "n": 12,
+        "exact": 12
+      }
+    }
+  },
+  {
+    "seed": 18121,
+    "mode": "source_add",
+    "steps": 600,
+    "params": 4220,
+    "training_pairs": 76800,
+    "data_sha256": "4d9287ee27f1016de21d70eeb845f9ad72357d827dfbd4c6a652183f765ed354",
+    "weight_sha256": "793cafe6745a6516f71ed365db03dfb445023872f47829ad2f03ffc75fc68157",
+    "loss": 0.013657215982675552,
+    "results": {
+      "2/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "2/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 2,
+        "strict": 0
+      },
+      "4/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "4/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "16/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "16/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "64/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "64/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "stress/2/0": {
+        "n": 13,
+        "exact": 13
+      },
+      "stress/2/1": {
+        "n": 11,
+        "exact": 0
+      },
+      "stress/4/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/4/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/16/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/16/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/64/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/64/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "chain/1": {
+        "n": 12,
+        "exact": 8
+      },
+      "chain/8": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/32": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/64": {
+        "n": 12,
+        "exact": 0
+      }
+    }
+  },
+  {
+    "seed": 18121,
+    "mode": "novel_random_kernel",
+    "steps": 300,
+    "params": 4220,
+    "effective_trainable": 110,
+    "training_pairs": 38400,
+    "data_sha256": "ebcb2375fc157f436349801e79389ba4eb25359560d205b734a6f32a732b558e",
+    "weight_sha256": "f644c1b1beb21c27ec04d24569dde8e87dc17cc9b4f02eac315890dded82ef59",
+    "loss": 2.983194589614868,
+    "source_weight_sha256": "793cafe6745a6516f71ed365db03dfb445023872f47829ad2f03ffc75fc68157",
+    "coordinates": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        8,
+        3,
+        4,
+        0,
+        4,
+        6,
+        0,
+        2,
+        7,
+        8
+      ]
+    ],
+    "initial": [
+      0,
+      1
+    ],
+    "results": {
+      "2/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "2/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 4,
+        "strict": 0
+      },
+      "4/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "4/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "16/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "16/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "64/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "64/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "stress/2/0": {
+        "n": 13,
+        "exact": 0
+      },
+      "stress/2/1": {
+        "n": 11,
+        "exact": 0
+      },
+      "stress/4/0": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/4/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/16/0": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/16/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/64/0": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/64/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "chain/1": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/8": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/32": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/64": {
+        "n": 12,
+        "exact": 0
+      }
+    }
+  },
+  {
+    "seed": 18121,
+    "mode": "novel_learned_kernel",
+    "steps": 300,
+    "params": 4220,
+    "effective_trainable": 110,
+    "training_pairs": 38400,
+    "data_sha256": "ebcb2375fc157f436349801e79389ba4eb25359560d205b734a6f32a732b558e",
+    "weight_sha256": "f0978cd4426283a49656a96b2caf6075bedb918c4191e720ef08f24e4cfeac78",
+    "loss": 0.03181282430887222,
+    "source_weight_sha256": "793cafe6745a6516f71ed365db03dfb445023872f47829ad2f03ffc75fc68157",
+    "coordinates": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "initial": [
+      0,
+      1
+    ],
+    "results": {
+      "2/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "2/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "4/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "4/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "16/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "16/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "64/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "64/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "stress/2/0": {
+        "n": 13,
+        "exact": 13
+      },
+      "stress/2/1": {
+        "n": 11,
+        "exact": 11
+      },
+      "stress/4/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/4/1": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/16/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/16/1": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/64/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/64/1": {
+        "n": 54,
+        "exact": 54
+      },
+      "chain/1": {
+        "n": 12,
+        "exact": 12
+      },
+      "chain/8": {
+        "n": 12,
+        "exact": 12
+      },
+      "chain/32": {
+        "n": 12,
+        "exact": 12
+      },
+      "chain/64": {
+        "n": 12,
+        "exact": 12
+      }
+    }
+  },
+  {
+    "seed": 18133,
+    "mode": "source_add",
+    "steps": 600,
+    "params": 4220,
+    "training_pairs": 76800,
+    "data_sha256": "27e7ec6918be69b72ed364eb0f906b4d5889ff2710bd53913faa9022a693fa2e",
+    "weight_sha256": "08512784b34d09388be0a401173a29fe334c43d3a2fafd5a5c702b71fa7635d5",
+    "loss": 0.013681399635970592,
+    "results": {
+      "2/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "2/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 2,
+        "strict": 0
+      },
+      "4/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "4/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "16/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "16/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "64/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "64/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "stress/2/0": {
+        "n": 13,
+        "exact": 13
+      },
+      "stress/2/1": {
+        "n": 11,
+        "exact": 1
+      },
+      "stress/4/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/4/1": {
+        "n": 54,
+        "exact": 2
+      },
+      "stress/16/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/16/1": {
+        "n": 54,
+        "exact": 2
+      },
+      "stress/64/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/64/1": {
+        "n": 54,
+        "exact": 2
+      },
+      "chain/1": {
+        "n": 12,
+        "exact": 8
+      },
+      "chain/8": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/32": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/64": {
+        "n": 12,
+        "exact": 0
+      }
+    }
+  },
+  {
+    "seed": 18133,
+    "mode": "novel_random_kernel",
+    "steps": 300,
+    "params": 4220,
+    "effective_trainable": 110,
+    "training_pairs": 38400,
+    "data_sha256": "1d3a4bad89513ea2e0101d3582c1d24873ac09411a9ea7fc23d8dbfe0c3cfb3f",
+    "weight_sha256": "29677918888e94941cef6c904c30deb3b95707a97bd429e2cf8742ccffbe97b0",
+    "loss": 2.982262134552002,
+    "source_weight_sha256": "08512784b34d09388be0a401173a29fe334c43d3a2fafd5a5c702b71fa7635d5",
+    "coordinates": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        2,
+        1,
+        7,
+        7,
+        5,
+        4,
+        9,
+        6,
+        0,
+        3
+      ]
+    ],
+    "initial": [
+      0,
+      1
+    ],
+    "results": {
+      "2/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "2/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 6,
+        "strict": 0
+      },
+      "4/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "4/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "16/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "16/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "64/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "64/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 0,
+        "strict": 0
+      },
+      "stress/2/0": {
+        "n": 13,
+        "exact": 0
+      },
+      "stress/2/1": {
+        "n": 11,
+        "exact": 0
+      },
+      "stress/4/0": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/4/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/16/0": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/16/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/64/0": {
+        "n": 54,
+        "exact": 0
+      },
+      "stress/64/1": {
+        "n": 54,
+        "exact": 0
+      },
+      "chain/1": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/8": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/32": {
+        "n": 12,
+        "exact": 0
+      },
+      "chain/64": {
+        "n": 12,
+        "exact": 0
+      }
+    }
+  },
+  {
+    "seed": 18133,
+    "mode": "novel_learned_kernel",
+    "steps": 300,
+    "params": 4220,
+    "effective_trainable": 110,
+    "training_pairs": 38400,
+    "data_sha256": "1d3a4bad89513ea2e0101d3582c1d24873ac09411a9ea7fc23d8dbfe0c3cfb3f",
+    "weight_sha256": "220e0677ecc4ee63de5a1d06a6632f807f9d0877e91ad1abcafbfc51ae2351ff",
+    "loss": 0.0325901098549366,
+    "source_weight_sha256": "08512784b34d09388be0a401173a29fe334c43d3a2fafd5a5c702b71fa7635d5",
+    "coordinates": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "initial": [
+      0,
+      1
+    ],
+    "results": {
+      "2/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "2/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "4/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "4/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "16/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "16/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "64/0": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "64/1": {
+        "n": 192,
+        "quads": 48,
+        "exact": 192,
+        "strict": 48
+      },
+      "stress/2/0": {
+        "n": 13,
+        "exact": 13
+      },
+      "stress/2/1": {
+        "n": 11,
+        "exact": 11
+      },
+      "stress/4/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/4/1": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/16/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/16/1": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/64/0": {
+        "n": 54,
+        "exact": 54
+      },
+      "stress/64/1": {
+        "n": 54,
+        "exact": 54
+      },
+      "chain/1": {
+        "n": 12,
+        "exact": 12
+      },
+      "chain/8": {
+        "n": 12,
+        "exact": 12
+      },
+      "chain/32": {
+        "n": 12,
+        "exact": 12
+      },
+      "chain/64": {
+        "n": 12,
+        "exact": 12
+      }
+    }
+  }
+]

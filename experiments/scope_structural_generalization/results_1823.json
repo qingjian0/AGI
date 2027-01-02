@@ -1,0 +1,300 @@
+[
+  {
+    "seed": 1823,
+    "declared_state": false,
+    "params": 9,
+    "steps": 300,
+    "batch": 16,
+    "train_sha256": "0ff5ebe05c7c3b264ba54f99d9b6cdfe0d030b6e2a2c617fad86883a2f42918f",
+    "weight_sha256": "d7af70db7c2b29d8f01ebc024f3625d91c28945c8cf556b2120737ce4586ecde",
+    "frozen_cell_sha256": "284d1a67a8bef3787201af3488b5d32607b65e00556e09859ec74dfb3f2e8bc1",
+    "learned_score": [
+      [
+        -3.7041423320770264,
+        3.5365357398986816,
+        0.09840340912342072
+      ],
+      [
+        6.589147090911865,
+        -2.926253080368042,
+        0.07828845083713531
+      ],
+      [
+        0.581200361251831,
+        -0.47432878613471985,
+        0.020905189216136932
+      ]
+    ],
+    "panels": {
+      "1/4/0": {
+        "quads": 64,
+        "metrics": {
+          "exact": 256,
+          "strict": 64,
+          "causal_pair_correct": 128,
+          "nuisance_pair_correct": 128,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 256,
+          "pointer_exact": 256
+        }
+      },
+      "1/4/1": {
+        "quads": 64,
+        "metrics": {
+          "exact": 256,
+          "strict": 64,
+          "causal_pair_correct": 128,
+          "nuisance_pair_correct": 128,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 256,
+          "pointer_exact": 256
+        }
+      },
+      "2/4/0": {
+        "quads": 64,
+        "metrics": {
+          "exact": 118,
+          "strict": 6,
+          "causal_pair_correct": 12,
+          "nuisance_pair_correct": 59,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 118,
+          "pointer_exact": 118
+        }
+      },
+      "2/4/1": {
+        "quads": 64,
+        "metrics": {
+          "exact": 118,
+          "strict": 6,
+          "causal_pair_correct": 12,
+          "nuisance_pair_correct": 59,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 118,
+          "pointer_exact": 118
+        }
+      },
+      "4/8/0": {
+        "quads": 64,
+        "metrics": {
+          "exact": 114,
+          "strict": 13,
+          "causal_pair_correct": 26,
+          "nuisance_pair_correct": 57,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 114,
+          "pointer_exact": 114
+        }
+      },
+      "4/8/1": {
+        "quads": 64,
+        "metrics": {
+          "exact": 114,
+          "strict": 13,
+          "causal_pair_correct": 26,
+          "nuisance_pair_correct": 57,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 114,
+          "pointer_exact": 114
+        }
+      },
+      "8/16/0": {
+        "quads": 64,
+        "metrics": {
+          "exact": 112,
+          "strict": 13,
+          "causal_pair_correct": 26,
+          "nuisance_pair_correct": 56,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 112,
+          "pointer_exact": 112
+        }
+      },
+      "8/16/1": {
+        "quads": 64,
+        "metrics": {
+          "exact": 112,
+          "strict": 13,
+          "causal_pair_correct": 26,
+          "nuisance_pair_correct": 56,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 112,
+          "pointer_exact": 112
+        }
+      }
+    }
+  },
+  {
+    "seed": 1823,
+    "declared_state": true,
+    "params": 9,
+    "steps": 300,
+    "batch": 16,
+    "train_sha256": "0ff5ebe05c7c3b264ba54f99d9b6cdfe0d030b6e2a2c617fad86883a2f42918f",
+    "weight_sha256": "e44e64b7f2edfaecb52d83dc0b39eb729ab5fcf2fb6b45eaf813318dc9580f1b",
+    "frozen_cell_sha256": "284d1a67a8bef3787201af3488b5d32607b65e00556e09859ec74dfb3f2e8bc1",
+    "learned_score": [
+      [
+        -3.836865186691284,
+        3.691012144088745,
+        -1.1040276288986206
+      ],
+      [
+        -0.8467022776603699,
+        -4.7276458740234375,
+        4.716428756713867
+      ],
+      [
+        -2.0205488204956055,
+        2.1274189949035645,
+        7.078773021697998
+      ]
+    ],
+    "panels": {
+      "1/4/0": {
+        "quads": 64,
+        "metrics": {
+          "exact": 256,
+          "strict": 64,
+          "causal_pair_correct": 128,
+          "nuisance_pair_correct": 128,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 256,
+          "pointer_exact": 256
+        }
+      },
+      "1/4/1": {
+        "quads": 64,
+        "metrics": {
+          "exact": 256,
+          "strict": 64,
+          "causal_pair_correct": 128,
+          "nuisance_pair_correct": 128,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 256,
+          "pointer_exact": 256
+        }
+      },
+      "2/4/0": {
+        "quads": 64,
+        "metrics": {
+          "exact": 256,
+          "strict": 64,
+          "causal_pair_correct": 128,
+          "nuisance_pair_correct": 128,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 256,
+          "pointer_exact": 256
+        }
+      },
+      "2/4/1": {
+        "quads": 64,
+        "metrics": {
+          "exact": 256,
+          "strict": 64,
+          "causal_pair_correct": 128,
+          "nuisance_pair_correct": 128,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 256,
+          "pointer_exact": 256
+        }
+      },
+      "4/8/0": {
+        "quads": 64,
+        "metrics": {
+          "exact": 240,
+          "strict": 56,
+          "causal_pair_correct": 112,
+          "nuisance_pair_correct": 120,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 240,
+          "pointer_exact": 240
+        }
+      },
+      "4/8/1": {
+        "quads": 64,
+        "metrics": {
+          "exact": 256,
+          "strict": 64,
+          "causal_pair_correct": 128,
+          "nuisance_pair_correct": 128,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 256,
+          "pointer_exact": 256
+        }
+      },
+      "8/16/0": {
+        "quads": 64,
+        "metrics": {
+          "exact": 242,
+          "strict": 57,
+          "causal_pair_correct": 114,
+          "nuisance_pair_correct": 121,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 242,
+          "pointer_exact": 242
+        }
+      },
+      "8/16/1": {
+        "quads": 64,
+        "metrics": {
+          "exact": 256,
+          "strict": 64,
+          "causal_pair_correct": 128,
+          "nuisance_pair_correct": 128,
+          "causal_output_changed": 128,
+          "nuisance_output_unchanged": 128,
+          "terminated": 256,
+          "oracle_exact": 256,
+          "pair_exact": 256,
+          "pointer_exact": 256
+        }
+      }
+    }
+  }
+]

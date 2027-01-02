@@ -1,0 +1,652 @@
+{
+  "cases": 288,
+  "unique_prompts": 1152,
+  "actual_model_calls": 23040,
+  "evidence_sha256": "000ffe06a71eb1f7cb323ec79f9497f44f9d2e82be98a7f66ccf92a52d4221e8",
+  "rows": [
+    {
+      "seed": 17441,
+      "content": false,
+      "weight_sha256": "5a4cfeaeda449c96116934c9f20a4e8f2f1a43a9f069c5a7ac9f7f6cd1b1030b",
+      "left_exact": 377,
+      "right_exact": 286,
+      "left_snap_exact": 377,
+      "right_snap_exact": 287,
+      "rows": {
+        "raw": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 53,
+            "strict": 0,
+            "pair_exact": 53
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 17,
+            "strict": 0,
+            "pair_exact": 17
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 2,
+            "strict": 0,
+            "pair_exact": 0
+          }
+        },
+        "snap": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 53,
+            "strict": 0,
+            "pair_exact": 53
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 17,
+            "strict": 0,
+            "pair_exact": 17
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 2,
+            "strict": 0,
+            "pair_exact": 0
+          }
+        },
+        "oracle_left": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 107,
+            "strict": 0,
+            "pair_exact": 107
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 113,
+            "strict": 0,
+            "pair_exact": 113
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 66,
+            "strict": 0,
+            "pair_exact": 66
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          }
+        },
+        "oracle_right": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 102,
+            "strict": 0,
+            "pair_exact": 102
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 107,
+            "strict": 0,
+            "pair_exact": 107
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 144,
+            "strict": 0,
+            "pair_exact": 144
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 24,
+            "strict": 0,
+            "pair_exact": 24
+          }
+        },
+        "oracle_both": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          }
+        }
+      }
+    },
+    {
+      "seed": 17441,
+      "content": true,
+      "weight_sha256": "02934c97034a44d3a02a17e7c6644753ff626bc5cbf90e9abda912c03318905c",
+      "left_exact": 362,
+      "right_exact": 377,
+      "left_snap_exact": 362,
+      "right_snap_exact": 377,
+      "rows": {
+        "raw": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 30,
+            "strict": 0,
+            "pair_exact": 30
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 2,
+            "strict": 0,
+            "pair_exact": 2
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          }
+        },
+        "snap": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 30,
+            "strict": 0,
+            "pair_exact": 30
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 2,
+            "strict": 0,
+            "pair_exact": 2
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          }
+        },
+        "oracle_left": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 96,
+            "strict": 0,
+            "pair_exact": 96
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 137,
+            "strict": 0,
+            "pair_exact": 137
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 144,
+            "strict": 0,
+            "pair_exact": 144
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          }
+        },
+        "oracle_right": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 96,
+            "strict": 0,
+            "pair_exact": 96
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 128,
+            "strict": 0,
+            "pair_exact": 128
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 114,
+            "strict": 0,
+            "pair_exact": 114
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 24,
+            "strict": 0,
+            "pair_exact": 24
+          }
+        },
+        "oracle_both": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          }
+        }
+      }
+    },
+    {
+      "seed": 17449,
+      "content": false,
+      "weight_sha256": "6420d62eada63404e6d31de31002902fee0e7a82bdbc4b2a77470a0afc48f075",
+      "left_exact": 282,
+      "right_exact": 279,
+      "left_snap_exact": 305,
+      "right_snap_exact": 279,
+      "rows": {
+        "raw": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 16,
+            "strict": 0,
+            "pair_exact": 16
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          }
+        },
+        "snap": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 16,
+            "strict": 0,
+            "pair_exact": 16
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          }
+        },
+        "oracle_left": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 82,
+            "strict": 0,
+            "pair_exact": 82
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 119,
+            "strict": 0,
+            "pair_exact": 119
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 78,
+            "strict": 0,
+            "pair_exact": 78
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          }
+        },
+        "oracle_right": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 73,
+            "strict": 0,
+            "pair_exact": 73
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 115,
+            "strict": 0,
+            "pair_exact": 115
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 92,
+            "strict": 0,
+            "pair_exact": 92
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 2,
+            "strict": 0,
+            "pair_exact": 2
+          }
+        },
+        "oracle_both": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          }
+        }
+      }
+    },
+    {
+      "seed": 17449,
+      "content": true,
+      "weight_sha256": "bc2f62102e3219c65fc72cf848a2262b09e6563bdb89456815fdcf50d17b0f56",
+      "left_exact": 281,
+      "right_exact": 336,
+      "left_snap_exact": 281,
+      "right_snap_exact": 336,
+      "rows": {
+        "raw": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 18,
+            "strict": 0,
+            "pair_exact": 18
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 3,
+            "strict": 0,
+            "pair_exact": 3
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          }
+        },
+        "snap": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 18,
+            "strict": 0,
+            "pair_exact": 18
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 3,
+            "strict": 0,
+            "pair_exact": 3
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          }
+        },
+        "oracle_left": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 85,
+            "strict": 0,
+            "pair_exact": 85
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 138,
+            "strict": 0,
+            "pair_exact": 138
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 113,
+            "strict": 0,
+            "pair_exact": 113
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 0,
+            "strict": 0,
+            "pair_exact": 0
+          }
+        },
+        "oracle_right": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 69,
+            "strict": 0,
+            "pair_exact": 69
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 108,
+            "strict": 0,
+            "pair_exact": 108
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 88,
+            "strict": 0,
+            "pair_exact": 88
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 16,
+            "strict": 0,
+            "pair_exact": 16
+          }
+        },
+        "oracle_both": {
+          "siblings": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          },
+          "dispatch": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          },
+          "deep": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          },
+          "shadow": {
+            "n": 288,
+            "quads": 72,
+            "exact": 288,
+            "strict": 72,
+            "pair_exact": 288
+          }
+        }
+      }
+    }
+  ]
+}

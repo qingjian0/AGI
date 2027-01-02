@@ -1,0 +1,10 @@
+1823 siblings 288 {'explicit_stack': (288, 72), 'learned_0': (288, 72), 'learned_1': (288, 72)}
+1823 dispatch 288 {'explicit_stack': (288, 72), 'learned_0': (288, 72), 'learned_1': (288, 72)}
+1823 deep 288 {'explicit_stack': (280, 70), 'learned_0': (280, 70), 'learned_1': (280, 70)}
+1823 shadow 32 {'explicit_stack': (0, 0), 'learned_0': (0, 0), 'learned_1': (0, 0)}
+1823 pass_ood 0 {'explicit_stack': (0, 0), 'learned_0': (0, 0), 'learned_1': (0, 0)}
+1831 siblings 288 {'explicit_stack': (288, 72), 'learned_0': (288, 72), 'learned_1': (288, 72)}
+1831 dispatch 288 {'explicit_stack': (288, 72), 'learned_0': (288, 72), 'learned_1': (288, 72)}
+1831 deep 288 {'explicit_stack': (272, 68), 'learned_0': (272, 68), 'learned_1': (272, 68)}
+1831 shadow 276 {'explicit_stack': (0, 0), 'learned_0': (0, 0), 'learned_1': (0, 0)}
+1831 pass_ood 376 {'explicit_stack': (288, 72), 'learned_0': (288, 72), 'learned_1': (288, 72)}

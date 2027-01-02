@@ -1,0 +1,525 @@
+{
+  "sha256": "ab9d347c407aaaa9cc185dec4cff70b1b289130bd3a360daa01d15ec7ea095e2",
+  "rows": [
+    {
+      "seed": 1823,
+      "params": 24848,
+      "steps": 240,
+      "exposures": 3840,
+      "train_source_sha": "2a359e32457346f051cbaaaf612b200200f06bd7d0e6e3d2e2fdd8b219da5a0b",
+      "weight_sha": "b28aa7841cdc06ccab81690d45c57f835e6567ff4235dad3a99478d4aecbbc79",
+      "panels": {
+        "siblings": {
+          "factorized": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 288,
+              "strict": 72,
+              "causal_pair_correct": 144,
+              "nuisance_pair_correct": 144,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 288,
+              "pair_strict": 72,
+              "valid_pair": 288
+            }
+          },
+          "first_decl": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 96,
+              "strict": 24,
+              "causal_pair_correct": 48,
+              "nuisance_pair_correct": 48,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 96,
+              "pair_strict": 24,
+              "valid_pair": 288
+            }
+          },
+          "last_write": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 288
+            }
+          }
+        },
+        "dispatch": {
+          "factorized": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 288,
+              "strict": 72,
+              "causal_pair_correct": 144,
+              "nuisance_pair_correct": 144,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 288,
+              "pair_strict": 72,
+              "valid_pair": 288
+            }
+          },
+          "first_decl": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 96,
+              "strict": 24,
+              "causal_pair_correct": 48,
+              "nuisance_pair_correct": 48,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 96,
+              "pair_strict": 24,
+              "valid_pair": 288
+            }
+          },
+          "last_write": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 288
+            }
+          }
+        },
+        "deep": {
+          "factorized": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 288,
+              "strict": 72,
+              "causal_pair_correct": 144,
+              "nuisance_pair_correct": 144,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 288,
+              "pair_strict": 72,
+              "valid_pair": 288
+            }
+          },
+          "first_decl": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 96,
+              "strict": 24,
+              "causal_pair_correct": 48,
+              "nuisance_pair_correct": 48,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 96,
+              "pair_strict": 24,
+              "valid_pair": 288
+            }
+          },
+          "last_write": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 288
+            }
+          }
+        },
+        "shadow": {
+          "factorized": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 144,
+              "terminated": 0,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 0
+            }
+          },
+          "first_decl": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 144,
+              "terminated": 0,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 0
+            }
+          },
+          "last_write": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 144,
+              "terminated": 0,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 0
+            }
+          }
+        },
+        "pass_ood": {
+          "factorized": {
+            "prompts": 384,
+            "quads": 96,
+            "metrics": {
+              "exact": 124,
+              "strict": 31,
+              "causal_pair_correct": 62,
+              "nuisance_pair_correct": 62,
+              "causal_output_changed": 62,
+              "nuisance_output_unchanged": 192,
+              "terminated": 124,
+              "pair_correct": 124,
+              "pair_strict": 31,
+              "valid_pair": 124
+            }
+          },
+          "first_decl": {
+            "prompts": 384,
+            "quads": 96,
+            "metrics": {
+              "exact": 48,
+              "strict": 12,
+              "causal_pair_correct": 24,
+              "nuisance_pair_correct": 24,
+              "causal_output_changed": 62,
+              "nuisance_output_unchanged": 192,
+              "terminated": 124,
+              "pair_correct": 48,
+              "pair_strict": 12,
+              "valid_pair": 124
+            }
+          },
+          "last_write": {
+            "prompts": 384,
+            "quads": 96,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 192,
+              "terminated": 124,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 124
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1831,
+      "params": 24848,
+      "steps": 240,
+      "exposures": 3840,
+      "train_source_sha": "1c57a031e1cc0942eb3de961f27347e6144fa327780178af09f9fed948af2fdf",
+      "weight_sha": "259b34a0a97f17c05c5136f079f4d581e25dae5ceefa1392d8086d8fab3870b7",
+      "panels": {
+        "siblings": {
+          "factorized": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 288,
+              "strict": 72,
+              "causal_pair_correct": 144,
+              "nuisance_pair_correct": 144,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 288,
+              "pair_strict": 72,
+              "valid_pair": 288
+            }
+          },
+          "first_decl": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 96,
+              "strict": 24,
+              "causal_pair_correct": 48,
+              "nuisance_pair_correct": 48,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 96,
+              "pair_strict": 24,
+              "valid_pair": 288
+            }
+          },
+          "last_write": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 288
+            }
+          }
+        },
+        "dispatch": {
+          "factorized": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 288,
+              "strict": 72,
+              "causal_pair_correct": 144,
+              "nuisance_pair_correct": 144,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 288,
+              "pair_strict": 72,
+              "valid_pair": 288
+            }
+          },
+          "first_decl": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 96,
+              "strict": 24,
+              "causal_pair_correct": 48,
+              "nuisance_pair_correct": 48,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 96,
+              "pair_strict": 24,
+              "valid_pair": 288
+            }
+          },
+          "last_write": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 288
+            }
+          }
+        },
+        "deep": {
+          "factorized": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 288,
+              "strict": 72,
+              "causal_pair_correct": 144,
+              "nuisance_pair_correct": 144,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 288,
+              "pair_strict": 72,
+              "valid_pair": 288
+            }
+          },
+          "first_decl": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 96,
+              "strict": 24,
+              "causal_pair_correct": 48,
+              "nuisance_pair_correct": 48,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 96,
+              "pair_strict": 24,
+              "valid_pair": 288
+            }
+          },
+          "last_write": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 144,
+              "terminated": 288,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 288
+            }
+          }
+        },
+        "shadow": {
+          "factorized": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 144,
+              "terminated": 0,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 0
+            }
+          },
+          "first_decl": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 144,
+              "terminated": 0,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 0
+            }
+          },
+          "last_write": {
+            "prompts": 288,
+            "quads": 72,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 144,
+              "terminated": 0,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 0
+            }
+          }
+        },
+        "pass_ood": {
+          "factorized": {
+            "prompts": 384,
+            "quads": 96,
+            "metrics": {
+              "exact": 288,
+              "strict": 72,
+              "causal_pair_correct": 144,
+              "nuisance_pair_correct": 144,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 192,
+              "terminated": 288,
+              "pair_correct": 288,
+              "pair_strict": 72,
+              "valid_pair": 288
+            }
+          },
+          "first_decl": {
+            "prompts": 384,
+            "quads": 96,
+            "metrics": {
+              "exact": 108,
+              "strict": 27,
+              "causal_pair_correct": 54,
+              "nuisance_pair_correct": 54,
+              "causal_output_changed": 144,
+              "nuisance_output_unchanged": 192,
+              "terminated": 288,
+              "pair_correct": 108,
+              "pair_strict": 27,
+              "valid_pair": 288
+            }
+          },
+          "last_write": {
+            "prompts": 384,
+            "quads": 96,
+            "metrics": {
+              "exact": 0,
+              "strict": 0,
+              "causal_pair_correct": 0,
+              "nuisance_pair_correct": 0,
+              "causal_output_changed": 0,
+              "nuisance_output_unchanged": 192,
+              "terminated": 288,
+              "pair_correct": 0,
+              "pair_strict": 0,
+              "valid_pair": 288
+            }
+          }
+        }
+      }
+    }
+  ]
+}

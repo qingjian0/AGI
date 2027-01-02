@@ -1,0 +1,4 @@
+17441 False {'raw': (72, 0), 'snap': (72, 0), 'oracle_left': (286, 0), 'oracle_right': (377, 0), 'oracle_both': (1152, 288)}
+17441 True {'raw': (32, 0), 'snap': (32, 0), 'oracle_left': (377, 0), 'oracle_right': (362, 0), 'oracle_both': (1152, 288)}
+17449 False {'raw': (16, 0), 'snap': (16, 0), 'oracle_left': (279, 0), 'oracle_right': (282, 0), 'oracle_both': (1152, 288)}
+17449 True {'raw': (21, 0), 'snap': (21, 0), 'oracle_left': (336, 0), 'oracle_right': (281, 0), 'oracle_both': (1152, 288)}

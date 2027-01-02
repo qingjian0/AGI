@@ -1,0 +1,24 @@
+{'seed': 18101, 'mode': 'anchored', 'kernel_exact_of_200': 200, 'swapped_route_exact': 1536, 'swap_n': 1536}
+{'seed': 18101, 'mode': 'reset', 'kernel_exact_of_200': 193}
+{'seed': 18101, 'mode': 'random', 'kernel_exact_of_200': 67}
+{'seed': 18121, 'mode': 'anchored', 'kernel_exact_of_200': 200, 'swapped_route_exact': 1536, 'swap_n': 1536}
+{'seed': 18121, 'mode': 'reset', 'kernel_exact_of_200': 194}
+{'seed': 18121, 'mode': 'random', 'kernel_exact_of_200': 0}
+{'seed': 18133, 'mode': 'anchored', 'kernel_exact_of_200': 200, 'swapped_route_exact': 1536, 'swap_n': 1536}
+{'seed': 18133, 'mode': 'reset', 'kernel_exact_of_200': 192}
+{'seed': 18133, 'mode': 'random', 'kernel_exact_of_200': 5}
+{'seed': 18101, 'mode': 'random_frozen', 'kernel_exact_of_200': 13}
+{'seed': 18101, 'mode': 'learned_frozen', 'kernel_exact_of_200': 200}
+{'seed': 18121, 'mode': 'random_frozen', 'kernel_exact_of_200': 8}
+{'seed': 18121, 'mode': 'learned_frozen', 'kernel_exact_of_200': 200}
+{'seed': 18133, 'mode': 'random_frozen', 'kernel_exact_of_200': 14}
+{'seed': 18133, 'mode': 'learned_frozen', 'kernel_exact_of_200': 200}
+{'seed': 18101, 'mode': 'source_add', 'kernel_exact_of_200': 200}
+{'seed': 18101, 'mode': 'novel_random_kernel', 'kernel_exact_of_200': 12}
+{'seed': 18101, 'mode': 'novel_learned_kernel', 'kernel_exact_of_200': 200}
+{'seed': 18121, 'mode': 'source_add', 'kernel_exact_of_200': 200}
+{'seed': 18121, 'mode': 'novel_random_kernel', 'kernel_exact_of_200': 13}
+{'seed': 18121, 'mode': 'novel_learned_kernel', 'kernel_exact_of_200': 200}
+{'seed': 18133, 'mode': 'source_add', 'kernel_exact_of_200': 200}
+{'seed': 18133, 'mode': 'novel_random_kernel', 'kernel_exact_of_200': 12}
+{'seed': 18133, 'mode': 'novel_learned_kernel', 'kernel_exact_of_200': 200}
